@@ -1,0 +1,4 @@
+Titles,Polarity,Positive,Neutral,Negative,Positive_BERT,Negative_BERT,Neutral_BERT
+Here's Why Netflix Is More Recession-Proof Than Disney,-0.916,0.0,0.802,0.198,0.11015728116035461,0.10446463525295258,0.785378098487854
+ViacomCBS (VIAC) Reorganizes Paramount Pictures Leadership,0.992,0.078,0.912,0.01,0.06562799215316772,0.013935372233390808,0.9204366207122803
+Popular Netflix series sparks new debate over S.Korea's military conscription,-0.999,0.054,0.757,0.189,0.14972181618213654,0.1877540498971939,0.6625241637229919

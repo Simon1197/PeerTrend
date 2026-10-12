@@ -1,0 +1,2 @@
+Titles,Polarity,Positive,Neutral,Negative,Positive_BERT,Negative_BERT,Neutral_BERT
+"Is Nasdaq, Inc. (NDAQ) Going to Burn These Hedge Funds?",0.998,0.103,0.888,0.009,0.021277649328112602,0.5430439114570618,0.43567848205566406

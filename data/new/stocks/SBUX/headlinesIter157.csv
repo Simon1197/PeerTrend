@@ -1,0 +1,2 @@
+Titles,Polarity,Positive,Neutral,Negative,Positive_BERT,Negative_BERT,Neutral_BERT
+Krispy Kreme is raising prices in September because of inflation,0.953,0.068,0.91,0.022,0.6510303020477295,0.16639268398284912,0.1825770139694214

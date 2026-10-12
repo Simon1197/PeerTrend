@@ -1,0 +1,11 @@
+Titles,Polarity,Positive,Neutral,Negative,Positive_BERT,Negative_BERT,Neutral_BERT
+"New England Guild Wealth Advisors, Inc. Buys iShares Currency Hedged MSCI EMU ETF, Raytheon ...",0.999,0.138,0.858,0.005,0.201987624168396,0.009378684684634209,0.7886336445808411
+Supreme Court set to rule on Biden's vaccine mandate,0.557,0.184,0.816,0.0,0.13671275973320007,0.26878008246421814,0.5945071578025818
+Does Johnson &amp; Johnson's Split Make Sense?,0.273,0.033,0.967,0.0,0.04812975972890854,0.031863853335380554,0.9200063943862915
+"U.S. reports record 1.5M daily COVID cases, 145K hospitalizations",0.602,0.056,0.914,0.031,0.14099463820457458,0.14993922412395477,0.7090660929679871
+FDA Adds Rare Bleeding Risk To Johnson &amp; Johnson's COVID-19 Vaccine Fact Sheet,0.19,0.088,0.837,0.076,0.26261189579963684,0.04600357264280319,0.6913845539093018
+BioMarin CEO: There are biotech companies 'that probably should not be on the market today’,0.713,0.129,0.871,0.0,0.03324359655380249,0.22787201404571533,0.7388843297958374
+"Centene vice chairman talks CMS changes, the Alzheimer’s drug, and COVID-19 hospitalizations",0.494,0.113,0.887,0.0,0.05998137220740318,0.013366448692977428,0.926652193069458
+"China Blocks Some U.S. Flights After Passengers Get Covid-19, S. Korea OKs Novavax Vaccine",0.422,0.123,0.877,0.0,0.018716350197792053,0.9175364375114441,0.06374724209308624
+YFP: Cigna CEO David Cordani,1.0,0.145,0.822,0.033,0.03058183379471302,0.020542453974485397,0.9488757252693176
+"RVW Wealth, LLC Buys iShares ESG Screened S&amp;P Mid-Cap ETF, iShares iBonds Dec 2026 Term ...",1.0,0.111,0.884,0.005,0.08144907653331757,0.010895157232880592,0.9076557755470276

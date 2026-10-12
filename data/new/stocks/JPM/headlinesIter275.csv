@@ -1,0 +1,4 @@
+Titles,Polarity,Positive,Neutral,Negative,Positive_BERT,Negative_BERT,Neutral_BERT
+Climate activist shareholders are finally starting to win,0.691,0.322,0.678,0.0,0.3335869610309601,0.013092056848108768,0.6533209681510925
+JPMorgan estimates bitcoin's fair value,0.93,0.078,0.884,0.038,0.11905083805322647,0.01137412991374731,0.8695750832557678
+10 Stocks to Buy Amid Rising Interest Rates,1.0,0.156,0.826,0.019,0.5553318858146667,0.15977253019809723,0.2848955988883972

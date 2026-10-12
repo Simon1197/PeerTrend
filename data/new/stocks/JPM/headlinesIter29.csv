@@ -1,0 +1,4 @@
+Titles,Polarity,Positive,Neutral,Negative,Positive_BERT,Negative_BERT,Neutral_BERT
+"Dow Jones Holds Gain After New High While Nasdaq Fades; Bitcoin Breaks Above $50,000",0.511,0.152,0.848,0,0.5917897820472717,0.2737789452075958,0.13443134725093842
+SoftBank Soars as Coupang IPO Filing Points to Giant Win for the Vision Fund,0.599,0.214,0.786,0,0.9128744006156921,0.020873550325632095,0.06625206023454666
+"Dow Jones Today, Stocks Rise Amid Stimulus, Pandemic Optimism; Bitcoin Hits $50,000",0.542,0.163,0.837,0,0.9331366419792175,0.02414104714989662,0.0427224338054657

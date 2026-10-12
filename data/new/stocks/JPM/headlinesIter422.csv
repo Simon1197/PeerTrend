@@ -1,0 +1,4 @@
+Titles,Polarity,Positive,Neutral,Negative,Positive_BERT,Negative_BERT,Neutral_BERT
+JPMorgan Hires Former Microsoft Executive to Its Digital Assets-Related Payments Group,0.893,0.055,0.937,0.008,0.07072374224662781,0.020585617050528526,0.9086906909942627
+"Company News for Sep 9, 2022",0.98,0.186,0.789,0.024,0.020028861239552498,0.06331044435501099,0.916660726070404
+Russia’s Exclusion May Pave Way for India into Global Bond Index,0.957,0.07,0.881,0.049,0.8016250133514404,0.008350650779902935,0.19002436101436615

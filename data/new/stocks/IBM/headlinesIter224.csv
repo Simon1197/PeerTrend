@@ -1,0 +1,4 @@
+Titles,Polarity,Positive,Neutral,Negative,Positive_BERT,Negative_BERT,Neutral_BERT
+Zoom Stock Being Out of Favor Is an Opportunity,0.998,0.168,0.765,0.068,0.029188435524702072,0.791553795337677,0.17925773561000824
+"Supply chain environment 'most dynamic I've ever seen,' Pure Storage CEO says",-0.361,0.0,0.873,0.127,0.7394779920578003,0.022410793229937553,0.2381112277507782
+15 Most Valuable Data Companies in the World,1.0,0.115,0.872,0.013,0.2314828485250473,0.013944225385785103,0.7545729875564575

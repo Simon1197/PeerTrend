@@ -1,0 +1,8 @@
+Titles,Polarity,Positive,Neutral,Negative,Positive_BERT,Negative_BERT,Neutral_BERT
+"Comcast failed to add broadband subscribers in Q2, stock plunges",0.514,0.07,0.876,0.054,0.010974481701850891,0.9633991122245789,0.02562640607357025
+UK’s Channel 4 Set for Sale as Both Tory Candidates Support Plan,0.893,0.102,0.829,0.069,0.37868696451187134,0.018315261229872704,0.6029977202415466
+"Is There An Opportunity With Netflix, Inc.'s (NASDAQ:NFLX) 50% Undervaluation?",1.0,0.172,0.812,0.015,0.20198772847652435,0.23515473306179047,0.5628575086593628
+"Netflix's 'Gray Man' marketing blitz: emojis, TV ads and a tram",0.985,0.081,0.9,0.018,0.03906828537583351,0.01650189235806465,0.9444298148155212
+"8 Stocks With 1,000% Upside Potential",1.0,0.143,0.809,0.048,0.13426297903060913,0.03043474815785885,0.8353022336959839
+"These 3 Growth Stocks Are At Historic Lows, But Could Be About to Rally",0.939,0.466,0.534,0.0,0.025075890123844147,0.9357792735099792,0.0391448475420475
+"TikTok, Instagram Reels or YouTube Shorts: Who Will Win the Short-Video Race?",0.153,0.127,0.809,0.064,0.028919661417603493,0.041720952838659286,0.9293593764305115

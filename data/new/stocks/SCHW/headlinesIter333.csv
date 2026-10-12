@@ -1,0 +1,4 @@
+Titles,Polarity,Positive,Neutral,Negative,Positive_BERT,Negative_BERT,Neutral_BERT
+2022 Charles Schwab Challenge Champions Prize Revealed as the 1979 Schwab Firebird,0.999,0.134,0.854,0.012,0.07526761293411255,0.01596544124186039,0.9087669849395752
+5 Red Flags for Robinhood Markets' Future,-0.296,0.0,0.941,0.059,0.19917580485343933,0.02513127401471138,0.775692880153656
+Should Schwab U.S. Dividend Equity ETF (SCHD) Be on Your Investing Radar?,0.997,0.14,0.827,0.034,0.08240994811058044,0.015283366665244102,0.9023066759109497

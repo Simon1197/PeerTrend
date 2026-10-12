@@ -1,0 +1,14 @@
+Titles,Polarity,Positive,Neutral,Negative,Positive_BERT,Negative_BERT,Neutral_BERT
+Apple Employees in Oklahoma City Petition to Unionize Store,0.993,0.104,0.871,0.025,0.013608183711767197,0.9349673986434937,0.05142441764473915
+"UK regulators concerned about Microsoft-Activision Blizzard deal, more parents buying Apple Watches",0.996,0.111,0.867,0.022,0.019414877519011497,0.8800395131111145,0.10054560750722885
+Microsoft’s deal to buy Activision Blizzard facing U.K. challenge,-0.273,0.068,0.873,0.06,0.31509077548980713,0.016075486317276955,0.6688337326049805
+U.K. Regulator Has Concerns About Microsoft Purchase of Activision,-0.71,0.049,0.717,0.234,0.011736785992980003,0.9287626147270203,0.05950063839554787
+"Microsoft’s Activision Deal Raises Competition Concerns, Says U.K. Watchdog",-0.494,0.042,0.844,0.114,0.04936974123120308,0.815546989440918,0.13508319854736328
+Microsoft’s $69bn Call of Duty deal faces investigation over impact on PlayStation fans,-0.238,0.052,0.895,0.054,0.00991005077958107,0.9391143321990967,0.05097564682364464
+Microsoft’s $75bn Activision deal threatened with in-depth UK competition probe,-0.898,0.037,0.821,0.141,0.00898132473230362,0.9531498551368713,0.03786879777908325
+Activision CEO still sees Microsoft deal closing by June,0.077,0.017,0.983,0.0,0.024959877133369446,0.2110394984483719,0.764000654220581
+A Letter from CEO Bobby Kotick Regarding Activision Blizzard’s Merger With Microsoft,0.947,0.077,0.876,0.047,0.03467164933681488,0.061795417219400406,0.9035329818725586
+U.K. says an in-depth probe is needed for Microsoft's planned Activision purchase,-0.153,0.017,0.957,0.025,0.04597114026546478,0.6088114976882935,0.34521737694740295
+"UPDATE 4-Microsoft's $69 bln Activision deal could harm competition, UK says",0.991,0.11,0.858,0.032,0.010922319255769253,0.9591258764266968,0.02995171770453453
+"Microsoft's $69 billion Activision deal could harm competition, UK says",0.991,0.115,0.851,0.034,0.011076921597123146,0.9401829838752747,0.04874008148908615
+U.K. Competition Authority Warns Microsoft of Potential Activision Deal Probe,-0.519,0.041,0.913,0.046,0.01534261368215084,0.9334017038345337,0.05125570297241211

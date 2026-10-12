@@ -1,0 +1,3 @@
+Titles,Polarity,Positive,Neutral,Negative,Positive_BERT,Negative_BERT,Neutral_BERT
+How do brokerage firms make money: Yahoo U,0.975,0.06,0.93,0.01,0.025690091773867607,0.029889119789004326,0.9444208145141602
+"Bitcoin’s Market Value Bursts Past $1 Trillion, but Alt-Coins Could Steal Its Thunder",0.649,0.189,0.811,0.0,0.31161561608314514,0.08253496140241623,0.6058494448661804

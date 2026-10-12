@@ -1,0 +1,4 @@
+Titles,Polarity,Positive,Neutral,Negative,Positive_BERT,Negative_BERT,Neutral_BERT
+IBM Study: C-Suite Executives Declare One Vendor Approach to Cloud is Dead,0.997,0.122,0.849,0.03,0.03846775367856026,0.32029831409454346,0.6412339806556702
+IBM Study: C-Suite Executives Declare One Vendor Approach to Cloud is Dead,0.997,0.126,0.845,0.029,0.03846775367856026,0.32029831409454346,0.6412339806556702
+"With Palantir Technologies, Leave Politics Aside and Focus On the Foundry",0.998,0.125,0.845,0.03,0.09340611845254898,0.010576657950878143,0.8960171937942505

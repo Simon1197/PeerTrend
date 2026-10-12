@@ -1,0 +1,3 @@
+Titles,Polarity,Positive,Neutral,Negative,Positive_BERT,Negative_BERT,Neutral_BERT
+Nasdaq Appoints Toni Townes-Whitley to its Board of Directors,0.994,0.143,0.852,0.005,0.02784772776067257,0.047610584646463394,0.924541711807251
+Nasdaq Appoints Toni Townes-Whitley to its Board of Directors,0.994,0.128,0.868,0.005,0.02784772776067257,0.047610584646463394,0.924541711807251

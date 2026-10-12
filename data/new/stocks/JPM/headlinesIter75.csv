@@ -1,0 +1,10 @@
+Titles,Polarity,Positive,Neutral,Negative,Positive_BERT,Negative_BERT,Neutral_BERT
+Replay: “The Future of Security” with CEOs of Evolv Technology &amp; NewHold Investment,0.976,0.074,0.898,0.028,0.08889079838991165,0.010352186858654022,0.9007570147514343
+Replay: “The Future of Security” with CEOs of Evolv Technology &amp; NewHold Investment,0.976,0.074,0.898,0.028,0.08889079838991165,0.010352186858654022,0.9007570147514343
+Rising Savings Are a Mixed Blessing for Banks,0.941,0.092,0.843,0.065,0.5776848793029785,0.3773132860660553,0.04500189051032066
+JPM's Dimon on Chauvin verdict 'Justice was served. It is the beginning of a long path to fix some of these things',-0.535,0.104,0.789,0.107,0.585475504398346,0.05968237295746803,0.3548421561717987
+UiPath Rises in Trading Debut After $1.3 Billion Software IPO,0.985,0.11,0.86,0.03,0.9004044532775879,0.04441195726394653,0.05518357828259468
+Soccer's Super League Crashes and Burns Day After Launch,0.926,0.151,0.828,0.021,0.017516624182462692,0.7555665969848633,0.22691676020622253
+Hedge Funds’ Top Banking Stock,0.996,0.08,0.91,0.01,0.05115566402673721,0.040490806102752686,0.9083535671234131
+Manchester United and Juventus shares crash as European Super League falls apart,0.992,0.111,0.873,0.016,0.010186691768467426,0.9378730654716492,0.05194016173481941
+Mellody Hobson Is The Independent Director of JPMorgan Chase &amp; Co. (NYSE:JPM) And Just Spent US$101k On Shares,0.988,0.101,0.883,0.016,0.0369359627366066,0.018287293612957,0.944776713848114

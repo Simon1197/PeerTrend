@@ -1,0 +1,6 @@
+Titles,Polarity,Positive,Neutral,Negative,Positive_BERT,Negative_BERT,Neutral_BERT
+Adobe Completes Acquisition of Frame.io,0.998,0.139,0.842,0.019,0.07384710758924484,0.014996962621808052,0.9111559391021729
+Every Cloud Transformation Has A Silver Lining: An Overlooked Tech Play,0.997,0.226,0.723,0.051,0.0732954740524292,0.06479863822460175,0.8619059324264526
+"Zacks Earnings Trends Highlights: JPMorgan, Oracle, FedEx, Adobe and Nike",0.998,0.091,0.889,0.02,0.04476189613342285,0.027168013155460358,0.928070068359375
+The U.S.-China relationship is ‘a little bit frosty’: Michael Dell,0.961,0.125,0.845,0.029,0.10671430826187134,0.08645453304052353,0.8068312406539917
+Influencers with Andy Serwer: Michael Dell,0.0,0.0,1.0,0.0,0.059366822242736816,0.01878518983721733,0.921847939491272

@@ -1,0 +1,18 @@
+Titles,Polarity,Positive,Neutral,Negative,Positive_BERT,Negative_BERT,Neutral_BERT
+"Dow Jones Futures Fall After Market Rally Whipsaws On Inflation Fears; Tesla, Apple Lead 8 Stocks At Key Levels",-0.625,0.0,0.805,0.195,0.08135947585105896,0.8979615569114685,0.020678874105215073
+‘We got a problem’ as the fallout continues from Colonial Pipeline: Exiger Executive Chairman,0.996,0.095,0.873,0.031,0.034609559923410416,0.49265256524086,0.4727379381656647
+‘We got a problem’ as the fallout continues from Colonial Pipeline: Exiger Executive Chairman,0.0,0.0,1.0,0.0,0.034609559923410416,0.49265256524086,0.4727379381656647
+"Dow Jones Futures: Market Rally Whipsaws On Inflation Fears; Tesla, Apple Lead 8 Stocks At Key Levels",-0.625,0.0,0.805,0.195,0.7618769407272339,0.18907327950000763,0.04904977232217789
+"Dow Jones Futures: Stock Market Rally Whipsaws Ahead Of Key Inflation Data; Tesla, Apple Lead 8 Stocks At Key Levels",-0.625,0.0,0.805,0.195,0.8001030683517456,0.14050738513469696,0.059389498084783554
+"Dow Jones Off Lows, Nasdaq Pares Losses As Tech Stocks Strike Back; Nvidia, PayPal Show Strength",0.226,0.116,0.8,0.084,0.10283812880516052,0.8517395257949829,0.045422300696372986
+"Dow Jones Off Lows, Nasdaq Pares Losses As Tech Stocks Strike Back; Nvidia, PayPal Show Strength",0.226,0.116,0.8,0.084,0.10283812880516052,0.8517395257949829,0.045422300696372986
+"Model N (MODN) Tops Q2 Earnings &amp; Revenue Estimates, Ups View",0.997,0.106,0.877,0.018,0.16032445430755615,0.020685212686657906,0.8189903497695923
+"Model N (MODN) Tops Q2 Earnings &amp; Revenue Estimates, Ups View",0.997,0.106,0.877,0.018,0.16032445430755615,0.020685212686657906,0.8189903497695923
+Why the pullback in semiconductor stocks could offer investors a big opportunity,0.361,0.202,0.64,0.158,0.18047115206718445,0.2578248679637909,0.5617039799690247
+"Tech Downturn Advances, With Apple, Tesla Coming Under Early Pressure",0.997,0.094,0.855,0.051,0.336624413728714,0.5861139893531799,0.0772615522146225
+What Would a Chinese Invasion of Taiwan Mean for Intel Stock?,-0.226,0.0,0.863,0.137,0.02613219805061817,0.1783199906349182,0.7955478429794312
+Zacks Industry Outlook Highlights: NVIDIA and Texas Instruments,1.0,0.134,0.839,0.027,0.06679852306842804,0.018038693815469742,0.9151627421379089
+5 Microchip Stocks to Buy as Supply Shortage Boosts Demand,0.998,0.136,0.807,0.056,0.4876759648323059,0.1626167893409729,0.3497072160243988
+5 Microchip Stocks to Buy as Supply Shortage Boosts Demand,0.998,0.136,0.807,0.056,0.4876759648323059,0.1626167893409729,0.3497072160243988
+NVIDIA Transforms Mainstream Laptops into Gaming Powerhouses with GeForce RTX 30 Series,0.994,0.074,0.906,0.02,0.6674565672874451,0.009273222647607327,0.32327020168304443
+NVIDIA Transforms Mainstream Laptops into Gaming Powerhouses with GeForce RTX 30 Series,0.994,0.076,0.903,0.021,0.6674565672874451,0.009273222647607327,0.32327020168304443

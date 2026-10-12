@@ -1,0 +1,4 @@
+Titles,Polarity,Positive,Neutral,Negative,Positive_BERT,Negative_BERT,Neutral_BERT
+Riot Games Settles Gender Discrimination Suit for $100 Million,-0.382,0.104,0.786,0.11,0.19615066051483154,0.20113661885261536,0.6027126908302307
+"Six Circles Managed Eq Port U.s. Unconstrained Fund Buys United Parcel Service Inc, Activision ...",0.995,0.051,0.942,0.007,0.14282971620559692,0.010163369588553905,0.8470069169998169
+"The Active Dividend Stock ETF Buys Marathon Oil Corp, People's United Financial Inc, Exxon ...",0.998,0.119,0.873,0.008,0.09698422998189926,0.010759766213595867,0.892255961894989

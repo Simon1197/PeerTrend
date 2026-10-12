@@ -1,0 +1,4 @@
+Titles,Polarity,Positive,Neutral,Negative,Positive_BERT,Negative_BERT,Neutral_BERT
+"Sheets Smith Wealth Management Buys iShares Short-Term National Muni Bond ETF, iShares National ...",0.999,0.104,0.888,0.008,0.06609619408845901,0.01146695576608181,0.9224367737770081
+"Chapman Investment Management, LLC Buys Charles Schwab Corp, Tesla Inc, KLA Corp, Sells ...",0.989,0.055,0.94,0.005,0.06486859917640686,0.013284261338412762,0.9218471646308899
+Uptick in Charitable Giving Spurs Opportunity for Advisors,0.402,0.137,0.863,0.0,0.8090673089027405,0.009839058853685856,0.18109360337257385

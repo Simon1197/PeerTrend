@@ -1,0 +1,5 @@
+Titles,Polarity,Positive,Neutral,Negative,Positive_BERT,Negative_BERT,Neutral_BERT
+Starbucks Menu Adds a Unique Coffee-Based Beverage,0.0,0.0,1.0,0.0,0.2077660858631134,0.009121228940784931,0.783112645149231
+"Saudi Public Investment Fund Picks Shares In Alphabet, Zoom, Microsoft",0.99,0.176,0.816,0.008,0.09505155682563782,0.009396370500326157,0.8955520987510681
+Starbucks asks labor board to pause mail-in union votes,0.0,0.0,1.0,0.0,0.015404483303427696,0.7609082460403442,0.2236872762441635
+Starbucks asks labor board to temporarily halt union votes at its stores,-0.318,0.0,0.933,0.067,0.011336286552250385,0.9063012003898621,0.08236254006624222

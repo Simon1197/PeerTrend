@@ -1,0 +1,23 @@
+Titles,Polarity,Positive,Neutral,Negative,Positive_BERT,Negative_BERT,Neutral_BERT
+UPDATE 1-Workers at Activision Blizzard-owned studio say they have formed union,0.988,0.122,0.846,0.032,0.03226839378476143,0.6907723546028137,0.27695930004119873
+Workers at Activision Blizzard-owned game studio Raven Software vote to unionize,0.989,0.081,0.882,0.037,0.01690770499408245,0.91766357421875,0.0654287040233612
+"Exane Asset Management Buys JPMorgan Chase, Stellantis NV, Airbnb Inc, Sells Linde PLC, ...",0.997,0.124,0.87,0.006,0.08560533076524734,0.012217083014547825,0.902177631855011
+GameStop apes are all talk: Webull CEO,0.442,0.064,0.877,0.059,0.019829414784908295,0.061961691826581955,0.9182088971138
+Can Microsoft acquisition cure Activision Blizzard’s toxic workplace?,-0.44,0.0,0.919,0.081,0.21875284612178802,0.0420968197286129,0.7391502857208252
+Why Activision Blizzard Stock Popped This Week,0.852,0.13,0.87,0.0,0.049512092024087906,0.4435390830039978,0.5069488883018494
+Workers at Activision Blizzard-owned studio Raven say they have formed union,0.988,0.123,0.845,0.032,0.02641943469643593,0.6584877967834473,0.3150927722454071
+Microsoft has ‘meaningful building blocks’ for the metaverse: Super League Gaming CEO,0.9,0.229,0.771,0.0,0.20481695234775543,0.009847926907241344,0.785335123538971
+"Activision Employee Group Forms Union, a First in Video Games",0.475,0.07,0.873,0.057,0.09385596960783005,0.11669126152992249,0.7894527316093445
+Workers at Activision Blizzard-owned studio Raven say they have formed union,-0.459,0.028,0.915,0.058,0.02641943469643593,0.6584877967834473,0.3150927722454071
+Activision Union Efforts Grow As Microsoft Deal Heats Up,0.0,0.0,1.0,0.0,0.8690985441207886,0.047693297266960144,0.0832081213593483
+"Stock Market Enters Correction As Bond Yields, Oil Prices Soar; Microsoft Buys Activision, Netflix Dives: Weekly Review",0.402,0.185,0.711,0.104,0.03248274698853493,0.805004358291626,0.16251292824745178
+2 Reasons Activision Shareholders Shouldn't Be Quick to Sell Ahead of a Microsoft Deal,0.834,0.318,0.682,0.0,0.04442337527871132,0.1175626665353775,0.8380140066146851
+"U.S. Capital Wealth Advisors, LLC Buys ClearShares Piton Intermediate Fixed Income ETF, ...",1.0,0.106,0.893,0.002,0.05852966755628586,0.013845188543200493,0.9276251792907715
+"Telos Capital Management, Inc. Buys Illumina Inc, United Parcel Service Inc, Newell Brands Inc, ...",0.995,0.059,0.937,0.004,0.06243592128157616,0.016669053584337234,0.9208950400352478
+"Bedrijfstakpensioenfonds Voor De Media Pno Buys ServiceNow Inc, The Home Depot Inc, Stryker ...",0.982,0.066,0.927,0.007,0.06633292883634567,0.011330380104482174,0.9223366975784302
+"Moore Kuehn Encourages ATVI, ZGNX, DNAC, and VHAQ Investors to Contact Law Firm",0.971,0.116,0.84,0.044,0.07021455466747284,0.013032892718911171,0.9167525768280029
+Microsoft is ready for its biggest antitrust battle in decades after Activision deal,0.265,0.062,0.887,0.051,0.5469354391098022,0.1423928588628769,0.3106716573238373
+Why Microsoft Shouldn't Have Bought Activision Blizzard,0.542,0.065,0.916,0.019,0.04061492159962654,0.18697011470794678,0.7724149823188782
+"Why the Sony Selloff Isn't Warranted, and Where It Heads Next",0.0,0.0,1.0,0.0,0.030417250469326973,0.2065999060869217,0.7629828453063965
+"Sciencast Management LP Buys Royal Caribbean Group, United Rentals Inc, AutoZone Inc, Sells ...",0.994,0.042,0.95,0.008,0.07132887095212936,0.011621319688856602,0.9170498251914978
+"FPA Crescent Fund Buys Activision Blizzard Inc, Amazon. ...",0.993,0.051,0.945,0.004,0.24735938012599945,0.010653944686055183,0.7419866323471069

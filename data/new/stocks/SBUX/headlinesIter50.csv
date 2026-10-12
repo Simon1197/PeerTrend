@@ -1,0 +1,6 @@
+Titles,Polarity,Positive,Neutral,Negative,Positive_BERT,Negative_BERT,Neutral_BERT
+Starbucks CEO on consumer behaviors post-pandemic and his outlook for 2021,0.0,0.0,1.0,0.0,0.03700174018740654,0.15558570623397827,0.8074125647544861
+Starbucks Declares Quarterly Cash Dividend,0.965,0.143,0.857,0.0,0.02451612800359726,0.7715128064155579,0.2039710432291031
+"Top Stock Reports for Alphabet, Facebook &amp; The Home Depot",0.999,0.179,0.744,0.077,0.03536155819892883,0.023764627054333687,0.9408738017082214
+Starbucks Breaks Out to New High,0.922,0.07,0.89,0.041,0.39569634199142456,0.03796353563666344,0.5663401484489441
+Alibaba To Open Up Deals App in Concession To Antitrust Campaign,-0.519,0.041,0.917,0.043,0.31404179334640503,0.011821374297142029,0.6741368174552917

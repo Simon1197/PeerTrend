@@ -1,0 +1,6 @@
+Titles,Polarity,Positive,Neutral,Negative,Positive_BERT,Negative_BERT,Neutral_BERT
+Marvel's first Asian superhero Simu Liu: 'Now is not the time to withdraw',0.948,0.066,0.896,0.038,0.05116273835301399,0.3907160758972168,0.5581212639808655
+Lights! Camera! Harry And Meghan! Royal Couple Makes Netflix Debut With 'Heart Of Invictus',0.931,0.069,0.902,0.029,0.6015906929969788,0.019462088122963905,0.37894725799560547
+Prince Harry and Meghan's first Netflix project to focus on Invictus Games,0.671,0.04,0.94,0.02,0.09970059990882874,0.012581473216414452,0.8877179622650146
+Music Services and Video Streaming Are Reshaping The Media Landscape,0.572,0.171,0.829,0.0,0.13943001627922058,0.02209780551493168,0.8384721875190735
+Former Disney CEO Michael Eisner to take trading card company Topps public in $1.3 billion SPAC deal,0.999,0.17,0.81,0.02,0.08008727431297302,0.011560125276446342,0.9083526134490967

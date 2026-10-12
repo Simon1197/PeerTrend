@@ -1,0 +1,10 @@
+Titles,Polarity,Positive,Neutral,Negative,Positive_BERT,Negative_BERT,Neutral_BERT
+Netflix and Starbucks Do Something Different for Bridgerton Fans,0.893,0.108,0.878,0.014,0.06102114915847778,0.013880720362067223,0.925098180770874
+McDonald's Makes a Very Starbucks Move (You'll Love It),0.0,0.0,1.0,0.0,0.670258104801178,0.01184813492000103,0.31789377331733704
+Starbucks will open a store in Fells Point,0.0,0.0,1.0,0.0,0.13482984900474548,0.01037844642996788,0.8547917008399963
+Why Starbucks Corporation (NASDAQ:SBUX) has Limited Avenues for Growth,0.999,0.135,0.827,0.039,0.0390484593808651,0.044010620564222336,0.9169408679008484
+Apple Is Working on a Hardware Subscription Service for iPhones,0.928,0.05,0.919,0.031,0.1977851539850235,0.008157656528055668,0.7940571308135986
+Starbucks CEO gets a $60 million ‘golden goodbye’ even as company tries to keep out unions,-0.052,0.0,0.969,0.031,0.509363055229187,0.06532343477010727,0.4253135025501251
+"Starbucks' union battles a ‘contributing factor to some of the stock weakness,’ analyst says",0.0,0.0,1.0,0.0,0.016758708283305168,0.9576461911201477,0.025595087558031082
+Should You Buy These 3 Stocks While They're Down?,0.827,0.127,0.873,0.0,0.039917491376399994,0.22699519991874695,0.7330873012542725
+Be Careful Before You Lock and Load on Black Rifle Company,0.998,0.113,0.869,0.018,0.038560591638088226,0.03864859789609909,0.9227908253669739

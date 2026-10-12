@@ -1,0 +1,12 @@
+Titles,Polarity,Positive,Neutral,Negative,Positive_BERT,Negative_BERT,Neutral_BERT
+Microsoft May Duck House Antitrust Push as Republicans Cry Foul,0.994,0.079,0.89,0.032,0.02583146095275879,0.8936780095100403,0.08049054443836212
+"Amazon, Microsoft, Google, Facebook Strive To Turn Carbon Neutral By Massively Investing On Cleaner Energy Procurement: WSJ",0.978,0.098,0.877,0.026,0.47698894143104553,0.009547608904540539,0.5134634375572205
+Apple Says Third-Party App Stores Would Open iPhones to Scammers,0.91,0.079,0.864,0.057,0.02695990912616253,0.06322074681520462,0.9098193645477295
+Microsoft needs to impress a lot of people with Windows 11,0.998,0.105,0.874,0.021,0.585445761680603,0.010087162256240845,0.40446701645851135
+House Judiciary Committee mulls six antitrust bills aimed at big tech,0.44,0.157,0.843,0.0,0.037097424268722534,0.34668275713920593,0.6162198185920715
+Microsoft’s big Windows 11 event is coming up — here's what to expect,0.954,0.064,0.894,0.043,0.029055193066596985,0.031024357303977013,0.9399204850196838
+"Apple Defends App Store Policy Citing User Privacy, Ransomware Attack Protection",-0.755,0.06,0.872,0.068,0.01857990399003029,0.7437301278114319,0.23768997192382812
+S&amp;P 500 Flat as Tech Takes Breather; Fed's Bostic Talks Up Earlier Rate Hikes,0.945,0.093,0.85,0.057,0.1958567500114441,0.7576658725738525,0.04647742584347725
+"Amazon Cloud, Salesforce Forge Closer Alliance to Combine Products",0.967,0.121,0.879,0.0,0.9025816917419434,0.010561903938651085,0.08685646951198578
+Alphabet’s Google Ads Business Under EU Antitrust Scrutiny,0.943,0.071,0.9,0.028,0.02284286543726921,0.4351518750190735,0.5420053005218506
+Tech Giants Risk Fresh Tumult as Congress Hefts Antitrust Hammer,0.998,0.129,0.821,0.05,0.016428854316473007,0.9121925234794617,0.07137863337993622

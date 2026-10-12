@@ -1,0 +1,8 @@
+Titles,Polarity,Positive,Neutral,Negative,Positive_BERT,Negative_BERT,Neutral_BERT
+GOP seeks to change regulations for big tech companies,0.0,0.0,1.0,0.0,0.2157810926437378,0.024199163541197777,0.7600197196006775
+Dogecoin Is the Poster Child for an Epic Financial Bubble,0.999,0.182,0.772,0.046,0.18318039178848267,0.012830023653805256,0.803989589214325
+How to turn online gaming into a lucrative career: YouTube Fortnite sensation Lachlan Power,1.0,0.185,0.796,0.02,0.09007076919078827,0.017322616651654243,0.8926066160202026
+How the Venmo Debit Card May Save PayPal,0.128,0.03,0.932,0.038,0.05242500454187393,0.03309444710612297,0.9144805669784546
+"San Jose Mayor on recovery: 'It’s not just a matter of bouncing back, but bouncing back more equitably'",0.0,0.0,1.0,0.0,0.9153704643249512,0.02617940492928028,0.058450162410736084
+Apple’s New Privacy Zeal Is a Threat to Small App Developers,0.998,0.12,0.839,0.041,0.01769300363957882,0.8571423888206482,0.1251647025346756
+Apple’s New Privacy Zeal Is a Threat to Small App Developers,0.998,0.12,0.839,0.041,0.01769300363957882,0.8571423888206482,0.1251647025346756

@@ -1,0 +1,9 @@
+Titles,Polarity,Positive,Neutral,Negative,Positive_BERT,Negative_BERT,Neutral_BERT
+‘Vaccination is very effective against the Delta variant’: Doctor,0.998,0.108,0.841,0.052,0.6759645342826843,0.010405702516436577,0.3136298358440399
+‘Vaccination is very effective against the Delta variant’: Doctor,0.998,0.108,0.841,0.052,0.6759644746780396,0.010405701585114002,0.31362980604171753
+U.S. House panels expand probe into Emergent's Baltimore COVID-19 vaccine plant,-0.972,0.006,0.882,0.112,0.23399513959884644,0.027422694489359856,0.738582193851471
+U.S. House panels expand probe into Emergent's Baltimore COVID-19 vaccine plant,-0.972,0.006,0.882,0.112,0.23399512469768524,0.027422688901424408,0.738582193851471
+Halozyme (HALO) Inks Collaboration Deal With Glaxo's HIV Unit,0.998,0.134,0.86,0.007,0.9238134026527405,0.010766416788101196,0.06542018055915833
+Halozyme (HALO) Inks Collaboration Deal With Glaxo's HIV Unit,0.998,0.134,0.86,0.007,0.9238134026527405,0.010766416788101196,0.06542016565799713
+Does Johnson &amp; Johnson Have the Safest Dividend in Healthcare?,0.889,0.194,0.806,0.0,0.12597952783107758,0.012098323553800583,0.8619221448898315
+Africa’s third wave: ‘What haunts me a lot is the Indian scenario’,-0.103,0.0,0.978,0.022,0.050226133316755295,0.1785307228565216,0.771243155002594

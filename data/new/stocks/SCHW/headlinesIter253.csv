@@ -1,0 +1,5 @@
+Titles,Polarity,Positive,Neutral,Negative,Positive_BERT,Negative_BERT,Neutral_BERT
+Robinhood’s latest executive hire seen as getting a ‘spare CEO’,0.511,0.142,0.858,0.0,0.09348130971193314,0.07201140373945236,0.8345072865486145
+"Top Stock Reports for Microsoft, UnitedHealth &amp; Schwab",0.997,0.146,0.847,0.007,0.03207215294241905,0.030808813869953156,0.9371190667152405
+GS vs. SCHW: Which Stock Should Value Investors Buy Now?,0.997,0.192,0.805,0.003,0.034134428948163986,0.0350717268884182,0.930793821811676
+Schwab Intelligent Income vs. an Annuity: Which Is Better?,0.994,0.106,0.831,0.063,0.09398794919252396,0.08042579889297485,0.8255862593650818

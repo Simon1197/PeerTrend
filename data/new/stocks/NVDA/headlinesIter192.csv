@@ -1,0 +1,4 @@
+Titles,Polarity,Positive,Neutral,Negative,Positive_BERT,Negative_BERT,Neutral_BERT
+"Dow Jones Futures: Jobs Report Pivotal For Market Rally; Tesla Meeting In Focus As GM, Ford, Lucid, Rivian Step Up",0.0,0.0,1.0,0.0,0.2196655422449112,0.06059557572007179,0.7197389006614685
+"Stock Market News for Oct 7, 2021",0.993,0.123,0.826,0.051,0.02298717200756073,0.06624709069728851,0.9107657670974731
+"The Zacks Analyst Blog Highlights: Texas Instruments, NVIDIA, Analog Devices, Semtech Corp and Vishay Intertechnology",0.997,0.092,0.873,0.035,0.027071988210082054,0.027021966874599457,0.9459060430526733

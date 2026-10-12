@@ -1,0 +1,11 @@
+Titles,Polarity,Positive,Neutral,Negative,Positive_BERT,Negative_BERT,Neutral_BERT
+"Ab Cap Fund, Inc. Buys Alphabet Inc, PepsiCo Inc, Walmart Inc, Sells Alphabet Inc, Texas ...",0.991,0.049,0.945,0.006,0.07336725294589996,0.014042999595403671,0.9125897288322449
+Postive Covid-19 Case at UKG Software Conference Highlights Hurdles for Tech,0.983,0.104,0.845,0.052,0.10216787457466125,0.02844047173857689,0.869391679763794
+Skechers Expands Senior Unsecured Credit Facility Up To $1 Billion,0.989,0.089,0.867,0.044,0.9141453504562378,0.009159591048955917,0.07669498771429062
+These companies' values soared since the start of Covid-19,0.0,0.0,1.0,0.0,0.9325183629989624,0.01649540849030018,0.05098618194460869
+Wall Street Banks Face New Pressure to Cut Fossil-Fuel Financing,0.965,0.1,0.865,0.035,0.040135759860277176,0.9215633869171143,0.03830086067318916
+TigerGraph Inducted Into JPMorgan Chase Hall of Innovation,0.998,0.164,0.82,0.016,0.1578494906425476,0.01944158598780632,0.8227089047431946
+TigerGraph Inducted Into JPMorgan Chase Hall of Innovation,0.998,0.163,0.821,0.016,0.1578494906425476,0.01944158598780632,0.8227089047431946
+Top J.P. Morgan Advisor Suffers Setback in ‘Messy’ Legal Battle With Her Own Firm Over Alleged Client Poaching,-0.718,0.0,0.813,0.188,0.012052827514708042,0.9673909544944763,0.02055611088871956
+10 Dividend Stocks to Buy According to Billionaire Michael Price’s MFP Investors,0.999,0.084,0.898,0.018,0.062254514545202255,0.017157306894659996,0.9205882549285889
+Chase’s 2021 Digital Banking Attitudes Study Finds Consumers Continue to Adopt Digital Banking Tools to Manage Their Finances,0.994,0.084,0.911,0.005,0.5732746124267578,0.0183403342962265,0.40838509798049927

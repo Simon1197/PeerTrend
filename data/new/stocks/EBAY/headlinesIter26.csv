@@ -1,0 +1,4 @@
+Titles,Polarity,Positive,Neutral,Negative,Positive_BERT,Negative_BERT,Neutral_BERT
+Online Retailer EBay Not Only Survived Amazon; It's Thriving,0.544,0.13,0.792,0.078,0.6766052842140198,0.00997190736234188,0.31342270970344543
+PayPal's Good-Earnings News Keeps Coming,0.751,0.132,0.826,0.041,0.29684844613075256,0.01879582740366459,0.6843557357788086
+"Despite Silicon Valley exodus, 'talent is still very much here': San Jose mayor",-0.76,0.048,0.897,0.055,0.23418869078159332,0.02302035503089428,0.7427908778190613

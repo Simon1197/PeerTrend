@@ -1,0 +1,4 @@
+Titles,Polarity,Positive,Neutral,Negative,Positive_BERT,Negative_BERT,Neutral_BERT
+Is Netflix Stock A Buy After Streamer's Disappointing First Quarter?,0.0,0.0,1.0,0.0,0.17734813690185547,0.27789828181266785,0.5447535514831543
+FAANG Stocks Crushed Earnings; Here's Another Great Reason to Buy Them,0.477,0.123,0.802,0.076,0.2527940273284912,0.7007186412811279,0.046487219631671906
+"The Zacks Analyst Blog Highlights: Apple, Netflix, Amazon and Comcast",0.999,0.121,0.866,0.013,0.02638942189514637,0.028649482876062393,0.9449611306190491

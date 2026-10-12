@@ -1,0 +1,4 @@
+Titles,Polarity,Positive,Neutral,Negative,Positive_BERT,Negative_BERT,Neutral_BERT
+ETF looks to help private sector address women’s issues,0.296,0.087,0.913,0.0,0.310242623090744,0.007694063242524862,0.6820633411407471
+How the cloud market will continue to grow post-pandemic,0.999,0.117,0.882,0.001,0.16265404224395752,0.011358294636011124,0.825987696647644
+Better Buy: Adobe vs. Datadog,0.859,0.217,0.73,0.052,0.11298559606075287,0.018834097310900688,0.8681802749633789

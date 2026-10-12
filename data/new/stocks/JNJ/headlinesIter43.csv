@@ -1,0 +1,15 @@
+Titles,Polarity,Positive,Neutral,Negative,Positive_BERT,Negative_BERT,Neutral_BERT
+‘Trust is an underlying issue’ in families of color sending children back to school: CEO of Baltimore City Public Schools,0.999,0.091,0.89,0.019,0.03711893782019615,0.05148880556225777,0.911392331123352
+‘Trust is an underlying issue’ in families of color sending children back to school: CEO of Baltimore City Public Schools,0.999,0.091,0.89,0.019,0.03711893782019615,0.05148880556225777,0.911392331123352
+Fmr. White House Doctor: It’s ‘ill advised’ to relax COVID-19 mandates amid spreading variants,0.998,0.117,0.84,0.044,0.0645807534456253,0.5390518307685852,0.3963673412799835
+Fmr. White House Doctor: It’s ‘ill advised’ to relax COVID-19 mandates amid spreading variants,0.998,0.117,0.84,0.044,0.0645807534456253,0.5390518307685852,0.3963673412799835
+Leadership in sports needs to see ‘more women at the table’: Big East Commissioner,0.998,0.112,0.88,0.008,0.12650972604751587,0.018560750409960747,0.8549295663833618
+Leadership in sports needs to see ‘more women at the table’: Big East Commissioner,0.998,0.112,0.88,0.008,0.12650972604751587,0.018560750409960747,0.8549295663833618
+Big East Commissioner: ‘It will be a happy ending to the basketball season this year’,1.0,0.156,0.825,0.019,0.8819721341133118,0.02240692265331745,0.09562087804079056
+Big East Commissioner: ‘It will be a happy ending to the basketball season this year’,1.0,0.156,0.825,0.019,0.8819721341133118,0.02240692265331745,0.09562087804079056
+CDC says vaccinated people can gather indoors in small groups without masks,-0.785,0.019,0.911,0.07,0.05240374431014061,0.029599400237202644,0.917996883392334
+White House Moves Event from Emergent Facility,0.0,0.0,1.0,0.0,0.20172321796417236,0.08958800137042999,0.7086888551712036
+Cannabis Countdown: Top 10 Marijuana And Psychedelic Stock News Stories Of The Week,0.994,0.076,0.902,0.022,0.05352894216775894,0.02973281405866146,0.9167382717132568
+Should You Buy Ocugen Stock in March?,0.0,0.0,1.0,0.0,0.041835155338048935,0.018734095618128777,0.9394307136535645
+Why herd immunity is expected later than some may believe,0.998,0.098,0.864,0.038,0.12811103463172913,0.0764928087592125,0.7953961491584778
+Why herd immunity is expected later than some may believe,0.998,0.098,0.864,0.038,0.12811103463172913,0.0764928087592125,0.7953961491584778

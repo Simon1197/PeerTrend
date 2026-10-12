@@ -1,0 +1,6 @@
+Titles,Polarity,Positive,Neutral,Negative,Positive_BERT,Negative_BERT,Neutral_BERT
+Starbucks (SBUX) Outpaces Stock Market Gains: What You Should Know,0.996,0.122,0.874,0.004,0.2041267603635788,0.015721606090664864,0.7801516056060791
+Live Más with less: Taco Bell warns some menu items might be unavailable due to nationwide shortages,-0.296,0.0,0.926,0.074,0.008935383521020412,0.9505210518836975,0.04054351523518562
+Starbucks (SBUX) Earnings Expected to Grow: Should You Buy?,0.998,0.149,0.806,0.045,0.24489201605319977,0.01648651622235775,0.7386214733123779
+monday.com and Krispy Kreme IPOs: What You Need to Know,0.0,0.0,1.0,0.0,0.03089410439133644,0.03149265795946121,0.9376132488250732
+Why Starbucks (SBUX) Could Beat Earnings Estimates Again,0.998,0.186,0.775,0.038,0.5245806574821472,0.031837549060583115,0.4435817301273346

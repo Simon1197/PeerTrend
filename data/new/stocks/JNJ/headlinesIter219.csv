@@ -1,0 +1,8 @@
+Titles,Polarity,Positive,Neutral,Negative,Positive_BERT,Negative_BERT,Neutral_BERT
+U.S. administers nearly 445 mln doses of COVID-19 vaccines - CDC,0.599,0.034,0.966,0.0,0.14629295468330383,0.009848659858107567,0.8438583612442017
+'There will be another pandemic' and we need to be prepared when it comes: Doctor,0.0,0.07,0.86,0.07,0.05248721316456795,0.09318827837705612,0.8543245196342468
+Billionaire Ray Dalio: 'Misery and turbulence' ahead after inflation hits 31-year high — here are 3 shockproof stocks he's leaning on now,0.99,0.111,0.854,0.035,0.04946305602788925,0.04844014719128609,0.9020968079566956
+"Stocks: Travel and crypto dip, retail rallies, pharmaceuticals rise",-0.273,0.0,0.913,0.087,0.03322036191821098,0.9091067314147949,0.05767281353473663
+Inflation and Other News for Investors,-0.44,0.0,0.952,0.048,0.04529300704598427,0.057869043201208115,0.8968379497528076
+Dividend Stock Portfolio: 10 Stock Picks by Hedge Funds,1.0,0.105,0.878,0.017,0.025191759690642357,0.03176942840218544,0.9430388808250427
+Will Investors Win With Johnson &amp; Johnson's Planned Spinoff? Here's What History Shows,0.612,0.1,0.9,0.0,0.04681466892361641,0.022905971854925156,0.9302793741226196

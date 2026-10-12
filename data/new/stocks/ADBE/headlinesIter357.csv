@@ -1,0 +1,6 @@
+Titles,Polarity,Positive,Neutral,Negative,Positive_BERT,Negative_BERT,Neutral_BERT
+Adobe Systems (ADBE) Gains But Lags Market: What You Should Know,0.992,0.095,0.896,0.009,0.24468070268630981,0.04850418120622635,0.7068150639533997
+Verint Systems (VRNT) Beats Q1 Earnings and Revenue Estimates,0.995,0.092,0.9,0.008,0.9435587525367737,0.033518899232149124,0.022922426462173462
+Top 10 Stock Picks of Frank Fu’s CaaS Capital,0.997,0.081,0.905,0.014,0.09486017376184464,0.01580106094479561,0.8893387913703918
+Adobe Signs Home Depot As Customer For Personalized Marketing Tool,0.459,0.15,0.85,0.0,0.20974743366241455,0.008215662091970444,0.7820369005203247
+Adobe Drives Personalization and Omnichannel Services for The Home Depot with Real-Time Customer Data Platform,0.975,0.073,0.902,0.024,0.05190913751721382,0.01291423849761486,0.9351766109466553

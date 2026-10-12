@@ -1,0 +1,9 @@
+Titles,Polarity,Positive,Neutral,Negative,Positive_BERT,Negative_BERT,Neutral_BERT
+The Right and Wrong Reasons for Facebook to Change Its Name,0.671,0.282,0.718,0.0,0.026091232895851135,0.0681941956281662,0.9057145714759827
+"IBM Announces Advances and New Collaborations in AI-Powered Automation, 5G Connectivity and Security at Mobile World Congress Los Angeles",0.999,0.162,0.83,0.007,0.6758930683135986,0.011294487863779068,0.3128124475479126
+Samsung and IBM Announce Call for Code Challenge to Honor Everyday Heroes,0.999,0.165,0.833,0.003,0.149092435836792,0.012726751156151295,0.8381807804107666
+IBM Board Approves Regular Quarterly Cash Dividend,0.527,0.051,0.949,0.0,0.05408741161227226,0.025138450786471367,0.9207741618156433
+What Stocks Moved the Market Last Week?,-0.681,0.0,0.87,0.13,0.0350535623729229,0.07415568083524704,0.8907907605171204
+"Winnebago, IBM, Facebook and PetMed Express highlighted as Zacks Bull and Bear of the Day",0.998,0.11,0.822,0.068,0.15238559246063232,0.02076665684580803,0.8268476724624634
+Bear of the Day: International Business Machines (IBM),0.714,0.112,0.781,0.107,0.08166473358869553,0.021789399906992912,0.8965458869934082
+Intel CEO on chip shortage: 'We have a rough road in front of us',0.946,0.089,0.85,0.061,0.01771959848701954,0.9449213147163391,0.03735911101102829

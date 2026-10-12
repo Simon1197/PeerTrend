@@ -1,0 +1,4 @@
+Titles,Polarity,Positive,Neutral,Negative,Positive_BERT,Negative_BERT,Neutral_BERT
+Oatly's IPO Could Fetch a $10 Billion Valuation This Week. Here's What Investors Need to Know,0.718,0.149,0.801,0.051,0.044226743280887604,0.024515565484762192,0.9312576651573181
+Men Got Higher Pay Than Women 59% of the Time for Same Tech Jobs,0.988,0.103,0.851,0.046,0.8340412378311157,0.0442063994705677,0.12175244837999344
+"From Amazon to McDonald's, here's who's hiking wages amid the labor crunch",0.989,0.111,0.821,0.067,0.05749896913766861,0.20949234068393707,0.7330086827278137

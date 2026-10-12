@@ -1,0 +1,11 @@
+Titles,Polarity,Positive,Neutral,Negative,Positive_BERT,Negative_BERT,Neutral_BERT
+7 Financial Stocks Reporting Earnings the Week of April 11,0.998,0.107,0.841,0.052,0.05153970420360565,0.26683565974235535,0.6816246509552002
+Will Zelle Soon Be Coming To Retail Checkout Lanes?,0.998,0.116,0.848,0.037,0.08118980377912521,0.01904105395078659,0.899769127368927
+"Chase tests electric-car charging stations at select branches, including two in the Bay Area",0.0,0.0,1.0,0.0,0.12240692973136902,0.009126711636781693,0.8684663772583008
+Don Bausley Named Regional Director for the Mountain Region at J.P. Morgan Wealth Management,0.994,0.117,0.871,0.011,0.03635713458061218,0.06553083658218384,0.8981120586395264
+Rite Aid Price Target Slashed By JPMorgan,0.105,0.068,0.865,0.066,0.02834944613277912,0.8875024914741516,0.08414807170629501
+"Stock Market Today: Dow Ends Higher, But Stumbles to Weekly Loss on Tech Wreck",0.066,0.104,0.792,0.104,0.03568617254495621,0.9517921805381775,0.012521551921963692
+Sri Lanka Raises Rates by 700 Basis Points to 14.5% to Fight Crisis,-0.991,0.059,0.842,0.098,0.8824065923690796,0.021504510194063187,0.09608892351388931
+Here’s Why You Should Remain Optimistic in Your JPMorgan (JPM) Stake,0.991,0.13,0.87,0.0,0.10800060629844666,0.015743054449558258,0.8762563467025757
+7 Bank Stocks to Buy if the Economic Recovery Story Pans Out,0.999,0.131,0.799,0.07,0.07628348469734192,0.0838468000292778,0.8398697376251221
+3 Best Artificial Intelligence Stocks to Buy in April,0.691,0.076,0.924,0.0,0.1371884047985077,0.015602514147758484,0.847209095954895

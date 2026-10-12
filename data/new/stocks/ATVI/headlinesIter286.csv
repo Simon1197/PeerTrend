@@ -1,0 +1,3 @@
+Titles,Polarity,Positive,Neutral,Negative,Positive_BERT,Negative_BERT,Neutral_BERT
+Activision Blizzard Is Being Sued by Shareholders Over Microsoft Sale. Here's Why it Matters.,0.505,0.085,0.859,0.055,0.025454074144363403,0.37417224049568176,0.6003736853599548
+Should You Buy Activision Blizzard Before Microsoft Does?,0.813,0.17,0.777,0.053,0.06430875509977341,0.017046866938471794,0.9186444282531738

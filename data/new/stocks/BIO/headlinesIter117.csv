@@ -1,0 +1,5 @@
+Titles,Polarity,Positive,Neutral,Negative,Positive_BERT,Negative_BERT,Neutral_BERT
+"Hedge Funds Are Nibbling On Bio-Rad Laboratories, Inc. (BIO)",0.996,0.084,0.897,0.02,0.022967083379626274,0.5863032937049866,0.3907296061515808
+"Hedge Funds Are Nibbling On Bio-Rad Laboratories, Inc. (BIO)",0.996,0.084,0.897,0.02,0.02296709455549717,0.5863032937049866,0.3907296359539032
+Bio-Rad Launches Its PREvalence ddPCR SARS-CoV-2 Wastewater Quantification Kit for COVID-19 Wastewater Testing,0.881,0.064,0.891,0.045,0.5294309854507446,0.008969590067863464,0.4615994989871979
+Bio-Rad Launches Its PREvalence ddPCR SARS-CoV-2 Wastewater Quantification Kit for COVID-19 Wastewater Testing,0.881,0.064,0.891,0.045,0.5294310450553894,0.008969594724476337,0.4615994095802307

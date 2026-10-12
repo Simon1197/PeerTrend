@@ -1,0 +1,5 @@
+Titles,Polarity,Positive,Neutral,Negative,Positive_BERT,Negative_BERT,Neutral_BERT
+"CVS, Walmart and Rite Aid Limit Purchases of Plan B Pills After Surge in Demand",0.128,0.135,0.712,0.154,0.0664367601275444,0.8702504634857178,0.06331274658441544
+"CVS, Walmart Limit Purchases of Plan B Pills After Surge in Demand",0.128,0.135,0.712,0.154,0.7424784898757935,0.1937122344970703,0.06380930542945862
+Here's Why Investors Should Retain CVS Health (CVS) For Now,0.999,0.155,0.816,0.029,0.05381842330098152,0.015318544581532478,0.9308630228042603
+"With Inflation Raging, Should You Buy or Sell Stocks Right Now?",0.287,0.104,0.824,0.072,0.037276480346918106,0.10367105156183243,0.8590524792671204

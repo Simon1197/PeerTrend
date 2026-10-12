@@ -1,0 +1,4 @@
+Titles,Polarity,Positive,Neutral,Negative,Positive_BERT,Negative_BERT,Neutral_BERT
+Schwab Reports Monthly Activity Highlights,0.999,0.093,0.883,0.024,0.025173377245664597,0.10053863376379013,0.874288022518158
+Grab These 3 Balanced Mutual Funds for Solid Returns,0.995,0.155,0.822,0.023,0.8892257213592529,0.013426714576780796,0.09734757989645004
+Should Schwab Fundamental U.S. Small Company Index ETF (FNDA) Be on Your Investing Radar?,0.998,0.164,0.797,0.04,0.08199495077133179,0.018241602927446365,0.8997634649276733

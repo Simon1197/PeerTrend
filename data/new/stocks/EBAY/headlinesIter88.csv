@@ -1,0 +1,3 @@
+Titles,Polarity,Positive,Neutral,Negative,Positive_BERT,Negative_BERT,Neutral_BERT
+The Most Impressive Number From PayPal's Stellar Earnings,0.872,0.21,0.79,0.0,0.9012414216995239,0.011168844066560268,0.08758971840143204
+Is eBay Stock a Buy?,0.949,0.182,0.753,0.065,0.05041880905628204,0.032992858439683914,0.916588306427002

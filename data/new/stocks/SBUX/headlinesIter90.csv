@@ -1,0 +1,8 @@
+Titles,Polarity,Positive,Neutral,Negative,Positive_BERT,Negative_BERT,Neutral_BERT
+Ackman takes stake in Domino's,0.997,0.162,0.831,0.006,0.030920878052711487,0.021641308441758156,0.9474378228187561
+Ackman's Pershing Square swaps Starbucks for a slice of Domino's,0.95,0.125,0.875,0.0,0.06742361932992935,0.01494250725954771,0.9176338911056519
+Ackman's Pershing Square swaps Starbucks for a slice of Domino's,0.95,0.125,0.875,0.0,0.06742361932992935,0.01494250725954771,0.9176338911056519
+UPDATE 2-Ackman's Pershing Square swaps Starbucks for a slice of Domino's,0.95,0.119,0.881,0.0,0.12521755695343018,0.01270205620676279,0.8620803952217102
+UPDATE 2-Ackman's Pershing Square swaps Starbucks for a slice of Domino's,0.95,0.119,0.881,0.0,0.12521755695343018,0.01270205620676279,0.8620803952217102
+"Domino's Pizza Hits Record High on Bill Ackman Stake, Starbucks Slides",0.494,0.122,0.878,0.0,0.638856828212738,0.03828855976462364,0.32285454869270325
+Biden’s statements about China ‘less worrying’ than Trump’s: Yum China CEO,0.0,0.0,1.0,0.0,0.08729923516511917,0.07288920879364014,0.8398115634918213

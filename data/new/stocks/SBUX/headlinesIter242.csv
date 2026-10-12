@@ -1,0 +1,6 @@
+Titles,Polarity,Positive,Neutral,Negative,Positive_BERT,Negative_BERT,Neutral_BERT
+Starbucks employees in Seattle join growing push to unionize,0.0,0.0,1.0,0.0,0.288226455450058,0.5043026208877563,0.20747098326683044
+Loyalty points as currency? How Mastercard sees the next decade of payment technology,-0.103,0.0,0.951,0.049,0.05656297504901886,0.01857824996113777,0.924858808517456
+Starbucks Shop in Coffee Giant’s Hometown Joins Union Effort,0.964,0.089,0.879,0.032,0.11746241897344589,0.25596174597740173,0.626575767993927
+Starbucks sees consumers ringing up $3B worth of holiday gift cards,0.998,0.178,0.815,0.007,0.44370895624160767,0.013799586333334446,0.5424914956092834
+Starbucks Gift Cards: A Christmas Present for Its Bottom Line,0.993,0.352,0.638,0.009,0.0771121010184288,0.014689864590764046,0.9081981182098389

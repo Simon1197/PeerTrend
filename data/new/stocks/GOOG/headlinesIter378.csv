@@ -1,0 +1,21 @@
+Titles,Polarity,Positive,Neutral,Negative,Positive_BERT,Negative_BERT,Neutral_BERT
+Weekly Roundup,0.296,0.149,0.746,0.104,0.03137635067105293,0.0919303148984909,0.8766933679580688
+"Google Wants to Settle With the DoJ Over Ads, Report Says. Why One Analyst Says It Won’t Happen.",0.0,0.0,1.0,0.0,0.035785820335149765,0.4348405599594116,0.5293736457824707
+"Why Washington is failing to regulate Big Tech, according to Andrew Yang",0.887,0.075,0.871,0.054,0.029868021607398987,0.6208240389823914,0.34930795431137085
+U.S. senators call for investigation into how TikTok manages user data,0.957,0.054,0.924,0.022,0.03820312023162842,0.2092936933040619,0.7525032162666321
+"Summarizing 2Q22 Internet App Data, Google Search Trends Analysis By Raymond James",0.958,0.072,0.923,0.005,0.032730914652347565,0.035114727914333344,0.9321543574333191
+UPDATE 1-Google offers concessions to avoid U.S. antitrust lawsuit -WSJ,0.972,0.115,0.838,0.047,0.7933515906333923,0.02812652848660946,0.17852185666561127
+Google offers concessions to avoid U.S. antitrust lawsuit -WSJ,0.972,0.117,0.835,0.048,0.6203750371932983,0.08365856856107712,0.29596635699272156
+Google in talks with regulators to head off potential antitrust lawsuit: report,-0.226,0.0,0.913,0.087,0.04368454962968826,0.5691030025482178,0.38721245527267456
+Google Offers Concessions to Fend Off U.S. Antitrust Lawsuit,0.572,0.168,0.769,0.063,0.8921015858650208,0.02817154861986637,0.07972680032253265
+"Netflix’s ad tier will see 'a very strong reception' from marketers, Stagwell Global CEO says",0.997,0.116,0.859,0.025,0.9467042088508606,0.011114804074168205,0.04218095541000366
+Market check: Stocks drift lower on strong jobs report,0.0,0.0,1.0,0.0,0.017416832968592644,0.9592121839523315,0.023370906710624695
+Google searches for ‘flight cancellations’ hit highest level since 2020,0.0,0.0,1.0,0.0,0.8352353572845459,0.0676862820982933,0.0970783457159996
+"Market check: Stocks fall, jobs report weighs on bond market",0.0,0.0,1.0,0.0,0.010996604338288307,0.9643846154212952,0.02461877278983593
+"Google With Inside Track To Win Netflix Ad Partnership, Says Analyst",0.0,0.0,1.0,0.0,0.9281019568443298,0.012050503864884377,0.05984751880168915
+Alphabet Stock Splits Next Week: Should Investors Buy Now?,0.718,0.084,0.899,0.017,0.04158293455839157,0.04320986196398735,0.9152072072029114
+Nancy Pelosi Stock Portfolio: 10 Latest Stocks To Consider,1.0,0.115,0.848,0.037,0.030685212463140488,0.030606461688876152,0.9387083053588867
+"The Top Stocks to Buy With $2,500 Right Now",0.813,0.346,0.654,0.0,0.050880465656518936,0.028206564486026764,0.9209129214286804
+GameStop Stock Is Falling. Layoffs and a CFO Change Undo Stock Split Optimism.,0.296,0.084,0.916,0.0,0.007238650694489479,0.971587061882019,0.02117425948381424
+GameStop Stock Is Falling. Do Investors Care More About a Stock Split or Layoffs?,0.296,0.084,0.916,0.0,0.008681010454893112,0.9532888531684875,0.03803018108010292
+"Got $5,000? 2 Tech Stocks to Buy and Hold for the Long Term",0.586,0.27,0.73,0.0,0.07036377489566803,0.013261142186820507,0.9163750410079956

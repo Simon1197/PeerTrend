@@ -1,0 +1,8 @@
+Titles,Polarity,Positive,Neutral,Negative,Positive_BERT,Negative_BERT,Neutral_BERT
+JPMorgan to pay $60 million to settle precious metals spoofing lawsuit,0.966,0.177,0.719,0.105,0.08751919120550156,0.4629390835762024,0.4495418071746826
+Dave.com CEO on company's founding: 'We were three guys that were fed up with overdraft fees',0.0,0.0,1.0,0.0,0.0425935760140419,0.26331233978271484,0.6940940618515015
+Samsara Files for IPO in Record Year for U.S. Software Listings,0.813,0.059,0.907,0.035,0.338229238986969,0.024408338591456413,0.6373623609542847
+‘Good old-fashioned stock picking is coming back into vogue’: Strategist,0.718,0.191,0.747,0.062,0.12688703835010529,0.023295685648918152,0.8498172163963318
+How to hedge against inflation: We asked the experts,0.996,0.135,0.843,0.023,0.0789964497089386,0.018074018880724907,0.9029295444488525
+KeyCorp (KEY) Rewards Shareholders With 5.4% Dividend Hike,0.999,0.17,0.817,0.012,0.9276201128959656,0.010918324813246727,0.06146153435111046
+AI Giant SenseTime Wins Nod for Over $1 Billion Hong Kong IPO,0.768,0.066,0.898,0.035,0.6698168516159058,0.020295199006795883,0.30988794565200806

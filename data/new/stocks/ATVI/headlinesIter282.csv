@@ -1,0 +1,10 @@
+Titles,Polarity,Positive,Neutral,Negative,Positive_BERT,Negative_BERT,Neutral_BERT
+Microsoft’s 10 Biggest Acquisitions of All Time,0.997,0.071,0.926,0.004,0.07028678059577942,0.019692812114953995,0.9100204110145569
+‘Seismic shift at a glacial pace’ — Microsoft is walking into one of the weirdest times ever for a big merger,0.0,0.0,1.0,0.0,0.09387083351612091,0.40029898285865784,0.5058301091194153
+"JBS-Pilgrim’s Pride deal falls through, Activision Blizzard probe expands, cargo ship catches fire",0.153,0.103,0.809,0.088,0.3196909725666046,0.06965969502925873,0.6106494069099426
+Microsoft's Activision Acquisition Triggers Regulatory Subpoenas Over Workplace Harassment,0.671,0.052,0.925,0.022,0.016060831025242805,0.8864268064498901,0.09751229733228683
+Buffett Says Berkshire Had ‘No Prior Knowledge’ of Microsoft’s Deal for Activision,0.66,0.221,0.779,0.0,0.02543088048696518,0.0347505547106266,0.9398185610771179
+"Once Again, Microsoft Stock Is the Easiest Stock to Recommend",0.98,0.09,0.863,0.048,0.07414078712463379,0.013806737959384918,0.9120524525642395
+"Zacks Value Trader Highlights: Mastercard, Visa, Chevron and AbbVie",0.999,0.117,0.87,0.013,0.08019060641527176,0.012882562354207039,0.9069268107414246
+Buffett Says Berkshire Had No Advance Word of Activision Deal,0.922,0.086,0.87,0.044,0.02463502623140812,0.05761275440454483,0.9177522659301758
+Buffett says Berkshire's Activision purchase was 'no bonanza',0.778,0.073,0.882,0.045,0.15049217641353607,0.058411527425050735,0.7910963296890259

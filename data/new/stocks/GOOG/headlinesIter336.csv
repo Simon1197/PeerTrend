@@ -1,0 +1,15 @@
+Titles,Polarity,Positive,Neutral,Negative,Positive_BERT,Negative_BERT,Neutral_BERT
+Colleges launch TikTok classes for aspiring influencers,0.273,0.062,0.938,0.0,0.11834687739610672,0.012797827832400799,0.868855357170105
+The market is ‘basically forecasting stagflation’: Strategist,0.0,0.0,1.0,0.0,0.03182386979460716,0.09953819960355759,0.8686379790306091
+"Google Jumps The Crypto Bandwagon To Win Cloud Market From Alibaba, Amazon, Microsoft",0.977,0.132,0.839,0.028,0.8775133490562439,0.011930271051824093,0.11055640876293182
+Chaos Erupts At Apple Plant In China Due To Strict Lockdown,0.927,0.084,0.883,0.033,0.008446088060736656,0.9491357803344727,0.04241819307208061
+Stock Market Today: Dow Caps Wild Week With Loss as Winless Run Continues,-0.986,0.066,0.814,0.12,0.024802863597869873,0.9529456496238708,0.022251514717936516
+The most expensive TV shows of all time: 'Stranger Things' and 'Lord of the Rings' enter pantheon,0.965,0.041,0.938,0.021,0.21123068034648895,0.016224438324570656,0.7725449204444885
+S&amp;P 500 Deepens Losses as Stronger Jobs Report Fails to Turn Tide of Selling,-0.987,0.072,0.803,0.125,0.03567710146307945,0.9350844621658325,0.02923840656876564
+Tony Fadell created the iPod and co-created the iPhone. He almost didn’t join Apple,0.975,0.098,0.844,0.057,0.032019153237342834,0.041038427501916885,0.9269424080848694
+Alphabet Stock Should Still Be on Investors’ Shopping Lists,-0.238,0.078,0.846,0.075,0.11314456164836884,0.022541973739862442,0.8643134236335754
+Are Fortune 500 Companies Done Working From Home?,-0.848,0.06,0.778,0.161,0.04223290830850601,0.06046536564826965,0.8973016738891602
+Britain pushes tough tech rules under new digital watchdog,0.0,0.117,0.766,0.117,0.6197140216827393,0.04711999371647835,0.3331660330295563
+"Mega Caps Struggle, Becky Quick on Berkshire-Hathaway's Future",-0.579,0.058,0.768,0.175,0.10080727934837341,0.1248248815536499,0.7743678689002991
+Workers at Apple China Plant Clash With Guards Over Lockdowns,-0.971,0.048,0.866,0.087,0.011051787994801998,0.951613187789917,0.0373351015150547
+"SAP Wrestles With Concerns Over Treatment of Women, Female Exits",-0.998,0.054,0.846,0.1,0.03587774932384491,0.5651346445083618,0.39898765087127686

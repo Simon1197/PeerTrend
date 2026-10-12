@@ -1,0 +1,8 @@
+Titles,Polarity,Positive,Neutral,Negative,Positive_BERT,Negative_BERT,Neutral_BERT
+J.P. Morgan Hosts First Virtual Investing Forum For Black And Latina Women,0.995,0.15,0.842,0.008,0.06254614889621735,0.015595998615026474,0.9218578934669495
+Top 10 Stocks To Buy According to Ken Heebner’s Capital Growth Management,0.999,0.121,0.848,0.031,0.07260732352733612,0.018147040158510208,0.9092456698417664
+How JPMorgan Is Helping Washington Make Sense of the Pandemic Economy,0.0,0.0,1.0,0.0,0.09658358246088028,0.016031363978981972,0.8873850703239441
+"Alibaba, Tencent Help China Continue To Attract Global Investment Amid Odds",0.973,0.103,0.866,0.031,0.8331478834152222,0.006949446629732847,0.1599026322364807
+"For Alibaba, the New Mission Is Export",0.99,0.082,0.898,0.02,0.11642952263355255,0.009717878885567188,0.873852550983429
+7 Stocks to Buy That Could Be the Next Trillion-Dollar Company,0.999,0.104,0.868,0.028,0.056585200130939484,0.017774900421500206,0.9256399273872375
+"Affirm Stock May Have a Bright Future, But It Is Already Priced In",0.991,0.101,0.845,0.054,0.5286415219306946,0.011288350448012352,0.4600701928138733

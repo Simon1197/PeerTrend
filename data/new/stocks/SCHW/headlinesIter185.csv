@@ -1,0 +1,6 @@
+Titles,Polarity,Positive,Neutral,Negative,Positive_BERT,Negative_BERT,Neutral_BERT
+Wells Fargo (WFC) to Pay $37.3M to Settle Forex Lawsuit,0.998,0.158,0.788,0.053,0.2889278531074524,0.22636154294013977,0.48471060395240784
+Do Hedge Funds Love Union Pacific Corporation (UNP)?,0.995,0.077,0.903,0.02,0.0315864197909832,0.05615228787064552,0.9122612476348877
+"NextEra Energy, Inc. (NEE): Hedge Funds Are Cashing Out",0.999,0.128,0.854,0.018,0.041752733290195465,0.9061645269393921,0.05208270996809006
+Do Hedge Funds Love The Boeing Company (BA)?,0.999,0.13,0.838,0.032,0.0563504621386528,0.03113311529159546,0.9125163555145264
+Schwab Study Finds That One in Three Investors Will Adopt Technology at a Faster Rate to Manage Finances Post-Pandemic,1.0,0.133,0.851,0.016,0.86344975233078,0.011864346452057362,0.1246858760714531

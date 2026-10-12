@@ -1,0 +1,6 @@
+Titles,Polarity,Positive,Neutral,Negative,Positive_BERT,Negative_BERT,Neutral_BERT
+"Searcy Financial Services Inc  Buys First Trust Financials AlphaDEX Fund, Apple Inc, CVS Health ...",0.998,0.091,0.905,0.005,0.12494160234928131,0.014357692562043667,0.8607007265090942
+"Smith &amp; Howard Wealth Management, LLC Buys iShares National Muni Bond ETF, Vanguard ...",0.999,0.13,0.866,0.004,0.12589284777641296,0.009757427498698235,0.8643497228622437
+"Coventry Health Care of Missouri, Inc. -- Moody's announces completion of a periodic review of ratings of Aetna Inc.",0.997,0.094,0.856,0.05,0.21755629777908325,0.047634679824113846,0.7348090410232544
+"First National Bank of South Miami Buys iShares Commodities Select Strategy ETF, Walmart Inc, ...",0.996,0.057,0.935,0.008,0.13519422709941864,0.010719211772084236,0.8540865778923035
+"Ridgewood Investments LLC Buys Vale SA, Activision Blizzard Inc, Calavo Growers Inc, Sells ...",0.997,0.058,0.938,0.004,0.10141600668430328,0.01123336423188448,0.8873506188392639

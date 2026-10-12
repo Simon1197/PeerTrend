@@ -1,0 +1,6 @@
+Titles,Polarity,Positive,Neutral,Negative,Positive_BERT,Negative_BERT,Neutral_BERT
+Metal credit cards are seeing ‘more adoption:’ CompoSecure CEO,0.989,0.077,0.918,0.005,0.19733789563179016,0.01119502354413271,0.7914671301841736
+"Ford, GM, JPMorgan, Walmart: The CEOs that met with Biden the most in 2021",-0.422,0.0,0.93,0.07,0.03751666843891144,0.047812581062316895,0.9146707057952881
+The banks opening – and closing – Triangle branches in 2021,0.66,0.071,0.907,0.022,0.04368411377072334,0.1998412162065506,0.7564746737480164
+Stock Market Crash Coming? 7 Wall Street Pros Make Their Predictions,0.999,0.116,0.847,0.037,0.0425611175596714,0.1288737803697586,0.8285650610923767
+Deutsche Bank Slips on $9.8 Million Fine for Euribor Control Lapses,0.881,0.12,0.814,0.066,0.016909273341298103,0.963901162147522,0.01918961852788925

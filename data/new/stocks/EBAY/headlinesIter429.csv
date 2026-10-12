@@ -1,0 +1,2 @@
+Titles,Polarity,Positive,Neutral,Negative,Positive_BERT,Negative_BERT,Neutral_BERT
+"The Queen's death is big business—mourning wristbands are going for $80,000 on EBay",0.649,0.055,0.899,0.046,0.04108705371618271,0.022752167657017708,0.9361607432365417

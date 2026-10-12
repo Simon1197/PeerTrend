@@ -1,0 +1,10 @@
+Titles,Polarity,Positive,Neutral,Negative,Positive_BERT,Negative_BERT,Neutral_BERT
+U.S. study suggests COVID-19 vaccines may be ineffective against Omicron without booster,-0.392,0.009,0.973,0.018,0.4477078914642334,0.12581636011600494,0.4264757037162781
+"10 Stocks to Buy if You Have $5,000 in Starter Money",1.0,0.123,0.853,0.024,0.03471113741397858,0.02683757245540619,0.9384512901306152
+Pfizer early study shows vaccine is 70% effective against Omicron variant as cases rise globally,0.0,0.0,1.0,0.0,0.9388083815574646,0.016495104879140854,0.044696513563394547
+Merck's (MRK) HIV Studies on Islatravir Put on Clinical Hold,0.963,0.051,0.929,0.02,0.0312088243663311,0.37228599190711975,0.5965051651000977
+"Pfizer finds COVID pill 89% effective, some hospitals drop vaccine mandates amid labor shortage",0.0,0.0,1.0,0.0,0.011906714178621769,0.9492444396018982,0.038848891854286194
+Pfizer Stops 70% Omicron Hospitalizations in South Africa Study,-0.983,0.057,0.843,0.1,0.20919834077358246,0.6256569623947144,0.16514477133750916
+"No Omicron deaths in J&amp;J vaccine study in South Africa, scientist says",-0.543,0.075,0.816,0.109,0.12531790137290955,0.05020590126514435,0.8244761824607849
+UPDATE 4-Pfizer shot less effective against hospitalisation in South Africa - study,0.111,0.064,0.868,0.068,0.08329939842224121,0.896949291229248,0.01975131593644619
+"DWS CROCI(R) U.S. Fund Buys SS&amp;C Technologies Holdings Inc, Meta Platforms Inc, Johnson ...",0.993,0.05,0.944,0.006,0.11674433201551437,0.01117487158626318,0.8720808029174805

@@ -1,0 +1,5 @@
+Titles,Polarity,Positive,Neutral,Negative,Positive_BERT,Negative_BERT,Neutral_BERT
+Nasdaq Partners With Amazon to Move Market Trading to the Cloud Next Year,0.984,0.095,0.882,0.023,0.35262593626976013,0.00882705021649599,0.6385470628738403
+Nasdaq Partners With Amazon to Move Market Trading to the Cloud Next Year,0.933,0.083,0.89,0.027,0.35262593626976013,0.00882705021649599,0.6385470628738403
+Nasdaq and AWS Partner to Transform Capital Markets,0.998,0.083,0.903,0.014,0.7273536920547485,0.00920126959681511,0.26344501972198486
+Nasdaq and AWS Partner to Transform Capital Markets,0.998,0.085,0.9,0.015,0.7273536920547485,0.00920126959681511,0.26344501972198486

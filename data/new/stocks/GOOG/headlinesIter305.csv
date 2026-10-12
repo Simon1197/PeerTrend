@@ -1,0 +1,34 @@
+Titles,Polarity,Positive,Neutral,Negative,Positive_BERT,Negative_BERT,Neutral_BERT
+"UPDATE 2-U.S tech giants face tough new rules as EU countries, lawmakers clinch deal",0.979,0.09,0.882,0.028,0.7197193503379822,0.09310752153396606,0.18717315793037415
+Google to Allow Alternative Payment Systems for Spotify. Don’t Expect Apple to Budge.,0.511,0.177,0.823,0.0,0.24978677928447723,0.08140302449464798,0.6688101887702942
+Google's workers are increasingly critical about how much it's paying them,0.0,0.0,1.0,0.0,0.008710995316505432,0.9466307163238525,0.04465823248028755
+Alphabet’s Wing Hires CFO as It Expands Drone-Delivery Business,-0.38,0.06,0.877,0.062,0.08292480558156967,0.02177068404853344,0.8953044414520264
+"U.S tech giants face tough new rules as EU countries, lawmakers clinch deal",0.979,0.092,0.88,0.028,0.5931311845779419,0.24088861048221588,0.16598017513751984
+"New Zealand's NZME, Google to discuss news delivery terms amid fair payment push",0.859,0.06,0.94,0.0,0.21626129746437073,0.017977330833673477,0.7657613754272461
+"Dow Jones Futures: Market Rally Rebounds As Nvidia, AMD Lead Chip Surge; Nio Earnings Due",0.848,0.226,0.774,0.0,0.3316912055015564,0.6229231357574463,0.04538566991686821
+"Google execs cornered by employees at all-hands, demanding to know why Amazon and Apple are paying more",0.971,0.09,0.875,0.035,0.011656596325337887,0.9129099249839783,0.07543342560529709
+Google Move Puts Pressure On Apple To Change App Store Rules,0.273,0.162,0.755,0.083,0.012501465156674385,0.9019667506217957,0.08553187549114227
+"Stocks in focus: Nikola, Spotify, Apple",0.0,0.0,1.0,0.0,0.0463433638215065,0.025329211726784706,0.9283274412155151
+Amazon's profits will be hammered by higher gas prices: top analyst,0.491,0.092,0.834,0.074,0.0175450649112463,0.9502056241035461,0.03224935382604599
+10 Cryptocurrencies To Buy and Hold for the Next 10 Years,1.0,0.116,0.845,0.039,0.057860661298036575,0.012342064641416073,0.9297972917556763
+Apple Is Working on a Hardware Subscription Service for iPhones,0.928,0.05,0.919,0.031,0.1977851539850235,0.008157656528055668,0.7940571308135986
+Google urges judge hearing U.S. antitrust lawsuit to reject sanctions request,0.867,0.115,0.813,0.072,0.15987272560596466,0.5074870586395264,0.3326402008533478
+"Google tests catching heart, eye issues from smartphone sensors",0.994,0.142,0.853,0.005,0.10622264444828033,0.31928911805152893,0.5744882225990295
+Google Search Wants to Help People Book Doctors’ Appointments,0.971,0.108,0.843,0.049,0.11880234628915787,0.010970043018460274,0.8702276349067688
+Google Denies It Included Lawyers on Emails to Dodge Regulator Scrutiny,-0.756,0.085,0.818,0.097,0.03972141072154045,0.4584604501724243,0.5018182396888733
+"Google and Apple will not 'easily' give up app store business, analyst says",0.477,0.091,0.909,0.0,0.055516261607408524,0.06016363203525543,0.8843201398849487
+Google to let Spotify to offer its own billing on Android,0.226,0.064,0.936,0.0,0.10276765376329422,0.00765151996165514,0.8895807862281799
+Read How Analysts Reacted To Google's Pact With Spotify,0.992,0.17,0.804,0.026,0.08145979046821594,0.0528223030269146,0.865717887878418
+Will YouTube's TV Shows Remind You of the Netflix Experience?,0.102,0.068,0.932,0.0,0.07105103880167007,0.02034183032810688,0.9086071252822876
+Alphabet's (GOOGL) Play Store to Allow Apps' Billing System,0.996,0.118,0.874,0.009,0.13876917958259583,0.00870499387383461,0.8525258302688599
+7 Best Ways to Find Cheap Travel,0.791,0.171,0.829,0.0,0.0829283818602562,0.021631453186273575,0.8954401612281799
+Controversial New Law for Big Tech in Europe Expected This Week,0.924,0.076,0.871,0.054,0.17337006330490112,0.018079223111271858,0.8085506558418274
+Google to Let Spotify Use an Alternative Payment System. Why That’s a Positive for Match and Bumble.,0.939,0.166,0.821,0.013,0.3632989525794983,0.01336606964468956,0.6233350038528442
+Will Airbnb Be a Trillion-Dollar Stock by 2030?,0.66,0.144,0.856,0.0,0.04734715446829796,0.014076623134315014,0.9385762810707092
+Spotify and Google Partner To Offer Third-Party Billing,0.969,0.135,0.833,0.032,0.23471462726593018,0.007396925240755081,0.7578884363174438
+Meta Trades Like Value Stock After $500 Billion Rout,0.063,0.076,0.865,0.059,0.07309961318969727,0.02759813703596592,0.8993023037910461
+Waymo’s self-driving cars are going fully driverless in San Francisco,0.244,0.104,0.832,0.064,0.02965257503092289,0.14500141143798828,0.8253459930419922
+How investors can navigate surging inflation: Morning Brief,0.996,0.093,0.865,0.043,0.12280780076980591,0.028048299252986908,0.849143922328949
+3 Must-Knows of the Alphabet and Amazon Stock Splits,0.816,0.361,0.639,0.0,0.0513622909784317,0.015722958371043205,0.9329147338867188
+NICE Expands Portfolio with the CXone Launch in Singapore,0.999,0.261,0.729,0.01,0.7966054081916809,0.009799553081393242,0.19359496235847473
+Google moving movies and TV shows from Play store to its redesigned TV app,0.625,0.169,0.831,0.0,0.049791786819696426,0.017020735889673233,0.9331874847412109

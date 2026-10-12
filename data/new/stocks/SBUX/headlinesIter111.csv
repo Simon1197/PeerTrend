@@ -1,0 +1,6 @@
+Titles,Polarity,Positive,Neutral,Negative,Positive_BERT,Negative_BERT,Neutral_BERT
+UPDATE 1-Starbucks Stadium? Coffee chain applies for naming rights,0.978,0.11,0.882,0.008,0.08343369513750076,0.012080183252692223,0.9044861793518066
+Starbucks Stadium? Coffee chain applies for naming rights,0.978,0.114,0.878,0.008,0.08043231070041656,0.013575076125562191,0.9059925675392151
+The Valuation of Oatly Stock Is Too Hot to Handle,0.995,0.12,0.846,0.034,0.020431403070688248,0.5666706562042236,0.41289788484573364
+Has Starbucks (SBUX) Outpaced Other Retail-Wholesale Stocks This Year?,0.994,0.131,0.869,0.0,0.8992627263069153,0.06829020380973816,0.03244701027870178
+Starbucks Files Application Allowing for Stadium Naming Rights,0.979,0.122,0.878,0.0,0.11119364202022552,0.010414824821054935,0.8783915042877197

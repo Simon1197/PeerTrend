@@ -1,0 +1,12 @@
+Titles,Polarity,Positive,Neutral,Negative,Positive_BERT,Negative_BERT,Neutral_BERT
+UPDATE 1-Nasdaq profit tops estimates on robust demand for software products,0.705,0.062,0.896,0.042,0.9150291085243225,0.06374101340770721,0.021229859441518784
+"Nasdaq (NDAQ) Beats on Q1 Earnings, Tweaks Expense View",0.997,0.118,0.873,0.01,0.26445192098617554,0.6123759746551514,0.12317207455635071
+Nasdaq (NDAQ) Surpasses Q1 Earnings Estimates,0.995,0.094,0.896,0.01,0.9466464519500732,0.030980577692389488,0.02237304113805294
+Nasdaq sets 3-for-1 stock split; adj. profit beats target,0.93,0.174,0.826,0.0,0.4343113303184509,0.4214184880256653,0.1442701369524002
+Nasdaq profit tops estimates on robust demand for investment products,0.807,0.076,0.877,0.047,0.9352644681930542,0.03716691955924034,0.02756861411035061
+"Nasdaq Announces 11% Increase in Quarterly Dividend, Seeks Approvals to Execute 3-For-1 Stock Split",0.997,0.093,0.891,0.016,0.8958330750465393,0.027404949069023132,0.07676191627979279
+"Nasdaq Announces 11% Increase in Quarterly Dividend, Seeks Approvals to Execute 3-For-1 Stock Split",0.997,0.094,0.891,0.016,0.8958330750465393,0.027404949069023132,0.07676191627979279
+Nasdaq profit tops estimates on robust demand for investment products,0.807,0.076,0.878,0.046,0.9352644681930542,0.03716691955924034,0.02756861411035061
+Nasdaq Reports First Quarter 2022 Results; Delivers Strong Growth in Solutions Segments Revenue,1.0,0.115,0.857,0.028,0.9529853463172913,0.018041511997580528,0.028973057866096497
+Nasdaq Reports First Quarter 2022 Results; Delivers Strong Growth in Solutions Segments Revenue,1.0,0.116,0.857,0.027,0.9529853463172913,0.018041511997580528,0.028973057866096497
+"Netflix, Baker Hughes Fall Premarket; IBM, Procter &amp; Gamble Rise",0.827,0.1,0.822,0.078,0.030808843672275543,0.022458715364336967,0.9467324614524841

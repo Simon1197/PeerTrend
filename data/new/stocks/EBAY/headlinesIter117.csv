@@ -1,0 +1,7 @@
+Titles,Polarity,Positive,Neutral,Negative,Positive_BERT,Negative_BERT,Neutral_BERT
+Prime Day hasn’t achieved the 'cultural significance' Amazon wants: analyst,0.727,0.208,0.792,0.0,0.17777639627456665,0.021412024274468422,0.8008115887641907
+Prime Day hasn’t achieved the 'cultural significance' Amazon wants: analyst,0.727,0.208,0.792,0.0,0.17777639627456665,0.021412024274468422,0.8008115887641907
+Morning Brief: How retailers are competing with Amazon Prime Day,0.836,0.298,0.702,0.0,0.11538448929786682,0.012681770138442516,0.8719337582588196
+Morning Brief: How retailers are competing with Amazon Prime Day,0.998,0.15,0.838,0.012,0.11538448929786682,0.012681770138442516,0.8719337582588196
+Nvidia Introduces Exclusive Crypto Mining Chips To Protect Core Gaming Business Against Crypto Hoarding: Bloomberg,-0.832,0.046,0.89,0.064,0.5017238259315491,0.014151283539831638,0.4841248393058777
+Nvidia Hedges Against Crypto Hangover With Chips Just for Miners,0.564,0.064,0.868,0.069,0.4316369593143463,0.048842038959264755,0.5195210576057434

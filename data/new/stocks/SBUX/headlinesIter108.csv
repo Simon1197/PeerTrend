@@ -1,0 +1,6 @@
+Titles,Polarity,Positive,Neutral,Negative,Positive_BERT,Negative_BERT,Neutral_BERT
+Starbucks will begin to allow personal reusable cups with a contactless twist,0.863,0.107,0.893,0.0,0.31639063358306885,0.008202646858990192,0.6754066944122314
+Starbucks to reintroduce reusable cups in U.S. stores,0.586,0.09,0.847,0.063,0.5829996466636658,0.009353341534733772,0.4076470732688904
+Starbucks Could Sell Off into Third Quarter,0.937,0.108,0.805,0.086,0.23217850923538208,0.04139917716383934,0.7264223098754883
+Dave &amp; Buster's (PLAY) to Post Q1 Earnings: What's in Store?,0.997,0.112,0.877,0.011,0.07570400834083557,0.030489198863506317,0.8938067555427551
+30 Best Jobs for 18 Year Old College Students,1.0,0.176,0.807,0.017,0.17262376844882965,0.0760323703289032,0.751343846321106

@@ -1,0 +1,2 @@
+Titles,Polarity,Positive,Neutral,Negative,Positive_BERT,Negative_BERT,Neutral_BERT
+"Starbucks workers look to unionize in Upstate NY, Kellogg's reaches agreement with striking workers",0.993,0.106,0.86,0.034,0.31208357214927673,0.6527969241142273,0.035119496285915375

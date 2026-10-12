@@ -1,0 +1,5 @@
+Titles,Polarity,Positive,Neutral,Negative,Positive_BERT,Negative_BERT,Neutral_BERT
+Jim Cramer Talks Labor With Prologis CEO,-0.34,0.032,0.921,0.048,0.046922020614147186,0.031980808824300766,0.9210971593856812
+"Forecasted strong holiday spending propels creative strategies in logistics, real estate",-0.026,0.121,0.785,0.094,0.8757758140563965,0.010642116889357567,0.11358212679624557
+Mack-Cali Realty (CLI) Q3 FFO &amp; Revenues Beat Estimates,0.994,0.1,0.888,0.012,0.9050918817520142,0.06140954792499542,0.03349863737821579
+"Equinix (EQIX) Beats on FFO, Misses Revenue Estimates in Q3",0.997,0.124,0.859,0.018,0.7550109028816223,0.20008952915668488,0.0448995977640152

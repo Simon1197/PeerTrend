@@ -1,0 +1,5 @@
+Titles,Polarity,Positive,Neutral,Negative,Positive_BERT,Negative_BERT,Neutral_BERT
+What Did Buffett Buy During the Summer Bear Market?,0.997,0.12,0.864,0.017,0.032350536435842514,0.03691666200757027,0.930732786655426
+Take-Two (TTWO) Private Division and Roll7 Launch Rollerdrome,0.995,0.108,0.869,0.023,0.06556454300880432,0.010316203348338604,0.9241192936897278
+7 Speculative Stocks to Buy If You Believe the Rumors,0.997,0.102,0.854,0.044,0.044047459959983826,0.026966875419020653,0.9289857149124146
+"The Zacks Analyst Blog Highlights Microsoft, Sony, Activision Blizzard, Nintendo and Electronic Arts",0.999,0.105,0.867,0.029,0.03184373676776886,0.02408405765891075,0.9440721869468689

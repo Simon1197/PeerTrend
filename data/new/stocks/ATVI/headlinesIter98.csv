@@ -1,0 +1,3 @@
+Titles,Polarity,Positive,Neutral,Negative,Positive_BERT,Negative_BERT,Neutral_BERT
+An Activision Board Member Is Buying Stock. Should You?,0.423,0.052,0.948,0.0,0.03845115751028061,0.07626243680715561,0.8852864503860474
+Top 4 Mutual Fund Holders of Activision Blizzard (ATVI),0.273,0.08,0.873,0.047,0.055449992418289185,0.015754232183098793,0.9287958145141602

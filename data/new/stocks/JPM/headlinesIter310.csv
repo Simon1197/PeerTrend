@@ -1,0 +1,10 @@
+Titles,Polarity,Positive,Neutral,Negative,Positive_BERT,Negative_BERT,Neutral_BERT
+"Citi Gets Bullish, Projecting a $13 Trillion Metaverse by 2030",0.991,0.085,0.902,0.013,0.545448899269104,0.05291746184229851,0.40163367986679077
+Lawsuit accusing 10 banks of rigging $23 trillion U.S. Treasury market is dismissed,-0.936,0.073,0.811,0.117,0.0198884978890419,0.8877132534980774,0.09239820390939713
+U.S. Stock Futures Rise Ahead of Nonfarm Payrolls,-0.965,0.045,0.857,0.098,0.211853489279747,0.6746593713760376,0.11348708719015121
+"Techstars, JPMorgan to invest $80M across startups in 9 U.S. cities",0.681,0.189,0.811,0.0,0.6141934990882874,0.008586885407567024,0.37721967697143555
+JPMorgan Chase to Host First-Quarter 2022 Earnings Call,0.901,0.038,0.962,0.0,0.0382373109459877,0.014901221729815006,0.9468614459037781
+Russia Evades Default as JPMorgan Processes Bond Payment,-0.943,0.037,0.873,0.089,0.18309225142002106,0.01798775978386402,0.7989199757575989
+Chase Reaches Multi-Year Co-Brand Card Extension with Amazon for the Amazon Prime Rewards Visa Signature Credit Card,0.998,0.23,0.75,0.019,0.8932278156280518,0.008392722345888615,0.09837941825389862
+7 Undervalued Stocks to Buy Before Wall Street Catches On,0.999,0.124,0.836,0.039,0.6691389083862305,0.25290030241012573,0.07796074450016022
+Santander Bank bumps minimum wage to $20 for U.S. workers,0.202,0.07,0.93,0.0,0.17750601470470428,0.7615483403205872,0.06094568222761154

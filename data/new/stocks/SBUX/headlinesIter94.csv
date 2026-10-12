@@ -1,0 +1,5 @@
+Titles,Polarity,Positive,Neutral,Negative,Positive_BERT,Negative_BERT,Neutral_BERT
+Bill Ackman's Top Trades of the 1st Quarter,0.997,0.143,0.834,0.023,0.048139166086912155,0.04437818378210068,0.9074826240539551
+Bill Ackman's Top Trades of the 1st Quarter,0.997,0.143,0.834,0.023,0.048139166086912155,0.04437818378210068,0.9074826240539551
+Is Starbucks (SBUX) Stock Outpacing Its Retail-Wholesale Peers This Year?,0.986,0.106,0.874,0.02,0.5447072386741638,0.046224258840084076,0.4090684950351715
+"Starbucks, Target, Trader Joe's are dropping mask rules. Why California is stopping them for now",0.998,0.071,0.909,0.02,0.017564682289958,0.6252464056015015,0.35718902945518494

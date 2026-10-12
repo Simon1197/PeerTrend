@@ -1,0 +1,6 @@
+Titles,Polarity,Positive,Neutral,Negative,Positive_BERT,Negative_BERT,Neutral_BERT
+"Starbucks' largest revenue source is Americas, beverages",0.0,0.0,1.0,0.0,0.06008969992399216,0.01099142711609602,0.9289189577102661
+"Starbucks' largest revenue source is Americas, beverages",0.0,0.0,1.0,0.0,0.06008969992399216,0.01099142711609602,0.9289189577102661
+"McDonald's Earnings Miss, But U.S. Demand Strong",0.422,0.137,0.771,0.092,0.8048953413963318,0.17256952822208405,0.022535117343068123
+"McDonald's Earnings Miss, But U.S. Demand Strong",0.422,0.137,0.771,0.092,0.8048953413963318,0.17256952822208405,0.022535117343068123
+McDonald’s Earnings Are Out. Here’s What to Know.,0.612,0.227,0.773,0.0,0.03751303255558014,0.2924326956272125,0.6700543165206909

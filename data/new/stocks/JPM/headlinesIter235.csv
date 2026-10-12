@@ -1,0 +1,11 @@
+Titles,Polarity,Positive,Neutral,Negative,Positive_BERT,Negative_BERT,Neutral_BERT
+JPMorgan set to pay $200 million fine over staff communications lapse - Bloomberg News,-0.599,0.021,0.943,0.037,0.017287710681557655,0.8632417917251587,0.11947052925825119
+JPMorgan Set to Pay $200 Million Fine Over Lax Staff Monitoring,0.885,0.086,0.854,0.06,0.04569699615240097,0.8924515247344971,0.06185148283839226
+The Pullback in Riot Blockchain Is a Stellar Buying Opportunity,-0.981,0.095,0.797,0.108,0.9293341040611267,0.019846756011247635,0.050819240510463715
+"Barclays is betting these 3 dividend stocks will beat the S&amp;P 500 — if you're looking for income, snag yields as high as 10.3%",0.997,0.127,0.852,0.021,0.7242860794067383,0.016503730788826942,0.25921016931533813
+"Goldman Bets Big On Paymentus' Relation With PayPal, JPMorgan",0.93,0.118,0.838,0.044,0.19348108768463135,0.010717786848545074,0.7958011031150818
+5 Tech Stocks That Should Be on Every Investor’s 2022 Buy List,0.999,0.115,0.867,0.018,0.05784923583269119,0.01651577465236187,0.9256349802017212
+"""This was a special building"": Why JPMorgan Chase is moving from its namesake tower",0.422,0.123,0.877,0.0,0.054016731679439545,0.02242995984852314,0.9235532879829407
+"Bank Stock Roundup: C, JPM, USB in Focus on Business Expansion Efforts",0.998,0.158,0.827,0.015,0.06954284757375717,0.017750056460499763,0.9127070903778076
+"Madison Covered Call &amp; Equity Strategy Fund Buys PayPal Holdings Inc, T-Mobile US Inc, Visa ...",0.992,0.045,0.95,0.005,0.35232123732566833,0.01010182872414589,0.6375769376754761
+"NVIT BNY Mellon Sustainable U.S. Equity Fund Buys JPMorgan Chase, Sells Merck Inc, Eversource ...",0.987,0.08,0.912,0.008,0.12167349457740784,0.011667916551232338,0.866658627986908

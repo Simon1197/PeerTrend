@@ -1,0 +1,18 @@
+Titles,Polarity,Positive,Neutral,Negative,Positive_BERT,Negative_BERT,Neutral_BERT
+Will Tesla Finally Put an Auto Stock Back in the Dow?,0.477,0.064,0.907,0.029,0.07243090122938156,0.017737647518515587,0.9098314642906189
+"Tesla, Alphabet, and Amazon Are Planning Stock Splits. Will That Help Them Join the Dow?",0.557,0.213,0.787,0.0,0.05494532361626625,0.018692946061491966,0.9263616800308228
+"Timnit Gebru, AI researcher fired by Google thinks a new law is needed",0.807,0.321,0.627,0.052,0.06202412024140358,0.5639915466308594,0.3739844560623169
+Nvidia is the most important tech company on planet: analyst,0.961,0.048,0.949,0.002,0.26951169967651367,0.008382312953472137,0.7221059799194336
+Alphabet (GOOGL) Updates Gmail With Pause Notification Feature,0.998,0.16,0.833,0.007,0.02310045249760151,0.08068286627531052,0.8962166905403137
+EU's Vestager says no antitrust concerns yet about cloud computing,-0.852,0.051,0.874,0.075,0.03576737642288208,0.06041422858834267,0.9038184285163879
+Legendary Value Investor Joel Greenblatt’s 10 Dividend Stock Picks,0.999,0.125,0.859,0.016,0.09953246265649796,0.01809977926313877,0.8823677897453308
+"Market check: Tech stocks gain, AMC stock rises, oil retreats",0.0,0.0,1.0,0.0,0.8228631019592285,0.10997649282217026,0.06716036051511765
+Amazon Stock Rally Picks Up to Erase Losses for the Year,0.971,0.116,0.82,0.064,0.6616328358650208,0.29739809036254883,0.04096905514597893
+Alphabet's (GOOGL) YouTube Music Rolls Out Repeat Feature,0.998,0.151,0.846,0.003,0.06439768522977829,0.018511483445763588,0.9170908331871033
+"Tesla among Big Tech giants Amazon, Alphabet, and Apple planning a stock split",0.994,0.115,0.88,0.005,0.0745348408818245,0.018734725192189217,0.9067304730415344
+How Google and other Big Tech stocks may be impacted by the Russia-Ukraine war,-0.459,0.056,0.833,0.11,0.026815947145223618,0.27880600094795227,0.6943780183792114
+Netflix Shares Reel on Loss of Status as Pandemic Darling,0.988,0.119,0.801,0.08,0.012821206822991371,0.9558059573173523,0.031372860074043274
+Google Fiber subcontract workers in Kansas City vote to unionize,0.153,0.147,0.737,0.116,0.04687724635004997,0.8125112056732178,0.14061148464679718
+"The Zacks Analyst Blog Highlights Alphabet, Abbott Laboratories, The Charles Schwab, Canadian National Railway Company and Air Products and Chemicals",0.998,0.12,0.861,0.02,0.035105980932712555,0.021718082949519157,0.9431759715080261
+These 2 Cryptos Are Set to Crush Ethereum,0.595,0.127,0.808,0.065,0.0613907091319561,0.03570353239774704,0.9029058218002319
+3 of the Safest Growth Stocks on the Planet,0.785,0.226,0.774,0.0,0.2993871569633484,0.02526441216468811,0.6753484010696411

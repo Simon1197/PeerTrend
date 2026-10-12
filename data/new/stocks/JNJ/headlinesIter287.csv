@@ -1,0 +1,8 @@
+Titles,Polarity,Positive,Neutral,Negative,Positive_BERT,Negative_BERT,Neutral_BERT
+Ovid Pharmaceuticals CEO details biotech pledge to cut ties with Russia,-0.273,0.0,0.928,0.072,0.12387744337320328,0.4384998381137848,0.43762269616127014
+Is J&amp;J Stock A Buy After Signing Onto A $5 Billion Opioid Settlement?,0.118,0.082,0.786,0.132,0.09457705169916153,0.020483899861574173,0.8849390745162964
+"COVID-19: CDC issues new masking guidance, studies point to Wuhan market as coronavirus origin",0.0,0.0,1.0,0.0,0.2544153332710266,0.03073222003877163,0.7148524522781372
+Johnson &amp; Johnson Allowed To Move Ahead With Bankruptcy Strategy On Talc Lawsuits: WSJ,0.194,0.098,0.808,0.094,0.07982175052165985,0.05681655555963516,0.8633617162704468
+"Stock Market News for Feb 28, 2022",0.987,0.099,0.845,0.055,0.023606350645422935,0.05738132447004318,0.9190122485160828
+Dow Jones ETF's Best Day Since Late 2020: Stock Up At Least 4%,0.994,0.113,0.861,0.026,0.9217599034309387,0.021536707878112793,0.056703340262174606
+US lawmakers plan bill to outlaw ‘Texas two-step’ bankruptcy ploy,0.153,0.184,0.702,0.114,0.10415932536125183,0.18133528530597687,0.7145054340362549

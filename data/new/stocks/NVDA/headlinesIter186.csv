@@ -1,0 +1,12 @@
+Titles,Polarity,Positive,Neutral,Negative,Positive_BERT,Negative_BERT,Neutral_BERT
+Dow Jones Futures: Market Rally Fizzles As Capitol Hill Deadlines Loom; Tesla Holds In Buy Range,0.128,0.108,0.811,0.081,0.5573939085006714,0.15262404084205627,0.28998199105262756
+Hunt for a Red October: Stocks to Buy During Correction,0.996,0.182,0.812,0.005,0.07423139363527298,0.03256753832101822,0.8932011127471924
+"Market Recap: Wednesday, September 29",0.527,0.095,0.905,0.0,0.041257020086050034,0.07300165295600891,0.8857412934303284
+Why Shares of NXP Semiconductors Are Moving Lower Today,0.567,0.088,0.84,0.072,0.01698099449276924,0.9320604205131531,0.05095861852169037
+Analyst Remains Bullish On Micron And These 2 Semiconductor Stocks Following Mixed Earnings,0.996,0.168,0.815,0.017,0.4143863916397095,0.5302081108093262,0.05540552735328674
+Will the Semiconductor Shortage Continue Into 2022?,0.361,0.048,0.91,0.043,0.02191907726228237,0.6980997920036316,0.2799811363220215
+10 Stocks to Buy Today According to Phil Frohlich’s Prescott Group Capital Management,0.999,0.083,0.905,0.013,0.07684248685836792,0.0176064632833004,0.905551016330719
+"NVIDIA CEO Jensen Huang to Unveil New AI Technologies, Products in GTC Keynote; Hundreds of Industry and AI Leaders to Speak at November Event",0.991,0.064,0.926,0.01,0.13266977667808533,0.012439534068107605,0.8548907041549683
+"NVIDIA CEO Jensen Huang to Unveil New AI Technologies, Products in GTC Keynote; Hundreds of Industry and AI Leaders to Speak at November Event",0.992,0.06,0.93,0.01,0.13266977667808533,0.012439534068107605,0.8548907041549683
+Analysts are Raising Price Targets of These 10 Stocks,0.999,0.109,0.871,0.02,0.7190719246864319,0.014255456626415253,0.26667264103889465
+3 Stocks I'm Never Selling,0.921,0.252,0.748,0.0,0.05075925588607788,0.03288532420992851,0.9163554310798645

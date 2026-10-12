@@ -1,0 +1,12 @@
+Titles,Polarity,Positive,Neutral,Negative,Positive_BERT,Negative_BERT,Neutral_BERT
+"VICI PROPERTIES INVESTOR ALERT by the Former Attorney General of Louisiana: Kahn Swick &amp; Foti, LLC Investigates VICI Properties Inc. - VICI",0.938,0.104,0.896,0.0,0.03781726583838463,0.021939504891633987,0.9402431845664978
+"MGM Growth Properties LLC (NYSE:MGP) INVESTOR NOTICE: Abraham, Fruchter &amp; Twersky, LLP Is Investigating the Sale of MGM Growth Properties and Encourages Investors to Contact the Firm",0.971,0.115,0.827,0.058,0.03636841103434563,0.022548595443367958,0.9410830140113831
+"MGM Growth Properties LLC (NYSE:MGP) INVESTOR NOTICE: Abraham, Fruchter &amp; Twersky, LLP Is Investigating the Sale of MGM Growth Properties and Encourages Investors to Contact the Firm",0.971,0.116,0.825,0.059,0.03636841103434563,0.022548595443367958,0.9410830140113831
+Weekly Jobless Claims Decline,0.99,0.112,0.851,0.038,0.010944207198917866,0.8943303823471069,0.09472545981407166
+"Initial Jobless Claims Decline, BOE Keeps Policy Unchanged",0.992,0.115,0.846,0.04,0.12576809525489807,0.8264340162277222,0.04779786244034767
+"SHAREHOLDER ALERT: Rigrodsky Law, P.A. Announces Investigation of MGM Growth Properties LLC Merger",0.881,0.112,0.842,0.046,0.028676742687821388,0.16533690690994263,0.8059864044189453
+"SHAREHOLDER ALERT: Rigrodsky Law, P.A. Announces Investigation of MGM Growth Properties LLC Merger",0.881,0.111,0.843,0.046,0.028676742687821388,0.16533690690994263,0.8059864044189453
+"INVESTIGATION ALERT: Halper Sadeh LLP Investigates HFC, VICI, IRT, BRBS; Shareholders are Encouraged to Contact the Firm",0.974,0.101,0.856,0.043,0.0380898118019104,0.018626369535923004,0.9432838559150696
+"Penn National Gaming Reports Second Quarter Revenues of $1,545.8 Million, Net Income of $198.7 Million, Adjusted EBITDAR of $586.6 Million, and Adjusted EBITDA of $470.1 Million",1.0,0.106,0.868,0.026,0.06530710309743881,0.02400202862918377,0.9106907844543457
+ALERT: Rowley Law PLLC is Investigating Proposed Acquisition of MGM Growth Properties LLC,0.938,0.122,0.838,0.04,0.022400347515940666,0.1222665086388588,0.855333149433136
+(MGP): Johnson Fistel Investigates Proposed Sale of MGM Growth Properties; Are Shareholders Getting a Fair Deal?,0.981,0.135,0.832,0.033,0.09366410970687866,0.016268771141767502,0.8900670409202576

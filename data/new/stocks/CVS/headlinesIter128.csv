@@ -1,0 +1,5 @@
+Titles,Polarity,Positive,Neutral,Negative,Positive_BERT,Negative_BERT,Neutral_BERT
+"The Zacks Analyst Blog Highlights: Shopify, Lowe's, CVS Health, Moderna and The Bank of New York Mellon",0.999,0.148,0.831,0.02,0.03227550908923149,0.022943703457713127,0.944780707359314
+"Zacks Industry Outlook Highlights: CVS Health, Walgreen Boots, Herbalife and Amazon",0.999,0.109,0.875,0.016,0.06183097884058952,0.017258986830711365,0.9209100008010864
+Influencers with Andy Serwer: Dan Amos,-0.153,0.0,0.961,0.039,0.04978916794061661,0.019511651247739792,0.9306992292404175
+Teladoc Tempting Investors with Pleasing Price Point,0.994,0.119,0.849,0.033,0.6610866785049438,0.01932094432413578,0.3195924162864685

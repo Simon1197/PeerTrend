@@ -1,0 +1,11 @@
+Titles,Polarity,Positive,Neutral,Negative,Positive_BERT,Negative_BERT,Neutral_BERT
+Johnson &amp; Johnson (JNJ) Stock Sinks As Market Gains: What You Should Know,0.99,0.095,0.89,0.015,0.07048385590314865,0.10319211333990097,0.8263239860534668
+If we’re to get out of this pandemic it’ll require a global response: Doctor,0.0,0.0,1.0,0.0,0.08276583254337311,0.03504222258925438,0.8821919560432434
+J&amp;J's (JNJ) New Data Shows COVID-19 Booster Ups Protection,0.996,0.106,0.885,0.009,0.6074119210243225,0.012660703621804714,0.37992730736732483
+"After Today's Fed Meeting, Investors Are Stuck With Contradictory Reports On Evergrande And The Debt Ceiling",0.822,0.082,0.843,0.075,0.008915738202631474,0.9310271739959717,0.06005706265568733
+"Got $5,000? Buy and Hold These 3 Value Stocks for Years",0.511,0.12,0.817,0.063,0.03553968295454979,0.020794633775949478,0.9436657428741455
+‘Absolutely’ a future where everyone's DNA sequenced at birth: 23andMe CEO,0.0,0.0,1.0,0.0,0.057975951582193375,0.023371126502752304,0.9186528921127319
+Doctor: Vaccines for kids is 'really the way forward',0.0,0.0,1.0,0.0,0.1139911636710167,0.014916949905455112,0.871091902256012
+NVIDIA Corporation (NVDA): Hedge Funds Are Snapping Up,0.996,0.079,0.914,0.006,0.046113982796669006,0.6500388979911804,0.3038470447063446
+Is Johnson &amp; Johnson (JNJ) Going to Burn These Hedge Funds?,0.998,0.098,0.885,0.017,0.024283522740006447,0.33471059799194336,0.6410058736801147
+Here is What Hedge Funds Think About JPMorgan Chase &amp; Co. (JPM),0.998,0.099,0.88,0.021,0.02484857104718685,0.04437929391860962,0.9307721257209778

@@ -1,0 +1,5 @@
+Titles,Polarity,Positive,Neutral,Negative,Positive_BERT,Negative_BERT,Neutral_BERT
+Is Dutch Bros a Buy?,0.893,0.128,0.872,0.0,0.0513625368475914,0.033782850950956345,0.9148546457290649
+Why These 2 Top Restaurant Stocks Are Leaning Heavily on Technology,0.866,0.156,0.844,0.0,0.051436301320791245,0.017770206555724144,0.9307935237884521
+Inflation: Company executives plan more price hikes,0.882,0.046,0.934,0.02,0.26792243123054504,0.44995468854904175,0.2821228802204132
+SA Northside Starbucks joins SB Worker's United unionization efforts,0.872,0.288,0.712,0.0,0.13405701518058777,0.02469358779489994,0.8412494659423828

@@ -1,0 +1,5 @@
+Titles,Polarity,Positive,Neutral,Negative,Positive_BERT,Negative_BERT,Neutral_BERT
+Activision's Microsoft Deal Discount Offers a 'Call of Duty' to Investors,0.939,0.231,0.769,0.0,0.20668381452560425,0.018576176837086678,0.7747399806976318
+Activision (ATVI) to Report Q2 Earnings: What's in Store?,0.995,0.129,0.836,0.035,0.04230891168117523,0.05416834354400635,0.903522789478302
+Billionaire Philippe Laffont is Selling These 10 Stocks,0.999,0.088,0.89,0.022,0.02321328967809677,0.02617299184203148,0.9506137371063232
+5 Stocks Warren Buffett Has Piled Into as Inflation Skyrockets,0.068,0.054,0.946,0.0,0.07154940813779831,0.4039298892021179,0.5245206356048584

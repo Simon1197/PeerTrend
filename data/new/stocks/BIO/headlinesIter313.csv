@@ -1,0 +1,3 @@
+Titles,Polarity,Positive,Neutral,Negative,Positive_BERT,Negative_BERT,Neutral_BERT
+"Medtronic (MDT) Innovations Aid Global Growth, Volume Woe Stays",0.997,0.118,0.859,0.023,0.7547775506973267,0.011884190142154694,0.23333825170993805
+Abbott (ABT) Aveir VR Leadless Pacemaker Receives FDA Nod,0.999,0.153,0.828,0.019,0.8354292511940002,0.010135055519640446,0.15443561971187592

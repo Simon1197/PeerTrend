@@ -1,0 +1,4 @@
+Titles,Polarity,Positive,Neutral,Negative,Positive_BERT,Negative_BERT,Neutral_BERT
+Starbucks fights expanding unionization effort at its stores,0.0,0.0,1.0,0.0,0.0714937373995781,0.8815264105796814,0.04697980359196663
+Dave &amp; Buster's Earnings: What to Watch,0.861,0.277,0.621,0.102,0.028445439413189888,0.038851600140333176,0.9327029585838318
+Starbucks workers confident ahead of key union vote count next week,0.435,0.049,0.905,0.046,0.09867452085018158,0.5461249351501465,0.35520052909851074

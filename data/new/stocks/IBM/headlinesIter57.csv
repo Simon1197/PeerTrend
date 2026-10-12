@@ -1,0 +1,4 @@
+Titles,Polarity,Positive,Neutral,Negative,Positive_BERT,Negative_BERT,Neutral_BERT
+7 Ways to Define a Blue-Chip,1.0,0.129,0.84,0.031,0.08829154074192047,0.016850916668772697,0.8948575854301453
+Raise Green Engages IBM to Build a Solution to Support Solar Developers and Climate Entrepreneurs,0.998,0.156,0.83,0.015,0.49252718687057495,0.00901012122631073,0.4984627068042755
+"Yes, You Can Retire on Dividends. 10 Stocks to Build an Income Stream for the Long Haul.",-0.202,0.0,0.952,0.048,0.7277167439460754,0.011449960060417652,0.2608332335948944

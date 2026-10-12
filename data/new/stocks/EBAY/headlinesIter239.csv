@@ -1,0 +1,3 @@
+Titles,Polarity,Positive,Neutral,Negative,Positive_BERT,Negative_BERT,Neutral_BERT
+eBay Announces Change to Gross Merchandise Volume Definition and Releases Updated Historical Metrics,0.863,0.043,0.925,0.032,0.06950312852859497,0.053561318665742874,0.876935601234436
+Booking.com Stock Gets an Upgrade on Improving Outlook for Travel in 2022,0.527,0.116,0.884,0.0,0.9500342011451721,0.019073210656642914,0.030892610549926758

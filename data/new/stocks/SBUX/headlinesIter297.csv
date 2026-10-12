@@ -1,0 +1,6 @@
+Titles,Polarity,Positive,Neutral,Negative,Positive_BERT,Negative_BERT,Neutral_BERT
+Dunkin' Takes Coffee Someplace It Has Rarely Been (Your Move Starbucks),0.912,0.158,0.818,0.024,0.06050099432468414,0.026348158717155457,0.9131508469581604
+How to Write an Investment Thesis,0.807,0.21,0.79,0.0,0.037209346890449524,0.03448224067687988,0.9283084273338318
+Oatly’s Growing Pains Trip Up Pioneer of Oat Milk,-0.361,0.0,0.902,0.098,0.17459717392921448,0.10580530017614365,0.719597578048706
+Starbucks' 3-pronged effort to create a more inclusive future for the brand,0.955,0.057,0.922,0.02,0.8531442880630493,0.00848285760730505,0.13837280869483948
+Is it time to separate ‘E’ from ‘S’ and ‘G?,-0.25,0.095,0.822,0.083,0.061834730207920074,0.02217189222574234,0.9159933924674988

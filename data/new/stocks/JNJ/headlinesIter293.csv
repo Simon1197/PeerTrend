@@ -1,0 +1,5 @@
+Titles,Polarity,Positive,Neutral,Negative,Positive_BERT,Negative_BERT,Neutral_BERT
+UPDATE 1-S.Africa's Aspen signs deal to package and sell J&amp;J COVID vaccine,0.957,0.103,0.886,0.011,0.7094539403915405,0.010886589996516705,0.27965953946113586
+S.Africa's Aspen signs deal to package and sell J&amp;J COVID vaccine,0.93,0.122,0.878,0.0,0.4907524883747101,0.011419504880905151,0.49782794713974
+10 Cheap Dividend Stocks with High Yields,1.0,0.159,0.826,0.015,0.259040892124176,0.03297033533453941,0.7079887986183167
+Should You Invest in the iShares U.S. Pharmaceuticals ETF (IHE)?,0.995,0.116,0.844,0.04,0.06712827831506729,0.01010155864059925,0.9227701425552368

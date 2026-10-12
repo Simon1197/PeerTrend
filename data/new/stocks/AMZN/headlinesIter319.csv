@@ -1,0 +1,33 @@
+Titles,Polarity,Positive,Neutral,Negative,Positive_BERT,Negative_BERT,Neutral_BERT
+Amazon to hit U.S. third-party sellers with 5% inflation and fuel surcharge,0.202,0.067,0.933,0.0,0.2909238040447235,0.6816927790641785,0.02738340012729168
+"Tesla, Amazon, Nvidia lead markets toward session highs",0.34,0.068,0.932,0.0,0.8339139223098755,0.027878306806087494,0.13820774853229523
+"Great Resignation: ‘Talent is really in control,’ CEO says",-0.077,0.05,0.89,0.059,0.10226137936115265,0.0321708545088768,0.8655677437782288
+Markets check: Stocks head higher as earnings season kicks off,0.361,0.102,0.898,0.0,0.9332078099250793,0.03871040791273117,0.028081733733415604
+Amazon's 'Just Walk Out' technology coming to Houston's Minute Maid Park,-0.128,0.019,0.945,0.036,0.11782479286193848,0.013066962361335754,0.8691082000732422
+Amazon hits US sellers with surcharge to offset inflation and fuel costs,0.477,0.059,0.941,0.0,0.2711685299873352,0.6246705651283264,0.1041608527302742
+Dow Futures Little Changed as Q1 Earnings Kick Off,0.92,0.089,0.869,0.043,0.28555333614349365,0.11052422970533371,0.603922426700592
+UPDATE 1-Amazon to charge merchants 5% surcharge for fulfillment services as fuel costs rise,0.909,0.097,0.884,0.019,0.6844568848609924,0.14022137224674225,0.17532165348529816
+How Hulu's 'The Kardashians' fits into the 'survival of the fittest' media landscape,0.997,0.072,0.901,0.027,0.07829660922288895,0.014890845865011215,0.9068125486373901
+Amazon Adds 5% Fuel and Inflation Surcharge for Its Sellers,0.579,0.066,0.893,0.042,0.3878437280654907,0.017781393602490425,0.5943748950958252
+"Microsoft Gets Antitrust Complaints From Aruba, Danish Firms Over Cloud",-0.787,0.06,0.861,0.079,0.01104329340159893,0.9595797657966614,0.029376938939094543
+"e.l.f. cosmetics, Ulta among American teens’ favorite beauty brands: Survey",0.999,0.217,0.769,0.014,0.12844893336296082,0.015613014809787273,0.8559380769729614
+CNH Industrial announces voting results of Annual General Meeting and publishes 2021 Sustainability Report,0.992,0.096,0.904,0.0,0.02670726738870144,0.022970303893089294,0.9503223896026611
+Peloton Climbs After Investor Renews Call to Explore a Sale,0.981,0.105,0.833,0.062,0.8259677886962891,0.06076951324939728,0.11326266825199127
+Stock Market Today: Dow Rides Tech Higher After JPMorgan Q1 Falls Short,0.451,0.102,0.808,0.089,0.8455586433410645,0.1267237365245819,0.027717621996998787
+Amazon aims to recruit graduating high school students: Report,0.178,0.061,0.939,0.0,0.4173758327960968,0.01009641494601965,0.5725277662277222
+"Apple (AAPL), Tom Hanks' Playtone Ink Multi-Year Content Deal",0.999,0.16,0.826,0.015,0.28365659713745117,0.007935382425785065,0.7084080576896667
+Amazon.com to rebrand its free IMDb TV as Amazon Freevee,0.796,0.323,0.677,0.0,0.1109011247754097,0.009549836628139019,0.8795490264892578
+Own Shopify Stock for the Long Term with Confidence,0.994,0.123,0.814,0.063,0.05750107020139694,0.011761167086660862,0.9307377338409424
+What ‘The Kardashians’ debut on Hulu means for the streaming landscape,0.0,0.0,1.0,0.0,0.04146211966872215,0.022510292008519173,0.9360275864601135
+Forget the Stock Split -- 2 Bigger Reasons to Be Excited About Amazon Stock,0.34,0.089,0.911,0.0,0.06984863430261612,0.023105857893824577,0.9070454835891724
+Amazon to Charge Sellers 5% Fuel and Inflation Fee: Bloomberg,0.637,0.054,0.937,0.009,0.05559852719306946,0.012648380361497402,0.9317530393600464
+Alphabet (GOOGL) to Enhance Music Experience With New Features,0.998,0.163,0.828,0.009,0.5870621800422668,0.007874350063502789,0.4050634801387787
+Warehouses keep getting bigger. Here's where the largest US industrial projects are set to deliver in 2022.,0.0,0.0,1.0,0.0,0.07846258580684662,0.013712105341255665,0.9078252911567688
+Amazon to Award 250 High School Seniors From Underserved Communities College Scholarships to Study Computer Science,0.999,0.17,0.818,0.012,0.3397388458251953,0.011298364028334618,0.6489627361297607
+Strategist on earnings: 'It’s a Jerry Maguire market — companies have to the show you the money',0.273,0.08,0.92,0.0,0.02753566764295101,0.08979517221450806,0.8826691508293152
+2 Growth Stocks to Hold for the Next 10 Years,0.925,0.211,0.724,0.065,0.11160696297883987,0.03405013307929039,0.8543428778648376
+Your package was delivered on time? You've got this supply chain workaround to thank,0.947,0.052,0.911,0.038,0.22763562202453613,0.01648520864546299,0.7558791637420654
+Shopify Stock Split: 1 Reason to Be Skeptical,0.459,0.056,0.944,0.0,0.033257465809583664,0.05561298877000809,0.9111294746398926
+Yahoo Finance Presents: Cathie Wood,0.25,0.065,0.935,0.0,0.03703634440898895,0.02587922476232052,0.9370843768119812
+Beyond Tesla: 3 Monster Stock-Split Stocks to Buy in April,0.03,0.067,0.891,0.042,0.08062712848186493,0.01265330333262682,0.9067196249961853
+Report: Serious injuries at Amazon warehouses climbed 15% in 2021,-0.052,0.071,0.854,0.076,0.9364789128303528,0.04507796838879585,0.018443124368786812

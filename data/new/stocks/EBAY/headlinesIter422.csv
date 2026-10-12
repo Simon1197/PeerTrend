@@ -1,0 +1,3 @@
+Titles,Polarity,Positive,Neutral,Negative,Positive_BERT,Negative_BERT,Neutral_BERT
+Power strains 'an implicit cost of doing business' in California: San Jose Mayor,0.99,0.081,0.88,0.039,0.06293798238039017,0.3601713478565216,0.5768907070159912
+10 Cash-Rich Tech Stocks to Buy Now,1.0,0.149,0.826,0.024,0.1015213206410408,0.020905008539557457,0.8775736689567566

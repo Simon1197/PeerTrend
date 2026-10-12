@@ -1,0 +1,5 @@
+Titles,Polarity,Positive,Neutral,Negative,Positive_BERT,Negative_BERT,Neutral_BERT
+"Tru Independence Asset Management 2, Llc Buys Vanguard Value ETF, Vanguard Small Cap Value ETF, ...",0.999,0.119,0.876,0.005,0.05413971096277237,0.013310364447534084,0.9325498938560486
+"Burns J W &amp; Co Inc Buys Deere, Ford Motor Co, Vanguard Real Estate Index Fund ETF, Sells ...",0.994,0.081,0.91,0.009,0.09028960764408112,0.009966143406927586,0.8997442722320557
+"Sage Capital Advisors,llc Buys Visa Inc, FedEx Corp, Qualcomm Inc, Sells CVS Health Corp, ...",0.997,0.069,0.928,0.003,0.07313130050897598,0.014459543861448765,0.9124091863632202
+"Monarch Capital Management Inc Buys Fiserv Inc, Lockheed Martin Corp, Regeneron Pharmaceuticals ...",0.988,0.056,0.938,0.005,0.09560807049274445,0.014391493052244186,0.8900004029273987

@@ -1,0 +1,5 @@
+Titles,Polarity,Positive,Neutral,Negative,Positive_BERT,Negative_BERT,Neutral_BERT
+Starbucks (SBUX) Gains As Market Dips: What You Should Know,0.993,0.107,0.877,0.016,0.1606101095676422,0.04589737951755524,0.7934925556182861
+Ken Griffin’s Citadel Plans to Open a Palm Beach Office as Part of Florida Move,-0.724,0.029,0.926,0.046,0.09142723679542542,0.009791292250156403,0.8987814784049988
+Upstart Amazon Union Pauses NYC Campaign as Momentum Fades,-0.899,0.065,0.873,0.062,0.06292394548654556,0.684701144695282,0.2523748576641083
+Here's Why You Should Retain Starbucks (SBUX) Despite China Woes,0.998,0.139,0.838,0.023,0.3359747529029846,0.010687263682484627,0.6533380150794983

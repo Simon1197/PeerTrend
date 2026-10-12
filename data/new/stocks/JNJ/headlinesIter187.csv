@@ -1,0 +1,9 @@
+Titles,Polarity,Positive,Neutral,Negative,Positive_BERT,Negative_BERT,Neutral_BERT
+Misinformation online 'has significantly handicapped public health efforts': Doctor,-0.542,0.0,0.862,0.138,0.00964017491787672,0.9673237204551697,0.02303614467382431
+UPDATE 1-California judge questions counties' opioid case against drugmakers at trial's end,-0.967,0.059,0.832,0.109,0.06439348310232162,0.5896493792533875,0.34595710039138794
+Why the CDC is urging pregnant women to get vaccinated,0.0,0.0,1.0,0.0,0.04297560825943947,0.06184940040111542,0.8951749801635742
+California judge questions counties' opioid case against drugmakers at trial's end,-0.943,0.062,0.834,0.104,0.12012205272912979,0.5167772173881531,0.3631007671356201
+‘There’s been a high rate of Covid-19 among pregnant individuals’: Doctor,0.0,0.0,1.0,0.0,0.18923883140087128,0.5402134656906128,0.27054768800735474
+10 High Yield Dividend Champions,0.999,0.134,0.839,0.027,0.06890745460987091,0.027877330780029297,0.903215229511261
+J&amp;J (JNJ) Starts Phase III Study on RSV Vaccine in Older Adults,0.991,0.116,0.863,0.021,0.4716799259185791,0.01034131832420826,0.5179787874221802
+"Moderna Is Likely to Get FDA Approval for Smaller Booster,  Report Says",0.0,0.0,1.0,0.0,0.746707022190094,0.00831596553325653,0.24497699737548828

@@ -1,0 +1,5 @@
+Titles,Polarity,Positive,Neutral,Negative,Positive_BERT,Negative_BERT,Neutral_BERT
+"Red Hat scoops up Canadian cloud consulting firm, second deal of 2021",0.0,0.0,1.0,0.0,0.35993361473083496,0.011302455328404903,0.6287639737129211
+"Were Hedge Funds Right About BlackRock, Inc. (BLK)?",0.996,0.079,0.913,0.008,0.044164761900901794,0.10119075328111649,0.8546444773674011
+Was The Smart Money Right About American Express Company (AXP)?,0.997,0.094,0.885,0.021,0.05918322503566742,0.034389182925224304,0.9064275622367859
+Here comes the travel boom: Morning Brief,0.989,0.083,0.87,0.047,0.06378064304590225,0.029404064640402794,0.9068152904510498

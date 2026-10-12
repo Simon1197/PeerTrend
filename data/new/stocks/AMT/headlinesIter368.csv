@@ -1,0 +1,4 @@
+Titles,Polarity,Positive,Neutral,Negative,Positive_BERT,Negative_BERT,Neutral_BERT
+Billionaire Richard Chilton is Selling These 10 Tech Stocks,0.998,0.073,0.901,0.026,0.0236506424844265,0.032939065247774124,0.9434102773666382
+7 Retirement Stocks to Buy After Age 30,1.0,0.163,0.796,0.04,0.039424214512109756,0.0225027184933424,0.9380730986595154
+"Got $1,000? 2 Unstoppable Real Estate Trends That Could Make You Richer",0.671,0.244,0.756,0.0,0.10863535106182098,0.012526122853159904,0.8788385391235352

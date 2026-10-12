@@ -1,0 +1,2 @@
+Titles,Polarity,Positive,Neutral,Negative,Positive_BERT,Negative_BERT,Neutral_BERT
+eBay Gaps Above 50-Day Line,0,0,1,0,0.8576910495758057,0.02658875472843647,0.1157202422618866

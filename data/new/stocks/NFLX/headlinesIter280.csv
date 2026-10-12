@@ -1,0 +1,10 @@
+Titles,Polarity,Positive,Neutral,Negative,Positive_BERT,Negative_BERT,Neutral_BERT
+3 Moonshot Stocks For 2022,0.998,0.082,0.891,0.026,0.03562159091234207,0.04626987501978874,0.9181085228919983
+"Russian Troops Building at Ukraine Border, Potential Fed Rate Hike, Rattle Markets",-0.743,0.0,0.673,0.327,0.04506441578269005,0.8217687606811523,0.1331668496131897
+Is Roku Stock A Buy Before Streaming Platform's Earnings Report?,0.0,0.0,1.0,0.0,0.04855145514011383,0.030679544433951378,0.9207689762115479
+"Munger on U.S. tech giants: ‘I want big, strong American companies’",0.0,0.0,1.0,0.0,0.7259138226509094,0.010885602794587612,0.2632006108760834
+Paramount CFO on name change: 'An opportunity to combine out trade name with our consumer brand',0.25,0.077,0.923,0.0,0.7187217473983765,0.009421213530004025,0.27185705304145813
+Is Alphabet the Best FAANG Stock for 2022?,0.71,0.33,0.67,0.0,0.08619321882724762,0.014082882553339005,0.8997238874435425
+"Airbnb, Kraft, Macy's Rise Premarket; ViacomCBS, Roblox Slump",-0.178,0.054,0.89,0.056,0.05040809512138367,0.01322141569107771,0.9363704919815063
+U.S. Futures Edge Lower; Ukraine Uncertainty Weighs Ahead of Fed Minutes,0.0,0.077,0.855,0.068,0.01811995916068554,0.9397718906402588,0.04210807383060455
+"ViacomCBS Slips on Earnings, Bet on Cash-Guzzling Streaming Business",0.981,0.104,0.885,0.01,0.010809049941599369,0.9616560935974121,0.02753482200205326

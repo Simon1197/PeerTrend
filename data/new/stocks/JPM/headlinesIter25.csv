@@ -1,0 +1,5 @@
+Titles,Polarity,Positive,Neutral,Negative,Positive_BERT,Negative_BERT,Neutral_BERT
+"Coronavirus update: WHO debunks lab leak, bats as virus source; Uber to provide free rides for vaccines",0.998,0.132,0.846,0.023,0.07379329949617386,0.014653466641902924,0.9115532636642456
+"24 bank stocks with dividends of at least 3.57%, three times what 10-year Treasurys pay",0.0,0.0,1.0,0.0,0.3074079751968384,0.020465843379497528,0.6721261739730835
+Wall Street Is Investing Billions to Scale Tiny Mom-and-Pop Sellers on Amazon,0.999,0.126,0.835,0.039,0.09070085734128952,0.022229548543691635,0.887069582939148
+Wall Street Is Investing Billions to Scale Tiny Mom-and-Pop Sellers on Amazon,0.999,0.126,0.835,0.039,0.09070085734128952,0.022229548543691635,0.887069582939148

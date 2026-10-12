@@ -1,0 +1,5 @@
+Titles,Polarity,Positive,Neutral,Negative,Positive_BERT,Negative_BERT,Neutral_BERT
+Jim Cramer: We're Seeing the Triumph of Big Balance Sheets vs the Small Ones,-0.34,0.0,0.915,0.085,0.8452626466751099,0.018832139670848846,0.13590525090694427
+McDonald's new chicken sandwiches lose some hype — here's what it means for the company's stock,0.99,0.098,0.872,0.031,0.07790786772966385,0.016450736671686172,0.9056413173675537
+Corporate America’s response to the Georgia voting law,0.0,0.0,1.0,0.0,0.4836166501045227,0.026945265009999275,0.48943817615509033
+"Zacks.com featured highlights include: Sanderson Farms, Starbucks, Dow, Goldman Sachs and Etsy",0.999,0.14,0.839,0.021,0.034804217517375946,0.017642220482230186,0.9475535154342651

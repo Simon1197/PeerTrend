@@ -1,0 +1,4 @@
+Titles,Polarity,Positive,Neutral,Negative,Positive_BERT,Negative_BERT,Neutral_BERT
+Sun Bum Is Reviewing Gel Amid Neutrogena Sunscreen Recall,0.318,0.099,0.901,0.0,0.09039289504289627,0.015635166317224503,0.8939719200134277
+Moderna Is Joining the S&amp;P 500. What It Means for the Stock.,-0.743,0.0,0.799,0.201,0.059091709554195404,0.011482562869787216,0.9294257164001465
+CVS Health Takes Two Sun-Care Products Off The Shelf After Neutrogena Sunscreen Recall,0.701,0.033,0.953,0.014,0.03490221127867699,0.7472728490829468,0.21782496571540833

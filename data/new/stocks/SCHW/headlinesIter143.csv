@@ -1,0 +1,11 @@
+Titles,Polarity,Positive,Neutral,Negative,Positive_BERT,Negative_BERT,Neutral_BERT
+Robinhood’s Dismal First Day Means Nothing for the Stock—and Isn’t a Win for Retail Investors,0.361,0.17,0.755,0.075,0.10182498395442963,0.6684138774871826,0.22976115345954895
+Robinhood Falls 8% in Lackluster Trading Debut,0.361,0.17,0.755,0.075,0.01179540902376175,0.9682543277740479,0.019950278103351593
+Robinhood Stock Steadies After an Early Tumble,-0.459,0.035,0.883,0.082,0.781615138053894,0.16671597957611084,0.05166881904006004
+Robinhood Opens at $38 and Tumbles in Early Trading,0.571,0.094,0.906,0.0,0.011530146934092045,0.9697004556655884,0.018769416958093643
+"Robinhood opens at $38 per share, falls 9% in first hour of trading",0.995,0.094,0.894,0.013,0.011595526710152626,0.9750282764434814,0.013376090675592422
+Robinhood Is Indicated to Open Above IPO Price After Clinching $32 Billion Valuation,0.026,0.108,0.788,0.103,0.5880407094955444,0.012753024697303772,0.3992062509059906
+"Robinhood Prices IPO at $38 a Share, Raising $2.1 Billion",0.382,0.155,0.734,0.11,0.19667133688926697,0.010274386033415794,0.7930542826652527
+Is Schwab Fundamental U.S. Broad Market Index ETF (FNDB) a Strong ETF Right Now?,0.998,0.127,0.859,0.015,0.5718237161636353,0.016546964645385742,0.411629319190979
+"Three arguments for, and three against, buying Robinhood shares once they start trading after the IPO",0.0,0.0,1.0,0.0,0.13459928333759308,0.026701420545578003,0.8386992812156677
+Robinhood Valued at $32 Billion With Unorthodox IPO. It Begins Trading on Thursday.,0.382,0.155,0.734,0.11,0.04504397511482239,0.013882573693990707,0.9410734176635742

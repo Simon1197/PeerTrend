@@ -1,0 +1,21 @@
+Titles,Polarity,Positive,Neutral,Negative,Positive_BERT,Negative_BERT,Neutral_BERT
+Doctor explains Omicron and the possibility of more COVID-19 variants,0.0,0.0,1.0,0.0,0.15245456993579865,0.00885009579360485,0.8386953473091125
+US STOCKS-Wall Street rebounds after virus-related sell-off,0.967,0.078,0.869,0.054,0.03738592937588692,0.9466354250907898,0.015978677198290825
+UPDATE 2-U.S. CDC says all adults 18 and over should get COVID-19 booster shots,0.868,0.077,0.873,0.05,0.16963481903076172,0.015897134318947792,0.8144680261611938
+Omicron stock market rout doesn't mean stocks are a 'screaming' buy: strategist,0.892,0.077,0.863,0.06,0.052058860659599304,0.06431135535240173,0.8836297988891602
+Key takeaways from President Biden's comments on new COVID-19 variant,0.691,0.18,0.82,0.0,0.2520294189453125,0.01330332737416029,0.7346673011779785
+Omicron: What we know so far about the new COVID-19 variant,-0.422,0.0,0.917,0.083,0.0674271360039711,0.01352168433368206,0.9190511107444763
+Omicron variant may mean stock market rally is on hold: Goldman Sachs,0.934,0.084,0.854,0.062,0.027065416797995567,0.5021128058433533,0.4708217978477478
+Omicron Variant Has Covid-19 Vaccine Makers Preparing for Worst Case,0.329,0.121,0.82,0.059,0.12343986332416534,0.4913785457611084,0.38518163561820984
+"Omicron variant: ‘There probably are cases’ in the U.S. but not yet in large numbers, professor says",0.0,0.0,1.0,0.0,0.09193706512451172,0.06904622167348862,0.8390166759490967
+UPDATE 1-Biden says U.S. is working with pharma companies on Omicron contingency plans,0.893,0.073,0.884,0.042,0.872666597366333,0.009600303135812283,0.11773314327001572
+"Rep. Perlmutter (D-CO) talks COVID, Build Back Better bill, the debt ceiling, and marijuana reform",0.0,0.0,1.0,0.0,0.6349910497665405,0.013372603803873062,0.3516363501548767
+"BioNTech, Pfizer, J&amp;J and Moderna Developing Omicron Vaccines",0.422,0.034,0.966,0.0,0.05980730429291725,0.012033951468765736,0.9281587600708008
+"Another COVID wave could depress consumer spending, labor force participation: Economist",0.026,0.075,0.853,0.072,0.033917780965566635,0.8170000314712524,0.1490822583436966
+"Omicron variant: The U.S. travel ban ‘makes no sense at all,’ doctor says",-0.735,0.0,0.807,0.193,0.036775484681129456,0.3051946461200714,0.6580299139022827
+UPDATE 1-South Africa's Aspen in advanced talks over COVID-19 vaccine deal,0.931,0.077,0.923,0.0,0.7858138084411621,0.01771731860935688,0.19646890461444855
+"COVID: 'The big concern is Delta — Omicron is not even here yet,' epidemiologist says",0.0,0.0,1.0,0.0,0.055288080126047134,0.04890407994389534,0.8958078622817993
+South Africa's Aspen in advanced talks over COVID-19 vaccine deal,0.382,0.037,0.963,0.0,0.7348816394805908,0.01743384450674057,0.24768449366092682
+UPDATE 1-COVID-19 vaccine makers start work on Omicron-tailored shots,0.705,0.048,0.926,0.027,0.2736150026321411,0.010421176441013813,0.7159638404846191
+COVID: Breaking down early data on Omicron variant,0.0,0.0,1.0,0.0,0.024093931540846825,0.2746621370315552,0.7012439370155334
+Confused about whether to get a COVID booster? Here’s what to know,0.883,0.348,0.652,0.0,0.03789607062935829,0.0301273912191391,0.9319765567779541

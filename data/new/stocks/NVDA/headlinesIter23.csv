@@ -1,0 +1,2 @@
+Titles,Polarity,Positive,Neutral,Negative,Positive_BERT,Negative_BERT,Neutral_BERT
+Billionaire Ken Griffin’s Top 10 Stock Holdings,0.999,0.112,0.861,0.028,0.03662756457924843,0.03372138366103172,0.9296510815620422

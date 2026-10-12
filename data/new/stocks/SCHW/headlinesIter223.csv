@@ -1,0 +1,3 @@
+Titles,Polarity,Positive,Neutral,Negative,Positive_BERT,Negative_BERT,Neutral_BERT
+Bet on Small-Cap ETFs for Outperformance,0.998,0.121,0.856,0.023,0.19707593321800232,0.07072410732507706,0.7321999073028564
+Is Schwab Fundamental U.S. Large Company Index ETF (FNDX) a Strong ETF Right Now?,0.998,0.131,0.854,0.015,0.5694349408149719,0.017670176923274994,0.4128948152065277

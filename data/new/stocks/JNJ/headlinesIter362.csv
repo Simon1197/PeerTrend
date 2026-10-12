@@ -1,0 +1,3 @@
+Titles,Polarity,Positive,Neutral,Negative,Positive_BERT,Negative_BERT,Neutral_BERT
+"Stocks: Oracle rises, Fedex soars, consumer staples lag",-0.557,0.043,0.905,0.052,0.6018810272216797,0.3519795835018158,0.046139348298311234
+Health authorities push for a vaccine patent waiver to 'genuinely' prepare for the next pandemic,0.997,0.121,0.837,0.043,0.7480188608169556,0.04915335029363632,0.20282785594463348

@@ -1,0 +1,7 @@
+Titles,Polarity,Positive,Neutral,Negative,Positive_BERT,Negative_BERT,Neutral_BERT
+We're Charged Up -- and on a Caffeine High -- Over This Stock,0.296,0.128,0.872,0.0,0.27143165469169617,0.4120713770389557,0.31649696826934814
+Lululemon Workers to Vote This Month on Unionizing D.C. Store,0.981,0.119,0.861,0.02,0.029290590435266495,0.8775492906570435,0.09316004067659378
+Why Starbucks Could Continue to Struggle in the Bear Market,0.0,0.0,1.0,0.0,0.05205896869301796,0.3938980996608734,0.5540429353713989
+10 European Stocks to Sell Before Recession Starts,0.999,0.11,0.85,0.04,0.15651381015777588,0.06024667248129845,0.7832395434379578
+"Starbucks, Volvo and ChargePoint announce locations for EV chargers along route from Denver to Seattle",0.998,0.102,0.885,0.014,0.15247024595737457,0.01673239655792713,0.8307974338531494
+"China's Luckin plans store expansion, remains committed to U.S. market",0.815,0.066,0.886,0.049,0.4563116729259491,0.008935241028666496,0.534753143787384

@@ -1,0 +1,2 @@
+Titles,Polarity,Positive,Neutral,Negative,Positive_BERT,Negative_BERT,Neutral_BERT
+10 NASDAQ-100 Stocks that Pay Dividends,1,0.123,0.856,0.021,0.0481753833591938,0.020448535680770874,0.931376039981842

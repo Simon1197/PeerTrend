@@ -1,0 +1,5 @@
+Titles,Polarity,Positive,Neutral,Negative,Positive_BERT,Negative_BERT,Neutral_BERT
+The Charles Schwab Corporation (SCHW) Gains As Market Dips: What You Should Know,0.988,0.089,0.892,0.019,0.12347672879695892,0.03230808675289154,0.8442151546478271
+"Popular (BPOP) Enters Accelerated Share Buyback Plan, Stock Dips",0.998,0.158,0.83,0.012,0.10841879993677139,0.7790836691856384,0.11249753087759018
+Most Trusted In Investing: Vanguard Earns Top Slot In Two Categories,0.957,0.265,0.735,0.0,0.24844561517238617,0.013117109425365925,0.7384372353553772
+IBD's 25 Most Trusted Financial Companies,0.644,0.122,0.82,0.058,0.16084402799606323,0.012141527608036995,0.8270143866539001

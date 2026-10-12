@@ -1,0 +1,9 @@
+Titles,Polarity,Positive,Neutral,Negative,Positive_BERT,Negative_BERT,Neutral_BERT
+Paramount Isn't Flinching as Netflix Enters Battle for Advertising Dollars,0.0,0.0,1.0,0.0,0.08951808512210846,0.25162309408187866,0.6588588356971741
+What’s behind Netflix’s culture shift to ‘fear-based’ decision-making?,0.982,0.089,0.875,0.036,0.03599320352077484,0.049356818199157715,0.9146499633789062
+"Meta ‘is going through a wrenching business model change,’ analyst says",0.881,0.32,0.68,0.0,0.01495406124740839,0.9306086897850037,0.054437264800071716
+Is It Time to Buy the S&amp;P 500's 4 Worst-Performing Stocks?,-0.128,0.194,0.633,0.173,0.0537344291806221,0.3265824019908905,0.6196831464767456
+"In the Streaming Wars, Timing Is Everything -- and This Stock Looks Like a Winner",0.765,0.192,0.808,0.0,0.06427301466464996,0.016482019796967506,0.9192450046539307
+Luxury Realtor Juawana Colbert Talks ‘Selling Tampa’ Housing Market and New Wine Bar,0.99,0.102,0.887,0.011,0.10971613228321075,0.011231505312025547,0.8790524005889893
+Is Spotify Technology Stock Recession-Proof?,0.859,0.317,0.615,0.069,0.09049662947654724,0.1574540138244629,0.7520493268966675
+‘Perfect storm’ wipes nearly $400bn off value of large US media groups,-0.889,0.024,0.834,0.141,0.01546052098274231,0.9346246123313904,0.04991484433412552

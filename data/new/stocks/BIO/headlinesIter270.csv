@@ -1,0 +1,3 @@
+Titles,Polarity,Positive,Neutral,Negative,Positive_BERT,Negative_BERT,Neutral_BERT
+Bio-Rad to Host Investor Day on February 25,0.906,0.046,0.954,0.0,0.06582701951265335,0.013464671559631824,0.9207082390785217
+Were Expert Investors Right About Zillow Group Inc (Z)?,0.999,0.121,0.858,0.021,0.06256788223981857,0.03766724094748497,0.899764895439148

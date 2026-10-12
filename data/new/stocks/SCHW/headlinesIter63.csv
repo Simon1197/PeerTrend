@@ -1,0 +1,4 @@
+Titles,Polarity,Positive,Neutral,Negative,Positive_BERT,Negative_BERT,Neutral_BERT
+Goldman Sachs Adds Charles Schwab To Conviction List As Retail Trading Frenzy Continues,0.99,0.118,0.862,0.02,0.04357074946165085,0.2602768540382385,0.69615238904953
+Schwab Stock Has ‘Considerable Momentum.’ Why It Could Be a Bargain.,0.852,0.317,0.683,0.0,0.14271090924739838,0.0352872796356678,0.8220018148422241
+Brokerage Firm Charles Schwab Rises on Analyst Upgrades,0.0,0.0,1.0,0.0,0.4767066538333893,0.4358396828174591,0.08745367079973221

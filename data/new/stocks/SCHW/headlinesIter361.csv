@@ -1,0 +1,10 @@
+Titles,Polarity,Positive,Neutral,Negative,Positive_BERT,Negative_BERT,Neutral_BERT
+ETF Strategies to Navigate 40-Year High U.S. Inflation Levels,0.998,0.133,0.838,0.029,0.8879885673522949,0.015710286796092987,0.0963011160492897
+Charles Schwab pays fine for misleading robo-adviser clients,0.459,0.232,0.643,0.125,0.021204272285103798,0.8746617436408997,0.10413391143083572
+Charles Schwab to pay $187mn in settlement to robo-adviser clients,-0.908,0.042,0.777,0.18,0.04778483510017395,0.11263984441757202,0.8395752906799316
+SEC: Charles Schwab to Pay $187 Million Over Robo-Advisor Cash Allocations,0.34,0.085,0.915,0.0,0.056388016790151596,0.037993937730789185,0.9056180715560913
+Charles Schwab Paying More Than $186 Million in Settlement Over Robo-Adviser Business,-0.178,0.081,0.806,0.114,0.06937937438488007,0.2796916365623474,0.6509290337562561
+Schwab Statement on Settlement With SEC Related to 2015-2018 Disclosures for Schwab Intelligent Portfolios®,0.998,0.132,0.849,0.019,0.031096411868929863,0.3300350606441498,0.6388686299324036
+UPDATE 1-Charles Schwab subsidiaries to pay $187 mln to settle SEC charges,0.972,0.093,0.859,0.047,0.10389022529125214,0.3001963496208191,0.5959134697914124
+Charles Schwab pays fine for misleading robo-adviser clients about fees,0.746,0.139,0.798,0.063,0.02131287194788456,0.8648552298545837,0.11383191496133804
+Charles Schwab subsidiaries to pay $187 million to settle SEC charges,0.972,0.095,0.856,0.048,0.142062708735466,0.15174494683742523,0.7061923742294312

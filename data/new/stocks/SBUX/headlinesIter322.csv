@@ -1,0 +1,4 @@
+Titles,Polarity,Positive,Neutral,Negative,Positive_BERT,Negative_BERT,Neutral_BERT
+Royal Caribbean Makes a Change Passengers Will Love,0.66,0.089,0.911,0.0,0.24567647278308868,0.014935264363884926,0.7393882274627686
+"Amazon to Undergo Racial Audit, Led by Former AG Loretta Lynch",0.949,0.089,0.871,0.04,0.1088336855173111,0.4139207899570465,0.4772454798221588
+"Unionization Talk at Etsy, Apple After Recent Successes",0.527,0.207,0.793,0.0,0.043188195675611496,0.8592488765716553,0.09756291657686234

@@ -1,0 +1,5 @@
+Titles,Polarity,Positive,Neutral,Negative,Positive_BERT,Negative_BERT,Neutral_BERT
+Expert Ratings for American Tower,0.764,0.047,0.928,0.025,0.14031490683555603,0.01591777428984642,0.8437672853469849
+"Benzinga's Top Ratings Upgrades, Downgrades For March 26, 2021",0.996,0.026,0.966,0.007,0.02201002836227417,0.6436832547187805,0.3343067467212677
+"Benzinga's Top Ratings Upgrades, Downgrades For March 26, 2021",0.996,0.026,0.966,0.007,0.02201002836227417,0.6436832547187805,0.3343067467212677
+"The Zacks Analyst Blog Highlights: UnitedHealth Group, Sony, American Tower, Advanced Micro Devices and Gilead Sciences",0.998,0.142,0.844,0.014,0.02551765739917755,0.028939392417669296,0.9455429315567017

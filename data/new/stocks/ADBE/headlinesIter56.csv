@@ -1,0 +1,5 @@
+Titles,Polarity,Positive,Neutral,Negative,Positive_BERT,Negative_BERT,Neutral_BERT
+Adobe Exceeds Estimates And Raises Outlook,0.995,0.13,0.859,0.011,0.8587426543235779,0.10944540798664093,0.03181195259094238
+3 Reasons Adobe Stock Is a Reopening Play,-0.557,0.0,0.777,0.223,0.043617431074380875,0.02476709522306919,0.9316155314445496
+"Tech stocks, with the exception of one, are 'frustrating a lot of investors': analyst",0.996,0.137,0.813,0.05,0.029537230730056763,0.8045888543128967,0.1658739298582077
+Ray Dalio: Current bubble ‘halfway’ to 2000 and 1929,0.977,0.091,0.891,0.018,0.02795022539794445,0.12253715842962265,0.8495125770568848

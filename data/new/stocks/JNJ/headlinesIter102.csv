@@ -1,0 +1,19 @@
+Titles,Polarity,Positive,Neutral,Negative,Positive_BERT,Negative_BERT,Neutral_BERT
+Vir Biotechnology CEO on its covid-19 drug candidate winning FDA nod for emergency use,0.992,0.112,0.819,0.069,0.6744720339775085,0.030324477702379227,0.2952035069465637
+Vir Biotechnology CEO on its covid-19 drug candidate winning FDA nod for emergency use,0.0,0.0,1.0,0.0,0.6744720339775085,0.030324477702379227,0.2952035069465637
+"COVID-19 vaccine incentives include $1M, full college scholarships",0.625,0.267,0.733,0.0,0.41423770785331726,0.010057603009045124,0.5757046937942505
+This Just-Approved Amgen Drug Is the First to Hit a Hard Target in Cancer,0.557,0.258,0.583,0.158,0.722623884677887,0.008876358158886433,0.2684997022151947
+Psychology of COVID-19 vaccine incentives ‘will only go so far’ : Doctor,0.0,0.0,1.0,0.0,0.10193894058465958,0.01492227427661419,0.8831388354301453
+Risk of new COVID-19 wave is ‘extremely high’: Doctor,-0.637,0.0,0.828,0.172,0.11827743798494339,0.017909465357661247,0.8638131022453308
+Emergent BioSolutions Poised To Receive FDA Nod to Restart J&amp;J COVID-19 Shot Production at Baltimore Plant After Mishap: WSJ,0.55,0.072,0.876,0.052,0.876246988773346,0.05873436853289604,0.06501857191324234
+"Microsoft reveals cyberattack, Nike splits from Neymar, Japan extends state of emergency",-0.785,0.0,0.864,0.136,0.08423171192407608,0.4183502793312073,0.49741804599761963
+U.S. heads into holiday weekend with 51% of adults fully vaccinated and COVID cases down 35% from two weeks ago,0.25,0.15,0.739,0.112,0.009227163158357143,0.9753404855728149,0.015432302840054035
+Johnson &amp; Johnson Covid-19 Vaccine Authorized for Use in U.K.,0.459,0.14,0.811,0.05,0.21715353429317474,0.012366576120257378,0.7704798579216003
+"Pharma Stock Roundup: JNJ Cancer Drug Gets FDA Nod, PFE, GSK, SNY Begin New Studies",0.999,0.122,0.852,0.026,0.5485477447509766,0.014381499961018562,0.43707072734832764
+Johnson &amp; Johnson COVID-19 vaccine authorized for use in the U.K.,-0.382,0.0,0.852,0.148,0.22858944535255432,0.01160857267677784,0.759801983833313
+"UPDATE 2-Britain approves J&amp;J COVID-19 vaccine, cuts order",0.983,0.093,0.892,0.015,0.30283504724502563,0.1609237790107727,0.5362412333488464
+Moderna and Pfizer are already developing COVID-19 vaccine boosters. Do we need a third shot?,0.361,0.072,0.928,0.0,0.122857466340065,0.013463211245834827,0.8636792898178101
+"COVID Vaccine Update: Where J&amp;J, AstraZeneca, Novavax, and Sinovac Stand Now",-0.44,0.0,0.952,0.048,0.032215796411037445,0.014205582439899445,0.9535785913467407
+UPDATE 1-Mexico authorizes J&amp;J's COVID-19 vaccine for emergency use,-0.329,0.066,0.853,0.081,0.4997272193431854,0.017705528065562248,0.4825672209262848
+UPDATE 1-U.S. FDA to allow Baltimore plant to resume J&amp;J COVID-19 shot production -WSJ,0.739,0.05,0.925,0.025,0.5485538840293884,0.04425560683012009,0.4071904420852661
+UK approves use of Johnson &amp; Johnson vaccine,0.9,0.125,0.875,0.0,0.7164788842201233,0.012788662686944008,0.27073240280151367

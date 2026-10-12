@@ -1,0 +1,4 @@
+Titles,Polarity,Positive,Neutral,Negative,Positive_BERT,Negative_BERT,Neutral_BERT
+"Activision Blizzard, Inc (ATVI) Gains But Lags Market: What You Should Know",0.989,0.089,0.899,0.012,0.22064882516860962,0.06979455798864365,0.7095565795898438
+Sony accuses Microsoft of misleading claims over ‘Call of Duty’ game,0.0,0.0,1.0,0.0,0.020541571080684662,0.9055756330490112,0.07388278841972351
+Tencent Set to Double Ubisoft Stake in Latest Overseas Gambit,0.968,0.077,0.871,0.052,0.24354597926139832,0.0086218798533082,0.7478321194648743

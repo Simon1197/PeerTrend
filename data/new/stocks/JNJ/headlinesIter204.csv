@@ -1,0 +1,7 @@
+Titles,Polarity,Positive,Neutral,Negative,Positive_BERT,Negative_BERT,Neutral_BERT
+University Hospital to mandate boosters for those who received JNJ vaccine,0.0,0.0,1.0,0.0,0.154094859957695,0.012526745907962322,0.8333784341812134
+U.S. administers over 415 mln doses of COVID-19 vaccines - CDC,0.599,0.034,0.966,0.0,0.14197522401809692,0.00933003518730402,0.8486948013305664
+Johnson &amp; Johnson Executive Jennifer Taubert Named to 2021 Fortune Most Powerful Women in Business List,0.8,0.069,0.931,0.0,0.18996521830558777,0.0230094101279974,0.7870253324508667
+3 Top COVID Stocks -- Are They Tricks or Treats?,0.296,0.042,0.958,0.0,0.032415807247161865,0.10932362079620361,0.8582605719566345
+Should WisdomTree U.S. LargeCap Dividend ETF (DLN) Be on Your Investing Radar?,0.997,0.137,0.826,0.037,0.10079806298017502,0.012016966938972473,0.8871849775314331
+Why Pfizer and BioNTech Will Be Bigger Winners Than Moderna With Mix-and-Match Boosters,0.0,0.0,1.0,0.0,0.45095813274383545,0.010391777381300926,0.5386501550674438

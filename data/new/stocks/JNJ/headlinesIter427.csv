@@ -1,0 +1,5 @@
+Titles,Polarity,Positive,Neutral,Negative,Positive_BERT,Negative_BERT,Neutral_BERT
+Jurist Noted for Bankruptcy Expertise Will Weigh J&amp;J Talc Appeal,0.0,0.0,1.0,0.0,0.29325172305107117,0.010436232201755047,0.6963120698928833
+"Pharma Stock Roundup: J&amp;J New Buyback Plan, CHMP Nod to PFE's BA.4, BA.5 Omicron Jab",0.995,0.11,0.848,0.042,0.7480189800262451,0.008492128923535347,0.24348890781402588
+3 Underrated Warren Buffett Stocks That Are Smart Buys Right Now,0.422,0.06,0.94,0.0,0.0977858155965805,0.016785088926553726,0.8854290843009949
+10 Blue Chip Stocks to Buy According to Billionaire Bruce Kovner’s Caxton Associates,0.999,0.082,0.914,0.004,0.14342117309570312,0.013597561977803707,0.8429812788963318

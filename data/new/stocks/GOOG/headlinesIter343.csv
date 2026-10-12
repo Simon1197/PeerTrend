@@ -1,0 +1,19 @@
+Titles,Polarity,Positive,Neutral,Negative,Positive_BERT,Negative_BERT,Neutral_BERT
+Apple Executive Who Left Over Return-to-Office Policy Joins Google AI Unit,0.984,0.076,0.887,0.038,0.02024085633456707,0.2721715271472931,0.7075876593589783
+Microsoft Jumps the Sustainability Tracking Product Bandwagon With Latest Launch,0.975,0.153,0.832,0.014,0.3422068655490875,0.016288872808218002,0.6415042877197266
+Advanced Micro Devices Stock Offers More Than 36.50% Upside for Buyers,0.999,0.167,0.802,0.031,0.7770186066627502,0.009393943473696709,0.21358749270439148
+One chart reveals how bleak many view the state of the economy,-0.956,0.056,0.839,0.105,0.015480278991162777,0.9182019829750061,0.06631772220134735
+Walmart Buys Way into India Wealth Management to Take on Amazon,0.874,0.089,0.851,0.06,0.12943974137306213,0.00935974158346653,0.8612005114555359
+Tech Market Sell-Off: 4 Stocks Down Big That Are Long-Term Holds,0.863,0.249,0.751,0.0,0.014411034993827343,0.9344854950904846,0.051103413105010986
+Google search interest for ‘recession’ up big amid inflation,0.296,0.099,0.837,0.064,0.580980658531189,0.16466432809829712,0.25435495376586914
+"Stocks climb as retail earnings roll in, meme stocks gain",0.0,0.0,1.0,0.0,0.8817619681358337,0.06588383764028549,0.05235421285033226
+Could This Growth Stock Make it Big in the Streaming Market?,-0.128,0.176,0.586,0.238,0.3071274757385254,0.007942796684801579,0.6849297285079956
+"AAPL, GOOGL, MSFT Push Universal Password-Free Sign-Ins",0.612,0.263,0.737,0.0,0.04608116298913956,0.013757339678704739,0.9401615262031555
+"Microsoft To Boost Pay, Stock Compensation To Beat Inflation, Compete With Other Big Tech",0.987,0.145,0.842,0.014,0.7288756966590881,0.010051856748759747,0.2610723674297333
+Do Alphabet's (NASDAQ:GOOGL) Earnings Warrant Your Attention?,1.0,0.215,0.762,0.023,0.08764950186014175,0.015339938923716545,0.8970105648040771
+"UPDATE 1-Russia not planning to block YouTube, says digital development minister",-0.989,0.065,0.758,0.177,0.09262122213840485,0.04640206694602966,0.8609766960144043
+"Russia not planning to block YouTube, says digital development minister",-0.989,0.066,0.754,0.18,0.08085431903600693,0.03465833142399788,0.8844873309135437
+Is Alphabet a Buy After Q1 Earnings?,0.844,0.122,0.878,0.0,0.04410236328840256,0.043876320123672485,0.9120213389396667
+See Google’s futuristic new 1.1 million square-foot Bay View campus,0.402,0.017,0.975,0.007,0.08731403201818466,0.01108087133616209,0.9016051292419434
+"Hong Kong Considers Blocking Telegram, Local Paper Says",-0.402,0.077,0.835,0.087,0.025540078058838844,0.7626384496688843,0.21182143688201904
+Google and PayPal are hiding most of their carbon footprint in their bank accounts,0.0,0.0,1.0,0.0,0.021080290898680687,0.2691672742366791,0.7097524404525757

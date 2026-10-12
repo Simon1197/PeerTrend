@@ -1,0 +1,8 @@
+Titles,Polarity,Positive,Neutral,Negative,Positive_BERT,Negative_BERT,Neutral_BERT
+"Wealthstreet Investment Advisors, LLC Buys International Business Machines Corp, Kyndryl ...",0.958,0.079,0.908,0.013,0.0743023231625557,0.014912890270352364,0.9107847213745117
+"Ogorek Anthony Joseph  Buys Eli Lilly and Co, Union Pacific Corp, International Business ...",0.998,0.077,0.919,0.004,0.07679372280836105,0.01121885608881712,0.9119874238967896
+"Thomasville National Bank Buys Flowers Foods Inc, Vanguard Total Corporate ETF, Intuit Inc, ...",0.994,0.055,0.939,0.006,0.08590579032897949,0.010686698369681835,0.9034074544906616
+Grocery shortages abound amid supply chain issues and Omicron,0.997,0.105,0.859,0.036,0.010031092911958694,0.9635884761810303,0.026380358263850212
+"Pioneer Trust Bank N A Buys Raytheon Technologies Corp, TJX Inc, Walmart Inc, Sells Lockheed ...",0.999,0.135,0.857,0.009,0.05664760246872902,0.01825316622853279,0.9250991940498352
+"Snider Financial Group Buys iShares Core Growth Allocation ETF, Apple Inc, Sells International ...",0.986,0.087,0.89,0.023,0.2612593173980713,0.009265793487429619,0.7294749021530151
+IBM Joins Forces With Mitsubishi Motors Philippines Corporation,0.993,0.113,0.871,0.017,0.6795690655708313,0.011324379593133926,0.30910658836364746

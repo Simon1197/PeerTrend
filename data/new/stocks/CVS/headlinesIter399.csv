@@ -1,0 +1,17 @@
+Titles,Polarity,Positive,Neutral,Negative,Positive_BERT,Negative_BERT,Neutral_BERT
+Stock Market Today: Nvidia Revenue Warning Weighs on Stocks,0.998,0.12,0.851,0.029,0.012868115678429604,0.9577471017837524,0.029384799301624298
+"Dow Wavered, Nvidia Slumped, Tesla Popped — and What Else Happened in the Stock Market Today",0.296,0.133,0.815,0.052,0.021256523206830025,0.6097607612609863,0.3689827620983124
+Credit Suisse Lifts Price Targets For Drug Distributors After Solid Q2 Performance,0.991,0.159,0.817,0.024,0.9196470975875854,0.04710176959633827,0.033251162618398666
+Signify Health Jumps on Report of Potential CVS Health Bid,0.957,0.083,0.874,0.043,0.07352021336555481,0.14843425154685974,0.7780455946922302
+"Dow Wavers, Nvidia Slumps, Tesla Pops — and What Else Is Happening in the Stock Market Today",0.296,0.133,0.815,0.052,0.017871711403131485,0.7025386691093445,0.27958962321281433
+Stock Market Today: Dow Ekes Out Gain After Losing Steam on Nvidia Slide,0.099,0.109,0.784,0.107,0.0187222957611084,0.960701048374176,0.020576592534780502
+S&amp;P 500 Gives Up Gains as Nvidia Drags Down Tech,-0.035,0.083,0.841,0.077,0.04495939612388611,0.9089347720146179,0.04610582813620567
+"Dow Rises, Nvidia Slumps, Tesla Pops — and What Else Is Happening in the Stock Market Today",0.296,0.133,0.815,0.052,0.022226713597774506,0.6589754819869995,0.3187977373600006
+"Axios sells itself to Cox Enterprises, Carlyle CEO to step down, CVS and Pfizer look to expand",0.0,0.0,1.0,0.0,0.024615278467535973,0.05638163536787033,0.9190031290054321
+"Dow Futures Rise, Tesla Pops — and What Else Is Happening in the Stock Market Today",0.296,0.133,0.815,0.052,0.03192756325006485,0.0981580838561058,0.8699142932891846
+"Stocks Higher, 'Inflation Reduction Act,' Softbank, CVS Health and Signal - Five Things To Know",-0.318,0.0,0.909,0.091,0.190315842628479,0.01925402507185936,0.7904301285743713
+Signify Health Stock Surges on Report CVS Plans Takeover Bid,0.0,0.0,1.0,0.0,0.08295778930187225,0.32417652010917664,0.5928656458854675
+"Palantir, Tyson Foods, BioNTech Fall Premarket; Signify Health Rises",0.719,0.066,0.874,0.06,0.1556302160024643,0.010147273540496826,0.8342224955558777
+"Senate Passes Flagship Bill, CVS/Signify, SoftBank Loss - What's Moving Markets",0.417,0.113,0.78,0.107,0.11346539855003357,0.05323106423020363,0.8333035111427307
+PRESS DIGEST- Wall Street Journal - Aug. 8,0.743,0.087,0.871,0.041,0.02984916977584362,0.050201985985040665,0.9199488759040833
+CVS Eyes Acquisition of Home Health Giant Signify,0.541,0.152,0.848,0.0,0.1054098904132843,0.011478211730718613,0.8831119537353516

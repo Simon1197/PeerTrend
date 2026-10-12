@@ -1,0 +1,3 @@
+Titles,Polarity,Positive,Neutral,Negative,Positive_BERT,Negative_BERT,Neutral_BERT
+7 Real Estate Stocks to Buy Instead of Beleaguered Zillow,0.999,0.128,0.861,0.011,0.12691062688827515,0.02374926581978798,0.8493401408195496
+Amazon launches soft opening of Oakland delivery station in time for the holidays,0.0,0.0,1.0,0.0,0.12570448219776154,0.018505427986383438,0.8557900190353394

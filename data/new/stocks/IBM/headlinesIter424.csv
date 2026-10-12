@@ -1,0 +1,7 @@
+Titles,Polarity,Positive,Neutral,Negative,Positive_BERT,Negative_BERT,Neutral_BERT
+"IBM transfers $16 billion in pension obligation to Prudential, MetLife",0.671,0.093,0.881,0.026,0.05156636983156204,0.018244056031107903,0.9301896095275879
+IBM to Post $5.9 Billion Pension-Transfer Charge in Third Quarter,0.917,0.11,0.817,0.073,0.012455109506845474,0.9668496251106262,0.02069530263543129
+IBM to Post $5.9 Billion Pension-Transfer Charge in Third Quarter,0.91,0.101,0.834,0.065,0.012455109506845474,0.9668496251106262,0.02069530263543129
+"IBM, CVS and 10 Other Stocks That Are Too Cheap Now",-0.542,0.0,0.844,0.156,0.026106104254722595,0.4857062101364136,0.48818767070770264
+"Top Stock Reports for Eli Lilly, PepsiCo &amp; IBM",0.999,0.172,0.77,0.058,0.05860867723822594,0.014965393580496311,0.9264259338378906
+New IBM LinuxONE Servers Help Reduce Energy Consumption as Clients Increasingly Make Sustainability a Business Priority,0.997,0.093,0.882,0.024,0.510870099067688,0.017887551337480545,0.4712422788143158

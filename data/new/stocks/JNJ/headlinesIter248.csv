@@ -1,0 +1,19 @@
+Titles,Polarity,Positive,Neutral,Negative,Positive_BERT,Negative_BERT,Neutral_BERT
+J&amp;J (JNJ) Seeks FDA Approval for Myeloma Drug Teclistamab,0.994,0.108,0.875,0.017,0.8869116306304932,0.012730606831610203,0.10035775601863861
+"“[It's] really a shame in this pandemic the government didn’t support large-scale mass production of a traditional vaccine like ours."" Says Dyadic CEO",0.66,0.264,0.66,0.076,0.41663458943367004,0.10977080464363098,0.47359466552734375
+Doctor: 'We are seeing huge staff shortages' amid latest COVIF-19 surge,0.202,0.058,0.942,0.0,0.008296046406030655,0.9729856252670288,0.018718406558036804
+"Daily average of COVID-19 cases surges past 300,000, but there’s more data showing omicron is less dangerous",-0.648,0.0,0.85,0.15,0.5751904249191284,0.2536264657974243,0.17118309438228607
+"S&amp;P 500, Dow Close Lower, But Media Stocks Support Bullish Bets",0.788,0.087,0.836,0.076,0.1078103706240654,0.8318904042243958,0.06029921770095825
+Why the stock market rallied as COVID-19 cases reached pandemic high,0.296,0.071,0.929,0.0,0.5887983441352844,0.24351675808429718,0.16768485307693481
+"U.S. COVID-19 cases soar to pandemic high amid Omicron wave, Delta spread",-0.128,0.0,0.957,0.043,0.7270674705505371,0.1617368906736374,0.1111956238746643
+"J&amp;J's COVID-19 vaccine booster was 85% effective against hospitalization, in South Africa study",0.572,0.063,0.922,0.014,0.8985525369644165,0.009206509217619896,0.09224094450473785
+Johnson &amp; Johnson COVID-19 Vaccine Demonstrates 85 Percent Effectiveness against Hospitalization in South Africa when Omicron was Dominant,0.941,0.089,0.832,0.078,0.9494853615760803,0.014564953744411469,0.03594972565770149
+"Amazon, Berkshire Make Barron's Top 10 List of Promising Stocks",0.0,0.0,1.0,0.0,0.14369596540927887,0.011207555420696735,0.8450964093208313
+Johnson &amp; Johnson Booster Dose Cuts Omicron Hospitalization Stays,0.459,0.11,0.851,0.039,0.3327098488807678,0.1014515683054924,0.5658385753631592
+Two Doses of Johnson &amp; Johnson Covid Vaccine Cuts Hospitalizations 85%,-0.226,0.0,0.888,0.112,0.6913597583770752,0.24026401340961456,0.06837619096040726
+J&amp;J Gains as Study Says Its Booster Is Preventing Hospitalizations,0.962,0.106,0.857,0.037,0.9363184571266174,0.02764713577926159,0.036034390330314636
+"Micron, Tesla, Biogen Fall Premarket; Johnson &amp; Johnson Rises",0.832,0.086,0.861,0.052,0.026201816275715828,0.024173595011234283,0.9496246576309204
+UPDATE 1-J&amp;J booster slashes Omicron hospitalizations -S.African study,0.891,0.075,0.883,0.042,0.1334187388420105,0.6022077202796936,0.2643734812736511
+J&amp;J booster 84% effective against hospitalization -S.African Omicron-era study,-0.782,0.034,0.903,0.063,0.4858705997467041,0.012389984913170338,0.5017393827438354
+2021: The Year in Review,0.995,0.095,0.833,0.072,0.02743487060070038,0.052178025245666504,0.9203871488571167
+"Stocks Gain, Biogen Slumps, Ghislaine Maxwell Faces Perjury Charges - Five Things Your Must Know",-0.772,0.041,0.776,0.183,0.03944963216781616,0.5339491367340088,0.42660126090049744

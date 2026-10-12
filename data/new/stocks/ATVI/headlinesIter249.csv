@@ -1,0 +1,4 @@
+Titles,Polarity,Positive,Neutral,Negative,Positive_BERT,Negative_BERT,Neutral_BERT
+"Activision Blizzard, Inc (ATVI) Dips More Than Broader Markets: What You Should Know",0.993,0.106,0.877,0.016,0.056703172624111176,0.8054741621017456,0.13782267272472382
+"2021 Nasdaq Winners: Semis, Hype, And Hope; 2020 Hangovers on the Losers Side",0.995,0.13,0.8,0.071,0.08037864416837692,0.046751949936151505,0.8728693723678589
+Former Sony PlayStation Executive Floats $225M Gaming SPAC,0.681,0.053,0.931,0.016,0.06748871505260468,0.046433672308921814,0.8860775828361511

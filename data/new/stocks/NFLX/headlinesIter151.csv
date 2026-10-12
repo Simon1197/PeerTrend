@@ -1,0 +1,7 @@
+Titles,Polarity,Positive,Neutral,Negative,Positive_BERT,Negative_BERT,Neutral_BERT
+The war against the virus is now a 'war against ourselves:' Doctor,-0.975,0.032,0.897,0.071,0.041582055389881134,0.22345668077468872,0.734961211681366
+Did DIS's Open Theme Parks Bring The Magic Back To Earnings?,0.999,0.103,0.856,0.042,0.13599519431591034,0.016401374712586403,0.8476033806800842
+"Google, United Airlines tell employees to get vaccinated before returning to work",0.0,0.0,1.0,0.0,0.024138322100043297,0.052157774567604065,0.9237039089202881
+Disney Could Spend $15 Billion on Content Annually: Can Netflix Compete?,0.769,0.13,0.838,0.032,0.2455640584230423,0.009605425409972668,0.7448305487632751
+3 Psychological Mistakes That Hurt Investors,-0.683,0.04,0.812,0.148,0.025703079998493195,0.866424024105072,0.107872873544693
+Nvidia Stock: Cathie Wood Lowers Stake in the Chipmaker and Also Trims Netflix,-0.527,0.0,0.845,0.155,0.016453582793474197,0.8524231910705566,0.13112322986125946

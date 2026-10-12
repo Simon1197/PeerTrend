@@ -1,0 +1,12 @@
+Titles,Polarity,Positive,Neutral,Negative,Positive_BERT,Negative_BERT,Neutral_BERT
+"New Record High Closes for Dow, S&amp;P 500",0.997,0.153,0.814,0.033,0.8169306516647339,0.02437189593911171,0.15869750082492828
+"EBay Earnings Beat Guidance, but a Reopening Economy Is Slowing Growth",-0.262,0.198,0.57,0.233,0.2795133888721466,0.6840496063232422,0.036436911672353745
+Ebay up after hours following earnings release,0.754,0.093,0.842,0.065,0.6468132734298706,0.14253783226013184,0.21064895391464233
+EBay Projects Lackluster Sales in Sign Covid Bounce May Fade,0.992,0.103,0.866,0.031,0.008921789936721325,0.9732444286346436,0.017833707854151726
+"Dow Jones Futures: Market Rally Mixed As White House Sees Covid Cases 'Leveling Off'; Upstart, RH Lead, Moderna, BioNTech, CrowdStrike Slump; Tesla Rival Nio Earnings Due",0.691,0.254,0.675,0.071,0.025787895545363426,0.9603316187858582,0.013880489394068718
+UPDATE 2-EBay forecasts revenue below estimates as shoppers venture out,0.919,0.075,0.9,0.025,0.01768486015498638,0.9674777984619141,0.014837395399808884
+"EBay Second-Quarter Results Above Estimates, As Is Outlook",0.0,0.0,1.0,0.0,0.8166494965553284,0.11718938499689102,0.06616117805242538
+"EBay Tops Some Sales Estimates, But Misses Its Own Forecast",-0.422,0.0,0.872,0.128,0.29122602939605713,0.6689389944076538,0.03983491659164429
+eBay Inc. Reports Better Than Expected Second Quarter 2021 Results,1.0,0.102,0.859,0.039,0.8159041404724121,0.1622316688299179,0.021864211186766624
+EBay Stock: Shares Active After Hours Following Latest Results,0.751,0.084,0.916,0.0,0.0234968438744545,0.09504827857017517,0.8814548850059509
+"Inflation, Infrastructure Bill's Passage, Evergrande - What's Moving Markets",0.962,0.081,0.855,0.064,0.04118671268224716,0.038724228739738464,0.9200890064239502

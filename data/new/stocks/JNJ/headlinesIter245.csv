@@ -1,0 +1,11 @@
+Titles,Polarity,Positive,Neutral,Negative,Positive_BERT,Negative_BERT,Neutral_BERT
+"COVID-19: ‘We don’t really know what Omicron is going to do in terms of Long-COVID,’ doctor says",-0.25,0.0,0.947,0.053,0.035088468343019485,0.023861082270741463,0.9410504102706909
+Gilead Sciences sued over royalty payments on key HIV drug,0.477,0.173,0.761,0.066,0.01732088252902031,0.9413747191429138,0.04130440577864647
+Stock market outlook: Sectors to watch going into 2022,-0.178,0.0,0.941,0.059,0.09531356394290924,0.036179233342409134,0.8685072064399719
+Gotham owner details staffing and inflation challenges restaurants are facing,0.995,0.088,0.878,0.034,0.02019692212343216,0.7860989570617676,0.19370415806770325
+Retail analyst: Department stores have ‘proved they’re resilient’,0.999,0.135,0.844,0.021,0.9411584138870239,0.021282363682985306,0.03755924478173256
+"Omicron: ‘It’s morally scandalous’ that we don’t have adequate COVID testing, doctor says",-0.318,0.0,0.927,0.073,0.029974307864904404,0.7522268295288086,0.21779890358448029
+"Omicron: Less severe infection rate has been ‘downplayed,’ FDA official says",0.0,0.0,1.0,0.0,0.08951173722743988,0.5090253949165344,0.4014629125595093
+Johnson &amp; Johnson Stock: Bull vs. Bear,0.718,0.126,0.795,0.079,0.10413552820682526,0.02205585688352585,0.8738086223602295
+"COVID-19 cases rise amid Omicron, CDC shortens isolation guidelines for health care workers",0.128,0.124,0.772,0.104,0.13496625423431396,0.8151790499687195,0.04985466226935387
+Sitting on Cash? These 2 Stocks Are Great Buys,0.671,0.224,0.776,0.0,0.5119853615760803,0.012485685758292675,0.4755290150642395

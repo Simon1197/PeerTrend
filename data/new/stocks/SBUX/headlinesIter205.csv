@@ -1,0 +1,7 @@
+Titles,Polarity,Positive,Neutral,Negative,Positive_BERT,Negative_BERT,Neutral_BERT
+Starbucks raising pay to at least $15 an hour amid unionization rumblings,0.361,0.124,0.815,0.06,0.15840505063533783,0.8081952929496765,0.03339974582195282
+"Starbucks to boost US starting wage to $15 per hour, targeting $17 average by 2022",0.477,0.085,0.888,0.026,0.922435998916626,0.01292907353490591,0.06463493406772614
+"Starbucks Makes Historic Investments in its Partners (Employees), Building on Long-Time Belief that Success is Best When Shared",0.999,0.137,0.839,0.024,0.8160539865493774,0.007921325042843819,0.1760246753692627
+"Starbucks to boost US starting wage to $15 per hour, targeting $17 average by 2022",0.999,0.124,0.86,0.016,0.922435998916626,0.01292907353490591,0.06463493406772614
+Starbucks to hike U.S. employee pay to attract workers during labor crunch,0.832,0.08,0.859,0.062,0.27814438939094543,0.6001250147819519,0.12173061072826385
+"Starbucks Earnings Due Amid Rising Costs, As Stock Offers Multiple Setups",0.0,0.0,1.0,0.0,0.9087148904800415,0.029072489589452744,0.062212683260440826

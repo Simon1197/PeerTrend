@@ -1,0 +1,6 @@
+Titles,Polarity,Positive,Neutral,Negative,Positive_BERT,Negative_BERT,Neutral_BERT
+Why Are Retailers Buying Healthcare Brands?,0.946,0.206,0.794,0.0,0.03865005075931549,0.12287876009941101,0.8384711742401123
+Walgreens pumps another $5.2 billion into its health clinic war with CVS and Walmart,0.994,0.106,0.882,0.012,0.8378660678863525,0.06264138966798782,0.09949246048927307
+Will CVS Health (CVS) Beat Estimates Again in Its Next Earnings Report?,0.997,0.16,0.806,0.034,0.5772462487220764,0.021579043939709663,0.40117475390434265
+CBD Products Slow to Hit Mainstream Retail Shelves,0.997,0.138,0.84,0.022,0.09152691066265106,0.5385008454322815,0.36997222900390625
+3 Leading Telehealth Stocks to Buy in 2021 and Beyond,0.9,0.186,0.814,0.0,0.857214629650116,0.009130512364208698,0.13365483283996582

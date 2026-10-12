@@ -1,0 +1,9 @@
+Titles,Polarity,Positive,Neutral,Negative,Positive_BERT,Negative_BERT,Neutral_BERT
+"Coyle Financial Counsel LLC Buys Vanguard Total Stock Market ETF, The Home Depot Inc, Starbucks ...",0.995,0.09,0.903,0.006,0.107094906270504,0.009609865956008434,0.8832952380180359
+10 Low Beta Dividend Stocks with High Yields,0.998,0.095,0.879,0.026,0.2412891536951065,0.23837700486183167,0.5203338265419006
+Some school districts lifting mask mandates as Omicron cases recede,-0.273,0.0,0.94,0.06,0.04583892971277237,0.8091596364974976,0.14500147104263306
+"SFE Investment Counsel Buys Invesco BulletShares 2025 High Yield Corporate Bon, Ford Motor Co, ...",0.99,0.048,0.944,0.008,0.26404452323913574,0.009851371869444847,0.7261040806770325
+"Private Wealth Partners, LLC Buys Johnson &amp; Johnson, Morgan Stanley, AbbVie Inc, Sells ...",0.999,0.135,0.859,0.006,0.09123889356851578,0.013147490099072456,0.8956136107444763
+UPDATE 2-Nigeria receives 2 million doses of J&amp;J COVID vaccine from EU countries,0.296,0.028,0.953,0.019,0.7592582106590271,0.00911035481840372,0.23163148760795593
+Healthy Lives Mission: Lessons Learned,0.866,0.113,0.873,0.014,0.19552601873874664,0.018941296264529228,0.7855327129364014
+CORRECTED-UPDATE 1-Nigeria receives 2 million doses of J&amp;J COVID vaccine from EU countries,-0.178,0.029,0.943,0.028,0.7141516804695129,0.009431644342839718,0.2764166593551636

@@ -1,0 +1,14 @@
+Titles,Polarity,Positive,Neutral,Negative,Positive_BERT,Negative_BERT,Neutral_BERT
+Google enters 2022 battling antitrust actions on multiple fronts — with more likely to come,0.0,0.0,1.0,0.0,0.11986349523067474,0.7735165357589722,0.10661996901035309
+"Possible Justice Department lawsuit looms over Apple, which is facing scrutiny worldwide",0.0,0.0,1.0,0.0,0.014452844858169556,0.9394238591194153,0.04612332582473755
+"Big Tech heads for ‘a year of thousands of tiny tech papercuts,’ but what antitrust efforts could make them bleed?",0.0,0.0,1.0,0.0,0.02188107743859291,0.6435896754264832,0.33452925086021423
+Stock market outlook: Sectors to watch going into 2022,-0.178,0.0,0.941,0.059,0.09531359374523163,0.03617923706769943,0.8685070872306824
+Why Nvidia Stock Popped Today,0.945,0.144,0.856,0.0,0.08260372281074524,0.5617725253105164,0.3556237816810608
+"2021 YouTube trends: Gaming evolved into ‘a main part of pop culture,’ expert says",0.47,0.118,0.882,0.0,0.08311564475297928,0.018533969298005104,0.8983503580093384
+Meta Gains as KeyBanc Sees Strong Holiday Sales for Oculus Headset,0.986,0.136,0.835,0.029,0.9436275362968445,0.02584175579249859,0.030530642718076706
+Ex-Turkish Central Banker Among Lira Pundits Facing Legal Action,-0.979,0.045,0.828,0.128,0.023776518180966377,0.7841818928718567,0.19204159080982208
+21 insanely wealthy people who aren't leaving it to the kids,1.0,0.154,0.799,0.046,0.039248526096343994,0.1012950912117958,0.8594563603401184
+Silicon Valley’s Push Into Cars Is Testing Aptiv's Tech Makeover,0.998,0.083,0.887,0.03,0.7048441171646118,0.04320111125707626,0.2519548237323761
+"Microsoft, Salesforce Battle to Revitalize Customer Service",0.999,0.107,0.865,0.028,0.3575563430786133,0.011645623482763767,0.6307979822158813
+"Dow Jones Futures Rise, Tesla Climbs As Santa Claus Rally Begins; These 5 Stocks Flash Buy Signals",0.0,0.0,1.0,0.0,0.705474317073822,0.056478943675756454,0.238046795129776
+What To Expect From Global Markets In 2022: Growth and the Rise of Small Caps,0.997,0.124,0.825,0.052,0.16094176471233368,0.01438321266323328,0.8246750831604004

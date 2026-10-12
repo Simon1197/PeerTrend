@@ -1,0 +1,9 @@
+Titles,Polarity,Positive,Neutral,Negative,Positive_BERT,Negative_BERT,Neutral_BERT
+Starbucks (SBUX) Dips More Than Broader Markets: What You Should Know,0.986,0.094,0.876,0.031,0.09371719509363174,0.3599039316177368,0.5463789105415344
+Starbucks worker: Phoenix case is about ‘holding Starbucks accountable’ for alleged union-busting behavior,-0.952,0.057,0.864,0.08,0.022754568606615067,0.7984395027160645,0.17880597710609436
+Seattle Starbucks worker on unionization: ‘This movement is not stopping’,0.586,0.116,0.884,0.0,0.1772758513689041,0.43173474073410034,0.39098942279815674
+Starbucks Stock Has Gotten Crushed. This Analyst Says It’s Time to Buy.,-0.747,0.067,0.798,0.135,0.03881416097283363,0.5245471596717834,0.43663865327835083
+3 reasons why Starbucks stock is hated right now,0.988,0.096,0.872,0.032,0.04156959429383278,0.25572729110717773,0.702703058719635
+Disney employee: Workers 'expect more from the CEO' amid 'Don't Say Gay' bill fallout,0.982,0.08,0.874,0.046,0.09280526638031006,0.2717175781726837,0.6354771852493286
+Why U.S. workers are speaking out against their employers and unionizing,0.997,0.094,0.866,0.04,0.022827601060271263,0.7604184150695801,0.21675404906272888
+"Beyond Meat, PepsiCo partner to release plant-based jerky",0.98,0.073,0.922,0.005,0.2751552164554596,0.007809110451489687,0.7170356512069702

@@ -1,0 +1,2 @@
+Titles,Polarity,Positive,Neutral,Negative,Positive_BERT,Negative_BERT,Neutral_BERT
+Is Parker-Hannifin (PH) Stock A Buy or Sell?,0.997,0.084,0.9,0.016,0.033315509557724,0.02930748090147972,0.9373770952224731

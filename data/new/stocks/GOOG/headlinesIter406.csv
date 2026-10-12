@@ -1,0 +1,12 @@
+Titles,Polarity,Positive,Neutral,Negative,Positive_BERT,Negative_BERT,Neutral_BERT
+"Amazon testing TikTok-style feed on its app, AI company says",0.0,0.0,1.0,0.0,0.07187768071889877,0.013312065973877907,0.9148102402687073
+Washington AG accuses Meta of trying to gut state campaign finance law,-0.572,0.0,0.773,0.227,0.01874920167028904,0.8940460681915283,0.08720473945140839
+Apple iPhone SE vs. Google Pixel 6a: Which Smartphone is Right For You?,0.785,0.277,0.723,0.0,0.07202224433422089,0.02171238511800766,0.906265377998352
+"IBM Spinoff Kyndryl Is Betting on Amazon, Microsoft, and Google for Growth",0.97,0.096,0.862,0.042,0.13444127142429352,0.013893716037273407,0.8516649603843689
+Where is value in the metaverse? Experts detail promises and risks,0.962,0.082,0.862,0.056,0.038809120655059814,0.031066186726093292,0.9301247596740723
+Amazon Tests TikTok-Like Feed in App,0.296,0.078,0.922,0.0,0.13698257505893707,0.007925846613943577,0.8550915718078613
+Streaming embraces the traditional TV bundle — why that might not be such a bad thing,0.983,0.067,0.907,0.026,0.10568879544734955,0.014285506680607796,0.8800256848335266
+Crypto slides as Michael Burry predicts tech stocks crash,-0.508,0.062,0.871,0.067,0.06514796614646912,0.38670608401298523,0.5481458902359009
+Tech Companies Are Relinquishing Some Control of Online Ads to Users,0.077,0.048,0.952,0.0,0.06466640532016754,0.055560071021318436,0.8797734975814819
+"Google Not Liable for Links to Defamatory Content, Top Australian Court Rules",0.0,0.0,1.0,0.0,0.033384326845407486,0.38208121061325073,0.5845344066619873
+Australia's top court finds Google not liable for defamation,0.469,0.047,0.907,0.046,0.05744986981153488,0.6306310296058655,0.31191906332969666

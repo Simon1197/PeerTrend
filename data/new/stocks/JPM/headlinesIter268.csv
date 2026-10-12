@@ -1,0 +1,9 @@
+Titles,Polarity,Positive,Neutral,Negative,Positive_BERT,Negative_BERT,Neutral_BERT
+7 Blue-Chip Stocks to Buy for February,1.0,0.155,0.831,0.015,0.08337972313165665,0.01968640834093094,0.8969338536262512
+"Overdraft fees used to be revenue, now that's a growing concern for more banks",0.612,0.119,0.803,0.077,0.1138579323887825,0.1397453397512436,0.7463967204093933
+"Mcdonald Partners Llc Buys Invesco BulletShares 2024 High Yield Corporate Bon, BTC iShares MSCI ...",0.986,0.036,0.946,0.018,0.13334515690803528,0.010329091921448708,0.8563257455825806
+"Wescott Financial Advisory Group, LLC Buys iShares ESG 1-5 Year USD Corporate Bond ETF, iShares ...",0.993,0.054,0.94,0.006,0.15777349472045898,0.010128099471330643,0.8320984244346619
+Is it a Wise Decision to Sell Your JPMorgan (JPM) Shares?,0.994,0.132,0.864,0.004,0.051206767559051514,0.019152870401740074,0.9296403527259827
+"Act Wealth Management, Llc Buys Fathom Holdings Inc, Edwards Lifesciences Corp, PowerShares QQQ ...",0.999,0.155,0.839,0.006,0.07137183099985123,0.014081364497542381,0.9145467877388
+ChargePoint Rises After JPMorgan Upgrade,0.919,0.14,0.799,0.061,0.3013256788253784,0.5315596461296082,0.16711461544036865
+European stocks open stronger after volatile week,0.737,0.084,0.858,0.058,0.9262216687202454,0.03891374170780182,0.0348646305501461

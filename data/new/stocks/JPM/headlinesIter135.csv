@@ -1,0 +1,6 @@
+Titles,Polarity,Positive,Neutral,Negative,Positive_BERT,Negative_BERT,Neutral_BERT
+Chase Introduces Slate Edge – a No Annual Fee Credit Card With an Interest Rate Designed to Go Down,0.998,0.173,0.815,0.012,0.09648272395133972,0.011922669596970081,0.8915945887565613
+Business Leaders are more confident now than ever: JPM Survey,0.511,0.088,0.912,0.0,0.2383429855108261,0.019915154203772545,0.7417418956756592
+"Chase Sapphire® Kicks Off ""Sapphire Supports Restaurants Contest"" to Award $1 Million in Grants to Local Restaurants",0.996,0.155,0.835,0.009,0.7817404866218567,0.008318751119077206,0.20994073152542114
+"JPMorgan Chase Survey: Business Leaders’ Optimism, Growth Expectations Soar Past Pre-Pandemic Levels",0.998,0.122,0.848,0.03,0.7843844890594482,0.09522613137960434,0.12038935720920563
+"The American economy is booming, and so is business optimism: Morning Brief",0.939,0.084,0.871,0.046,0.3660305142402649,0.018023086711764336,0.6159464716911316

@@ -1,0 +1,7 @@
+Titles,Polarity,Positive,Neutral,Negative,Positive_BERT,Negative_BERT,Neutral_BERT
+"Stocks fall to session lows to end the week, energy finishes in the green",-0.318,0.079,0.792,0.128,0.011510892771184444,0.9531696438789368,0.03531951829791069
+Nvidia Stock Is a Buy After Its Recent Weakness,0.986,0.092,0.86,0.048,0.759022057056427,0.02773508056998253,0.21324284374713898
+"Zacks Investment Ideas feature highlights: Apple, Advanced Micro Devices and Nvidia",1.0,0.184,0.782,0.034,0.060988649725914,0.013636547140777111,0.9253748059272766
+Nordstrom and PayPal have been highlighted as Zacks Bull and Bear of the Day,1.0,0.161,0.802,0.037,0.6130964756011963,0.01952410116791725,0.367379367351532
+"10 Semiconductor Stocks To Buy Today According To Peter Rathjens, Bruce Clark and John Campbell’s Arrowstreet Capital",1.0,0.109,0.877,0.015,0.08935657888650894,0.01712617836892605,0.893517255783081
+"The Zacks Analyst Blog Highlights NVIDIA, Advanced Micro Devices, Analog Devices, Qualcomm and Micron Technology",0.999,0.14,0.822,0.037,0.04447437450289726,0.018219903111457825,0.937305748462677

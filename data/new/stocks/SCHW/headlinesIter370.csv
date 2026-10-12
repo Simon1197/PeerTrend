@@ -1,0 +1,5 @@
+Titles,Polarity,Positive,Neutral,Negative,Positive_BERT,Negative_BERT,Neutral_BERT
+Charles Schwab Discloses Results of the Federal Reserve’s 2022 Comprehensive Capital Analysis and Review,0.998,0.131,0.836,0.033,0.026703789830207825,0.0291275717318058,0.9441686272621155
+Wall Street banks look for a bear market bottom,0.0,0.0,1.0,0.0,0.03171849995851517,0.387093722820282,0.5811877846717834
+Is SWRSX a Strong Bond Fund Right Now?,0.992,0.117,0.867,0.017,0.27211645245552063,0.010551550425589085,0.7173320055007935
+Should Schwab Fundamental U.S. Large Company Index ETF (FNDX) Be on Your Investing Radar?,0.996,0.13,0.838,0.033,0.08338090777397156,0.01821122132241726,0.8984078764915466

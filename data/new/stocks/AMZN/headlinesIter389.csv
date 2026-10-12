@@ -1,0 +1,51 @@
+Titles,Polarity,Positive,Neutral,Negative,Positive_BERT,Negative_BERT,Neutral_BERT
+UPDATE 1-Amazon to raise Prime prices in Europe as retailer wrestles with costs,0.992,0.124,0.842,0.034,0.8857865929603577,0.08356434106826782,0.03064902499318123
+Amazon to raise Prime prices in Europe as retailer wrestles with costs,0.992,0.125,0.84,0.034,0.6806166768074036,0.264865517616272,0.05451784282922745
+A 3-Day Tech Earnings Deluge Begins. Here Are the Key Issues to Track.,0.178,0.096,0.904,0.0,0.0220493171364069,0.09720616042613983,0.8807445168495178
+Walmart Just Lowered Its Full-Year Profit Outlook. The Stock Is Tanking.,0.402,0.204,0.711,0.084,0.00801775697618723,0.9627627730369568,0.029219483956694603
+NFL+ streaming service launches for $4.99 per month,0.0,0.0,1.0,0.0,0.07730056345462799,0.012210361659526825,0.9104890823364258
+"Top Stock Reports for Amazon.com, Walmart &amp; Bank of America",1.0,0.195,0.749,0.056,0.04024443030357361,0.025832422077655792,0.9339231848716736
+"Walmart, Target, and tech stocks decline in after-hours trading",0.0,0.0,1.0,0.0,0.007841188460588455,0.9698415994644165,0.022317254915833473
+"Walmart warning sends stock price plunging, renews retail worries",0.811,0.063,0.893,0.044,0.016168368980288506,0.9377872347831726,0.046044398099184036
+Employment in tech is ‘like a boomerang’ in 2022 compared to last year: Economist,0.0,0.0,1.0,0.0,0.2744143009185791,0.25163885951042175,0.4739468991756439
+Disney stock has seen the 'wheels come off' — but things may change soon: Analyst,0.674,0.044,0.924,0.032,0.05044186860322952,0.07013454288244247,0.8794236183166504
+Why tech stocks won't get back to highs any time soon,0.0,0.0,1.0,0.0,0.10794643312692642,0.08325646817684174,0.8087970614433289
+"Fed: 'We have a chance for a pivot' once inflation and employment normalize, strategist says",0.273,0.151,0.728,0.12,0.7820636630058289,0.042489923536777496,0.17544646561145782
+"S&amp;P rallies into the green, energy stocks surge into the close",0.0,0.0,1.0,0.0,0.800684928894043,0.043045524507761,0.15626947581768036
+Tech stock earnings 'seem to be getting worse': Analyst,0.933,0.078,0.866,0.055,0.008804981596767902,0.9699934124946594,0.021201685070991516
+Workers kickstart push to form union at one of Amazon's Mt. Juliet shipping hubs,0.0,0.0,1.0,0.0,0.1956469565629959,0.4574233293533325,0.3469296395778656
+Recession concerns are 'a boom turning into a bust': Strategist,-0.681,0.0,0.838,0.162,0.03350576385855675,0.582389771938324,0.38410454988479614
+"Nasdaq leads stocks lower, bond markets move higher ahead of Fed meeting",0.986,0.108,0.855,0.036,0.06523863226175308,0.8609389662742615,0.07382239401340485
+Amazon earnings preview: Recession fears could drive discounts for Amazon’s cloud computing services,-0.494,0.126,0.667,0.207,0.01583370752632618,0.9635996222496033,0.020566657185554504
+Tech Stocks Cool Ahead Of Earnings Amid Mixed Stock Market Action,0.848,0.162,0.838,0.0,0.10619999468326569,0.7997382283210754,0.09406173229217529
+"Amazon, Google, Facebook, and Microsoft earnings: A crucial week for Big Tech",0.962,0.072,0.884,0.044,0.11430298537015915,0.041674986481666565,0.8440219759941101
+Big Tech earnings are about to determine the direction of the market,0.0,0.0,1.0,0.0,0.11054731905460358,0.06576715409755707,0.8236855268478394
+10 Undervalued Canadian Stocks to Buy Now,0.998,0.09,0.884,0.026,0.5774572491645813,0.07017432153224945,0.35236838459968567
+Amazon Earnings Estimates Are Shrinking Ahead of the Report,0.0,0.0,1.0,0.0,0.00829262938350439,0.9730479121208191,0.01865951158106327
+Vince McMahon’s Retirement Has Analyst Thinking WWE Could Be Sold,0.0,0.0,1.0,0.0,0.048100728541612625,0.10224077850580215,0.8496584892272949
+Why Amazon Failed Where Target Succeeded (and Why Kohl's May Help),0.296,0.179,0.714,0.107,0.08270177245140076,0.02594558708369732,0.891352653503418
+Stock Market Today: Dow Ends Higher as Energy Surge Offsets Tech Stumble,0.978,0.121,0.827,0.052,0.9260985255241394,0.045142725110054016,0.028758743777871132
+Target Is Building More Sorting Centers,0.361,0.094,0.906,0.0,0.19052211940288544,0.0087313586845994,0.8007464408874512
+Chips bill aims to reduce reliance on China for semiconductors,0.0,0.0,1.0,0.0,0.5837166905403137,0.01356456708163023,0.4027186930179596
+"Meta earnings: It will be ‘significantly harder to surprise on the top line,’ analyst says",0.0,0.0,1.0,0.0,0.12512414157390594,0.6952266693115234,0.1796492338180542
+"Market check: Nasdaq trades lower, bitcoin dips below $22,000",0.0,0.0,1.0,0.0,0.013476880267262459,0.9648969769477844,0.021626118570566177
+2 Warren Buffett Stocks That Everyone Should Own,0.392,0.081,0.919,0.0,0.0893205925822258,0.020719420164823532,0.889959990978241
+Retail analyst: Recession ‘has no bearing on the holiday season’,-0.966,0.088,0.81,0.102,0.026281725615262985,0.5708496570587158,0.4028686583042145
+10 Best Stocks to Buy Now According to Billionaire Marc Lasry’s Avenue Capital,1.0,0.156,0.823,0.02,0.34539100527763367,0.019107211381196976,0.6355017423629761
+"Bear market ‘still looks a bit wobbly’ amid economic weakness, strategist says",-0.422,0.0,0.915,0.085,0.03952978178858757,0.9253675937652588,0.035102613270282745
+"Fed decision, Big Tech earnings, economic data: What to watch this week in markets",0.971,0.091,0.898,0.012,0.026979656890034676,0.06361733376979828,0.9094030261039734
+10 Crypto Companies Hit By The Recent Crash,-0.989,0.061,0.855,0.084,0.016495123505592346,0.8798234462738037,0.10368148982524872
+Amazon (AMZN) Set to Report Q2 Earnings: What's in the Offing?,0.999,0.152,0.834,0.014,0.028907088562846184,0.4425743818283081,0.5285184383392334
+"Intel Forges Foundry Chip Collaboration With This TSMC Partner After Qualcomm, Amazon",0.988,0.171,0.8,0.028,0.6772626042366028,0.009266524575650692,0.3134708106517792
+1 Dirt Cheap Warren Buffett Stock to Buy Now,0.0,0.0,1.0,0.0,0.13215836882591248,0.015049509704113007,0.8527920842170715
+"Google, Microsoft, Meta to report earnings this week",0.0,0.0,1.0,0.0,0.08588045090436935,0.024212757125496864,0.8899068236351013
+The 7 Best Funds For Retirees,1.0,0.148,0.822,0.03,0.10729220509529114,0.01739562675356865,0.8753121495246887
+The Cloud Isn’t Recession Proof,0.425,0.225,0.703,0.072,0.04948949068784714,0.05582449585199356,0.8946859836578369
+Even Tech Giants Like Amazon and Meta Can’t Escape the Slowdown,0.994,0.088,0.856,0.056,0.0835852324962616,0.07504694163799286,0.8413678407669067
+The 7 Best Transportation Stocks to Buy Now,1.0,0.14,0.838,0.022,0.1254957914352417,0.014862150885164738,0.8596420288085938
+7 Seriously Undervalued Large-Cap Stocks to Buy Now,0.998,0.086,0.872,0.042,0.7374169826507568,0.1609058827161789,0.10167710483074188
+Prime Day Was Huge for This Amazon Segment,-0.178,0.054,0.898,0.049,0.11793484538793564,0.01956312544643879,0.8625019788742065
+"Alphabet, Microsoft, Meta, Apple and Amazon are part of Zacks Earnings Preview",0.999,0.123,0.836,0.041,0.042637426406145096,0.012963525019586086,0.9443991184234619
+Illegal Brazil gold tied to Italian refiner and Big Tech customers -documents,-0.523,0.033,0.93,0.036,0.025598641484975815,0.48193615674972534,0.49246513843536377
+"U.S. Stock Futures Rise as Investors Eye Fed Meeting, Earnings",-0.751,0.049,0.884,0.066,0.10001593083143234,0.28834426403045654,0.6116397976875305
+Zomato Plunges 14% to Record Low as IPO Lock-Up Period Ends,-0.762,0.068,0.85,0.082,0.010023936629295349,0.9651437997817993,0.024832211434841156

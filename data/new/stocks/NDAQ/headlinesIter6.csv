@@ -1,0 +1,3 @@
+Titles,Polarity,Positive,Neutral,Negative,Positive_BERT,Negative_BERT,Neutral_BERT
+"Nasdaq Announces End-of-Month Open Short Interest Positions in Nasdaq Stocks as of Settlement Date December 31, 2020",0.995,0.174,0.826,0.0,0.02392680197954178,0.1359551101922989,0.8401181101799011
+"Nasdaq December 2020 Volumes, 4Q20 Statistics, Issues Update to Expense Guidance",0.971,0.078,0.892,0.03,0.030318904668092728,0.04228746145963669,0.9273936152458191

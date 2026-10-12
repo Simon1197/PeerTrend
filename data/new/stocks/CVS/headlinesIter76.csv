@@ -1,0 +1,2 @@
+Titles,Polarity,Positive,Neutral,Negative,Positive_BERT,Negative_BERT,Neutral_BERT
+"The Goldman Sachs Group, Inc. (GS): Are Hedge Funds Right About This Stock?",0.998,0.099,0.885,0.015,0.046370621770620346,0.04117762669920921,0.9124517440795898

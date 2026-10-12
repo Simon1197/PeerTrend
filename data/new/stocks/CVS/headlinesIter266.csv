@@ -1,0 +1,6 @@
+Titles,Polarity,Positive,Neutral,Negative,Positive_BERT,Negative_BERT,Neutral_BERT
+"Olstein Capital Management, L.P. Buys Generac Holdings Inc, Mastercard Inc, Medtronic PLC, ...",0.992,0.049,0.945,0.006,0.08111155778169632,0.01094197016209364,0.9079464673995972
+CVS Health (CVS) Gains As Market Dips: What You Should Know,0.983,0.089,0.884,0.027,0.15244534611701965,0.04745841026306152,0.8000962138175964
+"Buffington Mohr McNeal Buys United Rentals Inc, Freeport-McMoRan Inc, iShares Russell Mid-Cap ...",0.997,0.084,0.912,0.004,0.08990570902824402,0.011948958039283752,0.898145318031311
+"Cedar Brook Financial Partners, LLC Buys InvenTrust Properties Corp, Schwab 1000 Index ETF, ...",0.996,0.054,0.939,0.006,0.1952018290758133,0.012395516037940979,0.7924026846885681
+Here’s How to Get Your Free N95 Masks,0.7,0.162,0.838,0.0,0.03832641988992691,0.021300122141838074,0.9403734803199768

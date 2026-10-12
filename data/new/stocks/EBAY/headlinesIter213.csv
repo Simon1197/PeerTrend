@@ -1,0 +1,4 @@
+Titles,Polarity,Positive,Neutral,Negative,Positive_BERT,Negative_BERT,Neutral_BERT
+Was The Smart Money Right About Monster Beverage Corp (MNST)?,0.999,0.126,0.856,0.017,0.05044315382838249,0.047169651836156845,0.902387261390686
+Was The Smart Money Right About Lululemon Athletica inc. (LULU)?,0.997,0.082,0.912,0.006,0.04808531701564789,0.04230097308754921,0.9096137285232544
+This e-commerce stock may be a better buy than Amazon right now,0.112,0.106,0.784,0.111,0.4855121672153473,0.009953613393008709,0.5045343041419983

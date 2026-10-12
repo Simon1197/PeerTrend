@@ -1,0 +1,3 @@
+Titles,Polarity,Positive,Neutral,Negative,Positive_BERT,Negative_BERT,Neutral_BERT
+Fed can’t curtail inflation ‘without a massive economic slowdown': Strategist,0.103,0.078,0.854,0.068,0.05125419795513153,0.5571156740188599,0.3916301727294922
+Dow 30 Stocks Listed and Ranked By 2022 Hedge Fund Bullishness Index,1.0,0.124,0.856,0.02,0.03789106383919716,0.040085192769765854,0.9220237731933594

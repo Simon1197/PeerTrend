@@ -1,0 +1,17 @@
+Titles,Polarity,Positive,Neutral,Negative,Positive_BERT,Negative_BERT,Neutral_BERT
+"Stocks turn higher at the close, Microsoft and Google among biggest market leaders",0.238,0.038,0.936,0.026,0.8826214075088501,0.031867869198322296,0.08551070839166641
+"Some FAANG names ‘are still high-growth internet companies,’ portfolio manager says",0.999,0.163,0.797,0.04,0.16104580461978912,0.013293556869029999,0.8256606459617615
+"Google, Microsoft among tech companies to report earnings this week",0.973,0.07,0.92,0.01,0.2433823049068451,0.04952160641551018,0.7070960402488708
+Elon Musk Lands Deal to Take Twitter Private for $44 Billion,0.846,0.076,0.864,0.06,0.1047901138663292,0.009520513005554676,0.8856893181800842
+Meta earnings could be another dud: Strategist,0.886,0.09,0.847,0.063,0.028731530532240868,0.44233810901641846,0.5289303064346313
+Huawei Pumps $22 Billion Into R&amp;D to Beat U.S. Sanctions,-0.922,0.05,0.878,0.073,0.934971809387207,0.011492827907204628,0.053535401821136475
+"Crypto: Bitcoin under pressure, dogecoin up on Musk’s Twitter bid",0.0,0.0,1.0,0.0,0.09805247187614441,0.13019415736198425,0.7717533707618713
+Amazon Union Election Kicks Off at Second New York Warehouse,0.973,0.084,0.87,0.047,0.0264754556119442,0.05488630756735802,0.9186381697654724
+Google (Alphabet) Earnings: What to Look For From GOOGL,0.71,0.237,0.763,0.0,0.03662605583667755,0.027834996581077576,0.9355389475822449
+"Big Tech earnings ‘will be a mixed bag,’ analyst says",0.361,0.094,0.906,0.0,0.046474114060401917,0.8446137309074402,0.10891211032867432
+"Big Tech ‘is the stock market,’ strategist explains",0.758,0.228,0.716,0.056,0.06501266360282898,0.036326561123132706,0.8986607193946838
+Apple (AAPL) Headlines Busy Week of Tech Earnings,0.999,0.125,0.835,0.04,0.22716060280799866,0.2624374032020569,0.5104020237922668
+Oura Ring Startup Brings on New CEO to Lead Its Pre-IPO Growth Push,0.977,0.092,0.858,0.05,0.15782129764556885,0.012195810675621033,0.8299828767776489
+"Netflix, Apple, Amazon, Alphabet and Meta Platforms are part of Zacks Earnings Preview",0.999,0.125,0.843,0.032,0.04035164788365364,0.012663002125918865,0.9469853043556213
+A Big Tech encore and Twitter showdown will shape biggest week of earnings season,0.381,0.11,0.89,0.0,0.16054144501686096,0.017968611791729927,0.8214899897575378
+"U.S. stock futures sink, suggesting more losses Monday",-0.178,0.102,0.761,0.137,0.018728842958807945,0.9455049633979797,0.03576622158288956

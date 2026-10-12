@@ -1,0 +1,14 @@
+Titles,Polarity,Positive,Neutral,Negative,Positive_BERT,Negative_BERT,Neutral_BERT
+What the newly discovered COVID-19 variants means for investors: Stifel chief equity strategist,0.0,0.0,1.0,0.0,0.05222424864768982,0.017582718282938004,0.9301930069923401
+"Vaccines 'still the backbone of everything we do' amid any variants, doctor explains",0.361,0.075,0.925,0.0,0.09120824933052063,0.022009536623954773,0.8867822289466858
+"Market selloff: COVID-19 news 'caught people by surprise' on shortened day, strategist explains",0.0,0.0,1.0,0.0,0.5712087154388428,0.15557235479354858,0.2732190191745758
+"Stocks fall, Merck drops on COVID-19 pill effectiveness, pandemic-air travel hits high, PPP fraud",0.0,0.0,1.0,0.0,0.018259454518556595,0.955967366695404,0.02577309124171734
+"Airlines and cruises take a hit, Zoom and vaccine stocks up",0.273,0.07,0.93,0.0,0.06322690844535828,0.03185303136706352,0.9049200415611267
+Hospital capacity is key for COVID-19 containment going forward: Oppenheimer analyst,0.557,0.113,0.887,0.0,0.1608838438987732,0.013584429398179054,0.8255316615104675
+"'Travel bans don't work,' doctor explains amid reports of newly discovered variant",0.34,0.064,0.936,0.0,0.0767366960644722,0.4358086884021759,0.4874546527862549
+Market strategist details 'the critical issue' to understand about risk from new COVID-19 variant,0.298,0.073,0.927,0.0,0.12327516824007034,0.011018636636435986,0.8657061457633972
+Better Buy: Johnson &amp; Johnson or All 30 Dow Jones Stocks?,0.962,0.214,0.726,0.06,0.046923164278268814,0.026291824877262115,0.9267849922180176
+Stocks down after discovery of new COVID-19 variant,-0.34,0.0,0.833,0.167,0.01324495580047369,0.964066743850708,0.02268824353814125
+Pfizer/BioNTech's COVID Jab Gets CHMP Nod for Kids Aged 5-11,0.997,0.132,0.858,0.011,0.7130351066589355,0.011448117904365063,0.27551671862602234
+"Pharma Stock Roundup: FDA Nod to COVID Jab for All Adults, CHMP Nod to Shot for Kids",1.0,0.178,0.787,0.036,0.26750805974006653,0.013530241325497627,0.7189617156982422
+Here's Why We Think Johnson &amp; Johnson (NYSE:JNJ) Is Well Worth Watching,0.999,0.201,0.778,0.021,0.4412632882595062,0.009359359741210938,0.5493773818016052

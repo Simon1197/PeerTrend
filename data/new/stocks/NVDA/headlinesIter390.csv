@@ -1,0 +1,6 @@
+Titles,Polarity,Positive,Neutral,Negative,Positive_BERT,Negative_BERT,Neutral_BERT
+Chips bill advances in Senate — Here's what's in the $79B legislation,0.995,0.082,0.878,0.041,0.0516061931848526,0.018267380073666573,0.9301263689994812
+Market check: Walmart warnings drags retail stocks down,0.0,0.0,1.0,0.0,0.009806253015995026,0.969474732875824,0.020719017833471298
+Jim Cramer Likes These 7 Beaten-Down Semiconductor Stocks,0.999,0.117,0.854,0.029,0.0635053962469101,0.031785305589437485,0.9047093391418457
+NVIDIA Corporation (NVDA) Is a Trending Stock: Facts to Know Before Betting on It,0.999,0.132,0.862,0.006,0.045904334634542465,0.02500167116522789,0.9290940165519714
+Intel Stock: 3 Things to Watch During Earnings,0.0,0.0,1.0,0.0,0.03145238384604454,0.026424448937177658,0.9421231746673584

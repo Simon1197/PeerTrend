@@ -1,0 +1,11 @@
+Titles,Polarity,Positive,Neutral,Negative,Positive_BERT,Negative_BERT,Neutral_BERT
+"Cooper Buys Welbilt Inc, iShares Global REIT ETF, iShares National Muni Bond ETF, Sells iShares ...",0.994,0.059,0.937,0.004,0.08040190488100052,0.010081002488732338,0.9095171093940735
+Starbucks in Denver suburb joins growing union drive,0.893,0.1,0.9,0.0,0.20271964371204376,0.04532434418797493,0.751956045627594
+"4 Top Stock Trades for Monday: S&amp;P 500, Ethereum, SBUX, AMZN",0.995,0.13,0.816,0.055,0.05315473675727844,0.023617887869477272,0.9232273697853088
+Starbucks and McDonald’s are reducing store hours as workers call in sick,-0.557,0.017,0.908,0.075,0.009611954912543297,0.9593539237976074,0.031034177169203758
+Starbucks and McDonald’s are reducing store hours as workers call in sick,0.653,0.072,0.844,0.084,0.009611954912543297,0.9593539237976074,0.031034177169203758
+Starbucks and other huge companies scramble to change vaccine policies after Supreme Court ruling,0.983,0.095,0.863,0.041,0.030064020305871964,0.8628338575363159,0.10710212588310242
+Starbucks scraps vaccine mandate after Supreme Court ruling,0.968,0.091,0.88,0.029,0.03631829842925072,0.7743427157402039,0.1893390417098999
+"‘Our labor laws are designed to make joining a union as difficult as possible’: Fewer workers are unionized, even as pandemic shines light on poor working conditions",0.361,0.168,0.751,0.081,0.020966103300452232,0.9103035926818848,0.06873029470443726
+More Starbucks Baristas Across the U.S. Are Looking to Unionize,0.0,0.0,1.0,0.0,0.25242817401885986,0.22768795490264893,0.5198838114738464
+Starbucks Has Further to Fall as Bears Postpone Hibernation,-0.434,0.032,0.886,0.081,0.010532619431614876,0.9647009372711182,0.024766402319073677

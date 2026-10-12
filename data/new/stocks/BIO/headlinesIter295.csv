@@ -1,0 +1,6 @@
+Titles,Polarity,Positive,Neutral,Negative,Positive_BERT,Negative_BERT,Neutral_BERT
+Thermo Fisher Scientific (Finance I) B.V. -- Moody's announces completion of a periodic review for a group of North America Medical Products and Device issuers,1.0,0.141,0.796,0.064,0.6607174873352051,0.029518496245145798,0.3097640573978424
+Danaher Corporation -- Moody's announces completion of a periodic review for a group of North America Medical Products and Device issuers,1.0,0.141,0.796,0.064,0.38040754199028015,0.04199318587779999,0.577599287033081
+"STERIS (STE) Strategic Buyouts Aid Growth, Margin Woe Stays",0.995,0.131,0.824,0.044,0.9327165484428406,0.015205970965325832,0.05207749828696251
+Cardiovascular Systems (CSII) Finances New DCB Development,0.998,0.121,0.866,0.013,0.1104297786951065,0.010113119147717953,0.8794570565223694
+Medtronic (MDT) Inks Deal to Offer Touch Surgery Enterprise,0.998,0.146,0.834,0.02,0.888751745223999,0.009403301402926445,0.10184495151042938

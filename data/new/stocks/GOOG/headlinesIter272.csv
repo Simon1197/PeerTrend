@@ -1,0 +1,39 @@
+Titles,Polarity,Positive,Neutral,Negative,Positive_BERT,Negative_BERT,Neutral_BERT
+"Cowa, Llc Buys Avantis U.S. Small Cap Value ETF, Dimensional International Core Equity Market ...",0.996,0.063,0.934,0.004,0.20782572031021118,0.008296315558254719,0.7838780283927917
+"Sander Capital Advisors Inc Buys Cloudflare Inc, NVIDIA Corp, Alphabet Inc, Sells Planet Green ...",0.988,0.081,0.911,0.008,0.07447319477796555,0.013316863216459751,0.9122099876403809
+Amazon Breaks Record for One-Day Gain in Market Cap,0.296,0.109,0.891,0.0,0.6915984749794006,0.02172013558447361,0.2866813838481903
+My Top 5 Surprises This Week,0.998,0.111,0.838,0.05,0.10970570892095566,0.025887813419103622,0.864406406879425
+Tech Earnings Impress in the Face of Economic Headwinds,0.997,0.09,0.877,0.033,0.07629319280385971,0.9032907485961914,0.020416036248207092
+Dow Jones Futures: Five Stocks Showing Strength In Tricky Market Rally; What To Do Now,0.649,0.185,0.815,0.0,0.05484597757458687,0.07380151748657227,0.87135249376297
+"Big Tech’s Week Featured Alphabet and Amazon Rallies, Meta Crash",0.992,0.162,0.775,0.063,0.04272910952568054,0.04804209992289543,0.9092288613319397
+"Snap seems ‘more insulated’ from Apple privacy change, TikTok competition: Strategist",0.542,0.192,0.757,0.05,0.057237207889556885,0.023981884121894836,0.9187809824943542
+"Top Analyst Reports for Alphabet, T-Mobile &amp; AMD",0.999,0.166,0.804,0.03,0.04193507507443428,0.02238292805850506,0.9356819987297058
+"January jobs report 'was full of surprises,' Opimas CEO explains",0.637,0.161,0.839,0.0,0.06680206954479218,0.7121034860610962,0.2210945039987564
+"Amazon stock on track for largest single-day market cap gain ever, bitcoin price pops",0.0,0.0,1.0,0.0,0.8420642614364624,0.021325919777154922,0.1366097778081894
+"Tiff Advisory Services Inc Buys Thermo Fisher Scientific Inc, Uber Technologies Inc, Alphabet ...",0.977,0.06,0.932,0.008,0.07061842083930969,0.01277159433811903,0.9166099429130554
+"Bank Pictet &amp; Cie (asia) Ltd Buys Mastercard Inc, Starbucks Corp, Alphabet Inc, Sells ...",0.991,0.056,0.94,0.005,0.2468995600938797,0.011570146307349205,0.7415303587913513
+"Broad Peak Investment Holdings Ltd. Buys International Game Technology PLC, Pershing Square ...",0.991,0.059,0.936,0.005,0.13109512627124786,0.016625061631202698,0.852279782295227
+India’s Paytm Reports Wider Losses After Rocky IPO,0.928,0.07,0.882,0.048,0.026890553534030914,0.9610412120819092,0.01206812635064125
+"Stock Market Rally Volatile; Google, Facebook, Amazon, Snap Are Earnings Movers: Weekly Review",0.735,0.224,0.776,0.0,0.03665519133210182,0.2690550684928894,0.6942897439002991
+Stocks Drop as Jobs Report Increases Rate-Hike Jitters,-0.454,0.0,0.819,0.181,0.015180174261331558,0.9481834173202515,0.036636460572481155
+"Amazon's ‘cloud business is still holding up' against Microsoft, Google competition: Analyst",0.999,0.14,0.813,0.047,0.8636317253112793,0.04559723287820816,0.09077103435993195
+Amazon Earnings Included a Shocker: It Has a Bigger Advertising Business than YouTube,-0.422,0.0,0.882,0.118,0.25094354152679443,0.2301165610551834,0.5189398527145386
+"Markets undergoing ‘massive change in rate expectations,’ strategist says",0.0,0.0,1.0,0.0,0.2361387014389038,0.32918670773506165,0.43467462062835693
+"Amazon stock soars, Meta falls, Snap skyrockets, Pinterest rises amid flurry of tech earnings",0.178,0.078,0.922,0.0,0.10933560132980347,0.4961259067058563,0.3945384621620178
+"Apple, Nvidia Lead List Of New Buys By The Best Mutual Funds",0.637,0.149,0.851,0.0,0.26985520124435425,0.013259495608508587,0.7168853282928467
+Google and Ford launch digital skills training program for ‘inclusive growth’ in tech,0.572,0.113,0.887,0.0,0.2805081307888031,0.010984141379594803,0.708507776260376
+"Interchange Capital Partners, LLC Buys Vanguard Value ETF, BTC iShares MSCI USA Value Factor ...",0.998,0.073,0.923,0.004,0.35460397601127625,0.009736760519444942,0.6356593370437622
+"Empirical Finance, LLC Buys Apple Inc, Microsoft Corp, Tesla Inc, Sells Invesco Optimum Yield ...",0.996,0.052,0.945,0.004,0.29103079438209534,0.00965256616473198,0.6993166208267212
+"Sage Rhino Capital Llc Buys Coinbase Global Inc, Vanguard Emerging Markets Government Bond ETF, ...",0.996,0.057,0.939,0.004,0.12083879858255386,0.009554639458656311,0.8696064949035645
+"TBH Global Asset Management, LLC Buys First Trust Low Duration Mortgage Opportunities ET, First ...",0.999,0.126,0.86,0.014,0.06105048209428787,0.011027378961443901,0.9279221296310425
+"Investment Partners, Ltd. Buys Thermo Fisher Scientific Inc, Taiwan Semiconductor Manufacturing ...",0.995,0.063,0.931,0.006,0.1799371987581253,0.010803843848407269,0.8092589378356934
+"Capital Advisors Wealth Management, LLC Buys SPDR Blackstone Senior Loan ETF, Alliancebernstein ...",0.999,0.115,0.872,0.013,0.14347513020038605,0.015498063527047634,0.841026782989502
+"Peninsula Wealth, LLC Buys Amazon.com Inc, Microsoft Corp, Visa Inc",0.999,0.139,0.856,0.005,0.061942875385284424,0.030526651069521904,0.9075304269790649
+"Amazon CEO is the ‘outside insider’ that can push the company to new heights, professor says",0.998,0.122,0.825,0.052,0.6036115288734436,0.011904158629477024,0.38448432087898254
+"Analysis-Despite client shift to 'multicloud', Amazon notches up sunny sales",0.996,0.119,0.859,0.023,0.951336145401001,0.02220306172966957,0.026460880413651466
+"EU, tech giants boost cooperation on fighting online hate",-0.543,0.095,0.825,0.08,0.8600271940231323,0.025278007611632347,0.11469476670026779
+"Empty chair for Twitter, which skips EU hate speech meeting, citing COVID",-0.913,0.054,0.859,0.087,0.013865683227777481,0.8133773803710938,0.17275694012641907
+"Fountainhead AM, LLC Buys Belpointe PREP LLC, Vanguard Total Bond Market ETF, Independence ...",0.996,0.07,0.923,0.007,0.1244310736656189,0.00946118775755167,0.8661077618598938
+Senate Committee Passes Sweeping App Store Reform Bill,-0.765,0.0,0.769,0.231,0.4066896140575409,0.05103063955903053,0.5422796607017517
+Amazon trots out YouTube-sized advertising business,0.971,0.097,0.893,0.009,0.06676113605499268,0.021366456523537636,0.9118724465370178
+Facebook owner Meta loses record $232 billion in market value after ‘saying the quiet part out loud’,0.296,0.052,0.948,0.0,0.011791734956204891,0.9401563405990601,0.04805189371109009

@@ -1,0 +1,5 @@
+Titles,Polarity,Positive,Neutral,Negative,Positive_BERT,Negative_BERT,Neutral_BERT
+IBM (IBM) Outpaces Stock Market Gains: What You Should Know,0.991,0.103,0.884,0.013,0.13466370105743408,0.017359239980578423,0.8479770421981812
+Check Point Software Returns to the Undervalued Predictable List,0.999,0.129,0.837,0.034,0.6012892127037048,0.04564596712589264,0.35306480526924133
+IBM Launches Fourth Annual Call for Code Global Challenge to Tackle Existential Threat of Climate Change,0.999,0.15,0.818,0.032,0.45035305619239807,0.01804317533969879,0.5316038131713867
+Is IBM Stock A Buy or Sell?,0.999,0.107,0.869,0.023,0.036741703748703,0.05703500658273697,0.9062232971191406

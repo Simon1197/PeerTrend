@@ -1,0 +1,3 @@
+Titles,Polarity,Positive,Neutral,Negative,Positive_BERT,Negative_BERT,Neutral_BERT
+"Hedge Funds Aren’t Crazy About Bio-Rad Laboratories, Inc. (BIO) Anymore",0.999,0.135,0.841,0.025,0.04054556414484978,0.028250856325030327,0.9312036037445068
+"Hedge Funds Have Never Been This Bullish On Plug Power, Inc. (PLUG)",0.999,0.118,0.861,0.021,0.08390863239765167,0.042281582951545715,0.8738097548484802

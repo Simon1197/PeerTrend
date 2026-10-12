@@ -1,0 +1,3 @@
+Titles,Polarity,Positive,Neutral,Negative,Positive_BERT,Negative_BERT,Neutral_BERT
+10 Best Bank Dividend Stocks,1.0,0.111,0.868,0.021,0.08988334983587265,0.03709613159298897,0.8730205297470093
+Bitcoin: Americans know about cryptocurrency but most aren't interested in investing,0.993,0.111,0.843,0.046,0.039737239480018616,0.03703516721725464,0.9232275485992432

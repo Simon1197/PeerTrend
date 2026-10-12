@@ -1,0 +1,4 @@
+Titles,Polarity,Positive,Neutral,Negative,Positive_BERT,Negative_BERT,Neutral_BERT
+"IBM, Telefonica to Build Cloud-Based 5G Core Network Platform",0.997,0.136,0.861,0.003,0.2570016384124756,0.007377447094768286,0.73562091588974
+"Zacks Market Edge Highlights: Amazon, Starbucks, Facebook, IBM and Netflix",0.998,0.122,0.85,0.028,0.08292488008737564,0.012397371232509613,0.9046777486801147
+Telefónica Chooses IBM To Implement Its First-Ever Cloud-Native 5G Core Network Platform,0.998,0.103,0.893,0.004,0.5810865163803101,0.0075285788625478745,0.4113849103450775

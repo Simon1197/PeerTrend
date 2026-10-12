@@ -1,0 +1,5 @@
+Titles,Polarity,Positive,Neutral,Negative,Positive_BERT,Negative_BERT,Neutral_BERT
+‘Everyone wanted to be a gamer because there was nothing else to do:’ FaZe Clan gamer ‘SWAGG’ on pandemic boom,1,0.191,0.786,0.022,0.042571671307086945,0.1635374277830124,0.7938908338546753
+Saudi Arabia Invested Billions of Dollars in Videogame Stocks,0,0.0,1.0,0.0,0.10813526064157486,0.01376293133944273,0.8781017661094666
+"CEOs of GameStop, FansUnite, ESE and Activision Blizzard Driving New Trends in E-Sports, I-Gaming and Digital Entertainment",1,0.157,0.837,0.006,0.12134742736816406,0.011515655554831028,0.8671368956565857
+"CEOs of GameStop, FansUnite, ESE and Activision Blizzard Driving New Trends in E-Sports, I-Gaming and Digital Entertainment",1,0.157,0.837,0.006,0.12134742736816406,0.011515655554831028,0.8671368956565857

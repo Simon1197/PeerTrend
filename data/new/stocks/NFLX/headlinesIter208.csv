@@ -1,0 +1,7 @@
+Titles,Polarity,Positive,Neutral,Negative,Positive_BERT,Negative_BERT,Neutral_BERT
+Cramer: Netflix's Good and Bad News Opportunity,0.502,0.147,0.786,0.066,0.05745728313922882,0.40539243817329407,0.5371502637863159
+Philippines asks Netflix to remove spy drama episodes over Chinese map,-0.931,0.008,0.926,0.066,0.024047013372182846,0.39870452880859375,0.5772484540939331
+Netflix and Cuddle: Streamer Launches ‘Chilleez’ Plushies Based on Its Default Profile Icons,0.951,0.073,0.916,0.011,0.08116479963064194,0.010379774495959282,0.9084553718566895
+"Squid Game cryptocurrency likely scam, Twitter accounts temporarily restricted",-0.973,0.05,0.841,0.109,0.01446809247136116,0.624812126159668,0.36071979999542236
+Top 8 Stock Picks of Michael Sidhom’s Immersion Capital,0.999,0.09,0.9,0.011,0.15875978767871857,0.01411377266049385,0.8271264433860779
+Was The Smart Money Right About Comcast Corporation (CMCSA)?,0.997,0.094,0.881,0.024,0.05388842523097992,0.03572622314095497,0.9103853106498718

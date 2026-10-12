@@ -1,0 +1,26 @@
+Titles,Polarity,Positive,Neutral,Negative,Positive_BERT,Negative_BERT,Neutral_BERT
+Who is the new Starbucks CEO? He has ‘deep’ knowledge of the consumer but lacks restaurant experience.,0.078,0.048,0.912,0.04,0.02937239781022072,0.06246426701545715,0.90816330909729
+Stock Market Today: Stocks Swing Lower as Early Jobs-Fueled Rally Fizzles,0.996,0.103,0.85,0.047,0.014226223342120647,0.9654582738876343,0.02031545713543892
+Starbucks New CEO Faces Immediate Challenge of Placating Workers Amid Labor Strife,0.994,0.096,0.85,0.054,0.06271112710237503,0.8334163427352905,0.10387253016233444
+Who is Starbucks’ new CEO? He has ‘deep’ knowledge of the consumer but lacks restaurant experience,0.078,0.048,0.912,0.04,0.031131166964769363,0.03423480689525604,0.9346340894699097
+Starbucks’ new CEO has a tough act to follow as Howard Schultz’s successor. Here’s what we know about him,0.994,0.082,0.901,0.017,0.0380229726433754,0.07394637167453766,0.8880305886268616
+New York City sues Starbucks for firing union organizer,-0.982,0.068,0.787,0.144,0.013101418502628803,0.9413300156593323,0.045568499714136124
+Starbucks new CEO Laxman Narasimhan the first outsider to lead the coffee chain,0.977,0.06,0.936,0.004,0.10110089182853699,0.01145891472697258,0.8874401450157166
+UPDATE 2-Incoming Starbucks boss to bring consumer insight to coffee culture,0.99,0.08,0.905,0.014,0.8436157703399658,0.008673803880810738,0.14771048724651337
+"Starbucks analysts look to investor day to gain clarity on new era, new CEO",0.999,0.106,0.862,0.032,0.0524405799806118,0.017868828028440475,0.9296906590461731
+"New CEO of Starbucks — a ‘world-class leader,’ says Howard Schultz — will do a stint as barista",0.0,0.0,1.0,0.0,0.1394565850496292,0.01153755746781826,0.849005937576294
+Incoming Starbucks boss to bring consumer insight to coffee culture,0.99,0.081,0.905,0.014,0.40122362971305847,0.00856485404074192,0.5902115106582642
+Incoming Starbucks boss to bring consumer insight to coffee culture,0.985,0.079,0.911,0.01,0.40122362971305847,0.00856485404074192,0.5902115106582642
+Starbucks names Laxman Narasimhan as new CEO,-0.853,0.04,0.916,0.045,0.037798088043928146,0.0491039864718914,0.9130979180335999
+Starbucks Still Has to Build a Base Pattern,0.318,0.081,0.919,0.0,0.4767039716243744,0.014664297923445702,0.5086317658424377
+"Midday Movers: Broadcom, Lululemon Athletica, Starbucks and More",0.796,0.095,0.845,0.059,0.031016401946544647,0.022407732903957367,0.9465758204460144
+Howard Schultz says new CEO of Starbucks is a ‘world-class leader’,0.0,0.0,1.0,0.0,0.372334748506546,0.010600472800433636,0.6170648336410522
+"From Cleaners to Coffee, the Executive Taking Over Starbucks",0.572,0.121,0.879,0.0,0.029305046424269676,0.02989676222205162,0.9407981634140015
+The New Starbucks CEO Has a Tall Order to Fill,0.494,0.122,0.878,0.0,0.03152673691511154,0.03517932817339897,0.933293879032135
+Stock market today: 3 tickers trending on Yahoo Finance,0.965,0.075,0.898,0.027,0.03868941217660904,0.06800880283117294,0.8933018445968628
+What Starbucks needs to do next after choosing a new CEO: analyst,0.987,0.084,0.902,0.014,0.04074683040380478,0.016413159668445587,0.942840039730072
+Starbucks Names Reckitt Boss Laxman Narasimhan to Replace Howard Schultz As CEO,0.422,0.141,0.859,0.0,0.027193598449230194,0.14879418909549713,0.824012279510498
+‘We’re gonna stay here as long as it takes’: Meet the Boston baristas leading the longest strike in Starbucks history,0.844,0.067,0.867,0.066,0.09204304963350296,0.03879038244485855,0.8691665530204773
+"Stocks Flat, Jobs Data, Starbucks, Lululemon And Broadcom In Focus - Five Things To Know",-0.382,0.091,0.787,0.122,0.0573604591190815,0.09869292378425598,0.8439465761184692
+"Lululemon, Broadcom, PagerDuty Rise Premarket; Bed Bath &amp; Beyond Falls",0.906,0.079,0.887,0.034,0.04133254662156105,0.015354990027844906,0.9433124661445618
+Starbucks Taps Reckitt CEO as Chief After Schultz’s Long Handoff,0.999,0.106,0.863,0.031,0.07024960964918137,0.06669159978628159,0.8630588054656982

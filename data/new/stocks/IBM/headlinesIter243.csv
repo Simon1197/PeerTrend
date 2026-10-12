@@ -1,0 +1,4 @@
+Titles,Polarity,Positive,Neutral,Negative,Positive_BERT,Negative_BERT,Neutral_BERT
+What former Red Hat CEO Whitehurst is up to now. And would he take another CEO role?,0.382,0.088,0.912,0.0,0.02668740786612034,0.05354004353284836,0.9197725653648376
+10 Dividend Stocks to Buy According to Billionaire Steve Cohen,0.999,0.108,0.865,0.027,0.11658591032028198,0.022187212482094765,0.8612268567085266
+Husband-and-Wife Team Worth $586 Million After Map Startup’s IPO,0.989,0.062,0.916,0.022,0.1370568424463272,0.01005648821592331,0.8528866767883301

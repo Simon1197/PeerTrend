@@ -1,0 +1,4 @@
+Titles,Polarity,Positive,Neutral,Negative,Positive_BERT,Negative_BERT,Neutral_BERT
+7 Stocks to Buy on the Dip — or You’ll Be Kicking Yourself Later!,0.999,0.109,0.834,0.057,0.07970733940601349,0.17833581566810608,0.7419568300247192
+Why inflation is so tough to tame,-0.178,0.156,0.692,0.151,0.03617625683546066,0.1823994666337967,0.781424343585968
+How Starbucks became an American punch bag,-0.44,0.0,0.955,0.045,0.0485457144677639,0.033103927969932556,0.918350338935852

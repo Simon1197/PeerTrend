@@ -1,0 +1,6 @@
+Titles,Polarity,Positive,Neutral,Negative,Positive_BERT,Negative_BERT,Neutral_BERT
+How Activision's CEO Will Benefit From Microsoft Buyout,-0.691,0.0,0.913,0.087,0.09617865830659866,0.01030970923602581,0.8935116529464722
+"Goldman’s Koch Sees Recession, Hopes It’s Shallow: Milken Update",0.998,0.095,0.855,0.05,0.06554940342903137,0.34262701869010925,0.5918236374855042
+Activision Blizzard Unveils Warcraft Mobile Game and Cancels Another,0.867,0.07,0.881,0.049,0.008474098518490791,0.9190405607223511,0.07248534262180328
+Blizzard Entertainment to Bring Action-Packed Strategy to Mobile with Warcraft® Arclight Rumble™,0.998,0.147,0.813,0.04,0.2740929126739502,0.008235260844230652,0.7176718711853027
+Follow Warren Buffett With These ETFs,0.996,0.111,0.855,0.034,0.04861254245042801,0.01755293272435665,0.9338344931602478

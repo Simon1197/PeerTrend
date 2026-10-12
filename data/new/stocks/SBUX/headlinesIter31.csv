@@ -1,0 +1,6 @@
+Titles,Polarity,Positive,Neutral,Negative,Positive_BERT,Negative_BERT,Neutral_BERT
+Top 4th-Quarter Trades of Jeremy Grantham's Firm,0.999,0.131,0.846,0.022,0.21476492285728455,0.0267335157841444,0.7585015892982483
+"You can now sort company ratings by race, gender identity on Glassdoor",0.971,0.059,0.92,0.022,0.024510757997632027,0.026111474260687828,0.9493777751922607
+"You can now sort company ratings by race, gender identity on Glassdoor",0.971,0.059,0.92,0.022,0.024510757997632027,0.026111474260687828,0.9493777751922607
+15 Biggest Companies That Accept Bitcoin,1.0,0.134,0.85,0.016,0.09440682828426361,0.012232137843966484,0.8933610320091248
+15 Biggest Companies That Accept Bitcoin,1.0,0.136,0.848,0.016,0.09440682828426361,0.012232137843966484,0.8933610320091248

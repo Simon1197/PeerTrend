@@ -1,0 +1,5 @@
+Titles,Polarity,Positive,Neutral,Negative,Positive_BERT,Negative_BERT,Neutral_BERT
+Nasdaq Executives to Present at June 2021 Investor Conferences,0.96,0.084,0.879,0.037,0.025187993422150612,0.0300539992749691,0.9447579383850098
+Nasdaq Executives to Present at June 2021 Investor Conferences,0.96,0.082,0.882,0.036,0.025187993422150612,0.0300539992749691,0.9447579383850098
+"Nasdaq Announces Mid-Month Open Short Interest Positions in Nasdaq Stocks as of Settlement Date May 14, 2021",0.994,0.174,0.826,0.0,0.025698386132717133,0.1185852661728859,0.855716347694397
+"Nasdaq Announces Mid-Month Open Short Interest Positions in Nasdaq Stocks as of Settlement Date May 14, 2021",0.996,0.193,0.807,0.0,0.025698386132717133,0.1185852661728859,0.855716347694397

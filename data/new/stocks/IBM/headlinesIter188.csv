@@ -1,0 +1,4 @@
+Titles,Polarity,Positive,Neutral,Negative,Positive_BERT,Negative_BERT,Neutral_BERT
+Why These 10 Stocks Are Trending on Friday,0.981,0.073,0.891,0.036,0.031733039766550064,0.05262162163853645,0.9156453609466553
+IBM Stock Keeps Gaining Ahead of Monday’s Analyst Meeting. Why There’s Reason for Optimism.,0.765,0.22,0.78,0.0,0.6245612502098083,0.03433311730623245,0.34110569953918457
+IBM Rated Buy at Jefferies on Potential for Revenue Rebound,0.836,0.153,0.798,0.05,0.9458183646202087,0.02793024107813835,0.026251329109072685

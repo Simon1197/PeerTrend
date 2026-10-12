@@ -1,0 +1,3 @@
+Titles,Polarity,Positive,Neutral,Negative,Positive_BERT,Negative_BERT,Neutral_BERT
+"Presima Inc. Buys American Tower Corp, Realty Income Corp, Kite Realty Group Trust, Sells ...",0.993,0.097,0.895,0.008,0.06875500082969666,0.01304908562451601,0.9181958436965942
+"Rothschild Investment Corp  Buys American Tower Corp, Grayscale Bitcoin Trust, Diamondback ...",0.996,0.058,0.937,0.005,0.09075730293989182,0.013354161754250526,0.8958885669708252

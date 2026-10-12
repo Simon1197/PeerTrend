@@ -1,0 +1,3 @@
+Titles,Polarity,Positive,Neutral,Negative,Positive_BERT,Negative_BERT,Neutral_BERT
+Major Valley employers now open to hiring people with criminal records,-0.856,0.044,0.788,0.169,0.03051428683102131,0.655597984790802,0.31388774514198303
+American Express halts relationships with Russia bank partners,0.989,0.12,0.808,0.072,0.010470224544405937,0.897373616695404,0.09215617179870605

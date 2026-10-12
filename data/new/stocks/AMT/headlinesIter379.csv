@@ -1,0 +1,4 @@
+Titles,Polarity,Positive,Neutral,Negative,Positive_BERT,Negative_BERT,Neutral_BERT
+American Tower REIT sells minority stake in U.S. data center business for $2.5 billion,0.9,0.145,0.855,0.0,0.03889986127614975,0.019580425694584846,0.9415196776390076
+American Tower Partners With Stonepeak in U.S. Data Center Business,0.993,0.095,0.887,0.018,0.3995162844657898,0.009191225282847881,0.5912925004959106
+2 Hot Stocks That Can Live Up to Their Lofty Valuations,0.548,0.078,0.878,0.044,0.3731382191181183,0.011949310079216957,0.6149125099182129

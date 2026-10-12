@@ -1,0 +1,7 @@
+Titles,Polarity,Positive,Neutral,Negative,Positive_BERT,Negative_BERT,Neutral_BERT
+"Capital Wealth Planning, LLC Buys Marathon Petroleum Corp, Procter &amp; Gamble Co, Cisco ...",0.999,0.109,0.885,0.005,0.06710170954465866,0.015070294961333275,0.9178279638290405
+"New Century Advisors, LLC Buys Invesco DB Oil Fund, iShares Silver Trust, Invesco DB ...",0.995,0.059,0.937,0.004,0.10865468531847,0.011428711004555225,0.8799166679382324
+Jamie Dimon says he no longer uses the word “cryptocurrency”,-0.226,0.0,0.944,0.056,0.017941614612936974,0.1059568002820015,0.8761016130447388
+"Joseph P. Lucia &amp; Associates, LLC Buys Schwab US Dividend Equity ETF, BTC iShares Floating ...",0.99,0.044,0.943,0.013,0.10695137828588486,0.014325698837637901,0.8787229061126709
+7 Earnings Reports to Watch the Week of February 7,0.999,0.086,0.883,0.031,0.025408484041690826,0.07088234275579453,0.9037091732025146
+Black Doctor Sues JPMorgan Chase Alleging She Was Refused Service Due to Race,-0.916,0.066,0.832,0.102,0.017190637066960335,0.9324231147766113,0.0503862127661705

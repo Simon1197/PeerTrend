@@ -1,0 +1,5 @@
+Titles,Polarity,Positive,Neutral,Negative,Positive_BERT,Negative_BERT,Neutral_BERT
+Primary care has been evolving for years. Expect deals and partnerships as the market heats up,0.494,0.122,0.878,0.0,0.19671007990837097,0.01098985131829977,0.7923000454902649
+Has CVS Health (CVS) Outpaced Other Retail-Wholesale Stocks This Year?,0.995,0.127,0.847,0.026,0.845193088054657,0.12213032692670822,0.03267664834856987
+CVS Health completes rollout of time delay safes in five western states,0.996,0.166,0.762,0.073,0.7278271317481995,0.026952017098665237,0.24522088468074799
+Biofourmis Raises Additional Funding from Intel Capital in Series D Extension and Names Top Healthcare Leaders to its Board,0.999,0.155,0.829,0.017,0.44134873151779175,0.010498860850930214,0.5481523871421814

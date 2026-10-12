@@ -1,0 +1,4 @@
+Titles,Polarity,Positive,Neutral,Negative,Positive_BERT,Negative_BERT,Neutral_BERT
+"Was The Smart Money Right About Zoom Video Communications, Inc. (ZM)?",0.998,0.104,0.875,0.021,0.05996190011501312,0.044038817286491394,0.8959993124008179
+CVS Health (CVS) to Report Q3 Earnings: What's in the Cards?,0.999,0.157,0.836,0.007,0.02980544976890087,0.07383771240711212,0.8963568806648254
+Zacks Earnings ESP: A Better Way to Find Earnings Surprises for Retail and Wholesale,0.999,0.187,0.806,0.007,0.1221032664179802,0.012496007606387138,0.8654007315635681

@@ -1,0 +1,6 @@
+Titles,Polarity,Positive,Neutral,Negative,Positive_BERT,Negative_BERT,Neutral_BERT
+"Doctor on COVID-19 vaccination: ‘Too little too late, better late than never, if anything it all counts’",-0.382,0.0,0.915,0.085,0.12826700508594513,0.013585429638624191,0.8581475615501404
+Ocugen CEO on vaccine hesitancy in the U.S.,0.052,0.072,0.862,0.066,0.06318453699350357,0.852440357208252,0.08437515795230865
+JNJ Option Traders Aim to Continue Positive Trend,0.0,0.0,1.0,0.0,0.9308882355690002,0.013729927130043507,0.055381838232278824
+UPDATE 1-Aspen to start J&amp;J COVID-19 vaccine supplies to South Africa from Monday,-0.009,0.035,0.931,0.035,0.7673343420028687,0.00999858696013689,0.22266703844070435
+Aspen to start supplies of J&amp;J COVID-19 vaccine to South Africa from Monday,0.0,0.0,1.0,0.0,0.8286243677139282,0.0083120446652174,0.1630636304616928

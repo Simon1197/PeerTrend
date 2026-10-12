@@ -1,0 +1,5 @@
+Titles,Polarity,Positive,Neutral,Negative,Positive_BERT,Negative_BERT,Neutral_BERT
+Hearthstone® Mercenaries is Live Today—Experience an All-New Way to Play the Smash-Hit Digital Card game,0.999,0.173,0.803,0.024,0.4371519088745117,0.009116612374782562,0.5537315011024475
+"SHAREHOLDER ALERT: Purcell Julie &amp; Lefkowitz LLP Is Investigating Activision Blizzard, Inc. for Potential Breaches of Fiduciary Duty By Its Board of Directors",0.744,0.097,0.848,0.055,0.018391180783510208,0.812856912612915,0.16875188052654266
+Hedge Funds Are Crazy About Canadian National Railway Company (CNI),0.996,0.082,0.914,0.005,0.029386324808001518,0.14836043119430542,0.8222532868385315
+Should I Buy Duke Energy Corporation (DUK)?,0.996,0.084,0.911,0.005,0.03677762299776077,0.025377605110406876,0.9378448128700256

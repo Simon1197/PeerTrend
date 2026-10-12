@@ -1,0 +1,4 @@
+Titles,Polarity,Positive,Neutral,Negative,Positive_BERT,Negative_BERT,Neutral_BERT
+Over two million Americans sign up for Obamacare under Biden drive,0.946,0.112,0.888,0.0,0.21591706573963165,0.014993198215961456,0.7690897583961487
+MinuteClinic Video Visit Telehealth Offering Now Available in Nevada,0.997,0.137,0.848,0.015,0.042207974940538406,0.01370301004499197,0.9440890550613403
+How Investors Can Grab Better Returns for Retail and Wholesale Using the Zacks ESP Screener,0.999,0.18,0.81,0.01,0.19150198996067047,0.009439022280275822,0.7990590333938599

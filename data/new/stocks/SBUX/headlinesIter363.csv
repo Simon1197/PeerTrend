@@ -1,0 +1,3 @@
+Titles,Polarity,Positive,Neutral,Negative,Positive_BERT,Negative_BERT,Neutral_BERT
+Starbucks employees’ two favorite benefits are Spotify and mental health support,0.834,0.405,0.595,0,0.08977112174034119,0.02621377632021904,0.8840150237083435
+The international companies refusing to leave Russia,0.0,0.0,1.0,0,0.022591475397348404,0.7210392355918884,0.2563692629337311

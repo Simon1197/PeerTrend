@@ -1,0 +1,7 @@
+Titles,Polarity,Positive,Neutral,Negative,Positive_BERT,Negative_BERT,Neutral_BERT
+Coronavirus: FDA authorizes fourth COVID shots from Moderna and Pfizer,0.0,0.0,1.0,0.0,0.20565450191497803,0.013723649084568024,0.7806218862533569
+Johnson &amp; Johnson MedTech Earns a Spot on Fast Company's 2022 Most Innovative Companies List,0.953,0.126,0.874,0.0,0.8856314420700073,0.010635221377015114,0.10373333096504211
+10 Best Dividend Stocks for College Students,1.0,0.139,0.843,0.018,0.2228449285030365,0.013677176088094711,0.7634779214859009
+10 Cheap Dividend Stocks to Buy Today,0.996,0.081,0.896,0.024,0.08190345019102097,0.020525477826595306,0.8975710868835449
+UPDATE 3-J&amp;J to stop selling personal care products in Russia,0.886,0.055,0.928,0.017,0.026297718286514282,0.5568103194236755,0.41689202189445496
+J&amp;J to stop selling personal care products in Russia,0.886,0.056,0.927,0.017,0.02574399672448635,0.32324084639549255,0.6510151624679565

@@ -1,0 +1,4 @@
+Titles,Polarity,Positive,Neutral,Negative,Positive_BERT,Negative_BERT,Neutral_BERT
+Owning Shares of CVS Could Make Portfolios Healthier,0.999,0.17,0.786,0.044,0.12079746276140213,0.528762936592102,0.3504396378993988
+Dow Jones Futures: Stock Market Rally Retreats; 'Monster' Apple In Buy Area,0.55,0.182,0.818,0.0,0.015103252604603767,0.9492149353027344,0.035681769251823425
+"Dow Jones Slides As Oil Prices Jump; Apple, Tesla Show New Buy Points",0.0,0.0,1.0,0.0,0.4262468218803406,0.19941115379333496,0.3743421137332916

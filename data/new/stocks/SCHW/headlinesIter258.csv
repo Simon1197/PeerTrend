@@ -1,0 +1,8 @@
+Titles,Polarity,Positive,Neutral,Negative,Positive_BERT,Negative_BERT,Neutral_BERT
+7 Earnings Reports to Watch the Week of January 17,0.998,0.08,0.907,0.013,0.027583817020058632,0.0694703459739685,0.902945876121521
+Young workers wonder: ‘When should I start saving for retirement?’,-0.06,0.0,0.963,0.037,0.03451598435640335,0.13690170645713806,0.8285823464393616
+"Bank, Broker Stocks: Goldman Sachs, Charles Schwab Earnings Due",0.827,0.35,0.65,0.0,0.042279694229364395,0.06168872490525246,0.8960315585136414
+"The Zacks Analyst Blog Highlights: Exxon Mobil Corp., STMicroelectronics N.V., The Charles Schwab Corp., Albemarle Corp. and Interactive Brokers Group Inc",0.999,0.115,0.862,0.022,0.02879159525036812,0.02284185402095318,0.9483665227890015
+Top 10 Stock Picks of John Armitage’s Egerton Capital,0.999,0.115,0.87,0.015,0.1323351114988327,0.01975756324827671,0.847907304763794
+Why This Top Schwab Portfolio Underweights Tesla,0.794,0.243,0.757,0.0,0.05823724716901779,0.13654527068138123,0.805217444896698
+Buy 5 Stocks That Are Set to Beat Earnings Results Next Week,1.0,0.138,0.843,0.019,0.2366243302822113,0.01208327803760767,0.7512924075126648

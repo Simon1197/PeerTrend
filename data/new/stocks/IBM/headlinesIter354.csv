@@ -1,0 +1,5 @@
+Titles,Polarity,Positive,Neutral,Negative,Positive_BERT,Negative_BERT,Neutral_BERT
+IBM Shed Half Its Stake in Kyndryl and Plans to Sell the Rest Soon,0.361,0.082,0.918,0.0,0.018821166828274727,0.5965874791145325,0.3845914304256439
+IBM Study: Canadian CEOs rank Sustainability and Cyber Risk as 2022's greatest challenges,0.993,0.11,0.852,0.038,0.31575682759284973,0.08035707473754883,0.6038861870765686
+This Neglected Tech Stock Is Trouncing the Market in 2022,0.494,0.06,0.94,0.0,0.04842003434896469,0.4034797251224518,0.5481002926826477
+SL Green Adopts IBM Technology to Operationalize Sustainability Initiatives Across Extensive NYC Real Estate Portfolio,0.999,0.156,0.829,0.015,0.37007781863212585,0.006755009293556213,0.6231671571731567

@@ -1,0 +1,4 @@
+Titles,Polarity,Positive,Neutral,Negative,Positive_BERT,Negative_BERT,Neutral_BERT
+Hedge Funds Are Cashing Out Of Target Corporation (TGT),0.996,0.082,0.908,0.01,0.05623634532094002,0.10266903042793274,0.8410945534706116
+"CVS Pharmacy Announces Major Update to ExtraCare Rewards Program, Delivering Simpler, Faster and Recurring Rewards",0.999,0.219,0.781,0.0,0.9177576899528503,0.012019328773021698,0.07022293657064438
+Where Do Hedge Funds Stand On CVS Health Corporation (CVS)?,0.999,0.127,0.86,0.013,0.02281319908797741,0.06165311858057976,0.9155336022377014

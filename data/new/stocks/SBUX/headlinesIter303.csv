@@ -1,0 +1,10 @@
+Titles,Polarity,Positive,Neutral,Negative,Positive_BERT,Negative_BERT,Neutral_BERT
+"Starbucks store in Seattle votes to unionize, striking at heart of coffee chain",0.0,0.0,1.0,0.0,0.014254226349294186,0.9361202120780945,0.049625545740127563
+Capitol Hill Starbucks becomes first in Seattle to OK union vote,0.0,0.0,1.0,0.0,0.6227004528045654,0.10693786293268204,0.2703617215156555
+UPDATE 1-Starbucks cafe in hometown Seattle votes to unionize,0.984,0.121,0.871,0.007,0.5044751763343811,0.30359750986099243,0.19192737340927124
+Starbucks Workers in Hometown Seattle Store Vote to Unionize,-0.153,0.08,0.837,0.083,0.030110614374279976,0.8618107438087463,0.10807861387729645
+"Starbucks baristas at the original cafe win union vote, first after CEO resignation",-0.534,0.048,0.896,0.056,0.41634634137153625,0.1620493233203888,0.4216042757034302
+Starbucks cafe in hometown Seattle votes to unionize,0.984,0.126,0.867,0.007,0.23532305657863617,0.32493287324905396,0.43974411487579346
+Starbucks Declares Quarterly Cash Dividend,0.965,0.139,0.861,0.0,0.02451612800359726,0.7715128064155579,0.2039710432291031
+"Starbucks accused of illegal moves in union opposition, NLRB complaint alleges",0.974,0.081,0.868,0.05,0.011345412582159042,0.9171534180641174,0.07150114327669144
+Cold War 2.0? The Global Economic Impact of Sanctions Against Russia,-0.477,0.043,0.849,0.108,0.029219986870884895,0.08028344064950943,0.8904966115951538

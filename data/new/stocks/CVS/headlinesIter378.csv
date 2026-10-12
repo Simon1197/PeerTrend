@@ -1,0 +1,4 @@
+Titles,Polarity,Positive,Neutral,Negative,Positive_BERT,Negative_BERT,Neutral_BERT
+Looking for Stocks with Positive Earnings Momentum? Check Out These 2 Retail-Wholesale Names,0.997,0.14,0.86,0.0,0.1190827265381813,0.013756809756159782,0.8671604990959167
+"CVS Health Names Tilak Mandadi Executive Vice President and Chief Data, Digital and Technology Officer",0.997,0.184,0.806,0.01,0.05458806827664375,0.022540222853422165,0.9228716492652893
+CVS Introduces New C-Level Role to Guide Tech Strategy,0.0,0.0,1.0,0.0,0.13555629551410675,0.0106369499117136,0.8538067936897278

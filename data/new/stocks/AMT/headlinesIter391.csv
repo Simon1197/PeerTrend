@@ -1,0 +1,4 @@
+Titles,Polarity,Positive,Neutral,Negative,Positive_BERT,Negative_BERT,Neutral_BERT
+Vornado (VNO) to Report Q2 Earnings: What's in the Cards?,0.997,0.117,0.852,0.031,0.033083029091358185,0.04299360513687134,0.9239233732223511
+What's in Store for W. P. Carey (WPC) This Earnings Season?,0.997,0.114,0.869,0.017,0.059041496366262436,0.023868553340435028,0.9170899391174316
+Why American Tower (AMT) Might Surprise This Earnings Season,0.997,0.187,0.813,0.0,0.09228237718343735,0.03543512150645256,0.8722825050354004

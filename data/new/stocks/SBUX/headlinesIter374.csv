@@ -1,0 +1,4 @@
+Titles,Polarity,Positive,Neutral,Negative,Positive_BERT,Negative_BERT,Neutral_BERT
+Supply chains: West Coast dockworker contract expires as high stakes labor talks continue,0.96,0.079,0.881,0.041,0.008014634251594543,0.9500448107719421,0.041940562427043915
+"With a dash of spice, Reliance and Britain's Pret bet on India's changing tastes",0.96,0.047,0.948,0.005,0.660606324672699,0.025476500391960144,0.31391721963882446
+"FOCUS-With a dash of spice, Reliance and Britain's Pret bet on India's changing tastes",0.968,0.05,0.945,0.005,0.49825432896614075,0.016627434641122818,0.4851182699203491

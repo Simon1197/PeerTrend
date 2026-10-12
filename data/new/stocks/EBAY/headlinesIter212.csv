@@ -1,0 +1,4 @@
+Titles,Polarity,Positive,Neutral,Negative,Positive_BERT,Negative_BERT,Neutral_BERT
+"Earnings Roundup: eBay, Ford, Anheuser-Busch InBev",0.776,0.174,0.774,0.052,0.0554981492459774,0.042877305299043655,0.9016245007514954
+"eBay's ""The Sleigh Drop"" Brings the Gift of Grails to Holiday Shoppers",0.989,0.091,0.89,0.02,0.1457664519548416,0.02047182433307171,0.8337617516517639
+"UK questions Microsoft, Twitter, Snapchat, TikTok over scam ads",-0.882,0.116,0.758,0.125,0.02518802136182785,0.18556442856788635,0.7892475128173828

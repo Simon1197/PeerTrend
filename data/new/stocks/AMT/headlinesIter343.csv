@@ -1,0 +1,3 @@
+Titles,Polarity,Positive,Neutral,Negative,Positive_BERT,Negative_BERT,Neutral_BERT
+American Tower Corporation Announces Participation in Upcoming Investor Conferences,0.586,0.028,0.972,0.0,0.05116985738277435,0.015585276298224926,0.9332448840141296
+3 REITs to Buy Right Now,0.999,0.126,0.871,0.003,0.048786431550979614,0.022231627255678177,0.9289820194244385

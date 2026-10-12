@@ -1,0 +1,4 @@
+Titles,Polarity,Positive,Neutral,Negative,Positive_BERT,Negative_BERT,Neutral_BERT
+Will Microsoft Beat Sony in the Console War?,-0.606,0.017,0.915,0.069,0.16336794197559357,0.026818877086043358,0.8098132014274597
+Nasdaq Bear Market: 3 Top Stocks Billionaires Can't Stop Buying,0.296,0.084,0.879,0.037,0.03699550777673721,0.05291333422064781,0.9100911617279053
+"Zacks Value Investor Highlights: Chevron, Occidental Petroleum, Apple, Activision Blizzard and Amazon",0.999,0.136,0.849,0.015,0.05874063819646835,0.012727828696370125,0.9285315275192261

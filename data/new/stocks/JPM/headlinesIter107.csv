@@ -1,0 +1,8 @@
+Titles,Polarity,Positive,Neutral,Negative,Positive_BERT,Negative_BERT,Neutral_BERT
+J.P. Morgan Asset Management Launches Growth Equity Platform as Part of J.P. Morgan Private Capital,1.0,0.13,0.857,0.013,0.08111242204904556,0.011062187142670155,0.9078254103660583
+"DirectBooks Welcomes Scotiabank, Rabo Securities and Huntington Capital Markets",0.998,0.139,0.857,0.003,0.06292572617530823,0.011211252771317959,0.9258630275726318
+UNCF Partners with J.P. Morgan Wealth Management to Create HBCU Scholarship,0.999,0.215,0.781,0.004,0.3319736421108246,0.007834497839212418,0.6601918935775757
+"DirectBooks Welcomes Scotiabank, Rabo Securities and Huntington Capital Markets",0.998,0.139,0.857,0.003,0.06292572617530823,0.011211252771317959,0.9258630275726318
+Saudi Aramco Hires Banks for Debut Dollar Islamic Bond Sale,0.879,0.09,0.851,0.058,0.17984101176261902,0.01191478781402111,0.8082441687583923
+Saudi Aramco Hires Banks for Debut Dollar Islamic Bond Sale,0.879,0.09,0.851,0.058,0.17984101176261902,0.01191478781402111,0.8082441687583923
+China’s Tech Crackdown Is Cooling Hong Kong’s IPO Market,0.983,0.068,0.9,0.032,0.013751544989645481,0.9487824440002441,0.037465900182724

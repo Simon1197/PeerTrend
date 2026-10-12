@@ -1,0 +1,9 @@
+Titles,Polarity,Positive,Neutral,Negative,Positive_BERT,Negative_BERT,Neutral_BERT
+Dow Jones Rises 434 Points; Stocks Recover From Three-Day Losing Streak,-0.402,0.0,0.891,0.109,0.6315368413925171,0.3081311583518982,0.0603320486843586
+Stock Market Volatility Is Back. These Funds Can Help Manage It.,-0.25,0.054,0.849,0.097,0.35404324531555176,0.027864808216691017,0.6180919408798218
+One big question about the dramatically lower US credit card debt,-0.505,0.053,0.894,0.053,0.29107722640037537,0.2228034883737564,0.4861193001270294
+JPMorgan debuts carbon reduction goals for clients,0.891,0.06,0.921,0.019,0.3739188015460968,0.011724429205060005,0.6143567562103271
+"JPMorgan, others discuss issuing credit cards to people with no credit scores - WSJ",0.955,0.124,0.857,0.019,0.03421388566493988,0.01993260718882084,0.9458534717559814
+JPMorgan Chase Releases Carbon Reduction Targets for Paris-Aligned Financing Commitment,0.999,0.131,0.865,0.004,0.14493808150291443,0.012161129154264927,0.842900812625885
+"JPMorgan, others discuss issuing credit cards to people with no credit scores - WSJ",0.955,0.123,0.858,0.019,0.03421388566493988,0.01993260718882084,0.9458534717559814
+"JPMorgan, Others Plan to Issue Credit Cards to People With No Credit Scores",0.827,0.257,0.743,0.0,0.06185121089220047,0.014801186509430408,0.9233475923538208

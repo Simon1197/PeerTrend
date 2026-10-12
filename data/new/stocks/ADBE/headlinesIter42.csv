@@ -1,0 +1,3 @@
+Titles,Polarity,Positive,Neutral,Negative,Positive_BERT,Negative_BERT,Neutral_BERT
+7 Recession-Proof Stocks to Buy,0.997,0.094,0.853,0.053,0.15815691649913788,0.05526109039783478,0.7865820527076721
+"The Zacks Analyst Blog Highlights: JPMorgan Chase, Exxon Mobil, Adobe, Advanced Micro Devices and Canadian Pacific Railway",0.998,0.115,0.855,0.03,0.030332906171679497,0.021900229156017303,0.947766900062561

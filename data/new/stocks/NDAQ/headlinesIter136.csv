@@ -1,0 +1,10 @@
+Titles,Polarity,Positive,Neutral,Negative,Positive_BERT,Negative_BERT,Neutral_BERT
+"Should I Avoid Nasdaq, Inc. (NDAQ)?",0.998,0.103,0.885,0.012,0.03225652500987053,0.1493140459060669,0.8184294700622559
+UPDATE 1-Nasdaq partners with major banks to spin out trading platform for pre-IPO stocks,-0.44,0.0,0.982,0.018,0.8320029377937317,0.013537906110286713,0.15445920825004578
+Nasdaq Inc. Shares Rise on Plan to Spin Out Private Market,0.572,0.207,0.793,0.0,0.2779085040092468,0.2950970530509949,0.42699453234672546
+Nasdaq partners with major banks to spin out trading platform for pre-IPO stocks,-0.44,0.0,0.982,0.018,0.8065080642700195,0.010650038719177246,0.18284191191196442
+"Nasdaq Teams With Citi, Other Banks on Private-Stock Marketplace",0.965,0.111,0.876,0.012,0.617117702960968,0.009434735402464867,0.37344762682914734
+Nasdaq to spin out marketplace for shares of private companies with group of banks: WSJ,0.852,0.128,0.872,0.0,0.11536296457052231,0.009242674335837364,0.875394344329834
+"Nasdaq, SVB, Citi, Goldman Sachs, and Morgan Stanley Launch New Platform for Trading Private Company Stock",0.999,0.119,0.868,0.012,0.1262791007757187,0.01215768326073885,0.8615631461143494
+"Nasdaq, SVB, Citi, Goldman Sachs, and Morgan Stanley Launch New Platform for Trading Private Company Stock",0.999,0.122,0.866,0.013,0.1262791007757187,0.01215768326073885,0.8615631461143494
+"IBM, Apple and Halliburton Rise Premarket; PPG Falls",0.962,0.117,0.827,0.056,0.2725215554237366,0.1042599081993103,0.6232185959815979

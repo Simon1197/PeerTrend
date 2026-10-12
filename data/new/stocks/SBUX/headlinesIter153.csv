@@ -1,0 +1,5 @@
+Titles,Polarity,Positive,Neutral,Negative,Positive_BERT,Negative_BERT,Neutral_BERT
+"Taco Bell to 'Defy' COVID, puts futuristic spin on new restaurant coming in 2022",0.99,0.092,0.908,0.0,0.5827699303627014,0.016681989654898643,0.4005480408668518
+Ex-Yum CEO on labor shortage: People leave companies for 2 reasons,0.988,0.094,0.885,0.021,0.009659980423748493,0.938869059085846,0.051470980048179626
+Gov't stimulus is 'keeping people from working': Fmr YUM! Brands CEO,0.0,0.0,1.0,0.0,0.024430613964796066,0.3112941384315491,0.6642752289772034
+Influencers with Andy Serwer: David Novak,0.0,0.0,1.0,0.0,0.05607351288199425,0.017234737053513527,0.9266917109489441

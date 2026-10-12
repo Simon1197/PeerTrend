@@ -1,0 +1,6 @@
+Titles,Polarity,Positive,Neutral,Negative,Positive_BERT,Negative_BERT,Neutral_BERT
+"Dow Jones Rises, Hits New High After Fed Chairman Powell's Comments; This Chip Stock Breaks Out",0.0,0.0,1.0,0.0,0.7925874590873718,0.08805221319198608,0.11936037987470627
+"Dow Jones Rises, Hits New High After Fed Chairman Powell's Comments; This Chip Stock Breaks Out",0.0,0.0,1.0,0.0,0.7925874590873718,0.0880521908402443,0.11936035007238388
+"Charlie Munger, Q4 GDP, Disney: 3 Things to Watch",0.985,0.104,0.855,0.041,0.03982365131378174,0.035431262105703354,0.9247451424598694
+"Charlie Munger, Q4 GDP, Disney: 3 Things to Watch",0.985,0.104,0.855,0.041,0.03982366621494293,0.03543126955628395,0.9247450232505798
+Top 15 Pharmaceutical Companies With Highest R&amp;D Spending,0.994,0.083,0.868,0.049,0.3607502579689026,0.01565423421561718,0.6235955357551575

@@ -1,0 +1,12 @@
+Titles,Polarity,Positive,Neutral,Negative,Positive_BERT,Negative_BERT,Neutral_BERT
+UPDATE 1-FDA to allow export of certain lots of AstraZeneca COVID-19 vaccine made at Baltimore plant,0.898,0.06,0.94,0.0,0.6139322519302368,0.02044540084898472,0.365622341632843
+FDA to allow export of certain lots of AstraZeneca COVID-19 vaccine made at Baltimore plant,0.898,0.076,0.924,0.0,0.1931815892457962,0.01915239356458187,0.7876659631729126
+Novavax CEO: The headline of delaying our vaccine filing in the U.S. is not accurate,-0.382,0.0,0.909,0.091,0.047842953354120255,0.07532951980829239,0.8768275380134583
+Booster shots are an ‘ethical question’ we have to look at: Doctor,0.477,0.103,0.897,0.0,0.06105613335967064,0.022059548646211624,0.9168843626976013
+"Despite Novavax’s Challenges, NVAX Stock Could Still Pop",0.997,0.111,0.861,0.028,0.9330615997314453,0.010090812109410763,0.056847523897886276
+10 Popular Stocks to Buy Right Now,1.0,0.115,0.854,0.031,0.057274505496025085,0.020269766449928284,0.9224557876586914
+Moderna presses for COVID-19 boosters as federal health officials warm to an extra dose for some people,0.593,0.038,0.962,0.0,0.7302694916725159,0.022489583119750023,0.24724090099334717
+Pharma ETFs Gain on Q2 Earnings,0.998,0.122,0.844,0.034,0.9389511346817017,0.03748001530766487,0.023568864911794662
+UPDATE 2-J&amp;J seeks emergency use nod for COVID-19 vaccine in India,0.855,0.059,0.918,0.022,0.6268540024757385,0.022171461954712868,0.35097450017929077
+J&amp;J seeks emergency use nod for COVID-19 vaccine in India,0.855,0.062,0.915,0.023,0.3724794089794159,0.01644386351108551,0.6110767126083374
+UPDATE 1-South Africa study shows high COVID protection from J&amp;J vaccine,-0.752,0.055,0.873,0.072,0.948103666305542,0.01841019280254841,0.03348611295223236

@@ -1,0 +1,9 @@
+Titles,Polarity,Positive,Neutral,Negative,Positive_BERT,Negative_BERT,Neutral_BERT
+Doctor on booster shots: People shouldn’t be so anxious to get another shot,0.0,0.0,1.0,0.0,0.09137056022882462,0.07080714404582977,0.8378223180770874
+"Moderna CEO: Countries, not manufacturers, are responsible for WHO moratorium on boosters",0.741,0.042,0.938,0.02,0.023391779512166977,0.07079429179430008,0.9058139324188232
+CVS Health Stops Administration Of JNJ COVID-19 Shot In Several Locations: CNBC,-0.052,0.04,0.919,0.041,0.04051355645060539,0.2522546350955963,0.7072318196296692
+"FATE Reports Wider-Than-Expected Q2 Loss, Beats on Revenues",0.992,0.101,0.874,0.025,0.013186873868107796,0.946974515914917,0.03983853757381439
+Moderna beats on earnings as vaccination push continues,-0.34,0.0,0.909,0.091,0.9260777831077576,0.033335160464048386,0.04058707132935524
+Africa's COVID vaccine project takes a step forward with bottling agreement -document,0.791,0.024,0.965,0.011,0.7876720428466797,0.00677977129817009,0.20554818212985992
+WHO asks for halt to Covid-19 booster shots,0.0,0.0,1.0,0.0,0.040555208921432495,0.33742770552635193,0.6220170855522156
+SoftBank Funding Turns India Startup Mindtickle Into Unicorn,0.983,0.094,0.902,0.005,0.2650945484638214,0.013653835281729698,0.7212516069412231

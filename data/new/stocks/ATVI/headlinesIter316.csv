@@ -1,0 +1,8 @@
+Titles,Polarity,Positive,Neutral,Negative,Positive_BERT,Negative_BERT,Neutral_BERT
+3 Video Game Stocks to Watch as Deals Hit Record Highs,0.997,0.093,0.891,0.015,0.8440495729446411,0.024959148839116096,0.13099130988121033
+10 Stocks US Senators Are Selling,1.0,0.118,0.844,0.038,0.06824593245983124,0.022448725998401642,0.9093053340911865
+Activision to convert over thousand temporary workers to full-time roles,-0.202,0.041,0.908,0.051,0.26556485891342163,0.046135321259498596,0.6882998943328857
+"Activision Blizzard Makes 1,100 Game Testers Full-Time Employees",0.836,0.077,0.856,0.066,0.030188878998160362,0.04461014270782471,0.9252009391784668
+"What Amazon’s first union means for Google, Activision Blizzard, and other tech companies",0.0,0.0,1.0,0.0,0.05951305106282234,0.015494780614972115,0.9249922037124634
+"Roblox Analysts, Cathie Wood Defy Pessimism on Stock",0.992,0.098,0.843,0.059,0.11574886739253998,0.09478078782558441,0.789470374584198
+Why I'm Buying Take-Two Interactive Stock,0.859,0.208,0.792,0.0,0.03878280892968178,0.023371070623397827,0.9378461241722107

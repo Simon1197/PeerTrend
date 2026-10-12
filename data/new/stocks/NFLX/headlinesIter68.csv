@@ -1,0 +1,8 @@
+Titles,Polarity,Positive,Neutral,Negative,Positive_BERT,Negative_BERT,Neutral_BERT
+Netflix Just Fixed Its Only Disadvantage in Streaming,0.686,0.119,0.881,0.0,0.5661643743515015,0.016612358391284943,0.4172233045101166
+"What You Need To Know In Options This Week. Alibaba, Netflix, Wells Fargo, Bed Bath And Beyond, Aphria And More",0.56,0.029,0.946,0.026,0.03139256313443184,0.020993832498788834,0.9476135969161987
+Netflix Teams Up With Sony to Fend Off Disney+,0.273,0.073,0.867,0.06,0.8993727564811707,0.023380441591143608,0.07724670320749283
+Better Buy: Disney vs. Netflix,0.852,0.135,0.865,0.0,0.10080023854970932,0.03254123777151108,0.8666585087776184
+When Will Consumers Cut The In-Store POS Cord?,0.992,0.065,0.887,0.047,0.03771233931183815,0.27399733662605286,0.6882903575897217
+Why stocks are at a record even with the dark cloud of higher taxes hanging overhead,0.995,0.114,0.847,0.039,0.24452506005764008,0.11119869351387024,0.6442762613296509
+The streaming wars have a winner — in this real estate sector,0.736,0.187,0.771,0.042,0.29375630617141724,0.01995685324072838,0.6862868666648865

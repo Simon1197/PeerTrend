@@ -1,0 +1,25 @@
+Titles,Polarity,Positive,Neutral,Negative,Positive_BERT,Negative_BERT,Neutral_BERT
+"Meet the 30-year-old on the verge of selling his software company to Adobe for $20 billion. ‘It’s very cool,’ he tells MarketWatch",0.0,0.0,1.0,0.0,0.25770559906959534,0.01300977822393179,0.7292846441268921
+The S&amp;P 500 sank 5% in a very bad week for stocks. These 20 lost as much as 24%.,-0.402,0.109,0.679,0.211,0.008535787463188171,0.972652018070221,0.018812116235494614
+The Funded: Foster City cancer drug developer Apollomics plans to go public in a $1B SPAC merger,0.273,0.11,0.89,0.0,0.08786378800868988,0.009743907488882542,0.9023922681808472
+"Adobe falls after earnings, is it time to Buy?",0.942,0.091,0.848,0.061,0.06985202431678772,0.12620551884174347,0.8039424419403076
+Adobe stock heads for worst week in 20 years as ‘stratospheric’ price for Figma causes doubts,-0.296,0.12,0.726,0.154,0.03011540323495865,0.9320669174194336,0.03781766816973686
+College Dropout Turns Thiel Fellowship Into a $2 Billion Figma Fortune,0.995,0.086,0.886,0.028,0.020799703896045685,0.798086941242218,0.1811133176088333
+Nervous Investors Are Slamming Tech Deals. Just Look at Adobe.,0.0,0.1,0.8,0.1,0.019653767347335815,0.6732317805290222,0.30711448192596436
+Stock Market Today: Dow in Big Weekly Loss as FedEx Warning Stokes Growth Fears,-0.982,0.063,0.807,0.13,0.020773768424987793,0.9658843278884888,0.013341850601136684
+Adobe Is Having a Very Bad Week as Stock Gets Downgraded on Figma Deal,0.0,0.0,1.0,0.0,0.008521289564669132,0.9704417586326599,0.02103695087134838
+"Adobe (ADBE) Q3 Earnings &amp; Revenues Beat Estimates, Rise Y/Y",0.999,0.142,0.839,0.019,0.938465416431427,0.0351911336183548,0.026343530043959618
+S&amp;P 500 Slips as FedEx Profit Warning Triggers Fresh Global Growth Worries,-0.925,0.058,0.847,0.095,0.041391681879758835,0.9333271384239197,0.025281181558966637
+"FedEx profit warning drives down tech and energy stocks, Adobe stock down after Figma deal",0.511,0.125,0.875,0.0,0.009917868301272392,0.9647599458694458,0.025322148576378822
+"Company News for Sep 16, 2022",0.986,0.229,0.771,0.0,0.020004242658615112,0.06381887197494507,0.9161768555641174
+"Midday Movers: FedEx, NCR, Uber Technologies and More",-0.869,0.061,0.825,0.114,0.0312570221722126,0.019198887050151825,0.9495441317558289
+"Software Growth Stocks: Adobe Pays Record Multiple, Twilio Sets Restructuring",0.026,0.096,0.812,0.092,0.14438596367835999,0.020007038488984108,0.8356069326400757
+"Stock Market Tumbles As Hot Inflation Enflames Fed Fears; Adobe, FedEx, Nucor Fall Sharply: Weekly Review",-0.802,0.0,0.687,0.313,0.016221150755882263,0.9167206287384033,0.0670582503080368
+Adobe's $20 billion deal to buy Figma is a pricey bet on collaboration,0.998,0.098,0.892,0.01,0.06040011718869209,0.1526305079460144,0.7869693636894226
+NetEase Primed For Turnaround After Games Approval: Tech Watch,0.997,0.126,0.807,0.067,0.3377837836742401,0.019854245707392693,0.6423619985580444
+Is Monday.com Stock a Buy?,0.671,0.108,0.892,0.0,0.04913946986198425,0.046689581125974655,0.9041709899902344
+The Ivy League Dropout Who Just Sold His Firm to Adobe for $20 Billion,0.459,0.125,0.875,0.0,0.03973317891359329,0.055353254079818726,0.9049134850502014
+"FedEx, Uber, GE, NCR and Gap Drop Premarket",0.612,0.076,0.865,0.059,0.027011187747120857,0.02762220799922943,0.9453666806221008
+PRESS DIGEST- New York Times business news - Sept 16,0.896,0.061,0.933,0.007,0.030320245772600174,0.051999177783727646,0.917680561542511
+Figma’s Record-Breaking Sale to Adobe Delivers Billions to Top VCs,0.956,0.059,0.914,0.027,0.7790604829788208,0.0075945258140563965,0.21334496140480042
+Adobe Pays $20 Billion to Acquire a Burgeoning Competitor,0.296,0.091,0.909,0.0,0.37220779061317444,0.00974357035011053,0.6180486679077148

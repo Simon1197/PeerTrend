@@ -1,0 +1,3 @@
+Titles,Polarity,Positive,Neutral,Negative,Positive_BERT,Negative_BERT,Neutral_BERT
+eBay launches 'Inside Drop' for sneaker enthusiasts,0.0,0.0,1.0,0.0,0.10162574052810669,0.020487304776906967,0.8778868913650513
+eBay Follows Up On Yesterday's Bounce,-0.202,0.101,0.758,0.141,0.07208781689405441,0.018036799505352974,0.9098753929138184

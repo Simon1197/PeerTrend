@@ -1,0 +1,9 @@
+Titles,Polarity,Positive,Neutral,Negative,Positive_BERT,Negative_BERT,Neutral_BERT
+Corporate Video Content is King – But It Needs a Home: Join June 10 Fireside Chat with Issuer Pixel CEO to Discuss How It’s Changing Video Search to Build the Next Unicorn,0.994,0.131,0.834,0.035,0.11555652320384979,0.009926833212375641,0.8745166063308716
+Snowflake Drops on Forecast for Slowing Product Sales Growth,0.959,0.074,0.914,0.012,0.014280089177191257,0.9586952328681946,0.027024708688259125
+Google Strikes Deal With Hospital Chain to Develop Healthcare Algorithms,0.796,0.299,0.701,0.0,0.6683058142662048,0.03411232307553291,0.29758182168006897
+Apple CEO Tim Cook is right — A more open iPhone could carry a hidden cost for consumers,0.934,0.067,0.877,0.056,0.09304801374673843,0.6356526613235474,0.2712993621826172
+Bezos Says Retail Is Much More Competitive Than Phone Market,0.982,0.143,0.85,0.008,0.3171622157096863,0.009474272839725018,0.6733635067939758
+New health-equity tracker launches for COVID-19 and beyond,0.997,0.104,0.861,0.034,0.28938955068588257,0.008237517438828945,0.7023729085922241
+Returns At Alphabet (NASDAQ:GOOG.L) Appear To Be Weighed Down,0.996,0.129,0.852,0.019,0.020349590107798576,0.9588340520858765,0.0208163782954216
+WhatsApp Sues India Government Over New Internet Rules,0.41,0.064,0.882,0.054,0.012181752361357212,0.9187976717948914,0.0690205842256546

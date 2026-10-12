@@ -1,0 +1,3 @@
+Titles,Polarity,Positive,Neutral,Negative,Positive_BERT,Negative_BERT,Neutral_BERT
+"Home Depot (HD) Q2 Earnings Beat, Stock Down on Soft Margins",0.999,0.171,0.804,0.025,0.05426014959812164,0.9318922758102417,0.013847583904862404
+Flu shots now available at CVS Pharmacy® and MinuteClinic® nationwide,0.996,0.122,0.821,0.057,0.06764988601207733,0.011112343519926071,0.9212377667427063

@@ -1,0 +1,2 @@
+Titles,Polarity,Positive,Neutral,Negative,Positive_BERT,Negative_BERT,Neutral_BERT
+"CVS, Walgreens, and Walmart part of Biden’s test-to-treat COVID-19 program",0.34,0.113,0.818,0.069,0.11615633964538574,0.0088967802003026,0.8749468326568604

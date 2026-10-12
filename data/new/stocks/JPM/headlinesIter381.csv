@@ -1,0 +1,16 @@
+Titles,Polarity,Positive,Neutral,Negative,Positive_BERT,Negative_BERT,Neutral_BERT
+Fed’s top banking regulator Michael Barr confirmed by Senate,0.488,0.108,0.892,0.0,0.1157432347536087,0.019315818324685097,0.8649409413337708
+Morgan Stanley’s Earnings Could Show Whether Deal Making Is Really Dead,0.0,0.0,1.0,0.0,0.19399364292621613,0.023403843864798546,0.7826024889945984
+JPMorgan Kicks Off Bank Earnings Season. What Wall Street Is Watching.,0.649,0.085,0.915,0.0,0.03843317925930023,0.06640102714300156,0.8951658606529236
+JPMorgan set to report second-quarter earnings ahead of Thursday opening,0.153,0.031,0.942,0.027,0.05938638746738434,0.0435451976954937,0.897068440914154
+Key Points to Note Before JPMorgan Reports Tomorrow,0.993,0.185,0.75,0.065,0.040391869843006134,0.03044765628874302,0.9291605353355408
+"JPMorgan Spoofed Gold to Keep Hedge Funds Happy, Ex-Trader Says",0.218,0.053,0.899,0.049,0.08160658925771713,0.10133344680070877,0.8170599937438965
+Dow Futures Slip Ahead of Major Bank Earnings,0.061,0.058,0.886,0.057,0.02066945657134056,0.9159433841705322,0.06338717043399811
+Stock Market Today: Dow Ends Lower as High Inflation Stokes Rate Hike Fears,-0.932,0.068,0.843,0.089,0.021450050175189972,0.9642342925071716,0.014315676875412464
+"JPMorgan Earnings, Morgan Stanley, Taiwan Semiconductor: 3 Things to Watch",0.846,0.051,0.927,0.022,0.0356425978243351,0.03851747885346413,0.9258399605751038
+"The ‘good news and bad news’ for bank earnings, according to an analyst",0.997,0.115,0.808,0.078,0.05759291723370552,0.8925186395645142,0.04988834634423256
+JPMorgan Chase Earnings: What to Look For From JPM,0.691,0.199,0.801,0.0,0.02643396146595478,0.03680457919836044,0.9367614388465881
+"Midday Movers: Twitter, Delta Air, Novavax and More",0.078,0.088,0.822,0.09,0.02918066270649433,0.019976232200860977,0.950843095779419
+Stock market news live updates: Stock futures inch higher ahead of June inflation report,0.827,0.046,0.924,0.029,0.920046329498291,0.04868029057979584,0.03127336874604225
+"The Zacks Analyst Blog Highlights JPMorgan Chase, M&amp;T Bank, Raymond James Financial, Arch Capital Group, and Everest Re Group.",1.0,0.165,0.814,0.021,0.026412811130285263,0.026478169485926628,0.947109043598175
+Bank Earnings Will Give Clues About Whether a Recession Is Looming,0.459,0.121,0.879,0.0,0.15133394300937653,0.12802527844905853,0.7206407785415649

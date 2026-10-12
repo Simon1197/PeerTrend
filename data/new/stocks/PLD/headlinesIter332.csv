@@ -1,0 +1,4 @@
+Titles,Polarity,Positive,Neutral,Negative,Positive_BERT,Negative_BERT,Neutral_BERT
+"These 3 top REITs let you invest in high-quality, inflation-fighting commercial real estate without millions of dollars — and you can own them today",0.99,0.089,0.882,0.029,0.10810966789722443,0.010633694939315319,0.881256639957428
+Stock Market Drops Slightly As Yields Climb And Signs That Manufacturing Is Beginning To Slow,-0.402,0.0,0.881,0.119,0.022735048085451126,0.9550690054893494,0.02219591848552227
+2 REITs That Are Way More Resilient Than Tech Stocks,0.844,0.129,0.871,0.0,0.546133816242218,0.013143204152584076,0.4407229721546173

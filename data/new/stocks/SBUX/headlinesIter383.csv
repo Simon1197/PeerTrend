@@ -1,0 +1,6 @@
+Titles,Polarity,Positive,Neutral,Negative,Positive_BERT,Negative_BERT,Neutral_BERT
+Starbucks Store Closings Spark Dispute With Unionizing Employees,0.25,0.13,0.787,0.083,0.00909127201884985,0.9643024802207947,0.026606295257806778
+The 16 Starbucks Stores Closing for Safety Concerns: Here’s the List,0.422,0.123,0.877,0.0,0.01655992865562439,0.6097471714019775,0.37369289994239807
+Should Investors Avoid Domino's Stock Next Week?,-0.691,0.0,0.905,0.095,0.033072806894779205,0.1254613995552063,0.8414658308029175
+Find the closest unionized Starbucks to you with this map,0.856,0.167,0.833,0.0,0.07271626591682434,0.015013772994279861,0.9122699499130249
+Restaurateur Pinskiy to buy Starbucks' Russia coffee shops -report,-0.422,0.0,0.985,0.015,0.40753015875816345,0.010597326792776585,0.5818725228309631

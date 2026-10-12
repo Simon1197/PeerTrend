@@ -1,0 +1,14 @@
+Titles,Polarity,Positive,Neutral,Negative,Positive_BERT,Negative_BERT,Neutral_BERT
+"Australian Business Leaders Anticipate Growth While Navigating a Labour Shortage and Other Economic Challenges, J.P. Morgan Survey Finds",0.994,0.107,0.842,0.051,0.8978781700134277,0.05049031972885132,0.05163157358765602
+"JPMorgan, UBS Brokerage Units Pay SEC Fines for Anti-Identity Theft Programs",-0.901,0.102,0.781,0.118,0.017552964389324188,0.8926141262054443,0.08983298391103745
+"Waldencast Closes Merger with Obagi Skincare and Skin Makeup, New Company Starts Trading Thursday",0.989,0.155,0.838,0.007,0.046797823160886765,0.02401871792972088,0.9291834831237793
+"UPDATE 1-SEC charges UBS, JPMorgan, TradeStation for identity theft protection lapses",0.544,0.064,0.896,0.039,0.010040231980383396,0.929368793964386,0.06059110164642334
+"SEC charges UBS, JPMorgan, TradeStation for identity theft protection lapses",0.544,0.066,0.894,0.04,0.011531839147210121,0.8936160802841187,0.09485217183828354
+JP Morgan raises prime lending rate after Fed's sharp hike,0.727,0.09,0.91,0.0,0.7666799426078796,0.11639214307069778,0.11692787706851959
+AspenTech to buy Australian mining software provider for $623M,0.402,0.091,0.909,0.0,0.1312529742717743,0.008892540819942951,0.859854519367218
+Billionaire Rob Citrone Is Selling These 10 Stocks,0.999,0.109,0.819,0.072,0.022666119039058685,0.030368488281965256,0.9469653964042664
+"Twitter Pares Office Space to Save Cash, Deepen Remote-Work Tilt",-0.963,0.044,0.888,0.068,0.10179997980594635,0.018573928624391556,0.8796260952949524
+"Stocks: Tech leads gains, home builders fall, Sherwin-Williams sinks",0.0,0.0,1.0,0.0,0.05614316463470459,0.8765010833740234,0.0673556998372078
+7 Dividend Stocks to Buy on the Dip,0.999,0.129,0.84,0.032,0.05596441030502319,0.023494839668273926,0.9205407500267029
+Should JPMorgan Diversified Return U.S. Small Cap Equity ETF (JPSE) Be on Your Investing Radar?,0.993,0.107,0.867,0.027,0.08005163818597794,0.014536683447659016,0.9054116606712341
+Big European Banks Brace For Chat-App Costs,-0.052,0.046,0.887,0.067,0.030751677230000496,0.0741063728928566,0.8951419591903687

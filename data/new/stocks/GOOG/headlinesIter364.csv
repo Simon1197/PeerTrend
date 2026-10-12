@@ -1,0 +1,24 @@
+Titles,Polarity,Positive,Neutral,Negative,Positive_BERT,Negative_BERT,Neutral_BERT
+‘Kind of crazy’: Blogilates founder describes how YouTube Shorts took her business viral,0.998,0.138,0.846,0.016,0.04411841183900833,0.03266647830605507,0.9232151508331299
+Senator cites Elon Musk in urging agency heads to end remote work,-0.686,0.03,0.928,0.041,0.16005192697048187,0.07723386585712433,0.762714147567749
+"Credit Suisse Sees Microsoft Azure Narrow Revenue Gap To Amazon Web Services And Widen Gap To Google Cloud, Alibaba Cloud",0.995,0.183,0.788,0.029,0.8222179412841797,0.04346955195069313,0.13431257009506226
+Google looks to hire hundreds in D.C. — and these aren't policy jobs,-0.052,0.119,0.752,0.128,0.05808968469500542,0.09269135445356369,0.8492189645767212
+"UPDATE 1-Russian court fines Google $260,000 for breaching data rules",-0.941,0.044,0.868,0.088,0.012118435464799404,0.9574621915817261,0.030419306829571724
+Elon Musk Tells Staff Twitter Should Allow ‘Pretty Outrageous’ Tweets,0.987,0.1,0.848,0.052,0.05463096871972084,0.15548013150691986,0.789888858795166
+"Stocks plunge to 2022 lows, bitcoin hovers around $21,000",-0.422,0.0,0.872,0.128,0.01844904199242592,0.9248825311660767,0.05666845664381981
+"KeyBanc Sees Trade Desk Gaining Out Of EU Crackdown On Alphabet, Meta",0.976,0.121,0.847,0.032,0.9460575580596924,0.012934661470353603,0.041007835417985916
+Microsoft (MSFT) Shuts Down Internet Explorer After 27 Years,0.993,0.089,0.899,0.011,0.010061296634376049,0.8754525184631348,0.11448615789413452
+"Google, Meta digital ads haven’t slowed significantly amid macro headwinds: Analyst",0.994,0.07,0.901,0.029,0.23207244277000427,0.5760982632637024,0.19182929396629333
+10 Safe Stocks to Buy in 2022 According to Seth Klarman,1.0,0.142,0.814,0.044,0.0924927145242691,0.020874299108982086,0.8866329193115234
+Hungary Threatens to Upset EU Plan to Approve Global Tax Deal,-0.743,0.067,0.861,0.071,0.010167095810174942,0.9526751041412354,0.037157803773880005
+French Regulator Reaches Truce With Facebook Owner Meta Over Online Ads,0.963,0.126,0.846,0.028,0.2083774358034134,0.6357174515724182,0.1559051275253296
+Amazon and Walmart Are Capitalizing on This Incremental Revenue Stream,0.791,0.145,0.855,0.0,0.9226279258728027,0.011249280534684658,0.06612283736467361
+"UPDATE 1-Meta, Google, Twitter vow to fight fake news better as EU gets tougher",-0.863,0.047,0.879,0.074,0.8421688675880432,0.02119961939752102,0.13663162291049957
+"Shopify Stock Has Taken a Beating, But a Small Position Is a Good Idea",0.993,0.124,0.828,0.047,0.6987507939338684,0.07958094775676727,0.22166824340820312
+"If You'd Invested $5,000 in Alphabet in 2009, This is How Much You Would Have Today",-0.802,0.044,0.782,0.175,0.0536452941596508,0.017712702974677086,0.9286419749259949
+2 Reasons Why Google's Cloud Business Can Outperform,-0.296,0.151,0.696,0.153,0.22498422861099243,0.13219419121742249,0.6428215503692627
+"Meta, Google, Twitter vow to fight fake news better as EU gets tougher",-0.863,0.049,0.874,0.077,0.7997266054153442,0.02098611183464527,0.17928729951381683
+"Meta, Google, Twitter pledge to better fight fake news or risk fines",-0.226,0.07,0.861,0.069,0.10052333027124405,0.015189114026725292,0.8842875361442566
+Black-led tech UK startups secure Google funding,0.998,0.132,0.858,0.01,0.8121047019958496,0.014595575630664825,0.17329975962638855
+"Russian court fines Google $260,000 for breaching data rules",-0.907,0.046,0.872,0.082,0.014122199267148972,0.9516639113426208,0.0342138446867466
+You Won't Find a More Impressive Stock-Split Track Record Than This,0.872,0.137,0.828,0.035,0.13018541038036346,0.011338083073496819,0.858476459980011

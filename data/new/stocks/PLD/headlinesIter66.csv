@@ -1,0 +1,2 @@
+Titles,Polarity,Positive,Neutral,Negative,Positive_BERT,Negative_BERT,Neutral_BERT
+Real Estate Companies Saving the Planet,0.899,0.15,0.85,0,0.13837701082229614,0.027196887880563736,0.8344261646270752

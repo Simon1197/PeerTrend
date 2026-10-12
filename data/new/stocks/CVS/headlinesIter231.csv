@@ -1,0 +1,4 @@
+Titles,Polarity,Positive,Neutral,Negative,Positive_BERT,Negative_BERT,Neutral_BERT
+CVS Health Reminds Americans to Get Their Flu Shot During National Influenza Vaccination Week,0.992,0.132,0.794,0.074,0.06184034422039986,0.04343428090214729,0.8947253823280334
+Microsoft (MSFT) to Support CVS Health's Digital Transformation,0.998,0.167,0.833,0.0,0.38786453008651733,0.006716463714838028,0.6054189801216125
+Here's Why You Should Retain CVS Health (CVS) Stock for Now,0.998,0.138,0.827,0.034,0.045053549110889435,0.01682497188448906,0.9381214380264282

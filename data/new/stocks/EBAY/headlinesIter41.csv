@@ -1,0 +1,2 @@
+Titles,Polarity,Positive,Neutral,Negative,Positive_BERT,Negative_BERT,Neutral_BERT
+EBay will delist ‘banned’ Dr. Seuss books being resold for thousands of dollars,-0.599,0.037,0.892,0.071,0.020204385742545128,0.29549306631088257,0.684302568435669

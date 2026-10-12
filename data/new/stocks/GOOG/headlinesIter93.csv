@@ -1,0 +1,16 @@
+Titles,Polarity,Positive,Neutral,Negative,Positive_BERT,Negative_BERT,Neutral_BERT
+Mario Gabelli's Top Trades of the 1st Quarter,0.999,0.125,0.843,0.032,0.05286916345357895,0.031616054475307465,0.9155147671699524
+Mario Gabelli's Top Trades of the 1st Quarter,0.999,0.125,0.843,0.032,0.05286916345357895,0.031616054475307465,0.9155147671699524
+"Parler Back On Apple App Store, COO George Farmer Named New CEO",0.402,0.075,0.862,0.063,0.09268633276224136,0.08588247746229172,0.8214311599731445
+Seth Klarman's Top 5 Trades of the 1st Quarter,0.997,0.147,0.815,0.038,0.030598068609833717,0.054763101041316986,0.9146388173103333
+"Russia Partially Pauses Disciplinary Twitter Slowdown, Issues Similar Warning To Facebook, YouTube: Reuters",-0.934,0.032,0.866,0.102,0.03770460933446884,0.14854103326797485,0.8137543797492981
+Apple Begins App Store Defense in Epic Antitrust Fight,0.942,0.052,0.921,0.026,0.06705004721879959,0.18369968235492706,0.7492502927780151
+Market volatility to ‘continue through the summer’: People's United Advisors CIO,0.422,0.118,0.882,0.0,0.04792448505759239,0.024281667545437813,0.9277938008308411
+Market volatility to ‘continue through the summer’: People's United Advisors CIO,0.997,0.109,0.876,0.015,0.04792448505759239,0.024281667545437813,0.9277938008308411
+Amazon-Backed Tado Raises $46M In Fundraiser Before IPO: FT,0.967,0.1,0.881,0.019,0.10023792833089828,0.010806324891746044,0.8889557719230652
+Google I/O 2021 developer conference will feature Android 12 and maybe a Google watch,0.997,0.084,0.902,0.014,0.04658910632133484,0.013090856373310089,0.9403200149536133
+"Bragar Eagel &amp; Squire is Investigating Certain Officers and Directors of XL Fleet, Zoom, Capital One, and Alphabet on Behalf of Long-Term Stockholders and Encourages Investors to Contact the Firm",-0.862,0.066,0.848,0.086,0.044707342982292175,0.03219263628125191,0.9231000542640686
+"Bragar Eagel &amp; Squire is Investigating Certain Officers and Directors of XL Fleet, Zoom, Capital One, and Alphabet on Behalf of Long-Term Stockholders and Encourages Investors to Contact the Firm",-0.862,0.066,0.848,0.086,0.044707342982292175,0.03219263628125191,0.9231000542640686
+Microsoft is extending its Teams app to regular consumers,0.992,0.094,0.879,0.027,0.22613495588302612,0.008577943779528141,0.7652871012687683
+Gojek to Merge With Tokopedia to Create Indonesia Tech Giant,0.99,0.082,0.904,0.013,0.0572013258934021,0.01185968890786171,0.9309389591217041
+Gojek to Combine With Tokopedia to Create Indonesia Tech Giant,0.901,0.073,0.918,0.009,0.10165756195783615,0.008157862350344658,0.8901845812797546

@@ -1,0 +1,10 @@
+Titles,Polarity,Positive,Neutral,Negative,Positive_BERT,Negative_BERT,Neutral_BERT
+Starbucks just became the latest company to cover employees’ abortion travel costs. Here are the companies that have pledged to do the same.,0.999,0.108,0.865,0.027,0.056216612458229065,0.01758352294564247,0.9261998534202576
+"Nasdaq dips more than 1% into the close, Tesla drives down consumer discretionary stocks",0.273,0.1,0.9,0.0,0.011025069281458855,0.9707064032554626,0.018268544226884842
+New brewery part of big plans in Dunn,0.0,0.0,1.0,0.0,0.14522910118103027,0.011644983664155006,0.8431259393692017
+Starbucks Includes Abortion Travel Coverage To US Health Benefits: Reuters,0.981,0.171,0.808,0.022,0.03289775550365448,0.024151882156729698,0.9429503679275513
+Starbucks to Cover Worker Travel Expenses for Medical Treatment,0.625,0.057,0.903,0.04,0.10143877565860748,0.06337153166532516,0.8351896405220032
+Starbucks offers travel cost reimbursement to those seeking abortion or gender-affirming procedures,0.827,0.144,0.8,0.056,0.0672500729560852,0.015816809609532356,0.9169331789016724
+Starbucks Offers to Reimburse Employees for Abortion Travel,0.926,0.089,0.867,0.044,0.20130373537540436,0.2543832063674927,0.5443130135536194
+UPDATE 1-Starbucks to add abortion travel coverage to U.S. health benefits,0.977,0.164,0.804,0.032,0.8074301481246948,0.01068945974111557,0.1818803995847702
+Starbucks to add abortion travel coverage to U.S. health benefits,0.977,0.173,0.793,0.034,0.406569242477417,0.010472661815583706,0.5829581618309021

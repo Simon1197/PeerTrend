@@ -1,0 +1,12 @@
+Titles,Polarity,Positive,Neutral,Negative,Positive_BERT,Negative_BERT,Neutral_BERT
+Charles Schwab expects charge of least $200 million in second quarter as SEC probes its robo-advisory business,0.765,0.17,0.83,0.0,0.025148142129182816,0.6356903314590454,0.3391615152359009
+Charles Schwab Discloses SEC Probe. The Stock Is Down.,0.0,0.0,1.0,0.0,0.012937169522047043,0.8018134236335754,0.1852494180202484
+Schwab Taking $200 Million Charge for SEC Robo-Adviser Probe,0.986,0.105,0.863,0.032,0.04278416931629181,0.4973014295101166,0.45991435647010803
+Owning stocks is ‘a privilege of the few’: Betterment CEO,0.954,0.096,0.873,0.031,0.07457418739795685,0.015164653770625591,0.9102611541748047
+"UPDATE: Charles Schwab discloses SEC investigation of digital advisory business, expects to book $200 million charge in Q2",0.637,0.066,0.934,0.0,0.03113626502454281,0.24569641053676605,0.723167359828949
+Robinhood Is Going Public. 4 Metrics That Could Determine Its Value.,-0.103,0.075,0.833,0.092,0.2454843819141388,0.008286169730126858,0.7462294697761536
+Is Schwab International Core Equity (SICNX) a Strong Mutual Fund Pick Right Now?,0.978,0.089,0.868,0.043,0.29326513409614563,0.010784269310534,0.6959505677223206
+"Charles Schwab says SEC investigating robo adviser disclosures, warns of Q2 results hit",0.665,0.07,0.904,0.026,0.02114388346672058,0.8698253631591797,0.10903076827526093
+"Charles Schwab discloses SEC investigation of digital adivisory business, expects to book $200 million charge in Q2",0.637,0.066,0.934,0.0,0.030837243422865868,0.14891304075717926,0.8202497363090515
+Charles Schwab Weaker After Disclosing SEC Probe,-0.619,0.083,0.81,0.107,0.07434152811765671,0.7739002108573914,0.15175828337669373
+Charles Schwab Says Cooperating With SEC Probe of Digital Advisory Business,0.459,0.143,0.857,0.0,0.09554793685674667,0.042246345430612564,0.8622056841850281

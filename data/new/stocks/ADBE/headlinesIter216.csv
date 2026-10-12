@@ -1,0 +1,4 @@
+Titles,Polarity,Positive,Neutral,Negative,Positive_BERT,Negative_BERT,Neutral_BERT
+"If you're worried about a stock market correction, Jim Cramer just mentioned five 'borderline unstoppable' megatrends for the rest of 2021",0.999,0.142,0.837,0.021,0.10923042893409729,0.5045731663703918,0.3861963450908661
+10 Best Inflation-Proof Stocks,0.999,0.113,0.864,0.023,0.186261385679245,0.022794468328356743,0.7909441590309143
+My 2 Best Growth Stocks to Buy Now,0.34,0.063,0.938,0.0,0.11952799558639526,0.015447978861629963,0.8650239706039429

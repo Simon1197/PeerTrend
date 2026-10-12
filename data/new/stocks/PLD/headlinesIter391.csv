@@ -1,0 +1,4 @@
+Titles,Polarity,Positive,Neutral,Negative,Positive_BERT,Negative_BERT,Neutral_BERT
+"Exclusive: Robbed at gunpoint, prominent Bay Area CEO urges San Francisco leaders to make public safety top priority",0.0,0.0,1.0,0.0,0.3044005036354065,0.04302358254790306,0.6525759696960449
+"Is Trending Stock Prologis, Inc. (PLD) a Buy Now?",0.999,0.13,0.862,0.009,0.07972594350576401,0.020836910232901573,0.8994371891021729
+"INVESTIGATION ALERT: Halper Sadeh LLP Investigates PLD, RFP, ONEM, U",0.938,0.106,0.852,0.042,0.031240077689290047,0.022873304784297943,0.9458866715431213

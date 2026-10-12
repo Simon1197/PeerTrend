@@ -1,0 +1,14 @@
+Titles,Polarity,Positive,Neutral,Negative,Positive_BERT,Negative_BERT,Neutral_BERT
+Match sues Google after being refused the same app-store treatment as Spotify,-0.422,0.0,0.917,0.083,0.01182935293763876,0.9389402866363525,0.049230366945266724
+UPDATE 1-Google faces antitrust lawsuit from dating app owner Match over Play store fees,0.892,0.107,0.824,0.069,0.011964104138314724,0.9539034366607666,0.0341324582695961
+Google faces antitrust lawsuit from dating app owner Match over Play store fees,0.51,0.076,0.858,0.067,0.01128832995891571,0.9402076601982117,0.048504073172807693
+Alphabet (GOOGL) Boosts YouTube Music With Latest Effort,0.998,0.157,0.84,0.003,0.6910229325294495,0.011270112358033657,0.2977069914340973
+"Stock Market Today: Dow Slides as Tech, Energy Lead Sea of Red on Wall Street",0.856,0.087,0.855,0.058,0.016014287248253822,0.9489414095878601,0.035044293850660324
+"Google Boosts Pay, Revamps Employee Promotions To Ease Tensions: CNBC",0.953,0.1,0.864,0.036,0.2516615390777588,0.21349552273750305,0.5348429679870605
+Tech stock headwinds leading to ‘more downside’ for the Nasdaq: Strategist,0.743,0.226,0.774,0.0,0.037900734692811966,0.6470170617103577,0.3150821924209595
+Miami F1 race a big boon for the sport — and for big brands,1.0,0.14,0.852,0.008,0.6460246443748474,0.014508022926747799,0.3394673764705658
+"Stocks: S&amp;P 500 touches 52-week low, Microsoft market cap dips below $2 trillion",0.0,0.0,1.0,0.0,0.016020581126213074,0.9539801478385925,0.029999341815710068
+"Is Google Stock A Buy Or Sell? Internet Search, Cloud Computing Drive Growth",0.382,0.088,0.912,0.0,0.03608793765306473,0.02290850132703781,0.9410035610198975
+Megacap Optimists Buckle Under Weight of Bear Market,0.968,0.083,0.849,0.068,0.18295918405056,0.42392969131469727,0.39311110973358154
+This Alphabet Initiative Will Reward Shareholders Massively Over the Long Run,0.823,0.144,0.856,0.0,0.8350295424461365,0.008756326511502266,0.1562141627073288
+Journalist Ressa on Social Media's Impact on Elections,0.915,0.133,0.843,0.024,0.026418540626764297,0.22936004400253296,0.7442214488983154

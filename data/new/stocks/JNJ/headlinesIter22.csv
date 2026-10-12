@@ -1,0 +1,7 @@
+Titles,Polarity,Positive,Neutral,Negative,Positive_BERT,Negative_BERT,Neutral_BERT
+Johnson &amp; Johnson Announces Submission of Application to the U.S. FDA for Emergency Use Authorization of its Investigational Single-Shot Janssen COVID-19 Vaccine Candidate,0.985,0.073,0.886,0.041,0.8428015112876892,0.020173458382487297,0.13702510297298431
+Johnson &amp; Johnson Announces Submission of Application to the U.S. FDA for Emergency Use Authorization of its Investigational Single-Shot Janssen COVID-19 Vaccine Candidate,0.985,0.073,0.886,0.041,0.8428015112876892,0.020173458382487297,0.1370251178741455
+"IBD 50 Stocks To Watch: Emergent BioSolutions, A Biotech Stock With Solid Biodefense Cred",0.202,0.091,0.909,0.0,0.6663728952407837,0.007777603808790445,0.3258494734764099
+"IBD 50 Stocks To Watch: Emergent BioSolutions, A Biotech Stock With Solid Biodefense Cred",0.202,0.091,0.909,0.0,0.6663729548454285,0.007777600549161434,0.32584941387176514
+"Doctor: 'It’s not about when I get vaccinated, it’s when we get vaccinated'",0.998,0.117,0.81,0.073,0.0498868003487587,0.02532673068344593,0.9247865080833435
+"Doctor: 'It’s not about when I get vaccinated, it’s when we get vaccinated'",0.998,0.117,0.81,0.073,0.04988681152462959,0.02532673068344593,0.9247865080833435

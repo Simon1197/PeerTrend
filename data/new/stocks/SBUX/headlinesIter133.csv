@@ -1,0 +1,5 @@
+Titles,Polarity,Positive,Neutral,Negative,Positive_BERT,Negative_BERT,Neutral_BERT
+UPDATE 1-'I can breathe a little bit more.' Millions receive first child tax credit payments,0.994,0.092,0.869,0.039,0.08563008904457092,0.01504704263061285,0.8993229269981384
+12 Best Restaurant Stocks to Invest In,1.0,0.096,0.891,0.013,0.13096965849399567,0.010059144347906113,0.8589711785316467
+'I can breathe a little bit more.' Millions to receive child tax credit payments,0.994,0.096,0.865,0.038,0.054280444979667664,0.05000930652022362,0.895710289478302
+'I can breathe a little bit more.' Millions to receive child tax credit payments,0.994,0.096,0.865,0.038,0.054280444979667664,0.05000930652022362,0.895710289478302

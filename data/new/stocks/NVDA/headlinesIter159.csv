@@ -1,0 +1,35 @@
+Titles,Polarity,Positive,Neutral,Negative,Positive_BERT,Negative_BERT,Neutral_BERT
+Shopping for a Solid Stock? Consider Walmart.,0.681,0.196,0.804,0.0,0.09802209585905075,0.025426149368286133,0.8765517473220825
+Why These 2 Tech Stock Giants Made Very Different Moves Friday,0.718,0.111,0.889,0.0,0.03716879338026047,0.0472477450966835,0.9155834913253784
+"Intel Has Made Some Bold Moves. It Still Has a Long Way to Go, Analyst Says.",0.103,0.042,0.958,0.0,0.6048393845558167,0.026982586830854416,0.36817803978919983
+"Dow Jones Futures: Market Rally Rebounds Bullishly But Does It Pass Your Test? Apple, Facebook, Nvidia, Snap Near Buy Points",-0.402,0.0,0.876,0.124,0.5592957735061646,0.024462232366204262,0.41624194383621216
+3 Hypergrowth Stocks in Fallen Angel Industries,0.999,0.118,0.845,0.038,0.11010325700044632,0.22378839552402496,0.6661083102226257
+Dow Jones Surges From Key Level As Microsoft Fizzes Higher On This; Tesla AI Day Gains Fade,0.34,0.094,0.906,0.0,0.8746753334999084,0.05674878507852554,0.06857593357563019
+Dow Jones Rallies As Microsoft Surges On Subscription Hike; Tesla's AI Day Gains Fade,0.0,0.0,1.0,0.0,0.7647605538368225,0.12417785078287125,0.11106155812740326
+Dow Jones Rises While Nasdaq Leads Upside As Tech Stocks Outperform,0.34,0.103,0.897,0.0,0.42319726943969727,0.4676342308521271,0.10916845500469208
+U.K. Regulator Calls for Probe of Nvidia’s $40 Billion Deal to Buy Chip Designer Arm,-0.494,0.077,0.714,0.208,0.017242848873138428,0.8353279232978821,0.1474291980266571
+"S&amp;P 500 Ends Higher as Tech Reigns Supreme, but Snaps Weekly Win Streak",0.824,0.079,0.877,0.044,0.663845419883728,0.23219214379787445,0.10396246612071991
+Dow Jones Rallies As Microsoft Hits New High; Nvidia Among Growth Stocks Near Buy Point,0.0,0.0,1.0,0.0,0.6021747589111328,0.11634673923254013,0.2814784646034241
+Imagination founder backs listing for Arm,0.937,0.103,0.846,0.05,0.023320667445659637,0.12523241341114044,0.8514468669891357
+"Market Rally Finds Support Amid Fed Taper Talk; Nvidia, Cisco, Target Earnings In Focus, Tesla AI Day Touts 'Tesla Bot': Weekly Review",0.71,0.27,0.632,0.098,0.2856540083885193,0.021296001970767975,0.6930500268936157
+8 Semiconductor Stocks to Watch as Google Makes Its Own Chips,0.999,0.103,0.876,0.02,0.08260205388069153,0.017397288233041763,0.9000006318092346
+"Johnson &amp; Johnson’s new leadership, OnlyFans to ban sexually explicit content, Topps SPAC Merger collapses",0.0,0.0,1.0,0.0,0.08207028359174728,0.024673383682966232,0.8932563662528992
+"Dow Jones Rallies As Tesla Races Higher After AI Day; Mercado Libre, Nvidia Near Buy Points",0.0,0.0,1.0,0.0,0.8576463460922241,0.05123716965317726,0.0911165103316307
+Why Nvidia Stock Is Hopping Today,0.875,0.147,0.853,0.0,0.06668084114789963,0.28416815400123596,0.649151086807251
+Nvidia vs. AMD -- the New Oil? Which Stock Should You Buy?,0.785,0.346,0.576,0.078,0.043747954070568085,0.019119519740343094,0.9371325373649597
+Britain's Concern Over Nvidia-Arm Deal Poses Double Trouble For Nvidia - Read Why?,-0.738,0.036,0.89,0.074,0.021447062492370605,0.8776212930679321,0.10093165934085846
+"FootLocker, Deere Become Latest Major Companies To Impress With Earnings Results",0.979,0.074,0.866,0.06,0.9282652735710144,0.021588042378425598,0.05014665424823761
+Buy the pullback in chip stocks — and focus on these 6 companies for the long haul,0.0,0.0,1.0,0.0,0.06706557422876358,0.021328279748558998,0.9116061329841614
+$40bn Arm sale faces competition probe,0.985,0.121,0.825,0.053,0.08977357298135757,0.35256364941596985,0.5576627850532532
+$40bn Arm sale faces competition probe,0.963,0.103,0.847,0.05,0.08977357298135757,0.35256364941596985,0.5576627850532532
+Nvidia Delivered But Its Crypto Product Fell Short,0.979,0.064,0.914,0.022,0.009361527860164642,0.9679756760597229,0.022662758827209473
+"Nvidia’s Arm Deal Needs In-Depth U.K. Probe, Regulators Say",0.962,0.09,0.869,0.041,0.059329450130462646,0.20094823837280273,0.7397223114967346
+Artificial Intelligence Stocks To Buy And Watch: Tesla Touts AI Capabilities Beyond Electric Vehicles,0.927,0.362,0.638,0.0,0.10245159268379211,0.011350414715707302,0.8861979246139526
+UPDATE 2-Nvidia's $40 bln deal for ARM likely set for lengthy review,0.858,0.094,0.858,0.048,0.038177937269210815,0.4402524530887604,0.5215696096420288
+Nvidia's $40 billion deal for ARM likely set for lengthy review,0.858,0.099,0.851,0.051,0.044902730733156204,0.07604262232780457,0.8790547251701355
+Nvidia's $40 bln deal for ARM likely set for lengthy review,-0.09,0.025,0.956,0.019,0.04182463884353638,0.21204032003879547,0.7461351156234741
+"Apple, Microsoft Lead As This Top Sector Play Sets Up New Buy Point",0.34,0.107,0.893,0.0,0.4404829144477844,0.02101736143231392,0.5384997725486755
+Nvidia Gains as Pelosi News Outweighs U.K. Antitrust Warning on ARM Deal,0.972,0.099,0.866,0.035,0.24906334280967712,0.7013733983039856,0.04956334829330444
+Dow Jones Futures Signal Further Market Rally Losses; Elon Musk Teases Humanoid Tesla Bot,-0.422,0.0,0.865,0.135,0.03361612930893898,0.8317071199417114,0.1346767395734787
+Nvidia Stock Gains as U.K. Competition Watchdog Calls for Arm Takeover Probe,-0.153,0.064,0.854,0.082,0.2056424915790558,0.6200506687164307,0.17430683970451355
+"Dow Jones Futures: Tesla AI Day Touts Self-Driving, 'Tesla Bot'; Nvidia, Microsoft, Adobe Lead But Market Rally Narrows",-0.077,0.0,0.936,0.064,0.625874936580658,0.025767458602786064,0.348357617855072

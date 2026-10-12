@@ -1,0 +1,4 @@
+Titles,Polarity,Positive,Neutral,Negative,Positive_BERT,Negative_BERT,Neutral_BERT
+"Heron Financial Group, Llc Buys Bank of America Corp, M&amp;T Bank Corp, NVIDIA Corp, Sells ...",0.994,0.086,0.906,0.007,0.05250370875000954,0.017471089959144592,0.9300252199172974
+"Van Hulzen Asset Management, LLC Buys Vertex Pharmaceuticals Inc, Microsoft Corp, AbbVie Inc, ...",0.999,0.091,0.904,0.005,0.06810588389635086,0.01792682707309723,0.9139673709869385
+Why PayPal Stock Has Cratered 24% This Week,0.557,0.071,0.901,0.028,0.012921364977955818,0.9521064162254333,0.03497213125228882

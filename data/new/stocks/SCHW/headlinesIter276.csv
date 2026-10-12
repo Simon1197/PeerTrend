@@ -1,0 +1,3 @@
+Titles,Polarity,Positive,Neutral,Negative,Positive_BERT,Negative_BERT,Neutral_BERT
+Schwab Q1 Trader Sentiment Survey: Bulls Outnumber Bears But Inflation Concerns Abound,0.995,0.081,0.894,0.026,0.5677197575569153,0.38313162326812744,0.04914868623018265
+"Moelis &amp; Company (MC) Q4 Earnings Miss, Expenses Rise Y/Y",0.996,0.154,0.799,0.047,0.3012929856777191,0.6803281307220459,0.018378881737589836

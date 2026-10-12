@@ -1,0 +1,6 @@
+Titles,Polarity,Positive,Neutral,Negative,Positive_BERT,Negative_BERT,Neutral_BERT
+"Senators, Tech Execs Recommend Hack Reporting Requirement",0.985,0.1,0.839,0.061,0.036472685635089874,0.08519160747528076,0.8783356547355652
+It’s ‘not necessarily the greatest environment for government bonds’: Strategist,0.997,0.095,0.884,0.021,0.05500530079007149,0.05169185996055603,0.893302857875824
+Tech Stocks Earnings Roundup,0.0,0.0,1.0,0.0,0.057473182678222656,0.12937530875205994,0.8131515383720398
+"Amazon's Acquisition of Selz Speaks Volumes for Shopify, BigCommerce",0.318,0.238,0.628,0.135,0.7187265753746033,0.021576041355729103,0.25969740748405457
+15 Most Valuable Cloud Computing Companies,0.999,0.13,0.859,0.011,0.21333912014961243,0.020437922328710556,0.7662229537963867

@@ -1,0 +1,4 @@
+Titles,Polarity,Positive,Neutral,Negative,Positive_BERT,Negative_BERT,Neutral_BERT
+"HMS Capital Management, LLC Buys PowerShares QQQ Trust Ser 1, WESCO International Inc, Lincoln ...",0.994,0.072,0.92,0.008,0.10609763115644455,0.01294905599206686,0.8809532523155212
+How Prologis Became the Biggest Industrial REIT in the World,0.44,0.093,0.848,0.059,0.1668013036251068,0.010822499170899391,0.8223761916160583
+"American Assets Capital Advisers, LLC Buys WeWork Inc, Camden Property Trust, GDS Holdings, ...",0.998,0.111,0.885,0.005,0.07441076636314392,0.013134208507835865,0.9124550223350525

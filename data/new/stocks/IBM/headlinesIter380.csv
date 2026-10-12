@@ -1,0 +1,5 @@
+Titles,Polarity,Positive,Neutral,Negative,Positive_BERT,Negative_BERT,Neutral_BERT
+Red Hat names new CEO from within as Boston exec promoted,0.0,0.0,1.0,0.0,0.07870930433273315,0.016790451481938362,0.9045003056526184
+IBM (IBM) Dips More Than Broader Markets: What You Should Know,0.991,0.106,0.867,0.027,0.06871809810400009,0.4458588659763336,0.4854229688644409
+IBM’s Red Hat Taps Product and Technology Chief as New Leader,0.978,0.097,0.865,0.038,0.1643093228340149,0.014806024730205536,0.820884644985199
+IBM Expands Power10 Server Family to Help Clients Respond Faster to Rapidly Changing Business Demands,1.0,0.151,0.831,0.018,0.8697735071182251,0.007069613318890333,0.1231568306684494

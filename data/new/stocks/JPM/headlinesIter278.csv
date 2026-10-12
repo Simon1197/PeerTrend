@@ -1,0 +1,12 @@
+Titles,Polarity,Positive,Neutral,Negative,Positive_BERT,Negative_BERT,Neutral_BERT
+Avocado Spat Brews After U.S. Inspector Is Threatened in Mexico,-0.994,0.055,0.84,0.105,0.05347345769405365,0.8605749011039734,0.08595166355371475
+Tech companies with ‘positive cash flow have pricing power through periods of inflation’: Strategist,0.999,0.104,0.881,0.015,0.16140173375606537,0.03921634331345558,0.7993819117546082
+Many banks may soon change criteria for making business loans,-0.153,0.0,0.957,0.043,0.025929121300578117,0.1484491378068924,0.8256217837333679
+Key Democrat says he will support Sarah Bloom Raskin for top banking regulator,0.991,0.094,0.902,0.004,0.1756434589624405,0.024701030924916267,0.7996554374694824
+J.P. Morgan Ordered to Pay $1.4 Million to Fired Advisor in Defamation Case,0.0,0.0,1.0,0.0,0.027270464226603508,0.9032339453697205,0.06949561089277267
+JPMorgan Stock Is Falling. Why One Analyst Downgraded the Shares.,0.836,0.12,0.825,0.056,0.008919429033994675,0.9524521231651306,0.03862835466861725
+Jefferies downgrades JPMorgan as part of banking ratings reshuffle,0.226,0.115,0.805,0.08,0.01784520037472248,0.8213134407997131,0.16084127128124237
+"Bitcoin holds above $40,000 as hashrate explodes to all-time high",0.989,0.113,0.837,0.05,0.9083737134933472,0.053001292049884796,0.03862491622567177
+"Splunk, Goodyear Rise Premarket; Lockheed Martin, Blackstone Fall",0.66,0.055,0.907,0.038,0.04944366216659546,0.016639983281493187,0.9339162707328796
+India Bans 54 Apps Including Free Fire on China Security Worries,-0.926,0.085,0.807,0.108,0.01843898743391037,0.7676830887794495,0.21387793123722076
+"Stocks Fall, Oil Up as Ukraine Risks Spur Caution: Markets Wrap",-0.681,0.066,0.86,0.073,0.03505486994981766,0.8847630023956299,0.08018206059932709

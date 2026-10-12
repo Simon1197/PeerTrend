@@ -1,0 +1,11 @@
+Titles,Polarity,Positive,Neutral,Negative,Positive_BERT,Negative_BERT,Neutral_BERT
+How Prince Harry new job with $1.73B startup BetterUp helps secure his future,0.989,0.082,0.91,0.008,0.3259584605693817,0.01133562158793211,0.6627059578895569
+The Market Was Mixed Today. Here's Why.,0.985,0.108,0.858,0.034,0.0931931808590889,0.1896098405122757,0.7171969413757324
+Disney+ set to raise prices in the US this week: Variety,0.542,0.069,0.875,0.056,0.7744987607002258,0.01682763546705246,0.2086736261844635
+Netflix Is Experimenting With Releasing New Episodes Over a Longer Timeframe,0.649,0.073,0.927,0.0,0.07281418889760971,0.011575120501220226,0.915610671043396
+Netflix is Yahoo Finance Plus’ investment idea of the day,0.696,0.051,0.949,0.0,0.08642048388719559,0.01571475900709629,0.897864818572998
+Canadian Oil Lobby Declares War On Netflix,0.975,0.123,0.78,0.097,0.04355475679039955,0.4779322147369385,0.47851309180259705
+NXST or NFLX: Which Is the Better Value Stock Right Now?,0.999,0.258,0.737,0.004,0.03441332280635834,0.045273177325725555,0.9203135371208191
+"Dow Jones Futures Signal Stock Market Rally As Intel Reclaims Buy Point, Lifts Chip-Gear Giants; GME Stock Falls On Earnings",-0.599,0.0,0.824,0.176,0.34035196900367737,0.5338214039802551,0.12582668662071228
+Netflix Tests If Weekly Dose Of Its Content Would Be Better Than Letting You Binge-Watch,0.945,0.059,0.934,0.007,0.1442149132490158,0.011132226325571537,0.8446528315544128
+Dow Jones Futures: Intel Lifts Chips After Market Retreat Slams Leaders; GME Stock Falls On Earnings,-0.599,0.0,0.824,0.176,0.07548278570175171,0.8787087202072144,0.04580838978290558

@@ -1,0 +1,4 @@
+Titles,Polarity,Positive,Neutral,Negative,Positive_BERT,Negative_BERT,Neutral_BERT
+Meme Stocks Are Temporary -- This Stock Is Forever,0.296,0.042,0.958,0.0,0.029141196981072426,0.10486812144517899,0.8659906387329102
+Roblox Earnings: What Investors Need to Know,0.0,0.0,1.0,0.0,0.027561068534851074,0.03415269777178764,0.9382861852645874
+Former Starbucks CEO Howard Schultz funds free online educational platform for small businesses,0.979,0.09,0.858,0.051,0.168277308344841,0.01052873209118843,0.8211939334869385

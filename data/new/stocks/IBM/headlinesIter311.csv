@@ -1,0 +1,3 @@
+Titles,Polarity,Positive,Neutral,Negative,Positive_BERT,Negative_BERT,Neutral_BERT
+"The Zacks Analyst Blog Highlights Chevron, Devon Energy, International Business Machines, Southern Copper and W. P. Carey",0.999,0.141,0.818,0.041,0.03900682181119919,0.016457125544548035,0.9445360898971558
+"Blackberry Lower on Struggles in Cybersecurity, Auto Software Businesses",-0.957,0.021,0.851,0.129,0.037790704518556595,0.9479935169219971,0.014215820468962193

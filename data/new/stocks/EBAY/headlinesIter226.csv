@@ -1,0 +1,5 @@
+Titles,Polarity,Positive,Neutral,Negative,Positive_BERT,Negative_BERT,Neutral_BERT
+The News of Omicron is Dominating the Market: What to Do Now,0.999,0.152,0.802,0.046,0.03283751755952835,0.07582762837409973,0.8913348317146301
+"Black Friday: Shoppers return to stores for holidays, some retailers in position to benefit",0.402,0.105,0.895,0.0,0.5198231935501099,0.43406978249549866,0.04610702022910118
+5 Top Decliners for Monday Amid Stock Rally,-0.354,0.069,0.802,0.128,0.1763705164194107,0.5380262136459351,0.28560322523117065
+eBay Acquires Sneaker Con Authentication Business,0.997,0.103,0.876,0.021,0.039472442120313644,0.025536559522151947,0.9349909424781799

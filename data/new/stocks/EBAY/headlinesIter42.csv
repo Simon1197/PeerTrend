@@ -1,0 +1,4 @@
+Titles,Polarity,Positive,Neutral,Negative,Positive_BERT,Negative_BERT,Neutral_BERT
+Dr. Seuss Book Discontinuations Result In Price Gouging On Controversial Titles,0.984,0.079,0.907,0.015,0.018233647570014,0.6704135537147522,0.31135281920433044
+Why Is eBay (EBAY) Down 12.7% Since Last Earnings Report?,0.998,0.117,0.859,0.024,0.00794011540710926,0.9704779982566833,0.021581871435046196
+E-Commerce Continues to Boost Retail Sales: 4 Stocks to Buy,0.998,0.128,0.869,0.003,0.9383441209793091,0.014324653893709183,0.04733110964298248

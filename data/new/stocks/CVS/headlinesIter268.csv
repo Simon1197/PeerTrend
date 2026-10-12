@@ -1,0 +1,8 @@
+Titles,Polarity,Positive,Neutral,Negative,Positive_BERT,Negative_BERT,Neutral_BERT
+"Raymond James Trust N.a. Buys United Parcel Service Inc, CVS Health Corp, U.S. ...",1.0,0.084,0.91,0.006,0.044061917811632156,0.013128136284649372,0.9428099393844604
+"Geneva Partners, LLC Buys Amazon.com Inc, BTC iShares MSCI USA Quality Factor ETF, CVS Health ...",0.995,0.056,0.941,0.004,0.29082566499710083,0.00970506388694048,0.6994693279266357
+"Stocks Bounce on Tesla, Netflix; Wild January Poised to End Lower",0.0,0.0,1.0,0.0,0.4171079397201538,0.3898841142654419,0.1930079609155655
+Retailers face pressure to disclose paid sick leave policies,-0.542,0.0,0.743,0.257,0.00878094881772995,0.9647965431213379,0.026422426104545593
+"Annex Advisory Services, LLC Buys Avantis U.S. ...",0.996,0.06,0.932,0.007,0.05491150543093681,0.01458508986979723,0.9305033683776855
+"Pring Turner Capital Group Inc Buys The Home Depot Inc, Atmos Energy Corp, Texas Instruments ...",0.997,0.07,0.927,0.004,0.05944405123591423,0.012847536243498325,0.9277083277702332
+AutoZone and National Beverage Corp. highlighted as Zacks Bull and Bear of the Day,1.0,0.146,0.826,0.028,0.2432934194803238,0.02508389763534069,0.7316226959228516

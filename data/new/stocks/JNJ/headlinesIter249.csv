@@ -1,0 +1,11 @@
+Titles,Polarity,Positive,Neutral,Negative,Positive_BERT,Negative_BERT,Neutral_BERT
+Doctor on CDC adding testing to isolation guidelines: I've agreed virtually 100% with the CDC... this is one I would push back on,0.0,0.0,1.0,0.0,0.19577768445014954,0.02881499007344246,0.7754072546958923
+Conservative Stock Portfolio: 10 Best Stocks To Buy,1.0,0.123,0.849,0.029,0.13623479008674622,0.014360777102410793,0.8494044542312622
+"Omicron: 'We have yet to see the full force of this surge' on health systems, doctor explains",0.75,0.085,0.845,0.07,0.17248502373695374,0.04520437493920326,0.7823106050491333
+"Omicron is particularly dangerous for the unvaccinated, doctor says",0.988,0.077,0.868,0.055,0.03485490009188652,0.6532593369483948,0.311885803937912
+Novavax (NVAX) Further Delays FDA Filing for COVID-19 Vaccine,0.992,0.078,0.899,0.023,0.008953168988227844,0.9435793161392212,0.047467589378356934
+"COVID-19: Pfizer booster approved for teens, officials fear boosters may limit global vaccine supply",-0.422,0.07,0.795,0.134,0.013484945520758629,0.927375316619873,0.05913962423801422
+Teva Suffers Loss In New York's Opioid Trial,0.361,0.069,0.881,0.05,0.03539372608065605,0.9529682397842407,0.011638045310974121
+Should Vanguard Russell 1000 Value ETF (VONV) Be on Your Investing Radar?,0.999,0.18,0.784,0.036,0.07690919935703278,0.013728601858019829,0.9093621969223022
+Some Investors Should Buy Novavax Stock on the Dip,0.985,0.095,0.841,0.064,0.10327005386352539,0.013005874119699001,0.8837240934371948
+Novavax Slips as Covid Shot Urgent Use Filing to Take Another Month,0.652,0.059,0.91,0.03,0.01196629460901022,0.9538961052894592,0.034137655049562454

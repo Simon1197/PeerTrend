@@ -1,0 +1,13 @@
+Titles,Polarity,Positive,Neutral,Negative,Positive_BERT,Negative_BERT,Neutral_BERT
+Weekly Roundup,-0.039,0.041,0.913,0.046,0.03137635067105293,0.0919303148984909,0.8766933679580688
+The CHIPS Act is 'intertwined with the president's larger fiscal agenda': Expert,-0.25,0.0,0.938,0.063,0.05346937105059624,0.03097189962863922,0.9155586957931519
+Commerce secretary: Chipmakers moving to other countries ‘will be irreparable’,0.625,0.118,0.882,0.0,0.01458008773624897,0.9406904578208923,0.044729508459568024
+Single-stock focused ETF launches in the U.S.,0.361,0.082,0.918,0.0,0.15206487476825714,0.00890069454908371,0.8390344977378845
+Goldman cuts 2023 earnings forecast for chip stocks ahead of CHIPS Act vote,-0.273,0.117,0.673,0.211,0.011684154160320759,0.9141361713409424,0.07417965680360794
+"Wall Street’s Calls on Chip Makers’ Earnings Are Way Too High, Goldman Warns",-0.354,0.101,0.717,0.182,0.01900908164680004,0.9478304982185364,0.03316034749150276
+"Why Nvidia, Meta Platforms, and Salesforce Stocks Rallied on Friday",0.608,0.086,0.885,0.029,0.7879014611244202,0.0703788623213768,0.14171963930130005
+"Stocks rise as traders mull earnings, favorable consumer data",0.0,0.0,1.0,0.0,0.5888741612434387,0.2048586905002594,0.20626720786094666
+Investors Heavily Search NVIDIA Corporation (NVDA): Here is What You Need to Know,0.999,0.129,0.863,0.008,0.028794914484024048,0.0315578393638134,0.9396472573280334
+3 Top Tech Stocks to Buy for the Long Haul,0.772,0.119,0.867,0.014,0.1217091754078865,0.014495952986180782,0.8637948632240295
+Nvidia Stock Is a Buy Ahead of Its Q2 Earnings Report,0.988,0.091,0.863,0.046,0.06372010707855225,0.015702202916145325,0.9205777049064636
+Nvidia Does Some Future-Proofing and Expands Its Quantum Computing Development,0.0,0.0,1.0,0.0,0.343753844499588,0.010302983224391937,0.6459431648254395

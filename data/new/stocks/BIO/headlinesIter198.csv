@@ -1,0 +1,3 @@
+Titles,Polarity,Positive,Neutral,Negative,Positive_BERT,Negative_BERT,Neutral_BERT
+Regions Financial Corporation (RF): Hedge Funds Are Coming Back,0.998,0.087,0.907,0.006,0.4816989302635193,0.01871040277183056,0.499590665102005
+Hedge Funds Are Piling Into Cenovus Energy Inc (CVE),0.999,0.129,0.864,0.007,0.05248495936393738,0.01518775150179863,0.9323272705078125

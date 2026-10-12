@@ -1,0 +1,9 @@
+Titles,Polarity,Positive,Neutral,Negative,Positive_BERT,Negative_BERT,Neutral_BERT
+Starbucks workers at 3 more Buffalo-area stores vote to unionize,0.077,0.032,0.968,0.0,0.027958910912275314,0.8945533633232117,0.07748766243457794
+NY comptroller explains the ‘reputational risk’ of investing in Russian companies,0.103,0.065,0.881,0.054,0.045218732208013535,0.062286194413900375,0.8924950957298279
+"Trading Pepsi, McDonald's and Starbucks as Trio Pulls Out of Russia",0.813,0.157,0.843,0.0,0.08408116549253464,0.034678976982831955,0.8812397718429565
+TBJ Plus: Raleigh babysitters earning major dollars; Ukraine war hits NC breweries; Biden targets crypto,-0.103,0.0,0.938,0.063,0.8681310415267944,0.04052652046084404,0.09134244173765182
+USA Today publisher Gannett says it unintentionally gave advertisers incorrect information,0.0,0.0,1.0,0.0,0.012908769771456718,0.9422042965888977,0.04488690569996834
+Oatly Gains on Strong Outlook as Plant-Based Milk Gets More Fans,0.961,0.094,0.877,0.03,0.9431648254394531,0.023861601948738098,0.0329735241830349
+"Ukraine Peace Hopes, Russian Chaos, Apple Launches - What's Moving Markets",-0.989,0.046,0.867,0.088,0.059420980513095856,0.056886427104473114,0.8836926221847534
+"McDonald's, Starbucks, Coca-Cola Pull Out of Russia",-0.402,0.0,0.847,0.153,0.018917476758360863,0.6677350997924805,0.31334739923477173

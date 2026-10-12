@@ -1,0 +1,3 @@
+Titles,Polarity,Positive,Neutral,Negative,Positive_BERT,Negative_BERT,Neutral_BERT
+Nasdaq January 2021 Volumes,0.96,0.094,0.865,0.042,0.026450265198946,0.04831887036561966,0.9252309203147888
+Nasdaq Agrees to Sell U.S. Fixed Income Business to Tradeweb Markets,0.997,0.094,0.875,0.031,0.1597544252872467,0.011608109809458256,0.8286374807357788

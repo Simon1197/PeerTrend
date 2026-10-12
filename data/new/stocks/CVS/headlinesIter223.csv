@@ -1,0 +1,8 @@
+Titles,Polarity,Positive,Neutral,Negative,Positive_BERT,Negative_BERT,Neutral_BERT
+"A jury held CVS, Walgreens, and Walmart liable for their role in the opioid crisis",0.0,0.0,1.0,0.0,0.06842514127492905,0.6977976560592651,0.2337772101163864
+Jury Finds Pharmacy Chains Contributed to Opioid Crisis,-0.128,0.131,0.726,0.143,0.06683196872472763,0.7766073346138,0.1565607190132141
+"Walmart, Major Pharmacy Chains Fueled Opioid Crisis, Jury Finds",-0.689,0.091,0.818,0.091,0.1335645616054535,0.34350818395614624,0.5229272842407227
+"UPDATE 1-U.S. jury says CVS, other pharmacy chains helped fuel opioid epidemic",-0.906,0.052,0.885,0.063,0.8452537059783936,0.03859647735953331,0.11614977568387985
+"CVS, other pharmacy chains found liable in their first trial over U.S. opioid epidemic",-0.922,0.043,0.89,0.067,0.1421540528535843,0.7276886701583862,0.13015730679035187
+CVS Health Completes Rollout of Time Delay Safes in All 851 Texas Pharmacies,0.998,0.145,0.815,0.04,0.6456865072250366,0.016438454389572144,0.33787500858306885
+Worried About a Market Crash? Here Are 3 Things You Can Do,-0.19,0.063,0.839,0.098,0.038363195955753326,0.04635839909315109,0.9152783751487732

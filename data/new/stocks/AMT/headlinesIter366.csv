@@ -1,0 +1,3 @@
+Titles,Polarity,Positive,Neutral,Negative,Positive_BERT,Negative_BERT,Neutral_BERT
+How Are REITs Performing Compared To The Rest Of The Market In 2022?,0.996,0.151,0.804,0.045,0.18581315875053406,0.486066073179245,0.32812076807022095
+Global REIT American Tower Is Poised for a Rally,0.743,0.17,0.736,0.095,0.4864336848258972,0.0631742998957634,0.45039206743240356

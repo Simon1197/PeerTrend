@@ -1,0 +1,5 @@
+Titles,Polarity,Positive,Neutral,Negative,Positive_BERT,Negative_BERT,Neutral_BERT
+10 Retirement Stocks to Buy After Age 50,0.999,0.124,0.819,0.057,0.03743201121687889,0.022892441600561142,0.9396755695343018
+Starbucks criticizes union leaders meeting at White House,-0.866,0.047,0.892,0.061,0.017246780917048454,0.8861100673675537,0.09664320200681686
+"At Starbucks, Third Place Is No Longer Gold",0.625,0.288,0.623,0.089,0.035606399178504944,0.04290284216403961,0.9214907884597778
+Recession Watch heats up as Fed moves to tamp down inflation: Morning Brief,0.995,0.1,0.828,0.072,0.15987178683280945,0.2167884260416031,0.623339831829071

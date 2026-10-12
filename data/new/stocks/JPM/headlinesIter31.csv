@@ -1,0 +1,4 @@
+Titles,Polarity,Positive,Neutral,Negative,Positive_BERT,Negative_BERT,Neutral_BERT
+Fed floats use of climate-related 'scenario' tests on financial system,-0.744,0.063,0.86,0.077,0.048769913613796234,0.02264430932700634,0.9285857677459717
+Fed floats use of climate-related 'scenario' tests on financial system,-0.744,0.063,0.86,0.077,0.048769913613796234,0.02264430932700634,0.9285857677459717
+Warren Buffett’s Top 10 Stock Picks,0.999,0.13,0.854,0.016,0.05871796980500221,0.02655874937772751,0.91472327709198

@@ -1,0 +1,3 @@
+Titles,Polarity,Positive,Neutral,Negative,Positive_BERT,Negative_BERT,Neutral_BERT
+Analysts Expect Faster Growth for Starbucks,0.998,0.137,0.847,0.016,0.929088294506073,0.013331490568816662,0.05758025869727135
+Starbucks' (SBUX) Expansion Efforts to Drive Growth in 2022,0.999,0.153,0.847,0.0,0.9283917546272278,0.0107992859557271,0.06080903485417366

@@ -1,0 +1,4 @@
+Titles,Polarity,Positive,Neutral,Negative,Positive_BERT,Negative_BERT,Neutral_BERT
+"Was The Smart Money Right About Alnylam Pharmaceuticals, Inc. (ALNY)?",0.999,0.112,0.868,0.02,0.04612909257411957,0.04985007271170616,0.9040207862854004
+"Were Hedge Funds Right About Bio-Rad Laboratories, Inc. (BIO)?",0.999,0.139,0.833,0.028,0.04356865957379341,0.07022049278020859,0.8862108588218689
+Bio-Rad (BIO) to Report Q4 Earnings: What's in the Cards?,0.999,0.142,0.849,0.009,0.02881745994091034,0.04516911506652832,0.9260134100914001

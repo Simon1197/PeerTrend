@@ -1,0 +1,6 @@
+Titles,Polarity,Positive,Neutral,Negative,Positive_BERT,Negative_BERT,Neutral_BERT
+"Fidelity School Street Trust Buys Newmont Corp, Wheaton Precious Metals Corp, DHT Holdings Inc, ...",0.996,0.089,0.901,0.009,0.06606505066156387,0.012614050880074501,0.9213208556175232
+Major tech companies struggle to plug holes in logging software,-0.942,0.072,0.82,0.108,0.013833316043019295,0.9322069883346558,0.05395970493555069
+"HSBC And IBM Successfully Design And Test Interoperable Multi-Ledger Central Bank Digital Currency, Securities And Foreign Exchange Settlement Capability",0.995,0.114,0.882,0.004,0.852921187877655,0.007664623204618692,0.13941416144371033
+IBM Watson Health Helps Enterprises Implement COVID-19 Testing,0.997,0.152,0.825,0.022,0.2317323535680771,0.00795937143266201,0.7603082656860352
+"Point72 Asset Management Buys International Business Machines Corp, Activision Blizzard Inc, ...",0.999,0.062,0.932,0.005,0.056429386138916016,0.015334343537688255,0.9282363057136536

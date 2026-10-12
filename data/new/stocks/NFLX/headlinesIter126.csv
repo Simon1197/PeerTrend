@@ -1,0 +1,5 @@
+Titles,Polarity,Positive,Neutral,Negative,Positive_BERT,Negative_BERT,Neutral_BERT
+Apple stock is on fire but will it last?,0.989,0.086,0.898,0.016,0.03686777874827385,0.20566873252391815,0.7574634552001953
+"Marion Cotillard, Jodie Foster lead Cannes glamour in red carpet return",0.989,0.1,0.889,0.01,0.06353259831666946,0.026215417310595512,0.9102519750595093
+"Channel 4 needs new owner to take on Netflix and Amazon, say ministers",0.993,0.118,0.85,0.032,0.14525331556797028,0.009548287838697433,0.8451984524726868
+5 Stocks With High ROE to Buy as Markets Rebound on Jobs Data,0.999,0.159,0.826,0.015,0.46492260694503784,0.43957290053367615,0.09550444781780243

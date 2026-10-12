@@ -1,0 +1,5 @@
+Titles,Polarity,Positive,Neutral,Negative,Positive_BERT,Negative_BERT,Neutral_BERT
+10 Web 3.0 Stocks to Buy and Hold for Long Term,1.0,0.115,0.866,0.02,0.08220168948173523,0.014086990617215633,0.9037113189697266
+Tech workers urge companies to join Ukraine's digital blockade of Russia,-0.958,0.048,0.888,0.063,0.08299625664949417,0.4545770287513733,0.46242669224739075
+FOCUS-Tech workers urge companies to join Ukraine's digital blockade of Russia,-0.958,0.048,0.889,0.063,0.14011193811893463,0.3484051823616028,0.5114828944206238
+IBM Works with Discover to Co-Create Technology Solutions and Migrate to a Hybrid Cloud Platform,0.988,0.133,0.856,0.011,0.7313163876533508,0.007265350315719843,0.2614182233810425

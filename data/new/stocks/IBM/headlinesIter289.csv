@@ -1,0 +1,2 @@
+Titles,Polarity,Positive,Neutral,Negative,Positive_BERT,Negative_BERT,Neutral_BERT
+Where did IBM go wrong with Watson Health?,0.151,0.119,0.813,0.069,0.026026137173175812,0.30773645639419556,0.6662373542785645

@@ -1,0 +1,30 @@
+Titles,Polarity,Positive,Neutral,Negative,Positive_BERT,Negative_BERT,Neutral_BERT
+How the Bay Area's top 25 public companies performed in January 2022,0.74,0.194,0.806,0.0,0.04690703749656677,0.05744175985455513,0.8956511616706848
+"FNY Investment Advisers, LLC Buys Terminix Global Holdings Inc, Alibaba Group Holding, Byrna ...",0.995,0.037,0.959,0.004,0.08071018010377884,0.011535970494151115,0.9077538847923279
+"D.B. Root &amp; Company, LLC Buys JPMorgan Core Plus Bond ETF, Barrick Gold Corp, Harsco Corp, ...",0.996,0.06,0.932,0.008,0.159264475107193,0.010393401607871056,0.830342173576355
+"Regis Management CO LLC Buys Netflix Inc, Spotify Technology SA, Amarin Corp PLC, Sells Apple ...",0.984,0.063,0.926,0.01,0.10393085330724716,0.011777358129620552,0.8842918276786804
+Why Netflix Is Up (Again) Today,0.0,0.0,1.0,0.0,0.21773339807987213,0.05065913498401642,0.7316074371337891
+Should you invest in the stock market after a brutal January?,-0.943,0.032,0.905,0.064,0.06627852469682693,0.026010580360889435,0.9077108502388
+Netflix Invests in Gaming as Subscriber Acquisition Drags,0.922,0.147,0.833,0.02,0.08958423137664795,0.26908645033836365,0.641329288482666
+"Apple stock ‘dwarfs anything else on the table,’ market strategist says",0.273,0.07,0.93,0.0,0.12059145420789719,0.024756761267781258,0.8546517491340637
+"Gitterman Wealth Management, LLC Buys Independence Realty Trust Inc, NextEra Energy Inc, ...",0.999,0.135,0.862,0.003,0.08205660432577133,0.013180390931665897,0.9047630429267883
+"Field &amp; Main Bank Buys iShares MSCI Emerging Markets ETF, Devon Energy Corp, S&amp;P MidCap ...",0.996,0.065,0.931,0.004,0.14931699633598328,0.009496537037193775,0.8411865234375
+Winter Olympics will be behind paywall on the Peacock streaming service,0.34,0.104,0.844,0.052,0.025047555565834045,0.03448353707790375,0.9404688477516174
+Why Apollo is making a $760 million investment in 'Dune' studio Legendary Entertainment,0.318,0.056,0.915,0.03,0.052590738981962204,0.013961146585643291,0.9334481358528137
+Facebook Parent Meta Attempting to Break Out,0.296,0.099,0.901,0.0,0.016502385959029198,0.8776931762695312,0.10580436885356903
+"January yielded ‘healthy correction’ for tech stocks, analyst says",0.572,0.148,0.852,0.0,0.8618785738945007,0.1181839182972908,0.019937587901949883
+"Peloton Stock Looks Cheap Compared to Netflix, but There's a Good Reason Why",0.686,0.098,0.902,0.0,0.26924267411231995,0.02356545254588127,0.7071918845176697
+7 Reeling Tech Stocks to Pick Up for a Sizable Discount,0.984,0.115,0.784,0.101,0.9191373586654663,0.03657885640859604,0.04428377002477646
+"Alphinity Investment Management Pty Ltd Buys Accenture PLC, PepsiCo Inc, Merck Inc, Sells ...",0.991,0.051,0.942,0.007,0.09076032042503357,0.011908470652997494,0.897331178188324
+"James Hambro &amp; Partners Buys Netflix Inc, Pool Corp, Union Pacific Corp, Sells Comcast ...",0.989,0.051,0.944,0.005,0.11130879074335098,0.00975639559328556,0.8789348006248474
+Disney or Netflix: Who Will Win the Streaming Wars?,0.989,0.06,0.919,0.021,0.03446577116847038,0.037284355610609055,0.9282498955726624
+"UPDATE 2-AT&amp;T to spin off WarnerMedia in $43-bln Discovery merger, cuts dividend",0.983,0.122,0.822,0.056,0.023222602903842926,0.9109709858894348,0.06580638140439987
+"3 Reasons to Buy Netflix, 1 Reason to Sell",-0.201,0.053,0.863,0.084,0.03717449679970741,0.022050419822335243,0.9407750368118286
+CORRECTED-UPDATE 1-AT&amp;T to spin off WarnerMedia in $43 billion Discovery media merger,0.988,0.12,0.856,0.024,0.02255949378013611,0.17575576901435852,0.8016847372055054
+Is Netflix's Foray Into Video Games a Giant Misstep?,0.511,0.07,0.93,0.0,0.029385440051555634,0.6471854448318481,0.32342907786369324
+AT&amp;T to spin off WarnerMedia in $43 billion Discovery media merger,0.982,0.137,0.863,0.0,0.020266350358724594,0.07368934899568558,0.9060442447662354
+3 Top Stocks to Buy During a Sell-Off,0.66,0.282,0.554,0.164,0.08843838423490524,0.04770278558135033,0.8638588190078735
+AT&amp;T Falls on Nearly Halving Dividend as WarnerMedia Spinoff Nears,0.649,0.057,0.903,0.039,0.011922858655452728,0.9671332240104675,0.020943954586982727
+"Buy the Dip: Crypto, Tesla, AMC, Netflix",0.494,0.08,0.876,0.045,0.034526895731687546,0.021175887435674667,0.9442972540855408
+Nasdaq narrowly avoids worst-ever January,-0.128,0.053,0.892,0.054,0.03503067418932915,0.885570228099823,0.07939909398555756
+Netflix stock has best day in a year as analysts say subscriber slowdown doesn’t tell the full story,0.751,0.211,0.789,0.0,0.03739137947559357,0.946451723575592,0.01615688018500805

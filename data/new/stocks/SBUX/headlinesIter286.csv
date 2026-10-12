@@ -1,0 +1,8 @@
+Titles,Polarity,Positive,Neutral,Negative,Positive_BERT,Negative_BERT,Neutral_BERT
+Starbucks Workers Vote to Form Union at Arizona Cafe,0.273,0.095,0.905,0.0,0.09686733782291412,0.2895159125328064,0.6136167645454407
+UPDATE 1-Workers at an Arizona cafe Starbucks win union drive,0.71,0.099,0.82,0.081,0.1524827629327774,0.8098497986793518,0.03766743838787079
+Workers at an Arizona cafe Starbucks win union drive,0.71,0.101,0.816,0.083,0.09048015624284744,0.809055745601654,0.10046404600143433
+Workers at an Arizona Starbucks cafe win union drive,0.98,0.114,0.837,0.049,0.0612482875585556,0.8624587655067444,0.07629285752773285
+"Starbucks Union Wins Vote in Arizona, Expanding Labor Foothold",-0.685,0.057,0.874,0.068,0.9374004006385803,0.026912307366728783,0.035687293857336044
+Why grocery curbside pickup will outlast delivery,0.0,0.0,1.0,0.0,0.0569426566362381,0.08238419145345688,0.860673189163208
+Russian Troops Advance on Kyiv; Talks Are on the Table,0.422,0.113,0.887,0.0,0.054578136652708054,0.11758753657341003,0.8278343081474304

@@ -1,0 +1,3 @@
+Titles,Polarity,Positive,Neutral,Negative,Positive_BERT,Negative_BERT,Neutral_BERT
+IBM’s Patent Income Slips as Companies Resist ‘Godfather’ Deals,0.998,0.103,0.844,0.053,0.011999338865280151,0.9624376893043518,0.025563005357980728
+"Dow Jones Futures: Rising Treasury Yields Hit Tech Stocks After Microsoft, Google Flash Buy Signals; Vaccine Maker Spikes",0.202,0.087,0.913,0.0,0.4171712100505829,0.4905239939689636,0.09230484068393707

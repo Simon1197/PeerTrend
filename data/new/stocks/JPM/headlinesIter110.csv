@@ -1,0 +1,9 @@
+Titles,Polarity,Positive,Neutral,Negative,Positive_BERT,Negative_BERT,Neutral_BERT
+Breaking down the best credit card reward offerings,0.735,0.212,0.788,0.0,0.08169908076524734,0.0635710060596466,0.8547298908233643
+Chinese Ride-Hailing Firm Didi Reveals $1.6 Billion Loss in IPO Filing,0.95,0.067,0.926,0.008,0.008741533383727074,0.9640934467315674,0.027165094390511513
+"Amazon Reportedly Fielding Credit Card Issuer Bids From American Express, Synchrony",0.772,0.098,0.902,0.0,0.7667043209075928,0.025776764377951622,0.20751887559890747
+"Amazon Reportedly Fielding Credit Card Issuer Bids From American Express, Synchrony",0.772,0.098,0.902,0.0,0.7667043209075928,0.025776764377951622,0.20751887559890747
+10 Best Stocks to Buy According to Highbridge Capital,0.999,0.106,0.88,0.014,0.15270444750785828,0.013691253028810024,0.8336042761802673
+10 Best Stocks to Buy According to Highbridge Capital,0.999,0.106,0.88,0.014,0.15270444750785828,0.013691253028810024,0.8336042761802673
+Women Presidents' Organization and JPMorgan Chase Commercial Banking Seek Nominations for the 50 Fastest Growing Women-Owned and/or Led Companies of 2021,0.998,0.171,0.82,0.009,0.389807790517807,0.009992851875722408,0.6001993417739868
+"U.S. CPI, ECB Meeting, Bitcoin and GameStop - What's Moving Markets",0.934,0.081,0.848,0.071,0.040055107325315475,0.05015489086508751,0.9097900390625

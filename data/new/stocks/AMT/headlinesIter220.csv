@@ -1,0 +1,4 @@
+Titles,Polarity,Positive,Neutral,Negative,Positive_BERT,Negative_BERT,Neutral_BERT
+(COR): Johnson Fistel Investigates Proposed Sale of CoreSite Realty Corporation; Are Shareholders Getting a Fair Deal?,0.954,0.116,0.855,0.029,0.10820190608501434,0.013523167930543423,0.8782749772071838
+(COR): Johnson Fistel Investigates Proposed Sale of CoreSite Realty Corporation; Are Shareholders Getting a Fair Deal?,0.954,0.116,0.854,0.029,0.10820190608501434,0.013523167930543423,0.8782749772071838
+"CORESITE REALTY INVESTOR ALERT BY THE FORMER ATTORNEY GENERAL OF LOUISIANA: Kahn Swick &amp; Foti, LLC Investigates Adequacy of Price and Process in Proposed Sale of CoreSite Realty Corporation - COR",0.938,0.084,0.916,0.0,0.03402305021882057,0.020625360310077667,0.9453516602516174

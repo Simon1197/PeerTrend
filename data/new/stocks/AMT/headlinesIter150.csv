@@ -1,0 +1,5 @@
+Titles,Polarity,Positive,Neutral,Negative,Positive_BERT,Negative_BERT,Neutral_BERT
+10 Real Estate Stocks that Pay Monthly Dividends,1.0,0.11,0.857,0.033,0.025186972692608833,0.036451555788517,0.9383614659309387
+Were Hedge Funds Right About General Electric Company (GE)?,0.997,0.09,0.885,0.025,0.04777362942695618,0.08328855037689209,0.8689378499984741
+"Were Hedge Funds Right About Goldman Sachs Group, Inc. (GS)?",0.997,0.092,0.9,0.009,0.04424116015434265,0.07895597815513611,0.8768028616905212
+Did You Participate In Any Of American Tower Corporation (REIT)'s (NYSE:AMT) Fantastic 167% Return ?,0.998,0.164,0.801,0.036,0.0947759822010994,0.011575854383409023,0.8936481475830078

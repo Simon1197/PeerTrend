@@ -1,0 +1,3 @@
+Titles,Polarity,Positive,Neutral,Negative,Positive_BERT,Negative_BERT,Neutral_BERT
+Is Starbucks a Great Dividend Stock?,0.382,0.069,0.931,0,0.1405663639307022,0.010669291950762272,0.8487643599510193
+I'm Buying These 3 Resilient Stocks During the Bear Market,0.153,0.082,0.918,0,0.2299278974533081,0.0162507314234972,0.7538213729858398

@@ -1,0 +1,13 @@
+Titles,Polarity,Positive,Neutral,Negative,Positive_BERT,Negative_BERT,Neutral_BERT
+Adobe’s sinking stock and bright business prospects diverge — investors should take note,0.361,0.067,0.933,0.0,0.027879051864147186,0.9059406518936157,0.06618025153875351
+10 Stocks On Investors’ Radar After Posting Their Financial Results,0.997,0.101,0.87,0.029,0.15506084263324738,0.3515279293060303,0.49341118335723877
+"Adobe (ADBE) Q4 Earnings &amp; Revenues Beat Estimates, Rise Y/Y",0.999,0.138,0.848,0.014,0.9397456049919128,0.03332594409584999,0.026928475126624107
+"Stock Market News for Dec 17, 2021",0.994,0.096,0.859,0.045,0.022149480879306793,0.07018466293811798,0.9076658487319946
+10 Dividend Stocks to Buy According to Billionaire Jim Simons’ Hedge Fund,0.999,0.102,0.866,0.032,0.08930794149637222,0.01893048733472824,0.8917615413665771
+"Dow Jones Futures Fall, Tech Sell-Off Continues In Big Test For Market Rally; Rivian Dives, Tesla Nears Round Trip",0.178,0.078,0.922,0.0,0.040808700025081635,0.9288716912269592,0.030319616198539734
+"Dow Jones Futures Dip, Tech Retreat Continues In Big Test For Market Rally; Rivian Dives, Tesla Nears Round Trip",0.178,0.078,0.922,0.0,0.047695502638816833,0.9056010842323303,0.04670343175530434
+Analysts Slash Adobe Price Target Post Q4 Results,0.296,0.082,0.834,0.084,0.007959251292049885,0.9537725448608398,0.03826815262436867
+Adobe Systems (ADBE) Surpasses Q4 Earnings and Revenue Estimates,0.995,0.097,0.897,0.005,0.9565169811248779,0.020498281344771385,0.022984681650996208
+Adobe Stock Is Now Down Nearly 20% From Its Highs. Is It a Buy?,0.7,0.212,0.731,0.057,0.009866314008831978,0.942681610584259,0.047452036291360855
+"Dow Jones Futures: What The Tech Sell-Off Means For The Market Rally; Rivian Dives, FedEx Rises Late",0.0,0.0,1.0,0.0,0.6280162930488586,0.15971186757087708,0.21227188408374786
+"Dow Jones Futures: Apple, Tesla Lead Tech Beatdown; Rivian Dives Late, FedEx Rises",0.0,0.0,1.0,0.0,0.5612538456916809,0.23201458156108856,0.2067316174507141

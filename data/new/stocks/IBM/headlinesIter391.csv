@@ -1,0 +1,4 @@
+Titles,Polarity,Positive,Neutral,Negative,Positive_BERT,Negative_BERT,Neutral_BERT
+"Microsoft Approached Google, Oracle, Other Cloud Providers To Pitch Multi-Cloud Service Providing To US: WSJ",0.991,0.148,0.824,0.028,0.7124622464179993,0.00805800873786211,0.2794797420501709
+"Stocks: Tech leads gains, home builders fall, Sherwin-Williams sinks",0.0,0.0,1.0,0.0,0.056143149733543396,0.8765010833740234,0.0673556998372078
+IBM Report: Consumers Pay the Price as Data Breach Costs Reach All-Time High,0.985,0.095,0.836,0.069,0.11192300170660019,0.5654568076133728,0.3226202130317688

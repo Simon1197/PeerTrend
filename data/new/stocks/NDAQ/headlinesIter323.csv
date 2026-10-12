@@ -1,0 +1,3 @@
+Titles,Polarity,Positive,Neutral,Negative,Positive_BERT,Negative_BERT,Neutral_BERT
+Is a Beat in Store for Nasdaq (NDAQ) This Earnings Season?,0.998,0.109,0.878,0.013,0.1030036062002182,0.03149696812033653,0.8654993772506714
+Should You Buy Nasdaq (NDAQ) Ahead of Earnings?,0.997,0.188,0.812,0.0,0.04678211733698845,0.02214762382209301,0.9310702681541443

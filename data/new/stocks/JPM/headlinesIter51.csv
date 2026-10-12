@@ -1,0 +1,8 @@
+Titles,Polarity,Positive,Neutral,Negative,Positive_BERT,Negative_BERT,Neutral_BERT
+Credit card debt is 13% below pre-pandemic high,0.026,0.1,0.805,0.096,0.25542977452278137,0.5691604614257812,0.17540979385375977
+March Madness on Wall Street: stocks to watch,0.077,0.073,0.862,0.066,0.04287558048963547,0.05664034187793732,0.9004840850830078
+March Madness on Wall Street: stocks to watch,0.077,0.073,0.862,0.066,0.04287558048963547,0.05664034187793732,0.9004840850830078
+"Google will spend $7 billion and add 10,000+ jobs in 2021: Alphabet CFO Ruth Porat",0.998,0.125,0.871,0.005,0.10618305206298828,0.01404589507728815,0.8797710537910461
+"CFOs optimistic but expect fewer workers, less office space in 2021: Deloitte survey",0.908,0.069,0.894,0.037,0.054640352725982666,0.5987205505371094,0.34663912653923035
+"JPMorgan, Goldman Hit All-Time Highs as Dovish Fed Juices Bank Profits",0.671,0.193,0.807,0.0,0.5893134474754333,0.1549459993839264,0.25574055314064026
+Williams-Sonoma Jumps As Home Cooking Trend to Continue,0.981,0.137,0.863,0.0,0.9323090314865112,0.02004975453019142,0.047641199082136154

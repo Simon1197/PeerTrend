@@ -1,0 +1,5 @@
+Titles,Polarity,Positive,Neutral,Negative,Positive_BERT,Negative_BERT,Neutral_BERT
+Intel CEO: 'There is competitive fun going on with Apple',0.998,0.176,0.815,0.009,0.3552088141441345,0.027006009593605995,0.6177851557731628
+Intel (INTC) Announces $20B Investment to Rev Up Manufacturing,0.998,0.103,0.881,0.016,0.7374309301376343,0.012405281886458397,0.2501637637615204
+What’s behind Intel’s $20 billion plan,0.0,0.0,1.0,0.0,0.03013330139219761,0.05544845387339592,0.9144182801246643
+IBM Launches New and Enhanced Services to Help Simplify Security for Hybrid Cloud,0.999,0.217,0.744,0.039,0.9045291543006897,0.007787150330841541,0.08768366277217865

@@ -1,0 +1,2 @@
+Titles,Polarity,Positive,Neutral,Negative,Positive_BERT,Negative_BERT,Neutral_BERT
+Should You Buy Electronic Arts Stock?,0.963,0.271,0.729,0,0.0363612174987793,0.02640216052532196,0.9372366070747375

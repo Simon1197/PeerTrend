@@ -1,0 +1,5 @@
+Titles,Polarity,Positive,Neutral,Negative,Positive_BERT,Negative_BERT,Neutral_BERT
+"Banking giant eyes new Dulles airport lounge, following Capital One",0.422,0.035,0.965,0.0,0.07704373449087143,0.01650223508477211,0.9064539670944214
+JPMorgan and Goldman are still top dogs in investment banking but business shrinks significantly in 2022,0.0,0.0,1.0,0.0,0.00814669206738472,0.9667745232582092,0.02507880888879299
+10 Stocks That Benefit From Interest Rate Hikes,0.999,0.106,0.858,0.036,0.18480320274829865,0.015891823917627335,0.7993049621582031
+A JPMorgan Chase &amp; Co. (NYSE:JPM) insider increased their holdings by 0.5% last year,0.997,0.134,0.84,0.025,0.9522082209587097,0.01928507164120674,0.028506748378276825

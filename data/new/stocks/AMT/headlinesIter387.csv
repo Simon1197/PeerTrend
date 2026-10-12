@@ -1,0 +1,4 @@
+Titles,Polarity,Positive,Neutral,Negative,Positive_BERT,Negative_BERT,Neutral_BERT
+American Tower Corporation Releases 2021 Sustainability Report,0.995,0.116,0.873,0.011,0.030333008617162704,0.02879069373011589,0.9408762454986572
+2 REITs That Are Way More Resilient Than Tech Stocks,0.477,0.061,0.939,0.0,0.546133816242218,0.013143204152584076,0.4407229721546173
+Want to Get Richer? Invest in These Stocks and Wait 10 Years.,0.791,0.154,0.807,0.039,0.07188320904970169,0.01656077243387699,0.9115560054779053

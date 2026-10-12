@@ -1,0 +1,3 @@
+Titles,Polarity,Positive,Neutral,Negative,Positive_BERT,Negative_BERT,Neutral_BERT
+Where to Invest $100 Right Now,0.908,0.206,0.765,0.029,0.03344324603676796,0.025724681094288826,0.9408320188522339
+Is Schwab MarketTrack Allocation Equity Portfolio (SWEGX) a Strong Mutual Fund Pick Right Now?,0.992,0.099,0.868,0.033,0.31425654888153076,0.011187847703695297,0.6745555996894836

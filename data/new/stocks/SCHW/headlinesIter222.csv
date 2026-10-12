@@ -1,0 +1,4 @@
+Titles,Polarity,Positive,Neutral,Negative,Positive_BERT,Negative_BERT,Neutral_BERT
+"Biden Keeps Powell as Fed Chief, Elevates Brainard to Vice Chair",0.81,0.078,0.868,0.053,0.09191109985113144,0.051489390432834625,0.8565995097160339
+AmEx Pitched Business Customers a Tax Break That Doesn’t Add Up,0.477,0.205,0.795,0.0,0.22903433442115784,0.09911227226257324,0.6718533635139465
+"LPL Financial (LPLA) October Metrics Rise, Stock Down 1.5%",0.993,0.111,0.889,0.0,0.014080895110964775,0.9713284373283386,0.014590664766728878

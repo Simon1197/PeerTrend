@@ -1,0 +1,2 @@
+Titles,Polarity,Positive,Neutral,Negative,Positive_BERT,Negative_BERT,Neutral_BERT
+Better Buy: VICI Properties vs. VEREIT,0.477,0.135,0.804,0.061,0.5733948349952698,0.04321036860346794,0.3833948075771332

@@ -1,0 +1,5 @@
+Titles,Polarity,Positive,Neutral,Negative,Positive_BERT,Negative_BERT,Neutral_BERT
+Here is What Hedge Funds Think About Insulet Corporation (PODD),0.999,0.119,0.858,0.023,0.027647413313388824,0.03174758702516556,0.9406049847602844
+Here is What Hedge Funds Think About Insulet Corporation (PODD),0.999,0.119,0.858,0.023,0.027647413313388824,0.03174758702516556,0.9406049847602844
+Hedge Funds Aren’t Crazy About Quest Diagnostics Incorporated (DGX) Anymore,0.999,0.113,0.866,0.021,0.048390913754701614,0.023395799100399017,0.9282132983207703
+Hedge Funds Aren’t Crazy About Quest Diagnostics Incorporated (DGX) Anymore,0.999,0.113,0.866,0.021,0.04839093238115311,0.023395808413624763,0.9282131791114807

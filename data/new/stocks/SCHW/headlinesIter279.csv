@@ -1,0 +1,5 @@
+Titles,Polarity,Positive,Neutral,Negative,Positive_BERT,Negative_BERT,Neutral_BERT
+"Fidelity (FIS) Q4 Earnings Beat Estimates, Revenues Rise Y/Y",0.999,0.149,0.829,0.021,0.9484364986419678,0.024485178291797638,0.027078356593847275
+Most traders believe meme stocks will impact markets: Charles Schwab,0.95,0.053,0.932,0.014,0.021544454619288445,0.6462234854698181,0.3322320580482483
+Schwab (SCHW) January Client Assets Up Y/Y on Market Volatility,0.995,0.104,0.893,0.003,0.921667754650116,0.05497989431023598,0.02335234172642231
+Solving the Income Challenge,1.0,0.21,0.765,0.025,0.09573470056056976,0.05857903137803078,0.8456862568855286

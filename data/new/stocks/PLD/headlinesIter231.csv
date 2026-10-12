@@ -1,0 +1,5 @@
+Titles,Polarity,Positive,Neutral,Negative,Positive_BERT,Negative_BERT,Neutral_BERT
+Hedge Funds Are Dumping Booking Holdings Inc. (BKNG),0.996,0.101,0.871,0.027,0.008650151081383228,0.9513533711433411,0.03999646380543709
+Will Industrial Real Estate Stay On Top in 2022?,0.0,0.0,1.0,0.0,0.1790168434381485,0.011413988657295704,0.8095691204071045
+Cool Digs: Prologis opens new Columbia office after last year's $13B merger,0.0,0.0,1.0,0.0,0.35257238149642944,0.023018646985292435,0.6244089603424072
+South Florida real estate projects in the pipeline for the week of Dec. 3,0.296,0.042,0.958,0.0,0.04702984169125557,0.033452145755290985,0.919517993927002

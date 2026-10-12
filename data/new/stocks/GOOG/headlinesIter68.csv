@@ -1,0 +1,13 @@
+Titles,Polarity,Positive,Neutral,Negative,Positive_BERT,Negative_BERT,Neutral_BERT
+Microsoft to Acquire Nuance for $19.6 Billion in Health-Care Bet,0.999,0.124,0.871,0.005,0.09785889089107513,0.010689716786146164,0.8914514183998108
+Biden Reassures Chip Summit of Bipartisan Support for Funds,0.988,0.086,0.872,0.042,0.808613657951355,0.0323345884680748,0.15905173122882843
+Microsoft's $19.7B Nuance deal shows it's going after the 'golden ticket' of health care,0.999,0.16,0.82,0.02,0.7747810482978821,0.010157483629882336,0.21506145596504211
+"Nvidia to Make Server Processor, Targets Intel Profit Center",0.998,0.113,0.875,0.011,0.5716785788536072,0.12011654675006866,0.3082048296928406
+White House virtual summit to focus on global chip shortage,-0.25,0.0,0.953,0.047,0.13880491256713867,0.011100776493549347,0.8500942587852478
+The 5 best budget smartphones under $500,0.994,0.088,0.872,0.04,0.5412998795509338,0.03462718799710274,0.42407283186912537
+Apple Working On Smart-Home Ecosystem Efforts To Gain Market Share: Bloomberg,0.991,0.116,0.87,0.014,0.5886088013648987,0.011250477284193039,0.4001407325267792
+Is Google Stock A Buy? Internet Search Giant Could Finally Be Best FANG Stock In 2021,0.382,0.088,0.912,0.0,0.19246496260166168,0.010407072491943836,0.7971279621124268
+Why stocks are at a record even with the dark cloud of higher taxes hanging overhead,0.995,0.114,0.847,0.039,0.24452506005764008,0.11119869351387024,0.6442762613296509
+"Apple Working on Combined TV Box, Speaker to Revive Home Efforts",0.997,0.141,0.843,0.017,0.43606045842170715,0.00982869416475296,0.5541108250617981
+Oracle’s Years-Long Washington Offense Ends in Trio of Defeats,0.995,0.097,0.85,0.053,0.19030055403709412,0.03552348166704178,0.7741759419441223
+Microsoft Makes Big Bet on Health-Care AI Technology With Nuance,0.997,0.101,0.89,0.009,0.3158395290374756,0.016798531636595726,0.6673619151115417

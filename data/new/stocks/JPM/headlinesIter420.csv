@@ -1,0 +1,7 @@
+Titles,Polarity,Positive,Neutral,Negative,Positive_BERT,Negative_BERT,Neutral_BERT
+‘Worst Kept Secret’ Apple Event Still Gets Attention: Tech Watch,0.852,0.078,0.859,0.063,0.05677427724003792,0.03388101980090141,0.9093447327613831
+Preferred stocks can offer hidden opportunities for dividend investors. Just look at this JPMorgan Chase example.,0.727,0.323,0.677,0.0,0.05932788923382759,0.022995321080088615,0.9176767468452454
+5 ETFs That Were Most Loved by Investors Last Week,0.982,0.095,0.856,0.049,0.13618211448192596,0.013918614014983177,0.8498992919921875
+J.P. Morgan Wealth Management Appoints New Chief Marketing Officer,0.994,0.107,0.879,0.013,0.07198335975408554,0.16913923621177673,0.7588773965835571
+10 Best Cheap Stocks to Buy Now,0.999,0.127,0.842,0.031,0.09596086293458939,0.01923101395368576,0.8848080635070801
+"J2 Ventures Brings on Notable Investment From JPMorgan Chase &amp; Co., Exceeding Target Raise",0.998,0.156,0.836,0.008,0.9502100348472595,0.017489157617092133,0.032300807535648346

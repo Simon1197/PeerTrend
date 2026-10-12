@@ -1,0 +1,2 @@
+Titles,Polarity,Positive,Neutral,Negative,Positive_BERT,Negative_BERT,Neutral_BERT
+What CVS and Walgreens stand to gain from the vaccine rollout,0.998,0.127,0.848,0.026,0.12233063578605652,0.011966381222009659,0.8657029867172241

@@ -1,0 +1,13 @@
+Titles,Polarity,Positive,Neutral,Negative,Positive_BERT,Negative_BERT,Neutral_BERT
+This Metric Is Lifting Electronic Arts to New Highs,0.848,0.177,0.78,0.042,0.9370802044868469,0.013065561652183533,0.04985419660806656
+Disney vs. Netflix: Which Company Deserves Your Cash?,0.999,0.158,0.779,0.063,0.05351776257157326,0.045632220804691315,0.9008499979972839
+Here's why meme stocks are hinting at another flashy rally for `junk stocks`,0.954,0.073,0.89,0.038,0.3403950035572052,0.08992046862840652,0.5696845054626465
+Netflix has ‘a massive lead in product’ despite stock woes: Expert,0.999,0.162,0.797,0.04,0.8616508841514587,0.009761465713381767,0.12858761847019196
+Is Spotify a Stock to Buy After the Tech Wreck?,0.98,0.092,0.874,0.034,0.058653879910707474,0.026741933077573776,0.9146041870117188
+"Netflix tells employees, ‘You may need to work on titles you perceive to be harmful’",0.093,0.1,0.777,0.123,0.018817447125911713,0.6214881539344788,0.35969436168670654
+Is Disney Stock a Buy Despite Earnings and Revenue Miss?,0.98,0.109,0.823,0.068,0.26964154839515686,0.2674773931503296,0.46288105845451355
+Why Roku Stock Jumped 11% Today,-0.572,0.0,0.896,0.104,0.8547893762588501,0.025749633088707924,0.11946098506450653
+Netflix tells ‘woke’ staff to tolerate diverse opinions or find new jobs,-0.308,0.051,0.89,0.06,0.06037132069468498,0.03260068595409393,0.9070279598236084
+"DEADLINE ALERT for NFLX, MULN, AMZN, and ARQQ: The Law Offices of Frank R. Cruz Reminds Investors of Class Actions on Behalf of Shareholders",0.95,0.09,0.838,0.072,0.025258531793951988,0.40325266122817993,0.5714888572692871
+Airbnb CEO on tech stocks crash: 'This might be the end of a moment',0.55,0.032,0.943,0.025,0.01671326346695423,0.8557576537132263,0.12752901017665863
+"Disney Makes Gains Against Netflix, Adds 9 Million Streaming Subscribers",0.296,0.137,0.768,0.096,0.924849808216095,0.02206493355333805,0.05308530852198601

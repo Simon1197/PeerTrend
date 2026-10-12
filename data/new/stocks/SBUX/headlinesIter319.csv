@@ -1,0 +1,4 @@
+Titles,Polarity,Positive,Neutral,Negative,Positive_BERT,Negative_BERT,Neutral_BERT
+Starbucks Prepares to Expand Worker Benefits That Might Exclude Unionized Staff,0.052,0.108,0.792,0.1,0.6520058512687683,0.2273196130990982,0.1206744983792305
+Westerville Starbucks workers join national union effort,0.0,0.0,1.0,0.0,0.0945122241973877,0.3978072702884674,0.5076805353164673
+2 Stocks to Buy While They Are on Sale,0.662,0.193,0.743,0.064,0.041522398591041565,0.02255469746887684,0.9359229207038879

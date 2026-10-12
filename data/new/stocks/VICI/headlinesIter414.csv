@@ -1,0 +1,4 @@
+Titles,Polarity,Positive,Neutral,Negative,Positive_BERT,Negative_BERT,Neutral_BERT
+"VICI Properties Inc. to Acquire Rocky Gap Casino Resort and Lease to Century Casinos, Inc.",0.997,0.1,0.884,0.016,0.03878434747457504,0.015916256234049797,0.9452994465827942
+Golden Entertainment Enters Into Definitive Agreements to Sell Rocky Gap Casino Resort for $260 Million,0.993,0.107,0.845,0.048,0.6226123571395874,0.013403918594121933,0.36398372054100037
+Century Casinos Enters into Definitive Agreement to Acquire the Operations of Rocky Gap Casino Resort in Maryland,0.996,0.08,0.888,0.032,0.5337266325950623,0.011221416294574738,0.45505186915397644

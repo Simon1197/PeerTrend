@@ -1,0 +1,6 @@
+Titles,Polarity,Positive,Neutral,Negative,Positive_BERT,Negative_BERT,Neutral_BERT
+"Starbucks is an ‘affordable luxury,’ according to coffee pricing research",0.103,0.125,0.769,0.106,0.5750990509986877,0.00913528073579073,0.415765643119812
+Starbucks unlikely to face consumer backlash amid union battles: Analyst,-0.382,0.0,0.912,0.088,0.031467802822589874,0.9127885699272156,0.05574359372258186
+Starbucks accuses unions of unfair labor organizing practices,-0.691,0.0,0.749,0.251,0.011085032485425472,0.9349862933158875,0.05392865091562271
+Didi’s Fate in Limbo After Officials Object to Proposed Penalty,-0.657,0.078,0.84,0.082,0.039324868470430374,0.8375998735427856,0.12307517230510712
+The Smartest Stocks to Buy With $100 During the Market Sell-Off,0.0,0.0,1.0,0.0,0.2882726788520813,0.026164768263697624,0.6855625510215759

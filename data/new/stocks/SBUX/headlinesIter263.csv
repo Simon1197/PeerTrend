@@ -1,0 +1,6 @@
+Titles,Polarity,Positive,Neutral,Negative,Positive_BERT,Negative_BERT,Neutral_BERT
+Businesses like McDonald’s and Starbucks are cutting store hours because of the labor shortage and Omicron surge,0.938,0.075,0.868,0.057,0.007454069796949625,0.9659148454666138,0.026631135493516922
+What's in Store for CACI International's (CACI) Q2 Earnings?,0.997,0.124,0.876,0.0,0.04667092487215996,0.048918165266513824,0.9044108986854553
+"Five Things for Monday, including a Beast battle and a scrap flap",0.0,0.0,1.0,0.0,0.05455632507801056,0.03947325423359871,0.9059703946113586
+Notice any Portland Starbucks closures? Here's what the company says,-0.229,0.025,0.921,0.054,0.024651136249303818,0.18019191920757294,0.7951568961143494
+"Bond &amp; Devick Financial Network, Inc. ...",0.984,0.053,0.941,0.006,0.03179186210036278,0.021469099447131157,0.9467390775680542

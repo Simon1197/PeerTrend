@@ -1,0 +1,3 @@
+Titles,Polarity,Positive,Neutral,Negative,Positive_BERT,Negative_BERT,Neutral_BERT
+"Bellwether Advisors, LLC Buys Financial Select Sector SPDR, Consumer Discretionary Select ...",0.997,0.061,0.934,0.005,0.10706096142530441,0.009437315165996552,0.8835017681121826
+"Highland Capital Management, Llc Buys Lithia Motors Inc, The Kroger Co, Marvell Technology Inc, ...",0.995,0.05,0.947,0.003,0.07200801372528076,0.01396594475954771,0.9140260219573975

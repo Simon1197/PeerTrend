@@ -1,0 +1,6 @@
+Titles,Polarity,Positive,Neutral,Negative,Positive_BERT,Negative_BERT,Neutral_BERT
+IBM: Nearly 3 in 4 Mall-goers Eager to Return to Brick-and-Mortar,0.996,0.104,0.887,0.01,0.20662592351436615,0.017561396583914757,0.7758126854896545
+Hardware Stocks Are on Fire. Her’s why Morgan Stanley Sees More Gains Ahead.,0.077,0.053,0.947,0.0,0.3462725877761841,0.14183098077774048,0.5118964314460754
+IBM Cloud for Financial Services Supports Red Hat OpenShift,0.998,0.129,0.865,0.006,0.08455057442188263,0.011744722723960876,0.9037047028541565
+15 Best Dividend Stocks Right Now,1.0,0.119,0.849,0.032,0.07354505360126495,0.03148490935564041,0.8949700593948364
+"IBM Consumer Study Points to Potential Recovery of Retail and Travel Industries, as Consumers Receive the COVID-19 Vaccine",0.998,0.091,0.905,0.004,0.9541680812835693,0.02072397992014885,0.02510792762041092

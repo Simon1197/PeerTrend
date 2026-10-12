@@ -1,0 +1,5 @@
+Titles,Polarity,Positive,Neutral,Negative,Positive_BERT,Negative_BERT,Neutral_BERT
+"Urban Outfitters (URBN) Q2 Earnings Miss, Sales Improve Y/Y",0.999,0.116,0.862,0.022,0.9096606969833374,0.07350582629442215,0.016833482310175896
+A commitment to community: Aetna empowers local organizations to help Texans lead healthier lives,0.999,0.183,0.787,0.03,0.6799443364143372,0.008602862246334553,0.3114527761936188
+Top 10 Technology Stocks to Buy According to Billionaire Cliff Asness,0.999,0.106,0.877,0.017,0.15657296776771545,0.016380181536078453,0.8270468711853027
+Institutional investors may overlook CVS Health Corporation's (NYSE:CVS) recent US$7.0b market cap drop as long-term gains remain positive,0.995,0.106,0.858,0.037,0.013952773064374924,0.9748449325561523,0.011202181689441204

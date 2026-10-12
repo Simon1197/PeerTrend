@@ -1,0 +1,5 @@
+Titles,Polarity,Positive,Neutral,Negative,Positive_BERT,Negative_BERT,Neutral_BERT
+Johnson &amp; Johnson: A Cornerstone Dividend Investment,0.999,0.16,0.798,0.043,0.1013401448726654,0.008660124614834785,0.8899997472763062
+FDA 'slow-walking' Novavax authorization: Expert,0.972,0.076,0.871,0.053,0.19264253973960876,0.013268550857901573,0.7940889000892639
+Johnson &amp; Johnson to Host Investor Conference Call on First-Quarter Results,0.992,0.143,0.857,0.0,0.058400146663188934,0.01728089712560177,0.9243189692497253
+Should You Invest in the Fidelity MSCI Health Care Index ETF (FHLC)?,0.998,0.152,0.816,0.032,0.09207028150558472,0.008982385508716106,0.8989473581314087

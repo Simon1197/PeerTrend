@@ -1,0 +1,3 @@
+Titles,Polarity,Positive,Neutral,Negative,Positive_BERT,Negative_BERT,Neutral_BERT
+"Q2 Earnings Scorecard and Research Reports for BHP, Booking &amp; CVS Health",0.997,0.135,0.83,0.034,0.03847041726112366,0.02070530876517296,0.9408242106437683
+Macy's names CVS vet as Bluemercury CEO,0.962,0.217,0.783,0.0,0.028268197551369667,0.02800423838198185,0.9437274932861328

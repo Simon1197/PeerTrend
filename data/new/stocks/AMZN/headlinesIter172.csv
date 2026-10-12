@@ -1,0 +1,42 @@
+Titles,Polarity,Positive,Neutral,Negative,Positive_BERT,Negative_BERT,Neutral_BERT
+"Their Phone Chargers Rule Amazon, But Anker Has Bigger Ambitions",0.996,0.103,0.872,0.025,0.059432100504636765,0.026991235092282295,0.9135766625404358
+Affirm stock surges 20% after revenue beat and positive outlook,0.0,0.0,1.0,0.0,0.9385377168655396,0.03418242186307907,0.02727978676557541
+Rocket Lab lands multi-launch deal with satellite company Kinéis,0.0,0.0,1.0,0.0,0.7476003766059875,0.011643490754067898,0.2407561093568802
+Amazon To Invest $1.2B Towards Education Benefits For Front-Line Employees,0.933,0.106,0.881,0.012,0.7751958966255188,0.008788447827100754,0.21601566672325134
+"Amazon unveils its own smart TVs, release date set for October",0.0,0.0,1.0,0.0,0.08058511465787888,0.013804782181978226,0.9056100845336914
+California Passes Bill Targeting Amazon Warehouse Productivity Quotas: The Investor Takeaway,0.178,0.086,0.914,0.0,0.1676785796880722,0.02106834575533867,0.8112530708312988
+Alibaba's Latest Offering Amid China's Renewed Tech Crackdown,0.961,0.141,0.836,0.022,0.037862520664930344,0.9207285642623901,0.04140894487500191
+Where I'd Invest $200 Right Now Instead of Betting on Tom Brady to Win the Super Bowl,0.98,0.258,0.742,0.0,0.07239538431167603,0.019596824422478676,0.908007800579071
+Google’s Medical Chief Says Company Shifting Health Focus,0.99,0.099,0.871,0.03,0.17651903629302979,0.432979941368103,0.3905009925365448
+"Apple is spending 'chump change' on original content, and that is big win for Netflix stock: analyst",0.995,0.108,0.872,0.021,0.5326437950134277,0.013085147365927696,0.4542710781097412
+AWS and Bundesliga to Debut Two New Bundesliga Match Facts for the 2021–22 European Football Season,0.999,0.135,0.842,0.023,0.1510372906923294,0.013755287043750286,0.835207462310791
+"Facebook’s Smart Glasses Can Take Calls and Photos, Lack AR",0.995,0.065,0.932,0.004,0.028199471533298492,0.019723763689398766,0.9520767331123352
+GameStop says it isn't just selling video games — it's also 'evolving' into a tech company,0.996,0.133,0.822,0.045,0.18314583599567413,0.008107065223157406,0.8087471127510071
+"Watch Out, Amazon -- Walmart Is Upping Its Delivery Game, Too",0.25,0.035,0.965,0.0,0.5464596152305603,0.08363495767116547,0.3699054419994354
+Amazon to fully fund college tuition for frontline employees,0.92,0.113,0.857,0.03,0.10842637717723846,0.011041440069675446,0.8805321455001831
+"Amazon Will Spend $1.2 Billion on Employee Tuition, Courses",0.973,0.096,0.895,0.01,0.12351011484861374,0.010358273051679134,0.8661316633224487
+Amazon Lights Fire Under Hot TV Market With Branded Set Of Devices,0.527,0.188,0.812,0.0,0.27482476830482483,0.008311894722282887,0.7168633341789246
+This One Ad Metric Should Make Roku Stockholders Jump for Joy,-0.128,0.0,0.897,0.103,0.5829543471336365,0.011400857008993626,0.40564480423927307
+Amazon Unveils New TV Line,0.361,0.116,0.884,0.0,0.1856335699558258,0.011753302067518234,0.8026131987571716
+Here's Why GameStop Stock Tanked Today,0.318,0.034,0.966,0.0,0.013536018319427967,0.9238134622573853,0.06265045702457428
+"Bridgerton, Stranger Things are the most important shows for Netflix: analyst",0.477,0.094,0.906,0.0,0.05015961080789566,0.021858250722289085,0.9279821515083313
+Amazon to Pay Full College Tuition for Its Front-Line Employees as Part of $1.2 Billion Investment in Education and Skills Training for U.S. Workforce,1.0,0.187,0.799,0.014,0.7854343056678772,0.010584142059087753,0.20398150384426117
+Amazon to Pay Full College Tuition for U.S. Hourly Employees,0.681,0.292,0.708,0.0,0.04913831129670143,0.01850244216620922,0.9323592782020569
+Influencers with Andy Serwer: Laura Alber,0.823,0.235,0.765,0.0,0.042820315808057785,0.021440695971250534,0.9357389807701111
+"Elon Musk believes 'rules are for other people', says Amazon",-0.974,0.052,0.848,0.1,0.0380219966173172,0.026162464171648026,0.9358155131340027
+Amazon (AMZN) Boosts Cashierless Efforts With Whole Foods Plan,0.997,0.17,0.821,0.009,0.9506085515022278,0.01623876951634884,0.03315272182226181
+This Growth Stock's Potential Just Increased By $5 Billion,0.273,0.123,0.877,0.0,0.918231725692749,0.010446777567267418,0.07132144272327423
+"If You'd Invested $1,000 in Roku In 2017, This Is How Much You Would Have Today",0.477,0.077,0.923,0.0,0.04842084273695946,0.018784478306770325,0.9327947497367859
+Will Snowflake Be Worth More Than Salesforce.com by 2030?,0.34,0.061,0.939,0.0,0.09775649756193161,0.010700475424528122,0.8915430307388306
+Amazon's Luna cloud gaming service is getting big changes to take on Microsoft,0.999,0.162,0.815,0.023,0.23547148704528809,0.011128091253340244,0.7534003853797913
+"Amazon Unveils First of Its Own Smart TVs, Will Bring TikTok to Fire TV in U.S. and Canada",0.993,0.115,0.825,0.06,0.5843482613563538,0.008073893375694752,0.4075778126716614
+Amazon and Best Buy Announce New Fire TV Smart TVs from Pioneer and Toshiba,0.999,0.201,0.749,0.05,0.38762593269348145,0.018554266542196274,0.593819797039032
+Introducing the All-New Fire TV Family—Including the First Ever Amazon-Built TVs,1.0,0.162,0.774,0.065,0.2325897514820099,0.007793418597429991,0.7596167922019958
+"Amazon to Sell a TV Line, Stepping Up Fight With Roku and Google",0.988,0.151,0.834,0.015,0.8926441073417664,0.015973806381225586,0.0913819968700409
+Walmart Slips on Report it Will Scrap Decades-old Quarterly Bonuses,0.94,0.1,0.833,0.067,0.010299749672412872,0.9611071944236755,0.028592990711331367
+The Rise Of Streaming Video Brings New TV Programming Gatekeepers,0.402,0.198,0.802,0.0,0.6361509561538696,0.015358691103756428,0.3484903573989868
+Will Alibaba Be a Trillion-Dollar Stock by 2025?,0.557,0.086,0.914,0.0,0.03707930073142052,0.016303686425089836,0.946617066860199
+Look Out MercadoLibre and Amazon: Sea Limited Is Entering New Markets,-0.226,0.0,0.899,0.101,0.2597072124481201,0.0076451352797448635,0.7326476573944092
+Pandemic caused ‘huge disruption’ with shift to e-commerce: Williams-Sonoma CEO,0.996,0.177,0.817,0.006,0.02948005497455597,0.3176601827144623,0.6528597474098206
+Indian court stalls regulatory approval for Future's $3.4 bln deal for 4 weeks,-0.754,0.109,0.764,0.128,0.19456025958061218,0.14597459137439728,0.6594651937484741
+"This Robot Trader Just Turned Bullish on Amazon, Facebook, and Nvidia. Here’s What It Sold.",0.586,0.254,0.746,0.0,0.06870845705270767,0.028839917853474617,0.9024515748023987

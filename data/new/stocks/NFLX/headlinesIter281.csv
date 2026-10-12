@@ -1,0 +1,5 @@
+Titles,Polarity,Positive,Neutral,Negative,Positive_BERT,Negative_BERT,Neutral_BERT
+Making Sense of the Fourth-Quarter Numbers on AMC Stock,0.993,0.087,0.881,0.032,0.04038609564304352,0.0471222810447216,0.9124916791915894
+8 Software Stocks to Snap Up After the Sharp Selloff,1.0,0.168,0.815,0.017,0.3967099189758301,0.5491082072257996,0.05418188124895096
+2 Reasons I Wouldn't Hesitate to Buy Netflix Stock Right Now,0.947,0.21,0.764,0.026,0.06599545478820801,0.015559108927845955,0.9184454679489136
+"Roku Stock Could Pop After Today’s Earnings, But Don’t Bet on It",0.995,0.111,0.845,0.044,0.1626090556383133,0.08133172988891602,0.7560592293739319

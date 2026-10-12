@@ -1,0 +1,3 @@
+Titles,Polarity,Positive,Neutral,Negative,Positive_BERT,Negative_BERT,Neutral_BERT
+Taco Bell admits supply chain woes leading to menu shortages,0.986,0.089,0.866,0.045,0.020235836505889893,0.9429871439933777,0.03677695617079735
+Here's How Much a $1000 Investment in Starbucks Made 10 Years Ago Would Be Worth Today,0.998,0.139,0.828,0.034,0.06087470427155495,0.01256451103836298,0.9265608191490173

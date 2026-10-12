@@ -1,0 +1,5 @@
+Titles,Polarity,Positive,Neutral,Negative,Positive_BERT,Negative_BERT,Neutral_BERT
+S&amp;P 500 Buybacks Set A Record High,0.998,0.054,0.939,0.007,0.7737321853637695,0.01767670176923275,0.20859114825725555
+JPMorgan (JPM) to Pay $200M Fine for Record-Keeping Lapses,0.973,0.096,0.862,0.042,0.01733151078224182,0.9391346573829651,0.043533805757761
+"American Century Investment Trust Buys Bank of America Corp, JPMorgan Chase, Charles Schwab ...",0.997,0.105,0.89,0.006,0.06256425380706787,0.014074375852942467,0.9233613610267639
+JPMorgan's Paris Traders Are Only Part of the Threat to London,1.0,0.117,0.853,0.03,0.021920116618275642,0.0910741463303566,0.8870056867599487

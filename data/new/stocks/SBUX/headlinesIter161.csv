@@ -1,0 +1,5 @@
+Titles,Polarity,Positive,Neutral,Negative,Positive_BERT,Negative_BERT,Neutral_BERT
+Starbucks adds Apple Crisp Macchiato to Pumpkin Spice Latte season: Which one tastes the most like actual coffee?,0.0,0.0,1.0,0,0.056763455271720886,0.01762816496193409,0.9256083369255066
+"From its Pumpkin Spice Latte to the Apple Crisp Macchiato, Starbucks tries to own the fall (in August)",0.0,0.0,1.0,0,0.07030194252729416,0.014913997612893581,0.9147840142250061
+Starbucks (SBUX) Spruces Up Menu for Upcoming Fall Season,0.997,0.131,0.869,0,0.2824561595916748,0.025194041430950165,0.6923497319221497
+Apple crisp macchiato joins pumpkin spice latte on the Starbucks menu,0.586,0.055,0.945,0,0.07139641791582108,0.023294558748602867,0.9053090214729309

@@ -1,0 +1,10 @@
+Titles,Polarity,Positive,Neutral,Negative,Positive_BERT,Negative_BERT,Neutral_BERT
+Netflix (NFLX) Outpaces Stock Market Gains: What You Should Know,0.988,0.085,0.912,0.003,0.14973613619804382,0.015297233127057552,0.8349666595458984
+"Netflix Is Losing Market Share, but This Is the Actual Risk to Shareholders",0.758,0.131,0.844,0.025,0.010501348413527012,0.9437626600265503,0.04573594778776169
+"Netflix Creeps Closer to Investment Grade With Cash, User Growth",0.983,0.127,0.864,0.009,0.5824620127677917,0.017432771623134613,0.40010523796081543
+"Netflix, Inc. -- Moody's upgrades Netflix's CFR to Ba1 from Ba3; the outlook is positive",1.0,0.103,0.855,0.042,0.9399036169052124,0.025580251589417458,0.03451605513691902
+Top stocks to watch as earnings season kicks off,0.178,0.059,0.941,0.0,0.10926544666290283,0.021234605461359024,0.8694998621940613
+Streaming Services Get a Boost From Pandemic: 4 Stocks to Watch,0.999,0.156,0.834,0.01,0.8957713842391968,0.013126094825565815,0.09110251069068909
+15 Richest Media Owners in the World,1.0,0.129,0.864,0.007,0.07937917858362198,0.019797245040535927,0.9008235931396484
+15 Richest Media Owners in the World,1.0,0.129,0.864,0.007,0.07937917858362198,0.019797245040535927,0.9008235931396484
+"Netflix and Uber support U.S. voting rights, while fighting their own investors’ pushes for more democratic practices",-0.115,0.0,0.957,0.043,0.16280172765254974,0.05241900682449341,0.7847793102264404

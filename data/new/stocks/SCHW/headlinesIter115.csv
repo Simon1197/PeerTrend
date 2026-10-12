@@ -1,0 +1,3 @@
+Titles,Polarity,Positive,Neutral,Negative,Positive_BERT,Negative_BERT,Neutral_BERT
+Where Do Hedge Funds Stand On Caterpillar Inc. (CAT)?,1.0,0.15,0.829,0.021,0.026611216366291046,0.07602468878030777,0.89736407995224
+Charles Schwab Recognized as One of the 50 Most Community-Minded Companies in the United States,0.999,0.202,0.795,0.004,0.8166576027870178,0.009949969127774239,0.1733924150466919

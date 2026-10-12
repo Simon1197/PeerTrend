@@ -1,0 +1,10 @@
+Titles,Polarity,Positive,Neutral,Negative,Positive_BERT,Negative_BERT,Neutral_BERT
+World’s Most Popular Password Manager Says It Was Hacked,-0.925,0.063,0.846,0.091,0.04343687742948532,0.06299001723527908,0.8935731053352356
+Netflix (NFLX) Outpaces Stock Market Gains: What You Should Know,0.991,0.097,0.894,0.009,0.14973613619804382,0.015297233127057552,0.8349666595458984
+10 Hottest Upcoming IPOs to Watch in 2022,0.998,0.087,0.882,0.031,0.04333009570837021,0.021957090124487877,0.9347127676010132
+Mr Malcolm’s List film review — Zawe Ashton and Freida Pinto in pallid reshuffle of Austen,0.807,0.39,0.61,0.0,0.13045084476470947,0.17799879610538483,0.6915503144264221
+"Got $5,000? These 2 Growth Stocks Are Down More Than 60% From Their Highs",0.889,0.2,0.8,0.0,0.007860959507524967,0.9738000631332397,0.01833895966410637
+3 Stocks to Buy While They Are on Sale,0.625,0.094,0.906,0.0,0.03846164047718048,0.02288977801799774,0.9386486411094666
+"Zacks Market Edge Highlights: Williams-Sonoma, Crocs, Dick's Sporting Goods, Deckers Outdoor and Netflix",0.999,0.123,0.857,0.02,0.043595001101493835,0.018303750082850456,0.9381012320518494
+Big budget streaming blockbusters arrive amid fears of ‘peak TV’,-0.829,0.025,0.875,0.1,0.20125192403793335,0.6930699944496155,0.10567805916070938
+Big budget blockbusters arrive amid fears of ‘peak TV’,-0.829,0.025,0.875,0.1,0.17240068316459656,0.7172951698303223,0.11030410975217819

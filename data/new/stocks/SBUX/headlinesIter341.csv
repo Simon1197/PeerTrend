@@ -1,0 +1,8 @@
+Titles,Polarity,Positive,Neutral,Negative,Positive_BERT,Negative_BERT,Neutral_BERT
+Howard Schultz buys $10M worth of Starbucks stock,0.427,0.139,0.799,0.062,0.06740351021289825,0.01815355010330677,0.9144428968429565
+Howard Schultz buys millions worth of Starbucks stock,0.427,0.139,0.799,0.062,0.056393761187791824,0.019311239942908287,0.9242950677871704
+"Starbucks stores in Long Beach, Lakewood unionize as labor movement hits Southern California",0.905,0.067,0.933,0.0,0.17491821944713593,0.7553084492683411,0.06977331638336182
+Starbucks stock rises after CEO Howard Schultz buys $10 million worth of shares,0.0,0.0,1.0,0.0,0.49339255690574646,0.30914366245269775,0.19746381044387817
+Starbucks’ CEO Bought $10 Million of the Beaten-Down Stock,0.296,0.095,0.905,0.0,0.0482512041926384,0.09260707348585129,0.8591417074203491
+3 Bear Market Mistakes Investors Should Avoid at All Costs,0.202,0.101,0.899,0.0,0.030605588108301163,0.09515146166086197,0.8742429614067078
+Apple Extols Its Benefits to Retail Staff as It Faces Union Push,0.982,0.102,0.852,0.046,0.8698678612709045,0.03072880394756794,0.0994032695889473

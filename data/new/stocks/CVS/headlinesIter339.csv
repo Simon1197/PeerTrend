@@ -1,0 +1,5 @@
+Titles,Polarity,Positive,Neutral,Negative,Positive_BERT,Negative_BERT,Neutral_BERT
+Ohio Lawyer Says Pharmacy Distributors To Pay $878M For Opioid Epidemic,-0.814,0.091,0.807,0.102,0.056545935571193695,0.16137337684631348,0.7820806503295898
+Here's Why You Should Hold on to CVS Health (CVS) For Now,0.999,0.175,0.798,0.027,0.07886964827775955,0.014024239033460617,0.9071061015129089
+"The Zacks Analyst Blog Highlights AbbVie, Qualcomm, Linde, CVS Health Corp, and  Booking Holdings",0.998,0.124,0.84,0.036,0.03441448509693146,0.023708034306764603,0.941877543926239
+Mark Cuban’s Low-Cost Drug Company: Can It Disrupt the Pharma Industry?,0.0,0.05,0.921,0.029,0.028716567903757095,0.5737597346305847,0.39752376079559326

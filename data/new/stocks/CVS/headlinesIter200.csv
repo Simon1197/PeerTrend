@@ -1,0 +1,3 @@
+Titles,Polarity,Positive,Neutral,Negative,Positive_BERT,Negative_BERT,Neutral_BERT
+Retirement Stock Portfolio: 10 Healthcare Stocks To Consider,1.0,0.127,0.855,0.018,0.026641227304935455,0.022734638303518295,0.9506241679191589
+"Jim Cramer Likes CVS And 23andMe, Considers This Stock 'Too Cheap'",0.954,0.147,0.801,0.052,0.025476478040218353,0.5606144666671753,0.41390904784202576

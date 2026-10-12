@@ -1,0 +1,8 @@
+Titles,Polarity,Positive,Neutral,Negative,Positive_BERT,Negative_BERT,Neutral_BERT
+Black Rifle Coffee Hopes to Avoid Being a Red State Icarus,0.971,0.094,0.836,0.07,0.0711088553071022,0.04221942648291588,0.8866717219352722
+"Apple Is Union-Busting In NYC, Labor Group Alleges",-0.514,0.073,0.847,0.08,0.00979764573276043,0.9538540840148926,0.03634818270802498
+Starbucks Stock Is Falling Sharply; Why A Covered Call Makes Sense Now,0.318,0.126,0.874,0.0,0.01375983189791441,0.9437520503997803,0.04248819500207901
+Early Bird Coffee replacing former Starbucks at Huebner Oaks,0.273,0.11,0.89,0.0,0.1420348882675171,0.03814953193068504,0.8198155760765076
+Dillard and Starbucks have been highlighted as Zacks Bull and Bear of the Day,1.0,0.107,0.859,0.034,0.28770482540130615,0.018435239791870117,0.693859875202179
+Bear of the Day: Starbucks Corp. (SBUX),0.802,0.07,0.871,0.059,0.07926679402589798,0.02221132069826126,0.8985219597816467
+"Starbucks, joining Amazon, offers to cover travel costs for abortions",0.735,0.205,0.795,0.0,0.4977966248989105,0.01899689808487892,0.4832063913345337

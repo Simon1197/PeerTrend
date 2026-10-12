@@ -1,0 +1,5 @@
+Titles,Polarity,Positive,Neutral,Negative,Positive_BERT,Negative_BERT,Neutral_BERT
+"'Halftime Report' Traders Weigh In On CrowdStrike, Palantir And More",0.699,0.066,0.903,0.031,0.05286629498004913,0.23728711903095245,0.7098466157913208
+CVS offering COVID anitbody test at all Massachusetts and Texas clinic locations,0.382,0.031,0.969,0.0,0.12056224793195724,0.009310215711593628,0.8701274991035461
+CVS Health Announces Availability of COVID-19 Antibody Testing in all MinuteClinic Locations in Texas,0.991,0.099,0.898,0.003,0.6317306756973267,0.03189561516046524,0.3363736569881439
+CVS Health Announces Availability of COVID-19 Antibody Testing in all MinuteClinic Locations in Massachusetts,0.991,0.1,0.898,0.003,0.5575772523880005,0.030311940237879753,0.4121108949184418

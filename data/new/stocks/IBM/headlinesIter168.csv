@@ -1,0 +1,6 @@
+Titles,Polarity,Positive,Neutral,Negative,Positive_BERT,Negative_BERT,Neutral_BERT
+A New Era of Cybersecurity Is Emerging – and It’s One of the Most Profitable Movements of the Next Five Years,0.996,0.115,0.816,0.069,0.4614948630332947,0.010106027126312256,0.5283991098403931
+"Palantir: You Won, Still Want to Play?",0.999,0.163,0.802,0.035,0.10801269114017487,0.021591344848275185,0.8703959584236145
+IBM Creates Personalized Fantasy Football Experience with Updated Trade Assistant with Watson and Player Insights in ESPN Fantasy App,0.998,0.115,0.872,0.012,0.07871177047491074,0.010383308865129948,0.9109048843383789
+"3 Reasons to Buy IBM, and 1 Reason to Sell",0.71,0.114,0.886,0.0,0.045466989278793335,0.024694718420505524,0.9298382997512817
+"IBM and Mercedes develop ""Stolen Vehicle Help"" for Mercedes me service",0.981,0.14,0.796,0.065,0.1022048220038414,0.010936546139419079,0.8868586421012878

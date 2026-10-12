@@ -1,0 +1,9 @@
+Titles,Polarity,Positive,Neutral,Negative,Positive_BERT,Negative_BERT,Neutral_BERT
+Netflix (NFLX) Dips More Than Broader Markets: What You Should Know,0.988,0.091,0.893,0.016,0.08244185149669647,0.3031976819038391,0.6143604516983032
+Yahoo Finance Presents: Jeffrey Gundlach,0.0,0.0,1.0,0.0,0.0400354228913784,0.02181997336447239,0.9381446242332458
+"Popcorn Time, the Piracy App That Spooked Netflix, Shuts Down",-0.259,0.064,0.878,0.058,0.01612279564142227,0.5441022515296936,0.4397749602794647
+"Apple: ‘It takes a lot of money to move a $3 trillion stock,’ Bianco Research President says",0.0,0.0,1.0,0.0,0.07390577346086502,0.019707567989826202,0.9063866138458252
+Read Why Wells Fargo Names Disney As Favorite Large-Cap Growth Idea,0.856,0.098,0.849,0.053,0.09918536245822906,0.012310612015426159,0.8885040283203125
+3 Growth Stocks That Are Immune to Supply Chain Bottlenecks in 2022,-0.66,0.049,0.775,0.176,0.6016338467597961,0.029555141925811768,0.3688110113143921
+Disney Named Top Large-Cap Growth Idea At Wells Fargo,0.974,0.164,0.781,0.056,0.6741507053375244,0.011164280585944653,0.31468504667282104
+"Read Why This Fund Manager Sees ViacomCBS Cheaper Compared to Netflix, Roku",-0.511,0.069,0.865,0.066,0.265733540058136,0.01340184174478054,0.7208646535873413

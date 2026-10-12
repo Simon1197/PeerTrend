@@ -1,0 +1,6 @@
+Titles,Polarity,Positive,Neutral,Negative,Positive_BERT,Negative_BERT,Neutral_BERT
+Johnson &amp; Johnson (JNJ) Down 4.3% Since Last Earnings Report: Can It Rebound?,0.999,0.118,0.848,0.035,0.010495220310986042,0.9722979068756104,0.017206890508532524
+10 Stocks That are Benefiting From Rising Inflation,1.0,0.149,0.816,0.035,0.7100937962532043,0.012692679651081562,0.27721354365348816
+9 cybersecurity stocks to watch amid Russia attacking Ukraine: analyst,-0.649,0.051,0.884,0.066,0.03737148270010948,0.6844258308410645,0.27820271253585815
+Ukraine-Russia crisis won't stop Fed from jacking up interest rates: Goldman Sachs,-0.596,0.057,0.873,0.069,0.08660117536783218,0.12082303315401077,0.7925757765769958
+Japan to accept J&amp;J COVID vaccine for border entry next month,0.647,0.058,0.924,0.018,0.287889301776886,0.010232471860945225,0.7018782496452332

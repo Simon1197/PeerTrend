@@ -1,0 +1,5 @@
+Titles,Polarity,Positive,Neutral,Negative,Positive_BERT,Negative_BERT,Neutral_BERT
+Starbucks Stock Relative Strength Rating Climbs To 73; Funds Buying At Brisk Pace,0.718,0.353,0.647,0.0,0.9307122230529785,0.029873788356781006,0.03941398113965988
+"Zacks Industry Outlook Highlights: McDonald's, Papa John's, BJ's Restaurants, Wendy's and Starbucks",1.0,0.129,0.855,0.016,0.05764377862215042,0.018036771565675735,0.9243195056915283
+Starbucks' Digital Business Is Powering Its COVID Recovery,0.128,0.069,0.875,0.055,0.14201538264751434,0.008736404590308666,0.8492482304573059
+"3 Stocks That Turned $1,000 Into More Than $300,000",0.949,0.318,0.682,0.0,0.1038157120347023,0.025329383090138435,0.8708548545837402

@@ -1,0 +1,16 @@
+Titles,Polarity,Positive,Neutral,Negative,Positive_BERT,Negative_BERT,Neutral_BERT
+Nasdaq Leads Downward Spiral As Stocks Dive And Yields Rise; Goldman And Microsoft Fall,0.0,0.0,1.0,0.0,0.008175389841198921,0.9652813673019409,0.02654321864247322
+"Earnings Season Is Here, And Option Trades Can Help With Expected Moves",0.44,0.075,0.925,0.0,0.30225226283073425,0.031782589852809906,0.66596519947052
+"Stock Market Today: Bond Yields, Goldman a One-Two Punch for the Bears",0.999,0.184,0.768,0.048,0.5743116140365601,0.21056391298770905,0.2151244878768921
+"Dow Jones Plummets 600 Points, Nasdaq Leads Downside; These Oil Stocks Score Breakouts As Energy Prices Rise",0.459,0.12,0.88,0.0,0.06771055608987808,0.8883903622627258,0.04389909654855728
+"If You Don't Love Your Online Broker, Now's The Time To Switch",0.586,0.158,0.789,0.053,0.03583230823278427,0.047967202961444855,0.9162005186080933
+"Stock Market Sinks As Techs, Financials Slide; 3 Energy Stocks Top Buy Points",0.068,0.179,0.652,0.169,0.01709401234984398,0.93094801902771,0.05195791646838188
+Stock Market Slides As Yields Keep Rising; 3 Stocks In Energy Sector Top Buy Points,0.068,0.179,0.652,0.169,0.04144187271595001,0.8981828093528748,0.06037532910704613
+The Charles Schwab Corporation (SCHW) Q4 Earnings and Revenues Lag Estimates,0.996,0.097,0.896,0.007,0.013429371640086174,0.9582303166389465,0.028340350836515427
+"Leith Wheeler Investment Counsel Ltd. Buys Booz Allen Hamilton Holding Corp, Henry Schein Inc, ...",0.994,0.061,0.935,0.004,0.06483007222414017,0.013662791810929775,0.9215070605278015
+"M&amp;g Investment Management Ltd Buys Linde PLC, Charles Schwab Corp, REE Automotive, Sells ...",0.996,0.043,0.952,0.006,0.21522454917430878,0.010376302525401115,0.7743992209434509
+"IFM Investors Pty Ltd Buys Pfizer Inc, Salesforce. ...",0.992,0.045,0.948,0.007,0.3376898467540741,0.017284182831645012,0.6450259685516357
+"Goldman Sachs Dives, Charles Schwab Slides As Earnings Miss",-0.103,0.082,0.818,0.1,0.009278174489736557,0.9550082087516785,0.0357135646045208
+"Charles Schwab Q4 profit rises, but falls short of estimate",0.938,0.223,0.75,0.027,0.1393258273601532,0.8351319432258606,0.025542285293340683
+Schwab Reports Record Quarterly and Full-Year Earnings Per Share,1.0,0.132,0.863,0.006,0.9269075393676758,0.03223952278494835,0.04085290804505348
+"Goldman, Alibaba, Unilever Down in Premarket Trading; Activision Soars",0.232,0.045,0.907,0.048,0.01043041329830885,0.9579216241836548,0.03164789825677872

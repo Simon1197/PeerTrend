@@ -1,0 +1,10 @@
+Titles,Polarity,Positive,Neutral,Negative,Positive_BERT,Negative_BERT,Neutral_BERT
+Netflix forks over big bucks for two ‘Knives Out’ sequels,0.103,0.048,0.952,0.0,0.4300478994846344,0.06940630078315735,0.5005457401275635
+"Dallas Mavericks CEO on diversity and inclusion: 'We have achieved success, but we're not there yet'",0.987,0.083,0.879,0.039,0.8682016730308533,0.015610596165060997,0.11618771404027939
+"Top Research Reports for Comcast, Netflix &amp; PepsiCo",0.999,0.162,0.784,0.054,0.0559227280318737,0.01685534603893757,0.9272218942642212
+Why 2020’s winning trades are this year’s losing trades,-0.625,0.0,0.769,0.231,0.04216364771127701,0.0984359085559845,0.8594004511833191
+People are making lots of money off of ‘the big lie’: Ken Burns,0.994,0.14,0.768,0.092,0.055880699306726456,0.06493906676769257,0.8791802525520325
+1 FAANG Stock to Buy Right Now and 1 to Avoid,0.844,0.198,0.802,0.0,0.07691078633069992,0.01470224093645811,0.9083870053291321
+"FAANG Bite: How to Trade Facebook, Apple and Amazon",0.178,0.091,0.909,0.0,0.044182684272527695,0.01982477307319641,0.9359925985336304
+"Cathie Wood's Ark Space Exploration ETF Has 'No Reason' To Exist, Says Cramer",0.993,0.132,0.845,0.023,0.022908417508006096,0.05455292761325836,0.9225386381149292
+Here’s what’s coming to Netflix in April 2021 — and what’s leaving,0.103,0.08,0.92,0.0,0.031020203605294228,0.028848331421613693,0.9401314854621887

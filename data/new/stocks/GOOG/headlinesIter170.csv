@@ -1,0 +1,6 @@
+Titles,Polarity,Positive,Neutral,Negative,Positive_BERT,Negative_BERT,Neutral_BERT
+Apple Car Chief’s Departure Puts Its Next Big Thing in Doubt,0.993,0.08,0.894,0.026,0.023716917261481285,0.5053895711898804,0.47089341282844543
+Apple stock is making an impressive move into the new iPhone reveal,0.985,0.091,0.894,0.015,0.9204777479171753,0.009540613740682602,0.06998158246278763
+Self-Driving Cars Are Here and the Leaders May Surprise You,-0.135,0.0,0.982,0.018,0.15694019198417664,0.02210063859820366,0.820959210395813
+"Qualcomm, Google Bond Over Renault EVs",0.511,0.053,0.913,0.034,0.5144992470741272,0.01063484326004982,0.4748659133911133
+Google-Backed Edtech Firm Bets on Free Math Courses to Add Users,0.992,0.123,0.86,0.018,0.4848805367946625,0.01521077286452055,0.4999087154865265

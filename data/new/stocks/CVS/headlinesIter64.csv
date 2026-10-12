@@ -1,0 +1,4 @@
+Titles,Polarity,Positive,Neutral,Negative,Positive_BERT,Negative_BERT,Neutral_BERT
+CVS Health (CVS) Gains But Lags Market: What You Should Know,0.993,0.11,0.887,0.003,0.22382168471813202,0.06933262199163437,0.7068456411361694
+Why the Earnings Surprise Streak Could Continue for CVS Health (CVS),0.998,0.184,0.777,0.039,0.04181942343711853,0.4030575752258301,0.555122971534729
+CVS Health Affordable Housing Investments in California Surpass $200 Million,0.997,0.101,0.874,0.026,0.7269300222396851,0.009985297918319702,0.26308465003967285

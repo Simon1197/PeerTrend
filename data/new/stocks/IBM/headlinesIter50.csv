@@ -1,0 +1,7 @@
+Titles,Polarity,Positive,Neutral,Negative,Positive_BERT,Negative_BERT,Neutral_BERT
+"Dynatrace LLC -- Moody's upgrades Dynatrace to Ba3, outlook stable",1.0,0.141,0.799,0.06,0.9185699820518494,0.017905913293361664,0.06352407485246658
+"Dynatrace LLC -- Moody's upgrades Dynatrace to Ba3, outlook stable",1.0,0.141,0.799,0.06,0.9185699820518494,0.017905913293361664,0.06352407485246658
+Is Shopify (SHOP) Stock A Buy or Sell?,0.998,0.107,0.868,0.025,0.0354735292494297,0.046066317707300186,0.9184601306915283
+From Amazon Towards Microsoft — Why 'Tide Is Shifting In The Cloud Arms Race',0.979,0.083,0.908,0.01,0.11946118623018265,0.16958624124526978,0.7109525799751282
+Alibaba's Ant Leads The Way Globally In Blockchain Patents,0.843,0.048,0.938,0.014,0.4142102599143982,0.007589263375848532,0.5782005190849304
+IBM Unveils New Capabilities Designed to Accelerate Hybrid Cloud Application Modernization,0.996,0.13,0.855,0.015,0.8312016725540161,0.007713803555816412,0.16108450293540955

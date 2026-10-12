@@ -1,0 +1,9 @@
+Titles,Polarity,Positive,Neutral,Negative,Positive_BERT,Negative_BERT,Neutral_BERT
+"Nichols &amp; Pratt Advisers Llp  Buys Global Payments Inc, Terminix Global Holdings Inc, Adobe ...",0.99,0.059,0.933,0.008,0.08109163492918015,0.012174619361758232,0.9067336916923523
+"Triodos Investment Management BV Buys Universal Display Corp, VF Corp, Adobe Inc, Sells Ormat ...",0.984,0.066,0.927,0.007,0.06868614256381989,0.011442720890045166,0.9198712110519409
+"Perennial Advisors, LLC Buys Fastenal Co, Adobe Inc, Automatic Data Processing Inc, Sells ...",0.99,0.056,0.939,0.005,0.07514137029647827,0.011298010125756264,0.9135606288909912
+"Financial Avengers, Inc. Buys Berkshire Hathaway Inc, Dropbox Inc, Adobe Inc, Sells AT&amp;T ...",0.993,0.053,0.943,0.004,0.06841584295034409,0.013559943996369839,0.9180242419242859
+"AMF Tjanstepension AB Buys Berkshire Hathaway Inc, IQVIA Holdings Inc, Lam Research Corp, Sells ...",0.991,0.044,0.946,0.01,0.07254794239997864,0.011201106011867523,0.9162509441375732
+"Callahan Advisors, LLC Buys D.R. Horton Inc, ViacomCBS Inc, Eagle Materials Inc, Sells ...",0.997,0.075,0.921,0.004,0.08239110559225082,0.013446487486362457,0.9041624069213867
+"Sigma Investment Counselors Inc Buys HP Inc, Adobe Inc, iShares iBonds Dec 2029 Term Corporate ...",0.991,0.05,0.943,0.006,0.06984415650367737,0.011522116139531136,0.918633759021759
+"NorthRock Partners, LLC Buys PepsiCo Inc, iShares MSCI EAFE ETF, iShares MSCI Emerging Markets ...",0.996,0.054,0.941,0.005,0.16926707327365875,0.010560005903244019,0.820172905921936

@@ -1,0 +1,21 @@
+Titles,Polarity,Positive,Neutral,Negative,Positive_BERT,Negative_BERT,Neutral_BERT
+Johnson &amp; Johnson CEO Alex Gorsky Is Stepping Aside,0.422,0.128,0.872,0.0,0.023484038189053535,0.355704665184021,0.6208112835884094
+J&amp;J Names Duato Chief Executive Officer Replacing Gorsky,0.989,0.069,0.914,0.017,0.028019336983561516,0.08089554309844971,0.891085147857666
+"Johnson &amp; Johnson CEO Gorsky to step down, become executive chairman",0.112,0.037,0.931,0.032,0.024757403880357742,0.18060016632080078,0.794642448425293
+J&amp;J says veteran Duato to replace Gorsky as chief executive,0.625,0.032,0.968,0.0,0.027979353442788124,0.05609738826751709,0.9159232974052429
+"Alex Gorsky to Serve as Executive Chairman and Transition Role of Chief Executive Officer of Johnson &amp; Johnson to Joaquin Duato, Effective January 3, 2022",1.0,0.148,0.831,0.021,0.03532647341489792,0.019598577171564102,0.9450749158859253
+The US could 'take the lead' in vaccine production: NAM CEO,0.987,0.107,0.875,0.019,0.3554099202156067,0.007491581607609987,0.637098491191864
+HIV physician details who should be getting COVID-19 booster shots,0.995,0.09,0.883,0.027,0.07685446739196777,0.016288934275507927,0.9068566560745239
+Europe Faces Backlash For Importing JNJ COVID-19 Shots From South Africa: Reuters,0.557,0.048,0.927,0.026,0.03512661159038544,0.8510009050369263,0.1138724535703659
+Why annual COVID-19 booster shots might be unlikely,0.0,0.0,1.0,0.0,0.03461017832159996,0.0337250791490078,0.931664764881134
+Scammers selling fake COVID-19 vaccination cards online,-0.586,0.0,0.678,0.322,0.0194671880453825,0.5913214087486267,0.38921135663986206
+Johnson &amp; Johnson Touts Rybrevant Label Expansion After Rare Lung Cancer Approval,-0.818,0.051,0.868,0.081,0.2872035801410675,0.018388615921139717,0.6944078207015991
+U.S. data collection on COVID-19 is 'pathetic': Expert,-0.716,0.056,0.883,0.061,0.01182662695646286,0.9404995441436768,0.047673869878053665
+Morning Brief: The pandemic remains a part of the economic story,-0.422,0.0,0.92,0.08,0.04810488224029541,0.11974089592695236,0.8321542143821716
+"Coronavirus spread among kids 'is categorically different with Delta,' doctor explains",0.998,0.088,0.875,0.037,0.06524248421192169,0.12425251305103302,0.8105050325393677
+UPDATE 1-EU says import of J&amp;J COVID vaccines from South Africa is temporary,0.738,0.041,0.929,0.03,0.2317320853471756,0.034342892467975616,0.7339249849319458
+US Set to Receive COVID-19 Vaccine Booster Dose Next Month,0.978,0.076,0.898,0.026,0.3238135278224945,0.010125634260475636,0.6660608649253845
+EU says import of J&amp;J vaccines from South Africa is temporary,0.664,0.039,0.934,0.027,0.10351572930812836,0.028131207451224327,0.8683531284332275
+The gap is growing between rich and poor nations on the back of COVID: Ian Bremmer,-0.839,0.106,0.765,0.129,0.12346956878900528,0.0960458368062973,0.7804846167564392
+Johnson &amp; Johnson (NYSE:JNJ) Goes Ex-Dividend Soon,0.999,0.171,0.801,0.027,0.021366173401474953,0.46450915932655334,0.5141246914863586
+U.S. states rush to meet deadline to join $26 billion opioid settlement,0.697,0.076,0.856,0.068,0.8004186153411865,0.04170705005526543,0.15787439048290253

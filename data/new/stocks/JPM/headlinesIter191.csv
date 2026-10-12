@@ -1,0 +1,11 @@
+Titles,Polarity,Positive,Neutral,Negative,Positive_BERT,Negative_BERT,Neutral_BERT
+Democrats Signal They’ll Accept Short-Term Debt Ceiling Hike,-0.996,0.065,0.798,0.137,0.867922842502594,0.04809558764100075,0.08398161083459854
+Q3 Earnings Season Gets Underway,0.996,0.09,0.892,0.018,0.37888842821121216,0.0805714875459671,0.5405400991439819
+7 Bank Stocks to Buy Ahead of Q3 Earnings,1.0,0.221,0.754,0.025,0.11358416080474854,0.03112931177020073,0.8552865982055664
+"Cover your ears, YOLO crowd: Citadel’s Ken Griffin just had a big September",0.999,0.16,0.804,0.036,0.07604223489761353,0.04532008618116379,0.8786376714706421
+McConnell Offers Short-Term Deal to Raise U.S. Debt Limit,-0.995,0.069,0.793,0.138,0.7182366847991943,0.015044458210468292,0.26671889424324036
+Hyatt launches new credit card for small-business owners,0.927,0.186,0.814,0.0,0.7281485199928284,0.013616187497973442,0.25823530554771423
+JPMorgan Chase &amp; Co. (JPM) Earnings Expected to Grow: Should You Buy?,0.997,0.124,0.841,0.036,0.3981936573982239,0.021148640662431717,0.5806577205657959
+"Biden meets with bank CEOs, Google’s new eco-friendly feature, Walmart teams up with Home Depot for delivery",0.964,0.097,0.884,0.02,0.4742279648780823,0.014121807180345058,0.5116502046585083
+Chase and Hyatt Launch First World of Hyatt Business Credit Card,1.0,0.16,0.826,0.014,0.09276478737592697,0.010289900004863739,0.8969452977180481
+"If You Invested $1000 in JPMorgan Chase &amp; Co. 10 Years Ago, This Is How Much You'd Have Now",0.998,0.152,0.816,0.032,0.04477086290717125,0.019246768206357956,0.935982346534729

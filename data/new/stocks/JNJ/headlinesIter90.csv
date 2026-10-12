@@ -1,0 +1,9 @@
+Titles,Polarity,Positive,Neutral,Negative,Positive_BERT,Negative_BERT,Neutral_BERT
+CDC panel endorses Pfizer’s Covid vaccine for use in adolescents,0.0,0.0,1.0,0.0,0.12833508849143982,0.018275517970323563,0.8533894419670105
+'The biggest risk for Americans right now regarding COVID-19 is what’s happening across the world': Doctor,0.0,0.0,1.0,0.0,0.040535423904657364,0.06275271624326706,0.8967118859291077
+Emergent Initiates Quality Enhancement Plan For Troubled Baltimore Vaccine Facility,-0.202,0.045,0.911,0.044,0.6136850118637085,0.010723483748733997,0.3755914568901062
+"UPDATE 2-U.S. CDC finds more clotting cases after J&amp;J vaccine, sees causal link",0.477,0.034,0.942,0.024,0.24363861978054047,0.35567358136177063,0.4006878137588501
+10 Best Pharmaceutical Stocks to Buy According to Billionaire Kerr Neilson,1.0,0.112,0.864,0.024,0.41300874948501587,0.020687120035290718,0.566304087638855
+10 Best Pharmaceutical Stocks to Buy According to Billionaire Kerr Neilson,1.0,0.112,0.864,0.024,0.41300880908966064,0.02068711817264557,0.5663041472434998
+Here's How Much You Could Be Making From Johnson &amp; Johnson's Dividend 5 Years From Now,0.527,0.087,0.913,0.0,0.04600336775183678,0.015867529436945915,0.9381291270256042
+Maduro says Venezuela will soon receive Russia's single-dose Sputnik Light vaccine,-0.84,0.018,0.934,0.048,0.5176202058792114,0.008576487191021442,0.47380331158638

@@ -1,0 +1,9 @@
+Titles,Polarity,Positive,Neutral,Negative,Positive_BERT,Negative_BERT,Neutral_BERT
+Starbucks accuses U.S. union of intimidating workers,-0.966,0.106,0.73,0.164,0.013518687337636948,0.900883674621582,0.08559763431549072
+Starbucks (SBUX) Dips More Than Broader Markets: What You Should Know,0.989,0.091,0.891,0.018,0.09371719509363174,0.3599039316177368,0.5463789105415344
+Starbucks Says It Filed Complaints Against Union With NLRB,-0.995,0.055,0.76,0.185,0.01319027878344059,0.9484678506851196,0.03834185376763344
+Starbucks files first unfair labor practice charges against union backing baristas,-0.994,0.058,0.795,0.147,0.01566573977470398,0.9385185241699219,0.04581568017601967
+Disney Theme Park Guests Can't Get This Popular Treat Right Now,0.542,0.088,0.855,0.057,0.037202753126621246,0.22860966622829437,0.7341876029968262
+Read Why BTIG Slashed Starbucks Price Target By 15%,0.972,0.137,0.826,0.037,0.1009666696190834,0.29873785376548767,0.6002954840660095
+Apple Faces New In-Store Labor Drive as Union Amps Up Pressure,0.982,0.091,0.86,0.049,0.0322871208190918,0.9504730701446533,0.017239827662706375
+"Few Starbucks customers will stop visiting if union efforts fail, analyst survey shows",-0.329,0.025,0.912,0.064,0.008500025607645512,0.9629247188568115,0.028575308620929718

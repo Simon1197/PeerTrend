@@ -1,0 +1,5 @@
+Titles,Polarity,Positive,Neutral,Negative,Positive_BERT,Negative_BERT,Neutral_BERT
+Think tank urges CVS to examine diversity plan's impact on ‘non-diverse’ workers,-0.511,0.0,0.879,0.121,0.16230325400829315,0.022462081164121628,0.8152346611022949
+CVS Health to Hold First Quarter 2022 Earnings Conference Call,0.991,0.187,0.797,0.016,0.024978088214993477,0.038770854473114014,0.9362510442733765
+Here's Why You Should Retain CVS Health (CVS) Stock For Now,0.998,0.151,0.814,0.035,0.04505353793501854,0.016824964433908463,0.9381214380264282
+CVS Is Pioneering Metaverse Health as Its Stock Keeps Climbing,0.608,0.086,0.883,0.032,0.5918991565704346,0.009943831712007523,0.3981569707393646

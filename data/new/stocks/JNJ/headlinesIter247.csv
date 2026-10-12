@@ -1,0 +1,10 @@
+Titles,Polarity,Positive,Neutral,Negative,Positive_BERT,Negative_BERT,Neutral_BERT
+Johnson &amp; Johnson (JNJ) Outpaces Stock Market Gains: What You Should Know,0.993,0.102,0.895,0.003,0.18252217769622803,0.017752621322870255,0.7997252345085144
+"COVID-19: You’re going to see increased hospitalizations based on the sheer volume,” says Dr. Rajeev Fernando",-0.226,0.102,0.767,0.131,0.9214761257171631,0.05250878259539604,0.02601509727537632
+"Year in review: Novavax, Emergent stay on a vaccine roller coaster",0.0,0.0,1.0,0.0,0.6138719320297241,0.014518116600811481,0.3716098964214325
+Should You Invest in the iShares U.S. Healthcare ETF (IYH)?,0.998,0.148,0.816,0.037,0.0696311891078949,0.010355290956795216,0.9200135469436646
+Omicron: Doctor explains how to think about new CDC guidelines about COVID-19 symptons,-0.637,0.0,0.867,0.133,0.07515457272529602,0.013619094155728817,0.9112263917922974
+"Moderna: ‘Our concern is more in valuation’ with booster shots 'baked into the stock,' analyst says",0.296,0.063,0.938,0.0,0.08788295835256577,0.03194187581539154,0.8801751732826233
+"Daily U.S. COVID-19 cases hit all-time record, CDC estimates 59% are Omicron",0.202,0.044,0.956,0.0,0.19796974956989288,0.06551429629325867,0.7365159392356873
+Ring in 2022 With These 5 Dividend Kings,0.944,0.228,0.772,0.0,0.07842843979597092,0.011723346076905727,0.9098482728004456
+Invest Like Warren Buffett in 2022 and Buy These 3 Stocks for the Long Haul,-0.103,0.0,0.915,0.085,0.1115296483039856,0.009281441569328308,0.8791889548301697

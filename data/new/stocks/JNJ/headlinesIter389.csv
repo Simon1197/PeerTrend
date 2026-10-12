@@ -1,0 +1,5 @@
+Titles,Polarity,Positive,Neutral,Negative,Positive_BERT,Negative_BERT,Neutral_BERT
+These 10 Companies Recently Increased Their Dividends,0.999,0.092,0.893,0.015,0.8783561587333679,0.013452420011162758,0.10819147527217865
+Is Most-Watched Stock Johnson &amp; Johnson (JNJ) Worth Betting on Now?,0.999,0.129,0.864,0.007,0.0902114063501358,0.014824067242443562,0.8949645161628723
+"The Zacks Analyst Blog Highlights J&amp;J, Novartis, GSK, Merck and AbbVie",0.998,0.119,0.841,0.04,0.03303912281990051,0.019861293956637383,0.9470996260643005
+15 Stocks Warren Buffett Has Held for at Least 10 Years,0.917,0.178,0.796,0.026,0.034818168729543686,0.024219444021582603,0.9409623742103577

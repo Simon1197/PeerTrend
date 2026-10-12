@@ -1,0 +1,4 @@
+Titles,Polarity,Positive,Neutral,Negative,Positive_BERT,Negative_BERT,Neutral_BERT
+American Tower (AMT) Cheers Investors With 2% Dividend Hike,0.997,0.127,0.864,0.009,0.6543624997138977,0.009004231542348862,0.33663323521614075
+Highwoods (HIW) Continues Assets Sale With $98M Dispositions,0.994,0.095,0.899,0.006,0.1001395508646965,0.012379355728626251,0.8874810934066772
+"School's Almost Out, but These High-Flying REITs Are In",0.0,0.0,1.0,0.0,0.1828335076570511,0.07511617988348007,0.7420504093170166

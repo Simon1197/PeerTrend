@@ -1,0 +1,3 @@
+Titles,Polarity,Positive,Neutral,Negative,Positive_BERT,Negative_BERT,Neutral_BERT
+"Top Research Reports for Intel, Lockheed Martin &amp; IBM",0.997,0.131,0.803,0.066,0.09361705929040909,0.013163600116968155,0.8932193517684937
+Is It Time to Buy the Dow Jones' 3 Worst-Performing February Stocks?,0.357,0.134,0.866,0.0,0.04625638201832771,0.3007301390171051,0.6530134081840515

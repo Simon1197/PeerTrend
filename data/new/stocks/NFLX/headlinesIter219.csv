@@ -1,0 +1,4 @@
+Titles,Polarity,Positive,Neutral,Negative,Positive_BERT,Negative_BERT,Neutral_BERT
+"Netflix to change how it releases viewership data, ‘Tiger King’ returns",0.0,0.0,1.0,0.0,0.0665578842163086,0.02174490876495838,0.9116972088813782
+You Won't Believe What This Streaming Executive Has in Mind,0.832,0.126,0.874,0.0,0.03978060185909271,0.028932970017194748,0.9312863945960999
+Netflix releases most popular list — so now you’ll know what everyone is watching,0.883,0.147,0.823,0.03,0.053054459393024445,0.019250907003879547,0.9276946187019348

@@ -1,0 +1,4 @@
+Titles,Polarity,Positive,Neutral,Negative,Positive_BERT,Negative_BERT,Neutral_BERT
+"Were Hedge Funds Right About BlackRock, Inc. (BLK)?",0.996,0.079,0.913,0.008,0.04416477307677269,0.10119075328111649,0.8546444773674011
+Was The Smart Money Right About American Express Company (AXP)?,0.997,0.094,0.885,0.021,0.05918322503566742,0.034389182925224304,0.9064275622367859
+10 Large-Cap Stocks to Buy According to Matthew Tewksbury’s Stevens Capital,0.999,0.111,0.873,0.016,0.07984548062086105,0.021088823676109314,0.8990656733512878

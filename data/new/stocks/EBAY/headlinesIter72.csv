@@ -1,0 +1,2 @@
+Titles,Polarity,Positive,Neutral,Negative,Positive_BERT,Negative_BERT,Neutral_BERT
+EBay Takes Authentication on the Road,0.99,0.091,0.895,0.014,0.11045781522989273,0.038873009383678436,0.8506692051887512

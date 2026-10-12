@@ -1,0 +1,15 @@
+Titles,Polarity,Positive,Neutral,Negative,Positive_BERT,Negative_BERT,Neutral_BERT
+Netflix Sees Return to Growth After Million-Customer Loss,0.896,0.065,0.883,0.052,0.9552686810493469,0.016352135688066483,0.02837909758090973
+Goldman Sachs CEO on inflation: 'Economic conditions need to get tighter',0.987,0.076,0.908,0.017,0.09260161966085434,0.7799807786941528,0.1274176985025406
+JPMorgan Trader Spoofed So Fast Colleagues Urged Ice on Fingers,0.993,0.099,0.853,0.048,0.2269870787858963,0.5395078659057617,0.2335050106048584
+JPMorgan Chase Elects Alex Gorsky to its Board of Directors,0.995,0.138,0.862,0.0,0.033387064933776855,0.026041049510240555,0.9405719041824341
+Debt Losses for Buyouts Top $1 Billion and Banks Brace for More,-0.996,0.052,0.833,0.115,0.036634862422943115,0.9158886075019836,0.04747651517391205
+"Chase plans bank in Apple Valley, latest expansion in Twin Cities",0.527,0.059,0.941,0.0,0.12660901248455048,0.013743037357926369,0.8596479296684265
+"Chase Bank opens in Apple Valley, latest expansion in Twin Cities",0.226,0.083,0.866,0.051,0.20458105206489563,0.02397070825099945,0.7714482545852661
+Goldman Sachs CEO: All businesses ‘are being more cautious right now’,-0.273,0.068,0.842,0.09,0.08341028541326523,0.17829415202140808,0.7382954955101013
+"Market check: Stocks rally, travel names add to gains",0.0,0.0,1.0,0.0,0.42121800780296326,0.3327227830886841,0.24605922400951385
+JPMorgan invests $30M into Buffalo-based health plan startup,0.902,0.147,0.853,0.0,0.16595442593097687,0.008855321444571018,0.8251903057098389
+Wall Street sentiment ‘max bearish’: BofA fund managers survey,0.382,0.11,0.89,0.0,0.050150852650403976,0.10700435191392899,0.8428447842597961
+Here is What to Know Beyond Why JPMorgan Chase &amp; Co. (JPM) is a Trending Stock,0.999,0.125,0.867,0.009,0.03898436948657036,0.06394676864147186,0.8970687985420227
+Morgan Health Announces New Investment in Centivo,0.999,0.196,0.793,0.011,0.13642729818820953,0.011750980280339718,0.8518217206001282
+'Things probably will get worse' — Big banks brace for an economic downturn: Morning Brief,0.859,0.065,0.887,0.048,0.04023119807243347,0.7137579917907715,0.2460107058286667

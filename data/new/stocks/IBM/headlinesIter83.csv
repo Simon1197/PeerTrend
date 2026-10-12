@@ -1,0 +1,3 @@
+Titles,Polarity,Positive,Neutral,Negative,Positive_BERT,Negative_BERT,Neutral_BERT
+Warren Buffett: Top Stocks by Market Cap Different Today Compared to 1989,0.964,0.075,0.912,0.013,0.13613009452819824,0.8125209808349609,0.051348939538002014
+Palantir Taps Ex-IBM Exec Kassler as Chief Medical Officer,0.0,0.0,1.0,0.0,0.15702179074287415,0.013574007898569107,0.8294041752815247

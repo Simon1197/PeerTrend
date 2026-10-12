@@ -1,0 +1,8 @@
+Titles,Polarity,Positive,Neutral,Negative,Positive_BERT,Negative_BERT,Neutral_BERT
+Why Apple Stock Popped Today,0.791,0.136,0.864,0.0,0.06132124364376068,0.4866717457771301,0.4520070552825928
+"Netflix sues 'Unofficial Bridgerton Musical' creators, MGM stock rises, CVS boosted by sales",-0.477,0.0,0.876,0.124,0.8687307834625244,0.08654697239398956,0.04472217708826065
+NXST vs. NFLX: Which Stock Is the Better Value Option?,0.998,0.203,0.793,0.004,0.040378909558057785,0.035889606922864914,0.9237315058708191
+Netflix Is Scrambling to Learn the Ad Business It Long Disdained,0.0,0.0,1.0,0.0,0.044412050396203995,0.043517548590898514,0.9120703935623169
+Are Ad-Supported Tiers the Future for Streaming Stocks?,0.364,0.144,0.744,0.112,0.039410121738910675,0.025028515607118607,0.9355613589286804
+Netflix Is Gearing Up for Greatness. What's This Company Got Up Its Sleeve?,0.791,0.246,0.688,0.065,0.16761565208435059,0.016442636027932167,0.8159417510032654
+"Tesla Is Slightly Less Great Than Usual, and Amazon Makes a Big Healthcare Buy",-0.103,0.046,0.897,0.057,0.16761575639247894,0.0436096265912056,0.7887745499610901

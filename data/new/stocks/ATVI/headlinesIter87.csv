@@ -1,0 +1,4 @@
+Titles,Polarity,Positive,Neutral,Negative,Positive_BERT,Negative_BERT,Neutral_BERT
+"Here's How Much Activision Blizzard Is Relying on ""Call of Duty""",0.0,0.0,1.0,0.0,0.037818543612957,0.02837771363556385,0.9338036775588989
+Electronic Arts Q4 Earnings: 3 Things to Watch,0.7,0.144,0.827,0.03,0.06772340834140778,0.0400707833468914,0.8922057747840881
+4 Must-See Quotes from Activision Blizzard's Q1 Earnings Report,0.476,0.064,0.936,0.0,0.027725622057914734,0.04764387384057045,0.9246304631233215

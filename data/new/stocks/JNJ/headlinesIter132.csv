@@ -1,0 +1,10 @@
+Titles,Polarity,Positive,Neutral,Negative,Positive_BERT,Negative_BERT,Neutral_BERT
+Johnson &amp; Johnson recalling 5 sunscreen products due to benzene traces,-0.758,0.0,0.822,0.178,0.03567500412464142,0.09074060618877411,0.8735843896865845
+Hospitalizations rise again as delta variant spreads,0.999,0.118,0.867,0.015,0.7905488014221191,0.17707273364067078,0.03237851336598396
+Johnson &amp; Johnson Consumer Inc. Issues Voluntary Recall of Specific NEUTROGENA® and AVEENO® Aerosol Sunscreen Products Due to the Presence of Benzene,0.864,0.063,0.875,0.062,0.011579053476452827,0.9293163418769836,0.05910453572869301
+"J&amp;J Recalls Aveeno, Neutrogena Spray Sunscreens",0.422,0.123,0.877,0.0,0.07771800458431244,0.01099360827356577,0.9112883806228638
+Johnson &amp; Johnson (JNJ) Reports Next Week: Wall Street Expects Earnings Growth,0.996,0.117,0.839,0.044,0.8386577367782593,0.028695838525891304,0.132646381855011
+Is JNJ Stock A Buy Or A Sell After A New Covid Vaccine Side Effect Emerges?,0.026,0.087,0.83,0.083,0.05298473313450813,0.2034856081008911,0.7435296773910522
+Pockets of the U.S. seeing potential for a 4th COVID-19 wave: Doctor,0.0,0.0,1.0,0.0,0.395348459482193,0.012401074171066284,0.5922504663467407
+Coronavirus: 'We have a tale of two pandemics' in America,0.983,0.076,0.885,0.039,0.03731316700577736,0.15768299996852875,0.8050038814544678
+COVID-19 Delta variant won't derail economy: Goldman Sachs,-0.898,0.027,0.918,0.056,0.07812533527612686,0.01804340071976185,0.9038312435150146

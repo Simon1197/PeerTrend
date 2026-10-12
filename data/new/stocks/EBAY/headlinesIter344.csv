@@ -1,0 +1,3 @@
+Titles,Polarity,Positive,Neutral,Negative,Positive_BERT,Negative_BERT,Neutral_BERT
+Women gained ground at eBay last year. Black and Latinx people — not so much.,0.422,0.097,0.903,0.0,0.06707543879747391,0.0314137227833271,0.9015108346939087
+eBay and FedEx Extend Alliance in Canada with Shipping Labels Platform Integration,0.998,0.142,0.847,0.011,0.9061588644981384,0.008580014109611511,0.08526116609573364

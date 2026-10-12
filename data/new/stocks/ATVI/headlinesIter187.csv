@@ -1,0 +1,13 @@
+Titles,Polarity,Positive,Neutral,Negative,Positive_BERT,Negative_BERT,Neutral_BERT
+Activision Deadline Alert,0.764,0.112,0.794,0.095,0.027012716978788376,0.04265763983130455,0.9303296804428101
+"ATVI ALERT: The Klein Law Firm Announces a Lead Plaintiff Deadline of October 4, 2021 in the Class Action Filed on Behalf of Activision Blizzard, Inc. Limited Shareholders",-0.974,0.077,0.797,0.126,0.05559287592768669,0.24432621896266937,0.7000808119773865
+"ATVI 4-DAY DEADLINE ALERT: Hagens Berman Alerts Activision Blizzard (ATVI) Investors to Application Deadline in Securities Fraud Class Action, Encourages Investors with $100K+ Losses to Contact Firm's Attorney Now",-0.835,0.093,0.801,0.106,0.0626809149980545,0.25801047682762146,0.6793085932731628
+"MONDAY DEADLINE ALERT - Labaton Sucharow is Investigating Activision Blizzard, Inc. (NASDAQ:ATVI) for Potential Securities Violations and Breach of Fiduciary Duty",0.273,0.093,0.83,0.077,0.014028535224497318,0.91569584608078,0.07027561962604523
+"ATVI Deadline Alert: Bronstein, Gewirtz &amp; Grossman, LLC Reminds Activision Blizzard, Inc. Investors of Class Action and Lead Plaintiff Deadline: October 4, 2021",-0.973,0.075,0.796,0.129,0.020804643630981445,0.24839697778224945,0.7307983636856079
+Electronic Arts (EA) Announces Expanded FIFA ESPORTS Program,0.996,0.116,0.875,0.01,0.24930299818515778,0.015461350791156292,0.7352356314659119
+"LAWSUITS FILED AGAINST ATVI, ITRM and WDH - Jakubowitz Law Pursues Shareholders Claims",-0.992,0.063,0.819,0.119,0.01297198235988617,0.8315008282661438,0.15552715957164764
+"MONDAY DEADLINE NOTICE: The Schall Law Firm Reminds Investors of a Class Action Lawsuit Against Activision Blizzard, Inc. and Encourages Investors with Losses in Excess of $100,000 to Contact the Firm",-0.972,0.063,0.817,0.121,0.05160529538989067,0.7995041012763977,0.1488906741142273
+"ATVI LAWSUIT: The Law Offices of Vincent Wong Notify Investors of a Class Action Lawsuit Involving Activision Blizzard, Inc.",-0.988,0.048,0.801,0.151,0.018818391487002373,0.7092230319976807,0.27195847034454346
+"SHAREHOLDER ALERT: Pomerantz Law Firm Investigates Claims On Behalf of Investors of Activision Blizzard, Inc. - ATVI",-0.943,0.099,0.762,0.139,0.026565227657556534,0.17736823856830597,0.7960665822029114
+"ATVI, SAVA, ZY INVESTOR ALERT: CLAIMSFILER REMINDS SHAREHOLDERS of Lead Plaintiff Deadline in Class Action Lawsuits",0.978,0.152,0.795,0.052,0.017230620607733727,0.9283234477043152,0.05444594472646713
+"MONDAY DEADLINE REMINDER - Labaton Sucharow is Investigating Activision Blizzard, Inc. (NASDAQ:ATVI) for Potential Securities Violations and Breach of Fiduciary Duty",0.273,0.093,0.83,0.077,0.014287896454334259,0.9177351593971252,0.06797700375318527

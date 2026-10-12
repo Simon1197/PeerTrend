@@ -1,0 +1,2 @@
+Titles,Polarity,Positive,Neutral,Negative,Positive_BERT,Negative_BERT,Neutral_BERT
+"Top Stock Trades for the Week of April 11, 2022",0.994,0.118,0.828,0.054,0.019086964428424835,0.06440401077270508,0.9165089726448059

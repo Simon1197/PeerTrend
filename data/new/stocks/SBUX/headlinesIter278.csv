@@ -1,0 +1,5 @@
+Titles,Polarity,Positive,Neutral,Negative,Positive_BERT,Negative_BERT,Neutral_BERT
+Seattle Starbucks flagship store joins effort to unionize,-0.361,0.0,0.906,0.094,0.44788670539855957,0.1955866813659668,0.35652661323547363
+"Inflation: Food prices are ‘high and going higher,’ strategist says",-0.184,0.051,0.894,0.054,0.6098365187644958,0.29404914379119873,0.09611431509256363
+Why McDonald's Execution Looks as Strong as Ever,-0.44,0.0,0.951,0.049,0.34965890645980835,0.012831373140215874,0.6375097036361694
+"Five Things for Monday, including PDX Super Bowl connections and union baristas",0.599,0.091,0.909,0.0,0.05568138509988785,0.01967252790927887,0.9246460199356079

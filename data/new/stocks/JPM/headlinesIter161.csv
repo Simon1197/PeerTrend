@@ -1,0 +1,3 @@
+Titles,Polarity,Positive,Neutral,Negative,Positive_BERT,Negative_BERT,Neutral_BERT
+"Amazon, Apple, Microsoft CEOs coming to the White House: What to expect",0.9,0.087,0.846,0.067,0.025012867525219917,0.03376349061727524,0.941223680973053
+Cigna Gains on $2 Billion Accelerated Stock Repurchase Plan,0.979,0.154,0.846,0.0,0.8819961547851562,0.027744604274630547,0.09025928378105164

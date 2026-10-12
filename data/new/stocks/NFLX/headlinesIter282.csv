@@ -1,0 +1,10 @@
+Titles,Polarity,Positive,Neutral,Negative,Positive_BERT,Negative_BERT,Neutral_BERT
+Investors shouldn't 'bottom fish' based on stock declines': Strategist,-0.533,0.048,0.896,0.056,0.028582904487848282,0.5996375679969788,0.37177956104278564
+Frances Haugen takes us inside Meta HQ,0.997,0.175,0.797,0.028,0.060137029737234116,0.0221734419465065,0.9176895022392273
+JPMorgan Sees 57% Upside In Netflix - Read Why,0.825,0.067,0.913,0.021,0.8959478139877319,0.030285237357020378,0.07376689463853836
+Frances Haugen explains why Apple is more responsible than Meta,0.0,0.0,1.0,0.0,0.07661624997854233,0.02581213414669037,0.8975715637207031
+The Best Bargains in Megacap Tech Now,0.402,0.119,0.881,0.0,0.09150075167417526,0.017658663913607597,0.8908406496047974
+"Move over, Netflix. Move over, everything. Hundreds of thousands of people are watching planes land at Heathrow amid extraordinary high winds.",0.0,0.0,1.0,0.0,0.041217703372240067,0.047057271003723145,0.9117250442504883
+Is Netflix Running Out of Room to Grow?,0.515,0.119,0.804,0.078,0.041250161826610565,0.5087066888809204,0.4500431418418884
+Everyone's Increasing Streaming Content Spend,0.542,0.054,0.946,0.0,0.30687034130096436,0.011589777655899525,0.6815398335456848
+Netflix Gains as JPMorgan Says Net Adds Could Exceed Guidance,0.958,0.126,0.822,0.052,0.6999026536941528,0.266913503408432,0.033183809369802475

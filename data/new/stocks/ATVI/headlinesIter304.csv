@@ -1,0 +1,5 @@
+Titles,Polarity,Positive,Neutral,Negative,Positive_BERT,Negative_BERT,Neutral_BERT
+"UPDATE 1-U.S. antitrust regulators seek more data from Activision, Microsoft on planned deal",0.937,0.088,0.912,0.0,0.08822372555732727,0.1523207128047943,0.7594556212425232
+"Activision Blizzard, Inc (ATVI) Gains As Market Dips: What You Should Know",0.988,0.101,0.871,0.028,0.15510694682598114,0.04714005067944527,0.7977529764175415
+"U.S. antitrust regulators seek more data from Activision, Microsoft on planned deal",0.937,0.092,0.908,0.0,0.04750942066311836,0.22196246683597565,0.7305281758308411
+Sony Entertainment to Buy Jade Raymond’s Haven Gaming Studio,0.98,0.105,0.867,0.028,0.059799473732709885,0.01434045098721981,0.9258600473403931

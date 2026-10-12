@@ -1,0 +1,14 @@
+Titles,Polarity,Positive,Neutral,Negative,Positive_BERT,Negative_BERT,Neutral_BERT
+Bumble Employees Awarded Week of Vacation to De-Stress,0.956,0.11,0.82,0.069,0.23206910490989685,0.6880411505699158,0.07988971471786499
+Bumble Employees Awarded Week of Vacation to De-Stress,0.956,0.11,0.82,0.069,0.23206910490989685,0.6880411505699158,0.07988971471786499
+"BrightSphere Investment Group Inc. Announces Agreement to Sell Campbell Global, LLC",0.98,0.076,0.92,0.004,0.05887764319777489,0.017213882878422737,0.923908531665802
+"BrightSphere Investment Group Inc. Announces Agreement to Sell Campbell Global, LLC",0.98,0.076,0.92,0.004,0.05887764319777489,0.017213882878422737,0.923908531665802
+Google To Close London Startup Hub Following Higher Remote Working: Bloomberg,0.875,0.06,0.923,0.017,0.046927560120821,0.23733656108379364,0.715735912322998
+J.P. Morgan Asset Management Acquires Timberland Investment Firm,0.0,0.0,1.0,0.0,0.05570216849446297,0.026609864085912704,0.9176880121231079
+J.P. Morgan Asset Management Acquires Timberland Investment Firm,0.0,0.0,1.0,0.0,0.05570216849446297,0.026609864085912704,0.9176880121231079
+"J.P. Morgan Asset Management Acquires Campbell Global, a Leading Player in Forest Management and Timberland Investing",0.999,0.152,0.841,0.007,0.1607777178287506,0.011962434276938438,0.82725989818573
+"J.P. Morgan Asset Management Acquires Campbell Global, a Leading Player in Forest Management and Timberland Investing",0.999,0.152,0.841,0.007,0.1607777178287506,0.011962434276938438,0.82725989818573
+Buyout Group Nears $5.3 Billion Deal for China’s 51job,0.983,0.097,0.903,0.0,0.6201383471488953,0.014117931015789509,0.3657437860965729
+"SHAREHOLDER INVESTIGATION: Halper Sadeh LLP Investigates INSW, CADE, KIM, KNL; Shareholders are Encouraged to Contact the Firm",0.955,0.104,0.845,0.051,0.0393373928964138,0.018499154597520828,0.9421634674072266
+"SHAREHOLDER INVESTIGATION: Halper Sadeh LLP Investigates INSW, CADE, KIM, KNL; Shareholders are Encouraged to Contact the Firm",0.955,0.104,0.845,0.051,0.0393373928964138,0.018499154597520828,0.9421634674072266
+China Calls Top Banks to a Meeting to Reinforce Crypto Ban,0.782,0.049,0.917,0.033,0.055076487362384796,0.1309480220079422,0.81397545337677

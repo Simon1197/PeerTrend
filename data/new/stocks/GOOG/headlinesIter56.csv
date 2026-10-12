@@ -1,0 +1,21 @@
+Titles,Polarity,Positive,Neutral,Negative,Positive_BERT,Negative_BERT,Neutral_BERT
+Congress members did their homework': Expert on big tech hearing,0.0,0.0,1.0,0.0,0.08075524121522903,0.015994857996702194,0.9032498598098755
+"Facebook, Alphabet and Twitter CEOs testify before Congress",0.182,0.053,0.901,0.046,0.0334567129611969,0.02618287317454815,0.9403603672981262
+Congress will let Big Tech off the hook on Section 230,-0.821,0.074,0.84,0.086,0.05768747627735138,0.024969739839434624,0.9173427820205688
+Amwell co-CEO: 'We don't see Amazon as competition',0.99,0.111,0.858,0.031,0.0715436115860939,0.028125040233135223,0.9003313779830933
+Treasury bonds and the dollar are flashing warning signs for stocks,0.226,0.091,0.909,0.0,0.2314482033252716,0.5082091093063354,0.26034268736839294
+How big tech companies are 'disingenuous’ about regulations,-0.625,0.0,0.859,0.141,0.027963122352957726,0.6269427537918091,0.34509408473968506
+Tech CEOs Face Lawmakers’ Queries on Dangers of Disinformation,-0.89,0.095,0.803,0.102,0.024478761479258537,0.8228840231895447,0.15263725817203522
+What to expect from big tech’s congressional hearing,0.0,0.0,1.0,0.0,0.03520797938108444,0.024825865402817726,0.9399662017822266
+UK's competition regulator sounds alarm on Facebook's $400m Giphy buy,0.958,0.079,0.895,0.026,0.010045793838799,0.9474397897720337,0.042514435946941376
+How higher taxes can become a significant driver for investors,0.0,0.0,1.0,0.0,0.35231509804725647,0.023826375603675842,0.6238585710525513
+Jack Dorsey is leaving Mark Zuckerberg to fight Section 230 alone,0.997,0.112,0.824,0.064,0.021462498232722282,0.2557603716850281,0.7227770686149597
+Jack Dorsey is leaving Mark Zuckerberg to fight Section 230 alone,-0.329,0.06,0.825,0.115,0.021462498232722282,0.2557603716850281,0.7227770686149597
+All-Electric Self-Driving Farm Tractors Are Coming,0.992,0.103,0.887,0.011,0.08201262354850769,0.014344416558742523,0.9036429524421692
+Big Tech CEOs told 'time for self-regulation is over' by U.S. lawmakers,-0.967,0.062,0.838,0.1,0.04814288020133972,0.7399604916572571,0.2118966430425644
+"Tech stocks, with the exception of one, are 'frustrating a lot of investors': analyst",0.996,0.137,0.813,0.05,0.029537230730056763,0.8045888543128967,0.1658739298582077
+"What to watch: Cineworld shares slump, profit at S4 Capital soars, European stock markets fall",0.817,0.074,0.865,0.062,0.01055996399372816,0.9650407433509827,0.02439938113093376
+"What to watch: Cineworld shares slump, profit at S4 Capital soars, European stock markets fall",0.817,0.074,0.865,0.062,0.01055996399372816,0.9650407433509827,0.02439938113093376
+Ray Dalio: Current bubble ‘halfway’ to 2000 and 1929,0.977,0.091,0.891,0.018,0.02795022539794445,0.12253715842962265,0.8495125770568848
+"Tesla, Nio, And Riot Blockchain Trump FAANG Stocks For Indian Investors",0.861,0.084,0.871,0.045,0.03689638525247574,0.06090525537729263,0.9021983742713928
+EU Deploys Region’s Largest VC Fund to Create Local Unicorns,0.995,0.108,0.868,0.024,0.7074919939041138,0.009262975305318832,0.2832450866699219

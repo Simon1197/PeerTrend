@@ -1,0 +1,3 @@
+Titles,Polarity,Positive,Neutral,Negative,Positive_BERT,Negative_BERT,Neutral_BERT
+"Snapple is getting a huge makeover, owner Keurig Dr. Pepper CEO reveals",0.998,0.16,0.829,0.01,0.572165846824646,0.01410231739282608,0.41373178362846375
+3 Stocks I'll Hold Forever,0.402,0.198,0.802,0.0,0.07898690551519394,0.01680840365588665,0.9042046666145325

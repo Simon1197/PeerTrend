@@ -1,0 +1,2 @@
+Titles,Polarity,Positive,Neutral,Negative,Positive_BERT,Negative_BERT,Neutral_BERT
+Better Buy: Starbucks vs. Shake Shack,0.624,0.072,0.909,0.019,0.19022291898727417,0.03160417824983597,0.7781729698181152

@@ -1,0 +1,8 @@
+Titles,Polarity,Positive,Neutral,Negative,Positive_BERT,Negative_BERT,Neutral_BERT
+Here are 5 things we’ve learned so far from earnings season,0.325,0.118,0.772,0.11,0.08657275140285492,0.018056152388453484,0.8953710794448853
+"Stocks mixed, Treasury yields down, Snap stock plummets",0.0,0.0,1.0,0.0,0.012190035544335842,0.9632055163383484,0.024604428559541702
+7 Seriously Undervalued Retirement Stocks to Buy Now,0.999,0.131,0.84,0.029,0.45634326338768005,0.2383139580488205,0.30534282326698303
+10 Stocks Least Vulnerable to Recession,0.999,0.126,0.821,0.053,0.04613049328327179,0.7812725901603699,0.17259696125984192
+"Pharma Stock Roundup: JNJ, NVS Q2 Earnings, GSK Consumer Unit Spin-Off",0.997,0.125,0.832,0.044,0.03319723159074783,0.18800581991672516,0.7787969708442688
+"The Zacks Analyst Blog Highlights Johnson &amp; Johnson, Cigna, Vertex Pharmaceuticals, Xcel Energy and Illumina",0.999,0.158,0.816,0.026,0.03016204573214054,0.020804250612854958,0.9490337371826172
+Novavax CEO eyes next batch of COVID-19 vaccines after CDC approval,0.945,0.038,0.949,0.013,0.05436129495501518,0.022234555333852768,0.9234041571617126

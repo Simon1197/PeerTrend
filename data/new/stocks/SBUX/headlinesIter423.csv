@@ -1,0 +1,13 @@
+Titles,Polarity,Positive,Neutral,Negative,Positive_BERT,Negative_BERT,Neutral_BERT
+Does Starbucks Offer Good Value Currently?,0.999,0.142,0.794,0.064,0.17974351346492767,0.009385771118104458,0.8108707070350647
+Starbucks unveils NFT rewards program in appeal to Gen Z customers,0.572,0.206,0.794,0.0,0.7380448579788208,0.007918703369796276,0.25403642654418945
+Starbucks to address reinvention plans and unionization at its Investor Day,0.974,0.082,0.896,0.022,0.03105437196791172,0.16191309690475464,0.807032585144043
+Starbucks’ New CEO Takes Center Stage. What to Look for at Investor Day.,0.527,0.227,0.773,0.0,0.040848635137081146,0.02316976524889469,0.9359816312789917
+"Starbucks Offers New Savings, Loan Perks for Non-Union Cafes",0.976,0.109,0.837,0.054,0.3330484926700592,0.00996480043977499,0.6569867134094238
+Starbucks Announces Student Loan Management and Savings Programs to Support Partner (Employee) Financial Well-Being,0.996,0.099,0.857,0.044,0.8994242548942566,0.011540286242961884,0.08903546631336212
+Starbucks adds benefits for non-union U.S. workers ahead of investor day,0.969,0.092,0.878,0.03,0.20317815244197845,0.3096510171890259,0.4871708154678345
+"Starbucks adds employee benefits to help with student debt, build savings accounts",0.994,0.097,0.883,0.02,0.7741997241973877,0.016355885192751884,0.20944444835186005
+"August Inflation, Starbucks Day, Oracle Earnings: 3 Things to Watch",0.762,0.073,0.871,0.056,0.042772531509399414,0.032193731516599655,0.925033688545227
+"Midday Movers: Bristol-Myers Squibb, Walt Disney, Carvana and More",0.914,0.131,0.828,0.041,0.028613410890102386,0.025709742680191994,0.9456769227981567
+Starbucks to Offer NFT-Based Loyalty Program Using Polygon's Blockchain Technology,0.941,0.106,0.873,0.022,0.18655350804328918,0.007167480885982513,0.8062790036201477
+New Starbucks CEO to Learn Role Alongside Howard Schultz,0.459,0.069,0.931,0.0,0.05333097651600838,0.029272060841321945,0.9173969626426697

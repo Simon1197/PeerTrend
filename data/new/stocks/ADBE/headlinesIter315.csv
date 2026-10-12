@@ -1,0 +1,3 @@
+Titles,Polarity,Positive,Neutral,Negative,Positive_BERT,Negative_BERT,Neutral_BERT
+Prepping for Earnings Reports,0.993,0.108,0.849,0.043,0.03923165053129196,0.0845671147108078,0.8762012720108032
+Is Most-Watched Stock Adobe Inc. (ADBE) Worth Betting on Now?,0.998,0.124,0.869,0.008,0.0692901611328125,0.018608707934617996,0.912101149559021

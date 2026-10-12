@@ -1,0 +1,18 @@
+Titles,Polarity,Positive,Neutral,Negative,Positive_BERT,Negative_BERT,Neutral_BERT
+SFO to get new lounge that operator calls the ‘big jewel’ of its network,0.382,0.157,0.843,0.0,0.30432912707328796,0.007995476014912128,0.6876753568649292
+Warren Buffett’s latest purchase gives Berkshire Hathaway more than 118 million shares of Oxy,0.891,0.091,0.896,0.013,0.05544742941856384,0.012096228078007698,0.932456374168396
+"Stocks turn negative, oil falls as traders await Fed decision",0.0,0.0,1.0,0.0,0.02675073966383934,0.8686686158180237,0.10458064079284668
+JPMorgan relaxes mask mandate: CNBC,0.671,0.102,0.872,0.026,0.0476980097591877,0.038862016052007675,0.9134399890899658
+Nickel Tycoon Reaches Deal With Banks to Avoid Margin Calls,-0.93,0.055,0.87,0.075,0.2535894215106964,0.5714486837387085,0.17496193945407867
+JPMorgan Chase loosens mask and Covid vaccine rules for US workers,0.671,0.069,0.931,0.0,0.061509840190410614,0.6196095943450928,0.3188805878162384
+JPMorgan Seeks to Overturn Ex-Advisor’s Defamation Award,0.494,0.154,0.846,0.0,0.05781535431742668,0.6961733102798462,0.24601128697395325
+"UPDATE 1-JPMorgan to resume hiring unvaccinated individuals, drop mask mandate -memo",0.751,0.041,0.959,0.0,0.12636543810367584,0.1387387067079544,0.7348958849906921
+"JPMorgan to resume hiring unvaccinated individuals, drop mask mandate -memo",0.751,0.042,0.958,0.0,0.06895499676465988,0.08857142925262451,0.842473566532135
+10 Dividend Stocks Redditors Buy for Early Retirement,0.999,0.116,0.871,0.013,0.0523635596036911,0.023758329451084137,0.9238780736923218
+Oil and gas prices drop sharply ahead of Ukraine-Russia peace talks,-0.994,0.061,0.821,0.118,0.013948838226497173,0.9615134596824646,0.024537689983844757
+"Midday Movers: Banking Stocks, Moderna, and Mullen Automotive Rise",0.872,0.093,0.852,0.055,0.04221170395612717,0.022242965176701546,0.9355452656745911
+Affirm Stock Will Suffer From Profitability Woes for the Foreseeable Future,0.964,0.099,0.844,0.056,0.010024944320321083,0.9695146083831787,0.020460346713662148
+Nickel Tycoon Closes In on JPMorgan-Led Loan to Backstop Short,-0.542,0.092,0.827,0.081,0.35177597403526306,0.4624366760253906,0.1857873648405075
+JPMorgan Names De Grivel Nigam Head of ECM in U.K. and Ireland,-0.927,0.055,0.856,0.089,0.0292197335511446,0.021492354571819305,0.9492879509925842
+Wall Street Opens Mixed as Peace Hopes Falter; Dow up 150 Pts,-0.846,0.076,0.83,0.094,0.033651016652584076,0.9333728551864624,0.032976094633340836
+"JPMorgan, FedEx, AutoZone, Costco and Oracle are part of Zacks Earnings Preview",0.999,0.123,0.847,0.031,0.036112044006586075,0.015240461565554142,0.9486474990844727

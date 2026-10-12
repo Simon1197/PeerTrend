@@ -1,0 +1,3 @@
+Titles,Polarity,Positive,Neutral,Negative,Positive_BERT,Negative_BERT,Neutral_BERT
+Was The Smart Money Right About AstraZeneca plc (AZN)?,0.999,0.119,0.861,0.02,0.06531724333763123,0.03753121569752693,0.897151529788971
+Was The Smart Money Right About Amgen (AMGN)?,0.997,0.093,0.882,0.024,0.062037717550992966,0.03550851345062256,0.9024537205696106

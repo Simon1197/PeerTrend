@@ -1,0 +1,6 @@
+Titles,Polarity,Positive,Neutral,Negative,Positive_BERT,Negative_BERT,Neutral_BERT
+Coronavirus: Cases expected to rise as new variant surges in Europe,0.0,0.0,1.0,0.0,0.9379241466522217,0.02145146206021309,0.04062427580356598
+Best Stocks to Buy in a Recession,0.999,0.18,0.788,0.031,0.049031056463718414,0.05377659946680069,0.8971924185752869
+Teladoc's Long-Term Prospects Have Never Looked Better,-0.128,0.0,0.865,0.135,0.3609752357006073,0.050653938204050064,0.5883708000183105
+"COVID-19 subvariant spreads in Europe as restrictions, testing ease",0.0,0.0,1.0,0.0,0.06128799170255661,0.013408311642706394,0.9253036975860596
+Is J&amp;J Stock A Buy As Officials Mull Pfizer's Booster Shot Request?,0.0,0.0,1.0,0.0,0.06537344306707382,0.03612599894404411,0.8985005617141724

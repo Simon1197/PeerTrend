@@ -1,0 +1,10 @@
+Titles,Polarity,Positive,Neutral,Negative,Positive_BERT,Negative_BERT,Neutral_BERT
+Clover Health president: We 'seek talent wherever we can find and recruit it',0.996,0.105,0.879,0.016,0.3226928412914276,0.0100589320063591,0.6672483086585999
+These are the top stocks for hedge funds: Goldman Sachs,0.47,0.113,0.887,0.0,0.022241711616516113,0.04476483166217804,0.932993471622467
+These are the top stocks for hedge funds: Goldman Sachs,0.999,0.192,0.788,0.02,0.022241711616516113,0.04476483166217804,0.932993471622467
+"Exec: Expect more streaming deals after 'shocker' WarnerMedia, Discovery merger",0.942,0.068,0.9,0.032,0.2084077149629593,0.02154030278325081,0.7700520157814026
+Apple CEO Tim Cook expected to testify today in closely watched Epic trial,0.978,0.079,0.887,0.035,0.03147687390446663,0.02837998978793621,0.9401431679725647
+Google CEO: 'Work is no longer just a place',0.998,0.122,0.865,0.014,0.053372498601675034,0.11977758258581161,0.8268498778343201
+Why movie producer Jane Rosenthal says 'We need to pay attention to who we’re electing',0.719,0.035,0.941,0.024,0.05156215280294418,0.03605397045612335,0.9123839139938354
+Tim Cook Takes the Stand to Defend Apple as Trial Winds Down,0.983,0.095,0.868,0.037,0.03969433531165123,0.6047539710998535,0.35555171966552734
+"Snap, Rivals Power AR Advertising Boom to Woo Homebound Shoppers",1.0,0.128,0.854,0.018,0.16184276342391968,0.032535579055547714,0.8056216835975647

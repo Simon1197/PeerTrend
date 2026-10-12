@@ -1,0 +1,4 @@
+Titles,Polarity,Positive,Neutral,Negative,Positive_BERT,Negative_BERT,Neutral_BERT
+American Tower: A 5G REIT Offering Value,0.998,0.156,0.815,0.029,0.0506892129778862,0.013571969233453274,0.935738742351532
+These Real Estate Trends Aren't Going Away: How You Can Profit,0.961,0.241,0.759,0.0,0.05801868438720703,0.020975617691874504,0.9210056662559509
+CoreSite’s Open Cloud Exchange® Platform Accelerates Digital Business Success for All,0.988,0.072,0.911,0.018,0.8915095329284668,0.007409405428916216,0.10108110308647156

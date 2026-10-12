@@ -1,0 +1,3 @@
+Titles,Polarity,Positive,Neutral,Negative,Positive_BERT,Negative_BERT,Neutral_BERT
+"Why United Health, CVS, Humana and others are investing in affordable housing",0.999,0.141,0.835,0.025,0.09335586428642273,0.01305626705288887,0.8935878872871399
+"The Zacks Analyst Blog Highlights Berkshire Hathaway, The Walt Disney, CVS Health, Citigroup and Canadian National Railway",0.998,0.133,0.831,0.037,0.029011189937591553,0.02750396355986595,0.943484902381897

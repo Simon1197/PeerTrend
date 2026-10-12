@@ -1,0 +1,3 @@
+Titles,Polarity,Positive,Neutral,Negative,Positive_BERT,Negative_BERT,Neutral_BERT
+You Can Buy the Bounce on PayPal But Be Cautious,0.966,0.1,0.823,0.077,0.04513757303357124,0.024282434955239296,0.9305799603462219
+Lead Edge Capital Raises $1.95 Billion for Growth-Equity Bets,0.901,0.069,0.883,0.048,0.6816250085830688,0.01751730963587761,0.30085766315460205

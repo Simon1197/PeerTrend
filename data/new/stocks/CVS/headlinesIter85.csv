@@ -1,0 +1,4 @@
+Titles,Polarity,Positive,Neutral,Negative,Positive_BERT,Negative_BERT,Neutral_BERT
+CVS teams up with U.S. employers to vaccinate working Americans,0.995,0.102,0.878,0.02,0.7436288595199585,0.009981995448470116,0.24638912081718445
+3 Value Stocks That'll Make You Richer in May (and Beyond),0.978,0.365,0.578,0.057,0.49129199981689453,0.01319476030766964,0.49551329016685486
+3 Value Stocks That'll Make You Richer in May (and Beyond),0.978,0.365,0.578,0.057,0.49129199981689453,0.013194757513701916,0.49551329016685486

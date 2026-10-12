@@ -1,0 +1,6 @@
+Titles,Polarity,Positive,Neutral,Negative,Positive_BERT,Negative_BERT,Neutral_BERT
+Did DIS's Open Theme Parks Bring The Magic Back To Earnings?,0.999,0.103,0.856,0.042,0.13599519431591034,0.016401374712586403,0.8476033806800842
+Supply chain issues causing ‘unprecedented’ non-recession inventory slump: JPM,-0.812,0.047,0.884,0.069,0.011890134774148464,0.9413831830024719,0.046726763248443604
+"SBA ramps up PPP loan forgiveness as big banks like JPMorgan, PNC go their own way",0.991,0.094,0.864,0.042,0.8413662910461426,0.013032684102654457,0.14560095965862274
+Chase Reveals New Benefits Coming to Sapphire Preferred and Reserve Credit Cards,0.999,0.142,0.855,0.003,0.8808872103691101,0.011631925590336323,0.10748086869716644
+JPMorgan Chase's (NYSE:JPM) 22% CAGR outpaced the company's earnings growth over the same five-year period,0.998,0.172,0.808,0.019,0.9523180723190308,0.02662076987326145,0.02106119878590107

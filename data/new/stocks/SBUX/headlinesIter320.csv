@@ -1,0 +1,4 @@
+Titles,Polarity,Positive,Neutral,Negative,Positive_BERT,Negative_BERT,Neutral_BERT
+Top Coffee Stocks for Q2 2022,-0.296,0.0,0.965,0.035,0.03825350105762482,0.025326065719127655,0.9364204406738281
+Is it legal for Starbucks to offer special benefits to non-union employees? It depends,0.991,0.108,0.861,0.031,0.046427033841609955,0.05793182551860809,0.8956411480903625
+3 Growth Stocks You Can Buy Right Now With Less Than $100,0.296,0.136,0.864,0.0,0.06603168696165085,0.01433336827903986,0.9196349382400513

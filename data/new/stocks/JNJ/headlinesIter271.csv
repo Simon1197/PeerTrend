@@ -1,0 +1,12 @@
+Titles,Polarity,Positive,Neutral,Negative,Positive_BERT,Negative_BERT,Neutral_BERT
+J&amp;J claims lawyers for talc plaintiffs leaked documents to Reuters,-0.523,0.063,0.869,0.068,0.024524835869669914,0.0758633241057396,0.8996118307113647
+"HMS Capital Management, LLC Buys PowerShares QQQ Trust Ser 1, WESCO International Inc, Lincoln ...",0.994,0.072,0.92,0.008,0.10609760135412216,0.012949062511324883,0.8809532523155212
+"COVID-19 variants: ‘Vaccines are our most important tool,’ doctor says",0.0,0.0,1.0,0.0,0.13450001180171967,0.010567103512585163,0.8549328446388245
+"COVID-19: We need to vaccinate more young people and kids, doctor urges",-0.758,0.0,0.87,0.13,0.25352945923805237,0.015915190801024437,0.7305553555488586
+Janssen Inks Over $1B Pact For Mersana's ADC Technology In Three targets,0.178,0.058,0.901,0.041,0.8045794367790222,0.010346818715333939,0.18507374823093414
+"Miller Howard Investments Inc  Buys Johnson &amp; Johnson, Snap-on Inc, iShares Select Dividend ...",0.996,0.059,0.938,0.004,0.09989623725414276,0.015219583176076412,0.8848841786384583
+10 Dividend ETFs for 2022,0.993,0.064,0.91,0.026,0.05447886884212494,0.0242061335593462,0.9213150143623352
+Johnson &amp; Johnson's Q4: Looking Behind the Numbers,0.077,0.018,0.982,0.0,0.07155249267816544,0.020525669679045677,0.9079218506813049
+10 Income Stocks with Over 10 Years of Dividend Increases,0.999,0.089,0.895,0.016,0.09260822832584381,0.013991591520607471,0.8934001922607422
+"Greenhouse Wealth Management, LLC Buys Eli Lilly and Co, Johnson &amp; Johnson, Oracle Corp, ...",0.998,0.165,0.828,0.008,0.07062582671642303,0.014497343450784683,0.9148768186569214
+Here's What to Like About Johnson &amp; Johnson's Q4 Update,-0.103,0.038,0.917,0.044,0.04482012987136841,0.019897107034921646,0.9352827668190002

@@ -1,0 +1,4 @@
+Titles,Polarity,Positive,Neutral,Negative,Positive_BERT,Negative_BERT,Neutral_BERT
+CVS Health Opens First MinuteClinic Locations in Utah as part of Nationwide Expansion of CVS HealthHUB™ Locations,0.998,0.151,0.837,0.013,0.5038877129554749,0.009447128511965275,0.48666512966156006
+CVS Health (CVS) Deploys Time-Delay Safes in Georgia Pharmacies,0.999,0.191,0.787,0.021,0.09137193858623505,0.010196574963629246,0.8984314799308777
+CVS Health (CVS) Deploys Time-Delay Safes in Georgia Pharmacies,0.999,0.191,0.787,0.021,0.09137192368507385,0.010196574963629246,0.8984314799308777

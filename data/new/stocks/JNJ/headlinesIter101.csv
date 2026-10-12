@@ -1,0 +1,13 @@
+Titles,Polarity,Positive,Neutral,Negative,Positive_BERT,Negative_BERT,Neutral_BERT
+Johnson &amp; Johnson (JNJ) Stock Sinks As Market Gains: What You Should Know,0.995,0.118,0.873,0.008,0.07048387825489044,0.10319239646196365,0.8263237476348877
+"Immunity to the coronavirus may persist for years, what it could mean for vaccination efforts",0.0,0.0,1.0,0.0,0.056850116699934006,0.08648919314146042,0.8566606640815735
+Justice Department Opens Probe In Presumed lapses at Eli Lilly's COVID-19 Drug Plant: Reuters,0.787,0.09,0.86,0.05,0.028091197833418846,0.7780848145484924,0.19382396340370178
+NJ lifting COVID-19 mandates is a ‘good step in the right direction’: Doctor,-0.382,0.0,0.885,0.115,0.6287965178489685,0.009622880257666111,0.36158058047294617
+UPDATE 1-J&amp;J unsure of meeting June COVID-19 vaccine supply target for EU,-0.398,0.012,0.954,0.033,0.3205875754356384,0.022641539573669434,0.6567708849906921
+J&amp;J unsure of meeting June COVID-19 vaccine supply target for EU -NOS,-0.692,0.0,0.913,0.087,0.36224231123924255,0.013529852963984013,0.6242278814315796
+Top 10 Vaccine Companies in the World,0.997,0.092,0.883,0.025,0.27750593423843384,0.028792770579457283,0.6937013268470764
+"EXPLAINER-How worried should we be about blood clots linked to AstraZeneca, J&amp;J vaccines?",-0.984,0.048,0.861,0.091,0.0375741608440876,0.07491417974233627,0.8875117301940918
+UPDATE 1-Ireland likely to miss June vaccine target as supplies slow,0.743,0.032,0.934,0.034,0.013114920817315578,0.9618654847145081,0.02501951903104782
+Ireland's June vaccine target in doubt as supplies slow again,-0.863,0.019,0.923,0.058,0.010118936188519001,0.9646978974342346,0.025183148682117462
+UPDATE 1-India scraps local trials for COVID shots to fast-track imports as it battles second wave,-0.686,0.037,0.909,0.054,0.022305039688944817,0.8576018214225769,0.1200932040810585
+Correction: rare blood clots,-0.671,0.0,0.882,0.118,0.03003646619617939,0.7458411455154419,0.22412240505218506

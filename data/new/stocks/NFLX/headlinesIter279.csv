@@ -1,0 +1,8 @@
+Titles,Polarity,Positive,Neutral,Negative,Positive_BERT,Negative_BERT,Neutral_BERT
+ViacomCBS rebrands to Paramount as streaming subscribers accelerate,0.0,0.0,1.0,0.0,0.10315921902656555,0.009044640697538853,0.8877961039543152
+"Inflation: Tech companies may be ‘best able to withstand rising input costs,’ strategist says",0.077,0.038,0.962,0.0,0.9255017638206482,0.030509227886795998,0.043989017605781555
+'We need to make sure inclusion is an action and not just a statement': HP CIO,0.0,0.0,1.0,0.0,0.04915814846754074,0.02376546710729599,0.9270763993263245
+"Disney stock extends earnings relief rally, 'doing, saying all the right things'",0.981,0.092,0.876,0.032,0.9277299046516418,0.02658339962363243,0.04568670317530632
+How Disney+ Blew Away Expectations Last Quarter,0.572,0.068,0.932,0.0,0.06353812664747238,0.6093205213546753,0.3271414041519165
+3 Growth Stocks Down 20% to 77% to Buy Now,0.597,0.133,0.824,0.044,0.009321480058133602,0.9701457619667053,0.020532658323645592
+Disney Trounces Netflix in Subscriber Growth but There's a Catch,0.382,0.051,0.949,0.0,0.29366689920425415,0.17455421388149261,0.531778872013092

@@ -1,0 +1,3 @@
+Titles,Polarity,Positive,Neutral,Negative,Positive_BERT,Negative_BERT,Neutral_BERT
+United Airlines is Firing Employees Who Refuse to Get a Covid Vaccine. Will Other Companies Follow?,0.422,0.128,0.872,0.0,0.008815835230052471,0.9385603070259094,0.05262380093336105
+Zoom Video Communications (ZM): Hedge Funds Are Coming Back,0.999,0.112,0.866,0.022,0.7741554975509644,0.01652485504746437,0.20931968092918396

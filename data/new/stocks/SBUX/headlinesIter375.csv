@@ -1,0 +1,5 @@
+Titles,Polarity,Positive,Neutral,Negative,Positive_BERT,Negative_BERT,Neutral_BERT
+"How Dunkin', Starbucks Are Making a Play For a New Market",0.765,0.159,0.841,0.0,0.08533099293708801,0.016789214685559273,0.8978797793388367
+"Subway adds new sandwiches one year after menu refresh, Chick-fil-A is still America’s favorite restaurant",0.459,0.094,0.906,0.0,0.14909300208091736,0.011778471991419792,0.8391284942626953
+Dow 30 Stocks Listed and Ranked By 2022 Hedge Fund Bullishness Index,1.0,0.124,0.856,0.02,0.03789106383919716,0.040085192769765854,0.9220237731933594
+Why Dutch Bros Lost Nearly 16% in June,0.612,0.082,0.898,0.02,0.011907137930393219,0.9558448195457458,0.03224808722734451

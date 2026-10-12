@@ -1,0 +1,7 @@
+Titles,Polarity,Positive,Neutral,Negative,Positive_BERT,Negative_BERT,Neutral_BERT
+What Scott Gottlieb Thinks About The Heated Exchange Between Anthony Fauci And Rand Paul,0.838,0.039,0.929,0.032,0.037839893251657486,0.05896397680044174,0.9031960964202881
+Biden’s vaccine goal was not a ‘moonshot challenge’: Analyst,0.494,0.106,0.894,0.0,0.07171914726495743,0.021403128281235695,0.9068776965141296
+Janssen's Ponvory Wins FDA Nod For Relapsing Multiple Sclerosis,0.908,0.096,0.879,0.026,0.9031374454498291,0.019797781482338905,0.07706474512815475
+UPDATE 2-U.S. FDA approves J&amp;J's multiple sclerosis treatment; launch in April,0.955,0.153,0.837,0.011,0.5234408974647522,0.015172329731285572,0.4613867700099945
+Biden Administration Nears Goal of Administering 100 Million Vaccines,0.318,0.119,0.881,0.0,0.5236133337020874,0.022524431347846985,0.4538622498512268
+Could a Supply Glut Sink COVID Vaccine Stocks?,-0.44,0.0,0.937,0.063,0.021177999675273895,0.8621033430099487,0.11671867966651917

@@ -1,0 +1,8 @@
+Titles,Polarity,Positive,Neutral,Negative,Positive_BERT,Negative_BERT,Neutral_BERT
+"Band-Aid, Lysol, UPS among most trusted U.S. brands",0.868,0.273,0.727,0.0,0.2740604281425476,0.009330639615654945,0.7166088819503784
+COVID-19 vaccines: Florida the only state to not order doses for kids after FDA authorization,0.718,0.158,0.842,0.0,0.06277473270893097,0.05956387519836426,0.877661406993866
+Legend Biotech Shares Move Higher After Bullish BMO Pitch,0.976,0.132,0.84,0.028,0.8915045857429504,0.05004264786839485,0.058452777564525604
+Addex (ADXN) Terminates Parkinson's-Related Dyskinesia Study,0.902,0.064,0.894,0.042,0.19383865594863892,0.17370691895484924,0.6324544548988342
+"Moderna, Pfizer stocks edge higher after FDA authorizes COVID vaccines for kids",0.0,0.0,1.0,0.0,0.9418338537216187,0.030544329434633255,0.02762186899781227
+These 2 Dividend ETFs Are a Retiree's Best Friend,0.286,0.056,0.92,0.024,0.12408553808927536,0.0102064348757267,0.86570805311203
+The Days of Big Pharma Are Over. What the Era of Big Biotech Means for Investors.,0.0,0.0,1.0,0.0,0.05151040107011795,0.017689021304249763,0.9308006167411804

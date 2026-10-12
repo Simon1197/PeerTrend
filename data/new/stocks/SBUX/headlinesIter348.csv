@@ -1,0 +1,6 @@
+Titles,Polarity,Positive,Neutral,Negative,Positive_BERT,Negative_BERT,Neutral_BERT
+Bolthouse Farms Acquires Evolution Fresh From Starbucks,0.999,0.165,0.828,0.007,0.10810531675815582,0.010599551722407341,0.8812951445579529
+Starbucks to Sell Juice Brand as Coffee Chain Focuses On Its Stores,0.477,0.163,0.837,0.0,0.12798811495304108,0.012401523068547249,0.8596103191375732
+Cloudflare CEO explains why the cybersecurity firm is still operating in Russia,0.948,0.068,0.907,0.025,0.07171482592821121,0.016672970727086067,0.9116122126579285
+O'Hare has more Starbucks locations than any other U.S. airport,0.607,0.093,0.874,0.033,0.1256391853094101,0.011782404966652393,0.8625784516334534
+McDonald’s Golden Arches Come Down in Russia,0.0,0.0,1.0,0.0,0.05507408455014229,0.09777579456567764,0.8471501469612122

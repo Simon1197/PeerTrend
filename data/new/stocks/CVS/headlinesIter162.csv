@@ -1,0 +1,5 @@
+Titles,Polarity,Positive,Neutral,Negative,Positive_BERT,Negative_BERT,Neutral_BERT
+"Michael Burry is Betting Against Cathie Wood’s Fund, Tesla and Selling These 7 Other Stocks",0.999,0.085,0.901,0.013,0.039688341319561005,0.01989702694118023,0.9404146671295166
+"Kroger plans for 1 million Covid-19 booster shots a week, including in nursing homes",0.986,0.081,0.904,0.015,0.1457625776529312,0.008603671565651894,0.8456337451934814
+"Teladoc, Reliq Health, CVS Health, and WELL Health CEO’s Driving Revenue Growth Through Innovation and New Markets",1.0,0.202,0.795,0.002,0.5473393201828003,0.009248632937669754,0.4434119760990143
+"Teladoc, Reliq Health, CVS Health, and WELL Health CEO’s Driving Revenue Growth Through Innovation and New Markets",1.0,0.202,0.796,0.002,0.5473393201828003,0.009248632937669754,0.44341203570365906

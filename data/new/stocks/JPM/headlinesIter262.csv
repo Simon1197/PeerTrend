@@ -1,0 +1,10 @@
+Titles,Polarity,Positive,Neutral,Negative,Positive_BERT,Negative_BERT,Neutral_BERT
+"Stocks close lower after tough week on Wall Street, bitcoin price falls below $39,000",-0.402,0.0,0.909,0.091,0.018098905682563782,0.9534991383552551,0.028401903808116913
+"Grandview Asset Management LLC Buys Apple Inc, Microsoft Corp, Vanguard High Dividend Yield ...",0.998,0.105,0.878,0.017,0.7830829620361328,0.011430520564317703,0.2054864764213562
+"Exane Asset Management Buys JPMorgan Chase, Stellantis NV, Airbnb Inc, Sells Linde PLC, ...",0.997,0.124,0.87,0.006,0.08560533076524734,0.012217083014547825,0.902177631855011
+Billionaire Izzy Englander is Selling These 10 Stocks,0.998,0.096,0.893,0.012,0.030768977478146553,0.023949313908815384,0.9452817440032959
+Wall Street Pay Soars: Will the Boom Continue?,0.103,0.081,0.856,0.063,0.08869173377752304,0.05016787722706795,0.8611403703689575
+"Stocks, Oil, Cryptos Decline on Rate Worries",0.459,0.125,0.875,0.0,0.016006695106625557,0.9360383152961731,0.04795495420694351
+JPMorgan Latest Lender to Call Staff Back to London Offices,-0.353,0.032,0.935,0.033,0.03934752568602562,0.3197932839393616,0.6408591866493225
+"Rising rates are ‘really stirring up markets,’ market strategist says",0.361,0.085,0.915,0.0,0.42224082350730896,0.32362163066864014,0.2541375756263733
+RPT-Big U.S. banks say spending patterns show consumers are in good shape,0.757,0.078,0.872,0.05,0.9478051066398621,0.025213997811079025,0.026980863884091377

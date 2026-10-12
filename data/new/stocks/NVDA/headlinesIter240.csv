@@ -1,0 +1,15 @@
+Titles,Polarity,Positive,Neutral,Negative,Positive_BERT,Negative_BERT,Neutral_BERT
+Will the Chip Shortage Finally End in 2022? What to Expect.,-0.511,0.0,0.807,0.193,0.029962852597236633,0.20469602942466736,0.76534104347229
+7 Top Meme Stocks to Buy Before the Year End,1.0,0.142,0.803,0.056,0.1321263164281845,0.01649448648095131,0.8513792157173157
+US STOCKS-Wall Street ends down after mostly negative week,0.859,0.076,0.863,0.062,0.008822102099657059,0.971373975276947,0.019803861156105995
+Is the Semiconductor Shortage Almost Over?,-0.9,0.0,0.809,0.191,0.05036642774939537,0.44030773639678955,0.5093258619308472
+"Investing In Stocks: Timely Tips From Rudolph, Frosty And Scrooge",0.402,0.114,0.886,0.0,0.20962084829807281,0.013389716856181622,0.7769894599914551
+"The Zacks Analyst Blog Highlights: NVIDIA, Qualcomm, Advanced Micro Devices, Broadcom and Analog Devices",1.0,0.175,0.802,0.023,0.0290018692612648,0.026727380231022835,0.9442707896232605
+"Top 10 Metaverse Stocks in META, the World's First Metaverse ETF",0.0,0.0,1.0,0.0,0.2580636143684387,0.010242322459816933,0.7316941022872925
+"These 5 Stocks Will Make Or Break Nasdaq 100 – Price Volume Analysis on AAPL, MSFT, AMZN, TSLA, NVDA",-0.17,0.072,0.85,0.078,0.08996736258268356,0.012391231022775173,0.8976414203643799
+"Dow Jones Futures Fall, Tech Sell-Off Continues In Big Test For Market Rally; Rivian Dives, Tesla Nears Round Trip",0.178,0.078,0.922,0.0,0.040808700025081635,0.9288716912269592,0.030319616198539734
+"Dow Jones Futures Dip, Tech Retreat Continues In Big Test For Market Rally; Rivian Dives, Tesla Nears Round Trip",0.178,0.078,0.922,0.0,0.047695502638816833,0.9056010842323303,0.04670343175530434
+2 Metaverse Stocks That Could Make You Richer in 2022,0.856,0.146,0.854,0.0,0.1340254843235016,0.013169978745281696,0.8528044819831848
+"Tech Rattled, Omicron Advances, German Gloom - What's Moving Markets",-0.979,0.071,0.829,0.1,0.059356316924095154,0.4464782178401947,0.49416545033454895
+"Dow Jones Futures: What The Tech Sell-Off Means For The Market Rally; Rivian Dives, FedEx Rises Late",0.0,0.0,1.0,0.0,0.6280162930488586,0.15971186757087708,0.21227188408374786
+"Dow Jones Futures: Apple, Tesla Lead Tech Beatdown; Rivian Dives Late, FedEx Rises",0.0,0.0,1.0,0.0,0.5612538456916809,0.23201458156108856,0.2067316174507141

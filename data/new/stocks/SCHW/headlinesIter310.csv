@@ -1,0 +1,4 @@
+Titles,Polarity,Positive,Neutral,Negative,Positive_BERT,Negative_BERT,Neutral_BERT
+Schwab Introduces Schwab Personalized Indexing,0.0,0.0,1.0,0.0,0.050083842128515244,0.017001429572701454,0.9329147338867188
+Schwab Introduces Schwab Personalized Indexing™,0.996,0.097,0.875,0.028,0.07822693139314651,0.012336685322225094,0.9094363451004028
+Charles Schwab is Letting Customers Invest in Personalized Indexes,-0.496,0.068,0.862,0.071,0.06619717180728912,0.01171292643994093,0.9220899343490601

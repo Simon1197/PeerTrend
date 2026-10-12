@@ -1,0 +1,23 @@
+Titles,Polarity,Positive,Neutral,Negative,Positive_BERT,Negative_BERT,Neutral_BERT
+Google appoints top Washington Post exec as general manager of news,0.785,0.085,0.915,0.0,0.041873376816511154,0.07659285515546799,0.8815337419509888
+Eighties Arcade Icon Claims Top Video Game Spot in Survey,0.633,0.269,0.731,0.0,0.8340783715248108,0.01961367018520832,0.14630797505378723
+"Apple’s iPhone 14 Offers Camera Upgrades, Satellite Feature",0.996,0.09,0.891,0.019,0.1939036250114441,0.008890782482922077,0.7972056269645691
+Google’s ‘News Showcase’ Stalls in U.S. as Media Outlets Balk at Terms,0.0,0.0,1.0,0.0,0.012049941346049309,0.9543986916542053,0.0335514135658741
+"CVS Looks to Succeed Where Amazon, Google, Berkshire Failed",-0.09,0.067,0.853,0.08,0.8117533326148987,0.008560673333704472,0.17968600988388062
+5 Takeaways From What Troubles Europe’s Anti-Trust Regulators About Hotels Vs. Online Travel Agencies,0.985,0.068,0.896,0.036,0.056665826588869095,0.04025644809007645,0.9030777812004089
+Alphabet CEO Pichai Sends New Warnings About the Economy,0.0,0.0,1.0,0.0,0.10338283330202103,0.7598831057548523,0.13673412799835205
+"‘How to be a HOT GIRL on the internet’: A Google-sponsored influencer says it’s avoiding misinformation, according to a TikTok ad with 30 million views",0.968,0.085,0.868,0.048,0.10928887873888016,0.023436173796653748,0.8672749996185303
+"Tech job postings surge in NC with Google, Apple competing for workers",0.25,0.099,0.84,0.061,0.15235033631324768,0.8063172698020935,0.0413324274122715
+Alphabet CEO Sundar Pichai says ‘broken’ Google Voice assistant proves that A.I. isn’t sentient,0.962,0.095,0.855,0.05,0.04035400599241257,0.7270808219909668,0.23256507515907288
+Google CEO Sundar Pichai Aims for 20% Productivity Gain,-0.34,0.0,0.946,0.054,0.7367123961448669,0.008280307985842228,0.2550073564052582
+‘Worst Kept Secret’ Apple Event Still Gets Attention: Tech Watch,0.852,0.078,0.859,0.063,0.05677427724003792,0.03388101980090141,0.9093447327613831
+North American smartphone shipments down 6% in Q2,0.0,0.0,1.0,0.0,0.008383749052882195,0.9754616022109985,0.016154596582055092
+“Super Bubble” is Yet to Burst: Jeremy Grantham’s Warning and His 10 Favorite Stocks,1.0,0.148,0.832,0.019,0.09424585103988647,0.039647284895181656,0.8661068677902222
+Apple Digital Ads Gain on Facebook and Google,0.422,0.113,0.887,0.0,0.16574907302856445,0.7313358187675476,0.10291516035795212
+Is Trade Desk Stock a Buy Today While It's Down 33% YTD?,0.552,0.192,0.808,0.0,0.02124515175819397,0.8541245460510254,0.12463029474020004
+Senator Attacks Big Tech Lobbying For Delaying Antitrust Bill,0.952,0.101,0.851,0.048,0.03507652133703232,0.8237505555152893,0.1411728858947754
+3 Cheap Stocks Investors Can Confidently Buy Right Now,0.637,0.086,0.914,0.0,0.10290174186229706,0.015597629360854626,0.8815006613731384
+Android still dominates smartphones globally — but Apple is gaining ground,0.428,0.047,0.918,0.035,0.851736307144165,0.011128596030175686,0.1371350884437561
+Google and Meta Find Video App Success Where TikTok Is Banned,0.999,0.111,0.849,0.04,0.5220790505409241,0.010701746679842472,0.4672192335128784
+"Tech, telco firms in India seek federal oversight of internet shutdowns",0.178,0.061,0.89,0.049,0.03845815733075142,0.33041611313819885,0.6311257481575012
+"Pichai Says Google ‘Pro-Competitive,’ Sees Vibrant Tech Market",0.94,0.076,0.885,0.04,0.8321550488471985,0.008318129926919937,0.1595267802476883

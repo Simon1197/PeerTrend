@@ -1,0 +1,23 @@
+Titles,Polarity,Positive,Neutral,Negative,Positive_BERT,Negative_BERT,Neutral_BERT
+Sonos Wins First Round in Patent Case Against Google at ITC,0.975,0.09,0.86,0.05,0.5259894728660583,0.09046652913093567,0.38354405760765076
+Amazon Funding Spurs Union Exodus From Consumer Group Board,0.996,0.159,0.79,0.051,0.02394581027328968,0.9417972564697266,0.03425692021846771
+Amazon Flash Crash Is a Generous Gift from the Markets,0.997,0.146,0.797,0.057,0.5142580270767212,0.009161613881587982,0.47658029198646545
+Everyone Is Talking About the Metaverse. These Companies Have an Early Lead.,0.0,0.0,1.0,0.0,0.12908078730106354,0.012805694714188576,0.8581135272979736
+"Facebook, Amazon Seek FCC Approval For Undersea Data Cable After Google: Reuters",0.863,0.079,0.892,0.029,0.12903329730033875,0.023409947752952576,0.8475567102432251
+Amazon moves ‘Lord of the Rings’ series production from New Zealand to U.K.,0.962,0.149,0.851,0.0,0.164476677775383,0.013844926841557026,0.8216784596443176
+The Amazon Union Saga Continues: What Investors Should Know,0.077,0.101,0.821,0.078,0.0454598031938076,0.032102178782224655,0.9224380254745483
+UPDATE 1-Amazon's palm print recognition raises concern among U.S. senators,0.982,0.135,0.854,0.01,0.05508801341056824,0.8875948190689087,0.057317156344652176
+"UPDATE 1-Facebook, Amazon seek U.S. approval to operate undersea data cable",0.818,0.092,0.857,0.051,0.6249701976776123,0.012622342444956303,0.36240750551223755
+Amazon's palm print recognition raises concern among U.S. senators,0.981,0.134,0.856,0.01,0.03181733563542366,0.9086709022521973,0.05951173976063728
+Amazon's palm print recognition raises concern among by U.S. senators,0.931,0.108,0.874,0.019,0.04554063454270363,0.8951424360275269,0.059316907078027725
+"Earnings Roundup: Starbucks, Alphabet, Shopify",0.595,0.106,0.894,0.0,0.05024365335702896,0.030315164476633072,0.9194411635398865
+10 Stocks To Invest In According to Clint Murray’s Lodge Hill Capital,1.0,0.125,0.862,0.012,0.0732855349779129,0.012634076178073883,0.9140803813934326
+"Amazon's (AMZN) AWS Picked by Wyndham, Customer Base Rises",0.997,0.124,0.874,0.002,0.6549268364906311,0.008553752675652504,0.3365195095539093
+"Ford halts Bronco production, Boeing’s Starliner may reportedly face delays, Amazon moves LOTR production to UK",0.0,0.0,1.0,0.0,0.00797983631491661,0.9437496066093445,0.04827051982283592
+Forget Netflix (NFLX): 10 Better Streaming Stocks to Buy Now,0.999,0.091,0.896,0.012,0.2912238538265228,0.012096045538783073,0.6966800689697266
+3 Top Value Stocks to Buy in August,0.982,0.417,0.557,0.025,0.06842901557683945,0.02513102814555168,0.9064399600028992
+Boost for UK film industry as Amazon moves Lord of The Rings production from New Zealand,0.974,0.101,0.871,0.028,0.9142191410064697,0.029871080070734024,0.05590977519750595
+"Rising Confidence Is Good for Real Estate, Not for Opendoor Technologies",-0.56,0.086,0.83,0.084,0.30345502495765686,0.014265049248933792,0.6822799444198608
+Amazon moves Lord of the Rings from New Zealand to UK in blow for Ardern,0.991,0.101,0.878,0.021,0.18283697962760925,0.014724179171025753,0.8024387955665588
+Speaker Pioneer Sonos Fighting Google in ‘Golden Age of Audio’,0.996,0.115,0.839,0.047,0.11338914930820465,0.07923254370689392,0.8073782920837402
+UPDATE 1-Middle Earth is moving: Amazon shifts 'Lord of the Rings' filming to UK,0.97,0.085,0.905,0.01,0.20314334332942963,0.01352127455174923,0.7833353877067566

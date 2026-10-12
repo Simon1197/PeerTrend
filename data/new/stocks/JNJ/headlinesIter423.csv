@@ -1,0 +1,6 @@
+Titles,Polarity,Positive,Neutral,Negative,Positive_BERT,Negative_BERT,Neutral_BERT
+Johnson &amp; Johnson (JNJ) Stock Sinks As Market Gains: What You Should Know,0.993,0.101,0.887,0.011,0.07048385590314865,0.10319211333990097,0.8263239860534668
+Johnson &amp; Johnson Reaches $300M Settlement In Australian Pelvic Mesh Lawsuit,-0.595,0.085,0.82,0.095,0.7725679874420166,0.1749258190393448,0.0525062195956707
+Investors Bet Ketamine Treatment Will Revolutionize Mental-Health Care,-0.637,0.0,0.894,0.106,0.7259587049484253,0.010534343309700489,0.2635068893432617
+UPDATE 1-J&amp;J reaches $205 mln settlement in Australian pelvic mesh class action,-0.236,0.046,0.898,0.056,0.7088674306869507,0.24584142863750458,0.045291125774383545
+J&amp;J reaches $205 million settlement in Australian pelvic mesh class action,-0.236,0.047,0.895,0.058,0.336279958486557,0.6189959049224854,0.04472411796450615

@@ -1,0 +1,3 @@
+Titles,Polarity,Positive,Neutral,Negative,Positive_BERT,Negative_BERT,Neutral_BERT
+5 Stocks Set to 10x Next Year,0.999,0.134,0.798,0.068,0.2991269826889038,0.012844025157392025,0.6880289912223816
+Why Palantir Stock Offers a Bit of Something for Everyone,0.997,0.138,0.817,0.044,0.09729785472154617,0.014023118652403355,0.8886789679527283

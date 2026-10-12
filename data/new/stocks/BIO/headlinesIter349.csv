@@ -1,0 +1,4 @@
+Titles,Polarity,Positive,Neutral,Negative,Positive_BERT,Negative_BERT,Neutral_BERT
+Veeva Systems (VEEV) to Post Q1 Earnings: What's in Store?,0.997,0.105,0.885,0.01,0.07611414045095444,0.027433054521679878,0.896452784538269
+Wall Street Analysts Believe Bio-Rad (BIO) Could Rally 53%: Here's is How to Trade,0.999,0.175,0.79,0.034,0.3511851131916046,0.01268605887889862,0.636128842830658
+"If You Invested $1000 in Bio-Rad Laboratories 10 Years Ago, This Is How Much You'd Have Now",0.998,0.135,0.831,0.034,0.05828403681516647,0.014293382875621319,0.9274225831031799

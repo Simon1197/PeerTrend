@@ -1,0 +1,8 @@
+Titles,Polarity,Positive,Neutral,Negative,Positive_BERT,Negative_BERT,Neutral_BERT
+"Jobs, Jobs Jobs: October's Focus Turns to Key Employment Data as Fed Waits in Wings",0.999,0.112,0.836,0.052,0.036715295165777206,0.4461233615875244,0.5171613097190857
+Are You Looking for a Top Momentum Pick? Why JPMorgan Chase &amp; Co. (JPM) is a Great Choice,0.999,0.174,0.811,0.014,0.34446513652801514,0.01011701114475727,0.6454178690910339
+Infrastructure package is ‘invaluable to our country': Suzanne Shank,0.0,0.0,1.0,0.0,0.7403802871704102,0.009902946650981903,0.24971677362918854
+JPMorgan CEO Jamie Dimon turned up to open D.C.'s newest Chase Bank branch. Here's why.,0.938,0.149,0.851,0.0,0.08215964585542679,0.020182207226753235,0.897658109664917
+"The Zacks Analyst Blog Highlights: Tesla, JPMorgan, Oracle, Amgen and Lam Research",0.998,0.149,0.831,0.02,0.025822192430496216,0.027089931070804596,0.947087824344635
+Banks Are Really Cashing In on ESG Bonds,-0.781,0.067,0.857,0.076,0.6294587850570679,0.017199572175741196,0.35334163904190063
+"Libor Deadlines May Be Extended for Some Contracts, FCA Says",-0.901,0.051,0.887,0.062,0.016609404236078262,0.8944495916366577,0.08894094824790955

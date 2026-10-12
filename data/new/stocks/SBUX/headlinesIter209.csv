@@ -1,0 +1,8 @@
+Titles,Polarity,Positive,Neutral,Negative,Positive_BERT,Negative_BERT,Neutral_BERT
+Starbucks asks 3 Northeast stores to vote ‘no’ on unionizing as critical labor vote looms,0.99,0.085,0.868,0.047,0.02467648871243,0.9222043752670288,0.05311914533376694
+Popular coffee chain to open new cafe in one of Dayton's top entertainment venues,0.422,0.097,0.903,0.0,0.5609620213508606,0.010463316924870014,0.42857468128204346
+Black Rifle Coffee Company founder: People are hungry for a brand that represents them,0.996,0.153,0.842,0.005,0.11551925539970398,0.012168190442025661,0.872312605381012
+Black Rifle Coffee Company CEO: 'People are hungry in the U.S. for a brand that represents them',0.0,0.0,1.0,0.0,0.14201493561267853,0.03760147467255592,0.8203835487365723
+No Surprise! Starbucks Will Focus New Store Growth Internationally in 2022,0.44,0.162,0.838,0.0,0.874980628490448,0.00947050005197525,0.11554886400699615
+"Got $3,000? Here Are 2 Stocks to Buy and Hold for the Long Term",0.963,0.224,0.776,0.0,0.03747307136654854,0.026387350633740425,0.9361395835876465
+Starbucks to Nearly Double New Store Growth in Fiscal 2022,0.691,0.118,0.854,0.028,0.9304535388946533,0.0134099330753088,0.056136541068553925

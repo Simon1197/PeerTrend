@@ -1,0 +1,15 @@
+Titles,Polarity,Positive,Neutral,Negative,Positive_BERT,Negative_BERT,Neutral_BERT
+"BlackRock, JPMorgan Face Squeeze on Profits at China Funds",0.995,0.12,0.838,0.041,0.011326386593282223,0.9599575400352478,0.02871612086892128
+"These Are Amazon's 10 Best Prime Day Deals 2022: Smart TVs, Streaming Services, Apple Watches And More",0.999,0.185,0.778,0.038,0.09750183671712875,0.010905400849878788,0.891592800617218
+Dow Futures Flat Ahead of Earnings and Key Inflation Data,0.735,0.061,0.899,0.041,0.014801950193941593,0.9337076544761658,0.05149032548069954
+These apps have eyes on your work emails,0.898,0.186,0.755,0.06,0.02486245520412922,0.03726176545023918,0.9378756880760193
+"Earnings Season Preview: Stocks Need Solid Profit Boost To Challenge Recession Bets, Bear Market Slump",-0.735,0.039,0.809,0.152,0.7617904543876648,0.1594238132238388,0.07878570258617401
+"Trading, Loans, Higher Rates to Aid JPMorgan (JPM) Q2 Earnings",0.997,0.097,0.884,0.019,0.8802123069763184,0.010727317072451115,0.10906031727790833
+Option Trade Offers 36% Return If JPMorgan Stock Follows This Historic Pattern,0.0,0.0,1.0,0.0,0.32742202281951904,0.01103100273758173,0.6615468859672546
+Stock futures trend down ahead of worrisome earnings season,0.0,0.0,1.0,0.0,0.009793953038752079,0.9632719159126282,0.026934226974844933
+Big Banks Report Earnings This Week. 4 Things to Watch.,0.026,0.05,0.95,0.0,0.038779545575380325,0.05539212375879288,0.9058282971382141
+Why This Earnings Season Won’t Make—or Break—the Stock Market,-0.778,0.0,0.822,0.178,0.050888288766145706,0.26258552074432373,0.6865261197090149
+StartOut and J.P. Morgan Welcome 10th Growth Lab Accelerator Cohort,0.999,0.17,0.83,0.0,0.23744522035121918,0.012394332326948643,0.7501604557037354
+"The Zacks Analyst Blog Highlights Coca-Cola, Home Depot, Merck and JPMorgan Chase",0.999,0.13,0.833,0.037,0.03562697023153305,0.0212831050157547,0.9430899620056152
+"JPMorgan, Citigroup, Pepsi and Delta Air Lines are part of Zacks Earnings Preview",0.998,0.115,0.832,0.053,0.03629107028245926,0.015937872231006622,0.9477710723876953
+Worried About a Recession? Watch the Big Banks’ Earnings This Week.,0.026,0.044,0.956,0.0,0.03589218854904175,0.2881874144077301,0.675920307636261

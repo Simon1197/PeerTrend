@@ -1,0 +1,4 @@
+Titles,Polarity,Positive,Neutral,Negative,Positive_BERT,Negative_BERT,Neutral_BERT
+"Activision Blizzard, Inc (ATVI) Dips More Than Broader Markets: What You Should Know",0.99,0.093,0.887,0.02,0.056703172624111176,0.8054741621017456,0.13782267272472382
+"'For Netflix, this is an extension of their content strategy;' Analyst on Netflix gaming foray",0.95,0.062,0.918,0.02,0.1379275619983673,0.008377451449632645,0.8536949157714844
+10 Best Entertainment Stocks to Invest In,1.0,0.124,0.854,0.023,0.14446227252483368,0.009683853946626186,0.8458539247512817

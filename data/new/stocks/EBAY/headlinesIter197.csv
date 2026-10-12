@@ -1,0 +1,3 @@
+Titles,Polarity,Positive,Neutral,Negative,Positive_BERT,Negative_BERT,Neutral_BERT
+Warren Buffett's right-hand man is getting greedy on Alibaba — try these 3 China plays instead,0.999,0.171,0.807,0.022,0.13027407228946686,0.013656889088451862,0.8560689687728882
+Science Based Targets initiative approves eBay's ambitious goal to reduce scope 1 and 2 carbon emissions 90% by 2030,0.997,0.15,0.832,0.018,0.7415505051612854,0.011964719742536545,0.24648472666740417

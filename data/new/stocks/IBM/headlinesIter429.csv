@@ -1,0 +1,3 @@
+Titles,Polarity,Positive,Neutral,Negative,Positive_BERT,Negative_BERT,Neutral_BERT
+"How Raleigh, Triangle lost its most prominent public companies",0.052,0.041,0.921,0.038,0.03621998056769371,0.6916400790214539,0.27213990688323975
+IBM Study: Supply Chain Leaders Are Investing in AI and Automation to Navigate Supply Chain Uncertainties and Improve Sustainability,0.994,0.111,0.864,0.025,0.7772631049156189,0.008847431279718876,0.2138894647359848

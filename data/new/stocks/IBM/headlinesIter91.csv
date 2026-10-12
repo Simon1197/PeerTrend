@@ -1,0 +1,2 @@
+Titles,Polarity,Positive,Neutral,Negative,Positive_BERT,Negative_BERT,Neutral_BERT
+IBM's CEO cautions against making 'plans' for a return to work,0.975,0.079,0.906,0.015,0.056075289845466614,0.06942828744649887,0.8744964599609375

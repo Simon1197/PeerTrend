@@ -1,0 +1,3 @@
+Titles,Polarity,Positive,Neutral,Negative,Positive_BERT,Negative_BERT,Neutral_BERT
+"Top Analyst Reports for Merck, CVS Health &amp; American Tower",0.999,0.16,0.786,0.054,0.08885616064071655,0.013574550859630108,0.8975692987442017
+"Got $1,000? 2 Unstoppable Real Estate Trends That Could Make You Richer",0.973,0.344,0.656,0.0,0.10863535106182098,0.012526122853159904,0.8788385391235352

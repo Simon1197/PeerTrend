@@ -1,0 +1,7 @@
+Titles,Polarity,Positive,Neutral,Negative,Positive_BERT,Negative_BERT,Neutral_BERT
+Charles Schwab Corporation Investors: Company Investigated by the Portnoy Law Firm,0.797,0.077,0.89,0.033,0.017895258963108063,0.36330950260162354,0.6187952160835266
+Charles Schwab Corporation Investors: Company Investigated by the Portnoy Law Firm,0.495,0.071,0.879,0.05,0.017895258963108063,0.36330950260162354,0.6187952160835266
+SCHW Alert: Johnson Fistel Launches Investigation into Charles Schwab - Investors Encouraged to Contact the Firm,0.925,0.099,0.867,0.034,0.055059053003787994,0.22867514193058014,0.7162657976150513
+SCHW Alert: Johnson Fistel Launches Investigation into Charles Schwab - Investors Encouraged to Contact the Firm,0.925,0.099,0.867,0.034,0.055059053003787994,0.22867514193058014,0.7162657976150513
+"Company News for Jul 6, 2021",0.972,0.142,0.844,0.013,0.020520588383078575,0.0521177276968956,0.9273617267608643
+"Schwab (SCHW) Down on Robo-Advisor Probe, to Incur $200M Charge",0.997,0.149,0.849,0.002,0.01660183072090149,0.9410243034362793,0.0423738956451416

@@ -1,0 +1,3 @@
+Titles,Polarity,Positive,Neutral,Negative,Positive_BERT,Negative_BERT,Neutral_BERT
+Black Rifle Coffee makes revenue gains after going publc,0.382,0.115,0.885,0.0,0.9476131200790405,0.020181827247142792,0.03220503404736519
+Two Starbucks stores in Santa Cruz become first to unionize in California,0.913,0.065,0.91,0.025,0.4467938244342804,0.031812410801649094,0.5213937163352966

@@ -1,0 +1,7 @@
+Titles,Polarity,Positive,Neutral,Negative,Positive_BERT,Negative_BERT,Neutral_BERT
+Vaccine hesitancy can lead to development of ‘potent mutations’ in COVID-19: Doctor,0.0,0.0,1.0,0.0,0.13649991154670715,0.2795247435569763,0.5839753746986389
+U.S. must remain ‘worried about variants’: Doctor,-0.382,0.0,0.885,0.115,0.1776033192873001,0.2876005172729492,0.5347961187362671
+Inflation expectations key to prevent spiraling inflation: Daco,0.0,0.0,1.0,0.0,0.07598328590393066,0.0627378448843956,0.8612788319587708
+Intel Helps Market Comeback As Shares Rise Following Announcement,-0.987,0.086,0.81,0.104,0.8381553888320923,0.06258886307477951,0.09925577044487
+Which COVID Vaccine Stock Is the Best Pick?,0.202,0.089,0.842,0.068,0.055888090282678604,0.01931557059288025,0.9247962832450867
+J&amp;J COVID-19 Vaccine To Get Supply Boost As Manufacturing Partner Secures Key FDA Clearance,0.902,0.053,0.941,0.007,0.9501377940177917,0.01675967127084732,0.03310250863432884

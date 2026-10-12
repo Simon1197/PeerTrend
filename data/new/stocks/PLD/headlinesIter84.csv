@@ -1,0 +1,3 @@
+Titles,Polarity,Positive,Neutral,Negative,Positive_BERT,Negative_BERT,Neutral_BERT
+"Was The Smart Money Right About Baidu, Inc. (BIDU)?",0.999,0.104,0.875,0.021,0.06030431389808655,0.0433601513504982,0.8963355422019958
+Was The Smart Money Right About Cigna Corporation (CI)?,0.999,0.124,0.853,0.023,0.04907998815178871,0.043113064020872116,0.907806932926178

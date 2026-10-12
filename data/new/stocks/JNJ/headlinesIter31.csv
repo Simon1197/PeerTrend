@@ -1,0 +1,3 @@
+Titles,Polarity,Positive,Neutral,Negative,Positive_BERT,Negative_BERT,Neutral_BERT
+Bill Gates: with vaccine acceptance U.S. will be back to normal by fall,0.996,0.143,0.841,0.016,0.7879244089126587,0.014344926923513412,0.1977306753396988
+J&amp;J Seeks FDA Authorization For Covid Vaccine; Is JNJ Stock A Buy Now?,-0.382,0.0,0.909,0.091,0.16405117511749268,0.012076780200004578,0.8238720297813416

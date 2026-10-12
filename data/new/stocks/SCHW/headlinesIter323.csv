@@ -1,0 +1,6 @@
+Titles,Polarity,Positive,Neutral,Negative,Positive_BERT,Negative_BERT,Neutral_BERT
+Crypto: Bank CEOs address blockchain in earnings calls,0.984,0.093,0.884,0.023,0.01710452325642109,0.11600268632173538,0.8668928146362305
+"Bonds ‘may be the more oversold asset class,’ strategist says",0.0,0.0,1.0,0.0,0.03277258574962616,0.8257304430007935,0.1414969563484192
+"Retirement Reimagined: Empowered by Early Savings, Millennials Are Reshaping What It Means to Retire, With an Emphasis on Flexibility and New Experiences",1.0,0.166,0.82,0.014,0.2644219696521759,0.010939395055174828,0.7246386408805847
+"Company News for Apr 19, 2022",0.969,0.162,0.787,0.05,0.02004258520901203,0.06309226155281067,0.9168651103973389
+Is Schwab Small-Cap Index (SWSSX) a Strong Mutual Fund Pick Right Now?,0.99,0.09,0.874,0.036,0.28727442026138306,0.014097095467150211,0.6986284852027893

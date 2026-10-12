@@ -1,0 +1,3 @@
+Titles,Polarity,Positive,Neutral,Negative,Positive_BERT,Negative_BERT,Neutral_BERT
+Which online stock brokers have the most active traders?,0.0,0.0,1.0,0.0,0.03236594796180725,0.03567815199494362,0.9319559335708618
+Tenth Edition of Schwab’s ETF Investor Study Shows Strong and Growing Appetite for ETFs,0.997,0.11,0.872,0.019,0.9212661981582642,0.010801264084875584,0.06793256103992462

@@ -1,0 +1,4 @@
+Titles,Polarity,Positive,Neutral,Negative,Positive_BERT,Negative_BERT,Neutral_BERT
+Pfizer and BioNTech say their COVID-19 vaccine is safe and highly effective — including against South Africa variant,0.851,0.219,0.781,0.0,0.9278584718704224,0.011816060170531273,0.06032540649175644
+CVS said it's administered more than 10 million COVID-19 vaccine doses,0.823,0.075,0.914,0.012,0.2446167916059494,0.008866733871400356,0.7465164661407471
+CVS Health Surpasses 10 Million COVID-19 Vaccine Doses Administered,0.993,0.093,0.873,0.034,0.8993629217147827,0.008042500354349613,0.09259453415870667

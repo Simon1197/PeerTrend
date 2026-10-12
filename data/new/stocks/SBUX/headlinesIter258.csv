@@ -1,0 +1,7 @@
+Titles,Polarity,Positive,Neutral,Negative,Positive_BERT,Negative_BERT,Neutral_BERT
+"Baxter Bros Inc Buys Meta Platforms Inc, Activision Blizzard Inc, Chevron Corp, Sells Adobe ...",0.993,0.064,0.932,0.005,0.06848235428333282,0.01444367878139019,0.9170740246772766
+7 of the Best Robinhood Stocks to Buy in January,1.0,0.098,0.882,0.02,0.267471045255661,0.015523972921073437,0.7170050144195557
+"Market check: Stocks fall after retail sales miss, mixed bank earnings",0.054,0.086,0.851,0.063,0.013571993447840214,0.9632124900817871,0.023215556517243385
+Starbucks unionization doesn’t surprise the US Labor Secretary — here’s why,0.99,0.097,0.874,0.029,0.10289967805147171,0.052193526178598404,0.8449068069458008
+Starbucks Staff to Vote on Union at Three More N.Y. Stores,0.947,0.089,0.877,0.034,0.048489995300769806,0.6635037660598755,0.2880062460899353
+Inflation Will Hurt These 2 Growth Stocks in 2022,-0.296,0.125,0.682,0.193,0.011345086619257927,0.9585061073303223,0.030148783698678017

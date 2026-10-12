@@ -1,0 +1,3 @@
+Titles,Polarity,Positive,Neutral,Negative,Positive_BERT,Negative_BERT,Neutral_BERT
+FDA allows pharmacists to prescribe Pfizer’s COVID-19 pill Paxlovid,0.318,0.087,0.913,0.0,0.0947195366024971,0.015097098425030708,0.8901833295822144
+CVS Health announces quarterly dividend,0.99,0.202,0.78,0.018,0.02664671652019024,0.6033868193626404,0.36996644735336304

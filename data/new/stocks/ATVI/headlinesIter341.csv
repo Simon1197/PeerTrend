@@ -1,0 +1,5 @@
+Titles,Polarity,Positive,Neutral,Negative,Positive_BERT,Negative_BERT,Neutral_BERT
+This Metric Is Lifting Electronic Arts to New Highs,0.848,0.177,0.78,0.042,0.9370802044868469,0.013065561652183533,0.04985419660806656
+Here's Why This Analyst Remained Bullish On Microsoft,0.984,0.158,0.824,0.019,0.13183124363422394,0.1074923500418663,0.760676383972168
+Microsoft Has Plunged This Year. An Analyst Says It’s Time to Buy.,0.71,0.237,0.763,0.0,0.08490628004074097,0.4999650716781616,0.4151286780834198
+These 5-Stock Samplers Have Gotten Whacked. And That's OK,0.511,0.091,0.909,0.0,0.07648123055696487,0.1878373771905899,0.7356813549995422

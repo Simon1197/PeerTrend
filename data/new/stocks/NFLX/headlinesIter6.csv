@@ -1,0 +1,3 @@
+Titles,Polarity,Positive,Neutral,Negative,Positive_BERT,Negative_BERT,Neutral_BERT
+Penny stock Zomedica jumps 250% after someone paid Netflix star Carole Baskin $299 for a mention,0.997,0.104,0.881,0.015,0.19261658191680908,0.6051117181777954,0.20227168500423431
+VP Pence should call for the 25th Amendment: Democratic Megadonor,0.282,0.099,0.809,0.092,0.14832420647144318,0.016284821555018425,0.8353909850120544

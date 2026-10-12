@@ -1,0 +1,5 @@
+Titles,Polarity,Positive,Neutral,Negative,Positive_BERT,Negative_BERT,Neutral_BERT
+"Oil Producers, Procter &amp; Gamble, AstraZeneca: 3 Things to Watch",0.857,0.043,0.95,0.008,0.05313490703701973,0.01879347860813141,0.9280716180801392
+Papa John's (PZZA) Expected to Beat Earnings Estimates: Can the Stock Move Higher?,0.998,0.133,0.816,0.052,0.8960931897163391,0.010493479669094086,0.09341326355934143
+Should You Now Go Short in Starbucks (SBUX)?,0.955,0.062,0.909,0.029,0.03522886708378792,0.30692535638809204,0.6578457951545715
+Is Chipotle Stock A Buy After Showing It Can Beat Inflation?,0.929,0.238,0.691,0.071,0.41203609108924866,0.02836768329143524,0.5595963001251221

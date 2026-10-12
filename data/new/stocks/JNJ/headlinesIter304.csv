@@ -1,0 +1,4 @@
+Titles,Polarity,Positive,Neutral,Negative,Positive_BERT,Negative_BERT,Neutral_BERT
+Why Moderna stock isn't surging on news of coronavirus vaccine for young children,0.982,0.09,0.903,0.007,0.2633435130119324,0.03231048956513405,0.7043459415435791
+"J&amp;J’s Victory Over Cancer Victims Clears Path for 3M, Others",-0.983,0.073,0.826,0.102,0.7992113828659058,0.015329206362366676,0.18545940518379211
+10 Blue Chip Stocks with Dividends,0.999,0.098,0.883,0.019,0.04912837967276573,0.025577621534466743,0.9252939820289612

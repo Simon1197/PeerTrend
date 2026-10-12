@@ -1,0 +1,9 @@
+Titles,Polarity,Positive,Neutral,Negative,Positive_BERT,Negative_BERT,Neutral_BERT
+Winning the Peace,0.999,0.164,0.776,0.061,0.3160044848918915,0.10902418941259384,0.5749712586402893
+"The challenge for U.S. banks is they’re feeling the effects of fiscal, monetary policy: KBW Managing Director",0.0,0.0,1.0,0.0,0.0329899936914444,0.15914741158485413,0.8078626394271851
+JPMorgan Chase Declares Preferred Stock Dividends,0.961,0.135,0.865,0.0,0.021132154390215874,0.04933013767004013,0.9295377731323242
+Big banks focus on growing loans as the economic outlook brightens,0.981,0.095,0.856,0.05,0.7600523233413696,0.058284152299165726,0.18166352808475494
+Strong big bank earnings ‘reflect the economy’: BNY Mellon CEO,0.996,0.131,0.844,0.025,0.425809383392334,0.02706337906420231,0.5471271872520447
+Influencers with Andy Serwer: Catherine Keating,0.735,0.15,0.85,0.0,0.042523447424173355,0.026070183143019676,0.9314063787460327
+JPMorgan Chase Targets More Than $2.5 Trillion over 10 Years to Advance Climate Action and Sustainable Development,0.999,0.124,0.868,0.008,0.6699421405792236,0.0092534264549613,0.3208044767379761
+"JPMorgan, Goldman, other banks jumpstart Q1 earnings season: Morning Brief",0.974,0.052,0.925,0.023,0.37065571546554565,0.06085170432925224,0.5684925317764282

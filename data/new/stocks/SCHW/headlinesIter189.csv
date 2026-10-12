@@ -1,0 +1,4 @@
+Titles,Polarity,Positive,Neutral,Negative,Positive_BERT,Negative_BERT,Neutral_BERT
+"Should I Buy Amgen, Inc. (AMGN)?",0.999,0.117,0.863,0.02,0.03597056865692139,0.02846529707312584,0.9355641603469849
+Interactive Brokers (IBKR) September DARTs Up on Volatile Markets,0.992,0.104,0.896,0.0,0.020954642444849014,0.967161238193512,0.011884112842381
+BeFi Barometer 2021: Advisors Witness Dramatic Increase in Behavioral Biases Among Clients Amidst Pandemic Uncertainty,1.0,0.164,0.814,0.021,0.6790860295295715,0.29629600048065186,0.024617919698357582

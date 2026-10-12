@@ -1,0 +1,7 @@
+Titles,Polarity,Positive,Neutral,Negative,Positive_BERT,Negative_BERT,Neutral_BERT
+"Tesla, Apple, Microsoft, Peloton: All of tech companies hitting the brakes on hiring",0.995,0.088,0.865,0.047,0.03070152923464775,0.5122575759887695,0.45704084634780884
+Bad news about hiring trends in tech is 'misleading': Economist,-0.289,0.053,0.901,0.046,0.017177332192659378,0.8149511218070984,0.16787157952785492
+Rejecting top graduates is no way to run a government — or a business,-0.735,0.0,0.899,0.101,0.024040568619966507,0.11358977854251862,0.86236971616745
+Tech and bank executives increasingly being scrutinized over compensation,0.993,0.101,0.823,0.076,0.01523164939135313,0.8403105139732361,0.1444578617811203
+Stock market news live updates: Stock futures stumble ahead of May jobs report,0.984,0.097,0.857,0.045,0.00988431740552187,0.9664874076843262,0.023628316819667816
+Bank of America vs. JPMorgan Chase: Who Has the Better Deposit Base?,0.586,0.186,0.814,0.0,0.09562364220619202,0.021543258801102638,0.8828331232070923

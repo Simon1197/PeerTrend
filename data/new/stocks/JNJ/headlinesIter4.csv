@@ -1,0 +1,3 @@
+Titles,Polarity,Positive,Neutral,Negative,Positive_BERT,Negative_BERT,Neutral_BERT
+"The Daily Biotech Pulse: Sarepta Gene Therapy Study Readout, Novavax Vaccine Supply Deal, 2 IPOs",0.993,0.074,0.898,0.028,0.08813700079917908,0.00943883415311575,0.9024240970611572
+Would You Take Russia's Covid-19 Vaccine?,0.994,0.094,0.869,0.037,0.0719374418258667,0.019388673827052116,0.9086738228797913

@@ -1,0 +1,3 @@
+Titles,Polarity,Positive,Neutral,Negative,Positive_BERT,Negative_BERT,Neutral_BERT
+"Earnings to watch: Pinterest, Uber, Starbucks, Square",0.0,0.0,1.0,0.0,0.041902005672454834,0.02804405614733696,0.9300538897514343
+CVS Health Sued For Taking Money From Hospitals Serving Low-Income Patients: Report,0.913,0.138,0.77,0.092,0.016379842534661293,0.8128834962844849,0.1707366406917572

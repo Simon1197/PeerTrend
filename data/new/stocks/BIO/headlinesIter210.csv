@@ -1,0 +1,3 @@
+Titles,Polarity,Positive,Neutral,Negative,Positive_BERT,Negative_BERT,Neutral_BERT
+"Bio-Rad (BIO) Q3 Earnings Surpass Estimates, 2021 View Raised",0.997,0.121,0.846,0.033,0.9246989488601685,0.02467319183051586,0.05062790960073471
+"Bio-Rad Laboratories, inc (BIO) Q3 2021 Earnings Call Transcript",0.382,0.044,0.956,0.0,0.06169716268777847,0.19504882395267487,0.7432539463043213

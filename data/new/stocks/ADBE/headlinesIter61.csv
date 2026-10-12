@@ -1,0 +1,6 @@
+Titles,Polarity,Positive,Neutral,Negative,Positive_BERT,Negative_BERT,Neutral_BERT
+"Top Analyst Reports for Facebook, Adobe &amp; Novo Nordisk",0.998,0.138,0.803,0.059,0.07743534445762634,0.01558705884963274,0.906977653503418
+"Top Analyst Reports for Facebook, Adobe &amp; Novo Nordisk",0.999,0.143,0.799,0.058,0.07743534445762634,0.01558705884963274,0.906977653503418
+Adobe Systems (ADBE) Just Overtook the 200-Day Moving Average,0.983,0.171,0.808,0.022,0.32364049553871155,0.020505107939243317,0.6558544039726257
+15 Most Valuable Technology Companies in the World,1.0,0.132,0.859,0.009,0.5164642930030823,0.01586936041712761,0.467666357755661
+"Biden pledges to buy 24/7 carbon-free electricity pushed by Clean Air Task Force, Google and others",0.71,0.141,0.859,0.0,0.6574901938438416,0.009656104259192944,0.332853764295578

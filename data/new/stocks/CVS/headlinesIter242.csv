@@ -1,0 +1,4 @@
+Titles,Polarity,Positive,Neutral,Negative,Positive_BERT,Negative_BERT,Neutral_BERT
+Rite Aid is closing more stores during COVID — here's how many stores have been closed,0.996,0.129,0.86,0.011,0.008069930598139763,0.9340754151344299,0.057854730635881424
+Top Stock Picks of Michael Burry,0.999,0.108,0.864,0.028,0.04648090526461601,0.03888199105858803,0.9146370887756348
+"Rite Aid Falls as Q3 Profit Plummets, Annual Revenue Outlook Cut",0.002,0.072,0.856,0.072,0.012282825075089931,0.9621675610542297,0.025549568235874176

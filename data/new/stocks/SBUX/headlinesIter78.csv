@@ -1,0 +1,5 @@
+Titles,Polarity,Positive,Neutral,Negative,Positive_BERT,Negative_BERT,Neutral_BERT
+How Starbucks Could Give Its Stock a Jolt,0.422,0.118,0.882,0.0,0.14250695705413818,0.04281902685761452,0.8146740198135376
+Starbucks set to brew record second-quarter revenue as vaccinations rise,0.981,0.072,0.911,0.017,0.9410154819488525,0.021487416699528694,0.03749706223607063
+Chipotle Just Showed Its Pandemic Boost Is Going to Stick,-0.422,0.092,0.792,0.116,0.8879385590553284,0.017503565177321434,0.09455786645412445
+Is a Surprise Coming for Starbucks (SBUX) This Earnings Season?,0.998,0.193,0.807,0.0,0.15875165164470673,0.03804868087172508,0.8031997084617615

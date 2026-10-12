@@ -1,0 +1,10 @@
+Titles,Polarity,Positive,Neutral,Negative,Positive_BERT,Negative_BERT,Neutral_BERT
+"Ford Motor, Activision Blizzard, Apple: Stocks That Defined the Week",0.0,0.0,1.0,0.0,0.03255539759993553,0.04124622419476509,0.9261983633041382
+Five Overrated Growth Stocks to Avoid Now,0.999,0.163,0.759,0.078,0.07243624329566956,0.23068340122699738,0.6968803405761719
+"Apple speeds up autonomous car project, crypto group outbid for Constitution copy, Activision allegations draw Xbox concern",0.0,0.0,1.0,0.0,0.07961952686309814,0.18951769173145294,0.7308627963066101
+Activision Really Needs to Hit the Reset Button,0.361,0.181,0.734,0.085,0.056774675846099854,0.05079039931297302,0.8924348950386047
+Activision Blizzard is clinging to its embattled CEO,0.604,0.225,0.775,0.0,0.01246115192770958,0.9476772546768188,0.039861615747213364
+The Apple Car Is Coming and Tesla Had Better Watch Out,0.958,0.084,0.873,0.043,0.15685009956359863,0.011683455668389797,0.8314663767814636
+"Foot Locker, Applied Materials Fall Premarket; Intuit Rises",0.34,0.073,0.857,0.07,0.04296758770942688,0.01826494187116623,0.9387674331665039
+"Dems Spending Bill, Europe Lockdowns, Fed Speeches - What's Moving Markets",-0.915,0.049,0.888,0.064,0.03751056641340256,0.058673564344644547,0.9038158655166626
+"Activision Steadies After Fresh Slump on Pressure From Sony, Microsoft",-0.927,0.032,0.887,0.081,0.274020254611969,0.6998432278633118,0.026136482134461403

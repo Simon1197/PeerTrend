@@ -1,0 +1,7 @@
+Titles,Polarity,Positive,Neutral,Negative,Positive_BERT,Negative_BERT,Neutral_BERT
+J&amp;J unit proposes independent exam if it remains in bankruptcy,-0.995,0.062,0.786,0.152,0.019787399098277092,0.05218326300382614,0.9280294179916382
+Coronavirus: Doctor details 'three questions' to ask about any new variant,0.734,0.112,0.869,0.02,0.03461437672376633,0.02321348711848259,0.9421721696853638
+Janssen's Tremfya Shows Clinical Response At 12 Weeks In Ulcerative Colitis,0.226,0.074,0.86,0.066,0.899972140789032,0.01960119791328907,0.08042661845684052
+7 Low Volatility Stocks to Buy to Escape Wild Market Swings,0.999,0.112,0.837,0.051,0.07994194328784943,0.0733095109462738,0.8467485308647156
+"Ligand (LGND) Q4 Earnings Beat, OmniAb Spin-Off in 1H22",0.995,0.091,0.887,0.022,0.9408706426620483,0.030869029462337494,0.028260326012969017
+Ocugen Stock Is a Fairy Tale in Need of a Happy Ending,0.986,0.085,0.862,0.052,0.05621284618973732,0.1745554357767105,0.7692317366600037

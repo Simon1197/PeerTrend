@@ -1,0 +1,8 @@
+Titles,Polarity,Positive,Neutral,Negative,Positive_BERT,Negative_BERT,Neutral_BERT
+IBM (IBM) Outpaces Stock Market Gains: What You Should Know,0.993,0.105,0.889,0.006,0.13466370105743408,0.017359239980578423,0.8479770421981812
+IBM’s Jim Whitehurst Says He’s Leaving to Find a New Chance to Run Something,0.0,0.0,1.0,0.0,0.02405231073498726,0.2590278685092926,0.7169197797775269
+Vantiq and IBM Collaborate to Deliver Edge Solutions at Scale for Enterprise Clients,0.996,0.126,0.861,0.013,0.6606746315956116,0.008008061908185482,0.33131730556488037
+Vantiq and IBM Collaborate to Deliver Edge Solutions at Scale for Enterprise Clients,0.996,0.125,0.862,0.013,0.6606746315956116,0.008008061908185482,0.33131730556488037
+Heifer International and IBM Work with Coffee and Cocoa Farmers in Honduras to Increase Access to Data and Global Markets,1.0,0.169,0.825,0.006,0.782539427280426,0.006907159928232431,0.21055342257022858
+5 Stocks to Watch as the Pentagon Eyes Bidders for Its JWCC Program,0.0,0.0,1.0,0.0,0.058660078793764114,0.02112208865582943,0.9202178120613098
+Amazon Notches Comeback Win in Years-Long Pentagon Cloud Battle,0.996,0.136,0.803,0.061,0.8168596029281616,0.024585962295532227,0.15855440497398376

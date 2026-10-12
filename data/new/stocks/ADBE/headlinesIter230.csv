@@ -1,0 +1,5 @@
+Titles,Polarity,Positive,Neutral,Negative,Positive_BERT,Negative_BERT,Neutral_BERT
+"Dow Jones Futures: Market Woes Intensify As DocuSign Craters; Apple, Adobe, Tesla, Microsoft, Nvidia In Focus",-0.44,0.0,0.873,0.127,0.22097569704055786,0.505344808101654,0.2736794650554657
+Adobe stock stumbles toward worst day in 20 months as DocuSign fears spark ‘knee-jerk reaction’,-0.527,0.053,0.813,0.134,0.021074801683425903,0.9432810544967651,0.035644203424453735
+‘Peak issues’ for supply chains create portfolio opportunities: Chief market strategist,0.979,0.073,0.892,0.036,0.11783523112535477,0.013653221540153027,0.8685114979743958
+Which E-Signature Company Is the Better Buy?,0.0,0.0,1.0,0.0,0.041723378002643585,0.031826604157686234,0.9264499545097351

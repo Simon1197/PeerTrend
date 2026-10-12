@@ -1,0 +1,2 @@
+Titles,Polarity,Positive,Neutral,Negative,Positive_BERT,Negative_BERT,Neutral_BERT
+Why Chipotle just raised prices,0.997,0.134,0.824,0.042,0.07588869333267212,0.02280329167842865,0.901308000087738

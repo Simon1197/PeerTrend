@@ -1,0 +1,4 @@
+Titles,Polarity,Positive,Neutral,Negative,Positive_BERT,Negative_BERT,Neutral_BERT
+"Activision Blizzard, Inc (ATVI) Outpaces Stock Market Gains: What You Should Know",0.995,0.115,0.877,0.008,0.23880602419376373,0.018080051988363266,0.7431139349937439
+Activision Blizzard's (NASDAQ:ATVI) Growth Prospects Have Shrunk,0.999,0.146,0.824,0.03,0.10281994938850403,0.8640859723091125,0.0330941341817379
+Big Videogames Make Some Costly Misfires,-0.494,0.0,0.802,0.198,0.03092915751039982,0.424316942691803,0.5447538495063782

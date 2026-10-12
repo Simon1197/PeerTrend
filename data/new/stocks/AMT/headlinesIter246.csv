@@ -1,0 +1,5 @@
+Titles,Polarity,Positive,Neutral,Negative,Positive_BERT,Negative_BERT,Neutral_BERT
+American Tower Completes Acquisition of CoreSite Realty Corporation,0.974,0.076,0.899,0.025,0.11242622882127762,0.012981314212083817,0.8745924234390259
+American Tower Announces Expiration of Tender Offer Period for Outstanding Shares of CoreSite Realty Corporation,0.987,0.091,0.882,0.027,0.023273907601833344,0.10955853760242462,0.867167592048645
+"If You Invested $10,000 in American Tower in 1998, This Is How Much You'd Have Today",0.422,0.055,0.92,0.024,0.04624106362462044,0.018371112644672394,0.9353877902030945
+"T. Rowe Price U.S. Large-Cap Core Fund, Inc. ...",0.994,0.045,0.952,0.003,0.05580092966556549,0.01168861798942089,0.932510495185852

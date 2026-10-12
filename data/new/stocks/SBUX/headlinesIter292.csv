@@ -1,0 +1,5 @@
+Titles,Polarity,Positive,Neutral,Negative,Positive_BERT,Negative_BERT,Neutral_BERT
+"Coca-Cola, Citi Bank, Starbucks among companies staying open in Russia",0.0,0.0,1.0,0.0,0.1857772320508957,0.40205100178718567,0.41217178106307983
+Royal Caribbean Making a Big Onboard Change,0.679,0.083,0.917,0.0,0.5436000227928162,0.018200403079390526,0.43819957971572876
+BRCC Stock: Why Black Rifle Coffee Is a Red-State Starbucks,0.998,0.14,0.838,0.022,0.03127625957131386,0.10201254487037659,0.8667111992835999
+Russia-Ukraine war has Wall Street totally confused: Morning Brief,0.995,0.094,0.838,0.067,0.04512753337621689,0.35580191016197205,0.5990706086158752

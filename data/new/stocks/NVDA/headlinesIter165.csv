@@ -1,0 +1,5 @@
+Titles,Polarity,Positive,Neutral,Negative,Positive_BERT,Negative_BERT,Neutral_BERT
+Tesla CEO Elon Musk Raises a Red Flag About Nvidia’s $40 Billion Acquisition of Arm. Here’s Why.,0.494,0.132,0.868,0.0,0.05421936884522438,0.2994190752506256,0.6463615298271179
+Which Stocks Benefit From Infrastructure Bill?,0.0,0.0,1.0,0.0,0.050473831593990326,0.016612857580184937,0.9329133033752441
+This Week's Earnings Report,0.999,0.136,0.851,0.013,0.032499946653842926,0.08318950980901718,0.8843105435371399
+4 Stocks to Benefit From the Potential of Quantum Computing,0.998,0.102,0.889,0.009,0.8695675134658813,0.007269953843206167,0.12316259741783142

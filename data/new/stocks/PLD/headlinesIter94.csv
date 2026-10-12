@@ -1,0 +1,3 @@
+Titles,Polarity,Positive,Neutral,Negative,Positive_BERT,Negative_BERT,Neutral_BERT
+"5 at 5: Your Daily Digest for Real Estate Investing, 5/18/21",0.898,0.144,0.822,0.034,0.030606839805841446,0.028604159131646156,0.940788984298706
+Prologis' 2 Can't-Miss Insights for Real Estate Investors,0.511,0.051,0.949,0.0,0.19449546933174133,0.008602284826338291,0.7969022393226624

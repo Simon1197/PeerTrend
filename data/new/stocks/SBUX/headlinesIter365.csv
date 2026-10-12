@@ -1,0 +1,4 @@
+Titles,Polarity,Positive,Neutral,Negative,Positive_BERT,Negative_BERT,Neutral_BERT
+Starbucks (SBUX) Outpaces Stock Market Gains: What You Should Know,0.983,0.077,0.908,0.016,0.2041267603635788,0.015721606090664864,0.7801516056060791
+Starbucks’s head of North America to leave coffee chain,-0.296,0.0,0.916,0.084,0.01789671927690506,0.6541789174079895,0.32792431116104126
+Workers at three St. Louis-area Starbucks locations vote in favor of unionizing,0.0,0.0,1.0,0.0,0.09345497190952301,0.8372707366943359,0.06927424669265747

@@ -1,0 +1,8 @@
+Titles,Polarity,Positive,Neutral,Negative,Positive_BERT,Negative_BERT,Neutral_BERT
+"Starbucks Has Good News for Tesla, Rivian, Lucid (No, Really)",0.144,0.08,0.92,0.0,0.5034605860710144,0.017488207668066025,0.4790512025356293
+EV Drivers Have a New and Unexpected Reason to Go to Starbucks,0.144,0.08,0.92,0.0,0.06127609685063362,0.031581979244947433,0.907141923904419
+Should You Really Buy Starbucks as Union Battle Heats Up?,0.71,0.111,0.848,0.041,0.07830686867237091,0.06386136263608932,0.8578317761421204
+"Starbucks Solving a Problem for Tesla, EV Industry",0.144,0.08,0.92,0.0,0.25667330622673035,0.013302609324455261,0.7300241589546204
+Dunkin' unveils new fall menu lineup as more brands lean on all things pumpkin,0.979,0.067,0.925,0.009,0.253562867641449,0.020207149907946587,0.7262299656867981
+Starbucks' Success With Cold Drinks Is Just the Tip of the Iceberg in Market News,0.402,0.184,0.816,0.0,0.2575903832912445,0.015537764877080917,0.7268717885017395
+Coca-Cola is Finally Expanding on a Big Purchase,0.459,0.19,0.81,0.0,0.8509794473648071,0.008376616053283215,0.14064401388168335

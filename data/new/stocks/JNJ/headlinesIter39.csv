@@ -1,0 +1,6 @@
+Titles,Polarity,Positive,Neutral,Negative,Positive_BERT,Negative_BERT,Neutral_BERT
+Dow Jones Pares Losses But Closes Lower; These Stocks Trade Near Buy Zones,-0.664,0.0,0.795,0.205,0.017404580488801003,0.9468583464622498,0.03573717921972275
+"Top Stock Reports for Johnson &amp; Johnson, UnitedHealth &amp; Comcast",0.999,0.178,0.765,0.058,0.028294071555137634,0.022464772686362267,0.9492411017417908
+Morning Bell With Jim Cramer: Buy Emergent BioSolutions,0.649,0.218,0.782,0.0,0.10754312574863434,0.010044293478131294,0.8824126124382019
+"WHO Warns on Covid, China on Bubbles; Retail Earnings Due - What's up in Markets",0.973,0.08,0.865,0.055,0.057090505957603455,0.28250569105148315,0.6604037880897522
+"WHO Warns on Covid, China on Bubbles; Retail Earnings Due - What's up in Markets",0.973,0.08,0.865,0.055,0.057090502232313156,0.28250566124916077,0.660403847694397

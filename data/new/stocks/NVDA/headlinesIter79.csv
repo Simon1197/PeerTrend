@@ -1,0 +1,10 @@
+Titles,Polarity,Positive,Neutral,Negative,Positive_BERT,Negative_BERT,Neutral_BERT
+"Arm Marks Data Center Foray, Intensifying Competition With Intel, AMD: Reuters",0.612,0.05,0.924,0.026,0.559454083442688,0.02337869442999363,0.41716712713241577
+"Dow Jones Falls As Tesla Skids On Earnings; Tech Giants Alphabet, AMD, Microsoft Set To Report",0.0,0.0,1.0,0.0,0.020324718207120895,0.9243690967559814,0.055306144058704376
+"Tech Time: Microsoft, Advanced Micro Devices, Alphabet Reporting After Close Today",1.0,0.13,0.828,0.042,0.02930903621017933,0.0250202938914299,0.9456707239151001
+These Stocks Would Have Doubled Your Money Last Year,0.823,0.118,0.882,0.0,0.702579140663147,0.027362922206521034,0.2700579762458801
+"Arm details new data center chips, says Oracle, Alibaba will use them",0.972,0.071,0.929,0.0,0.11759631335735321,0.00881455559283495,0.8735890984535217
+"Arm details new data center chips, says Oracle, Alibaba will use them",0.972,0.071,0.929,0.0,0.11759631335735321,0.00881455559283495,0.8735890984535217
+"The Zacks Analyst Blog Highlights: NVIDIA, Flex, KLA Corp, Cognex Corp and Brooks Automation",0.999,0.137,0.835,0.028,0.023941470310091972,0.032778698951005936,0.9432798027992249
+"The Zacks Analyst Blog Highlights: NVIDIA, Flex, KLA Corp, Cognex Corp and Brooks Automation",0.999,0.137,0.835,0.028,0.023941470310091972,0.032778698951005936,0.9432798027992249
+Dow Jones Futures Signal Gains Ahead Of Fed Meeting; Tesla Slides Despite Earnings Beat,0.0,0.0,1.0,0.0,0.09573116898536682,0.8716941475868225,0.03257481008768082

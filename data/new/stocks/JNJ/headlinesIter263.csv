@@ -1,0 +1,12 @@
+Titles,Polarity,Positive,Neutral,Negative,Positive_BERT,Negative_BERT,Neutral_BERT
+"Citizens &amp; Northern Corp Buys AmerisourceBergen Corp, PPL Corp, Cisco Systems Inc, Sells ...",0.993,0.06,0.933,0.007,0.11354925483465195,0.009784591384232044,0.8766661286354065
+"Stocks pare losses but hold lower ahead of earnings, Fed meeting",0.34,0.094,0.906,0.0,0.021794086322188377,0.8983383178710938,0.0798676386475563
+"Websterrogers Financial Advisors, Llc Buys AvalonBay Communities Inc, Equity Residential, Essex ...",0.996,0.085,0.91,0.005,0.07301504909992218,0.011036025360226631,0.9159488677978516
+"S.E.E.D. Planning Group LLC Buys Honeywell International Inc, Medtronic PLC, Johnson &amp; ...",0.991,0.054,0.939,0.007,0.11193736642599106,0.011454536579549313,0.8766080737113953
+"Keeler Thomas Management LLC Buys Amcor PLC, Amazon. ...",0.988,0.058,0.936,0.005,0.09213519096374512,0.012057282030582428,0.8958075642585754
+"Pfizer, AstraZeneca or J&amp;J COVID-19 Shots Boost Sinovac Regime, Brazilian Study Shows",0.92,0.086,0.882,0.033,0.8453336954116821,0.010037207044661045,0.14462910592556
+"Microsoft, Johnson &amp; Johnson, Verizon Earnings: 3 Things to Watch",0.802,0.071,0.877,0.052,0.04284001141786575,0.035044316202402115,0.922115683555603
+"UPDATE 2-Sinovac regimen gets strong boost from Pfizer, AstraZeneca or J&amp;J COVID shots - study",0.778,0.05,0.92,0.03,0.9447311758995056,0.013328347355127335,0.04194047302007675
+10 High Yield Dividend Kings for 2022,0.999,0.115,0.879,0.006,0.05643485113978386,0.03193461894989014,0.9116305112838745
+Market Crash Predictions and 10 Stocks to Buy for Bad Times,0.999,0.101,0.858,0.041,0.053458072245121,0.17927896976470947,0.767262876033783
+Johnson &amp; Johnson May Shed Some Tears in This Bear Market Decline,-0.144,0.046,0.88,0.074,0.46925652027130127,0.1143394336104393,0.41640397906303406

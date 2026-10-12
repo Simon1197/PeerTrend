@@ -1,0 +1,2 @@
+Titles,Polarity,Positive,Neutral,Negative,Positive_BERT,Negative_BERT,Neutral_BERT
+"The Zacks Analyst Blog Highlights Eli Lilly, CVS Health, Target, Chipotle Mexican Grill and FirstEnergy",0.998,0.121,0.853,0.026,0.0330960787832737,0.02223886363208294,0.9446650743484497

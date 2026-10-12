@@ -1,0 +1,6 @@
+Titles,Polarity,Positive,Neutral,Negative,Positive_BERT,Negative_BERT,Neutral_BERT
+SoftBank-Backed VTEX Surges in Debut After $361 Million IPO,0.962,0.068,0.932,0.0,0.9195114374160767,0.042977381497621536,0.03751121461391449
+JPMorgan awards Jamie Dimon surprise retention bonus,0.557,0.129,0.871,0.0,0.03940540924668312,0.08693075180053711,0.8736637830734253
+JPMorgan Gains As Board Wants Dimon At The Helm Longer,0.979,0.167,0.813,0.02,0.7054269909858704,0.11391473561525345,0.1806582808494568
+JPMorgan hands boss Jamie Dimon million dollar 'special award' to stay at the bank,0.997,0.197,0.788,0.015,0.21318002045154572,0.01232295110821724,0.7744970917701721
+Treasury Rally Pauses for Breath as Short Positions Unwind,0.97,0.101,0.875,0.023,0.07668054103851318,0.2758065164089203,0.6475129723548889

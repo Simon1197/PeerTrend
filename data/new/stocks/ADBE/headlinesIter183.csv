@@ -1,0 +1,4 @@
+Titles,Polarity,Positive,Neutral,Negative,Positive_BERT,Negative_BERT,Neutral_BERT
+Cathie Wood Knows Something About Zoom That You Don’t,0.999,0.137,0.834,0.028,0.043341606855392456,0.034557558596134186,0.9221009016036987
+10 Large-Cap Stocks to Buy According to Anand Parekh’s Alyeska Investment Group,0.996,0.059,0.933,0.008,0.0991668701171875,0.012803417630493641,0.8880296945571899
+"The Zacks Analyst Blog Highlights: Disney, Adobe, Wells Fargo, IHS Markit and Vertex Pharma",0.999,0.163,0.815,0.022,0.03827264904975891,0.018192792311310768,0.9435345530509949

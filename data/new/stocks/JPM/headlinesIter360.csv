@@ -1,0 +1,5 @@
+Titles,Polarity,Positive,Neutral,Negative,Positive_BERT,Negative_BERT,Neutral_BERT
+"Why Shares of Citigroup, JPMorgan Chase, and Goldman Sachs Are Falling Today",0.273,0.098,0.827,0.075,0.009781167842447758,0.9516085386276245,0.038610246032476425
+Brazil’s Eletrobras Share Sale Raises $6.9 Billion in Latin America’s Biggest Equity Deal in 2022,0.981,0.092,0.874,0.034,0.8384565711021423,0.009517921134829521,0.152025505900383
+"UPDATE 3-Kenya cancels Eurobond sale, blames surging yields -local media",-0.913,0.052,0.868,0.081,0.014461261220276356,0.8923925757408142,0.0931461751461029
+FOCUS-U.S. banks finally see upturn in credit-card borrowing,0.996,0.154,0.763,0.083,0.1264742612838745,0.8431922793388367,0.030333463102579117

@@ -1,0 +1,3 @@
+Titles,Polarity,Positive,Neutral,Negative,Positive_BERT,Negative_BERT,Neutral_BERT
+IBM Continues to Improve Technically,0.422,0.175,0.747,0.077,0.9512757062911987,0.011511445976793766,0.03721284493803978
+IBM Maintains Dividend Aristocrat Status With New Raise; Yield is 4.6%,0.889,0.18,0.82,0.0,0.08949382603168488,0.00973624549806118,0.9007698893547058

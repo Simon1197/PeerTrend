@@ -1,0 +1,7 @@
+Titles,Polarity,Positive,Neutral,Negative,Positive_BERT,Negative_BERT,Neutral_BERT
+"JPMorgan, U.S. Bancorp Cited by Morningstar as Winners",0.593,0.161,0.839,0.0,0.029625054448843002,0.038139425218105316,0.9322355389595032
+JPMorgan Chase 2022 Annual Meeting of Shareholders,0.946,0.065,0.935,0.0,0.02045697532594204,0.05906587839126587,0.9204770922660828
+Creating a sustainable model to livable jobs: JPMorgan Chase invests $2 million to T3 Partnership,0.791,0.321,0.679,0.0,0.6487334966659546,0.009600372053682804,0.34166616201400757
+"JPMorgan Chase to bring another 70 branches to D.C. region, open new downtown headquarters",0.361,0.032,0.968,0.0,0.6099094152450562,0.013601697981357574,0.37648889422416687
+"Rivian, Palantir, and Uber Fall Premarket; BioNTech, Coty Rise",0.636,0.057,0.893,0.051,0.08901229500770569,0.011477610096335411,0.8995100855827332
+"Dollar 20-Year High, Rivian Block Sales, Chinese Trade - What's Moving Markets",-0.967,0.066,0.847,0.087,0.10738126188516617,0.031163133680820465,0.8614555597305298

@@ -1,0 +1,10 @@
+Titles,Polarity,Positive,Neutral,Negative,Positive_BERT,Negative_BERT,Neutral_BERT
+"If we roll out the coronavirus vaccine 'in a stepwise fashion, I think that we can be successful': Doctor",0.997,0.097,0.853,0.05,0.8084374666213989,0.007799678947776556,0.18376287817955017
+"If we roll out the coronavirus vaccine 'in a stepwise fashion, I think that we can be successful': Doctor",0.997,0.097,0.853,0.05,0.8084374666213989,0.007799678947776556,0.18376289308071136
+South Africa Will Pause Rollout of AstraZeneca Vaccine,-0.052,0.0,0.95,0.05,0.018535209819674492,0.1891918182373047,0.7922729253768921
+Coronavirus pandemic: 'Every additional vaccine is a game changer',0.997,0.088,0.87,0.042,0.041412219405174255,0.07523362338542938,0.883354127407074
+Coronavirus pandemic: 'Every additional vaccine is a game changer',0.997,0.087,0.872,0.041,0.041412219405174255,0.07523362338542938,0.883354127407074
+Coronavirus update: Variant concerns rising globally as spread grows in US,-0.956,0.052,0.864,0.084,0.6261907815933228,0.30286484956741333,0.07094432413578033
+Coronavirus update: Variant concerns rising globally as spread grows in US,-0.956,0.051,0.867,0.082,0.6261907815933228,0.3028649091720581,0.07094432413578033
+How the ‘grandma phenomenon’ is influencing when people get the COVID-19 vaccine,0.998,0.097,0.866,0.036,0.029482107609510422,0.03723873943090439,0.9332791566848755
+How the ‘grandma phenomenon’ is influencing when people get the COVID-19 vaccine,0.998,0.097,0.866,0.036,0.029482120648026466,0.03723875805735588,0.9332791566848755

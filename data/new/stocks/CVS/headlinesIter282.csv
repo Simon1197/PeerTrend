@@ -1,0 +1,2 @@
+Titles,Polarity,Positive,Neutral,Negative,Positive_BERT,Negative_BERT,Neutral_BERT
+"MinuteClinic Recognized for National ""Age-Friendly Health Systems"" Commitment",0.999,0.226,0.749,0.025,0.8963502049446106,0.012177271768450737,0.09147254377603531

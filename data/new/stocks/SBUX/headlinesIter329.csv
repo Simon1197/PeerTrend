@@ -1,0 +1,5 @@
+Titles,Polarity,Positive,Neutral,Negative,Positive_BERT,Negative_BERT,Neutral_BERT
+Starbucks (SBUX) Stock Sinks As Market Gains: What You Should Know,0.981,0.081,0.891,0.028,0.044596776366233826,0.36574068665504456,0.589662492275238
+It looks like more robots are coming to Chipotle,0.805,0.062,0.895,0.043,0.306111216545105,0.04847460985183716,0.6454141736030579
+Grande boom: Planned Starbucks shows growth of 'Upper Westside' market,0.402,0.039,0.961,0.0,0.7292807102203369,0.013637848198413849,0.257081538438797
+Starbucks unionization efforts in the Valley and around the US differ from organizing of the past,0.557,0.141,0.859,0.0,0.06918357312679291,0.06007736921310425,0.8707391023635864

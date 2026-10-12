@@ -1,0 +1,9 @@
+Titles,Polarity,Positive,Neutral,Negative,Positive_BERT,Negative_BERT,Neutral_BERT
+10 Reddit WallStreetBets Stocks That are Rising,0.997,0.071,0.91,0.02,0.15051056444644928,0.062142640352249146,0.7873467206954956
+"Google ‘Contemplated Buying Some or All of Epic,’ Gamemaker Says",-0.394,0.051,0.874,0.075,0.03827505558729172,0.019459238275885582,0.9422656893730164
+3 Top Artificial Intelligence Stocks to Buy in August,0.926,0.24,0.729,0.031,0.1168513372540474,0.015584807842969894,0.867563784122467
+Big Tech's Q2 Results Are Poking The Regulatory Bear,0.646,0.091,0.825,0.085,0.056795891374349594,0.7642823457717896,0.17892180383205414
+Ex-Washington post editor: Big Tech does 'a lot of harm' but has 'advantages',0.355,0.068,0.872,0.061,0.38631752133369446,0.2107504904270172,0.40293195843696594
+We essentially “wouldn't have social media companies” without Section 230: Marty Baron,0.947,0.088,0.856,0.057,0.030558425933122635,0.039693787693977356,0.9297478199005127
+Google is developing a new superintelligent AI but ethical questions remain,0.077,0.094,0.824,0.082,0.057217080146074295,0.016882842406630516,0.9259000420570374
+Google is developing a new superintelligent AI but ethical questions remain,0.997,0.125,0.832,0.042,0.057217080146074295,0.016882842406630516,0.9259000420570374

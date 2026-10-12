@@ -1,0 +1,5 @@
+Titles,Polarity,Positive,Neutral,Negative,Positive_BERT,Negative_BERT,Neutral_BERT
+"Schwab Raises Pay for Staff, Delays Return to Office",0.53,0.109,0.86,0.031,0.016493260860443115,0.9348382949829102,0.04866846278309822
+LPL Financial (LPLA) July Metrics Increase on Market Gains,0.992,0.118,0.882,0.0,0.9449138641357422,0.027452101930975914,0.02763400226831436
+Active Traders Cautious While Navigating Delta Variant and Other Market Drivers,0.998,0.116,0.865,0.018,0.07011102139949799,0.4527589976787567,0.4771300256252289
+Is Schwab S&amp;P 500 (SWPPX) a Strong Mutual Fund Pick Right Now?,0.983,0.079,0.898,0.023,0.28128984570503235,0.012630653567612171,0.7060794830322266

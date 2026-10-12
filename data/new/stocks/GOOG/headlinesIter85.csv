@@ -1,0 +1,8 @@
+Titles,Polarity,Positive,Neutral,Negative,Positive_BERT,Negative_BERT,Neutral_BERT
+Facebook Chided by Review Board Over Vague Rules in Trump Case,-0.99,0.073,0.831,0.096,0.013089966028928757,0.9533030986785889,0.03360694646835327
+Red Hot Chili Peppers to sell song catalog for $140 million: RPT,0.0,0.0,1.0,0.0,0.06665058434009552,0.011066002771258354,0.9222834706306458
+Google Relaxes Work-From-Home Rules to Let More Staff Be Remote,0.968,0.117,0.872,0.011,0.17411859333515167,0.07364603132009506,0.7522354125976562
+Sen. Klobuchar on Trump's Facebook ban: 'He’s the disinformer in chief',0.0,0.0,1.0,0.0,0.029441077262163162,0.7850216627120972,0.18553724884986877
+"Trump Remains Banned on Facebook, Oversight Board Rules",-0.992,0.094,0.78,0.126,0.0179658941924572,0.4781484007835388,0.5038856863975525
+Lyft co-founder: Drivers have made it clear they don't want to be employees,0.997,0.13,0.851,0.02,0.04171641916036606,0.3164195418357849,0.6418641209602356
+"Amazon Work Rules Govern Tweets, Body Odor of Contract Drivers",0.997,0.124,0.8,0.076,0.01742844469845295,0.4176046550273895,0.5649668574333191

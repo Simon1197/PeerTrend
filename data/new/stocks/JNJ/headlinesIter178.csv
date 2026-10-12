@@ -1,0 +1,14 @@
+Titles,Polarity,Positive,Neutral,Negative,Positive_BERT,Negative_BERT,Neutral_BERT
+FDA advisory panel authorizes booster dose for those 65 &amp; older,0.0,0.0,1.0,0.0,0.24194195866584778,0.012673635967075825,0.7453843951225281
+FDA advisory panel votes against approving COVID-19 booster,0.0,0.0,1.0,0.0,0.0883847251534462,0.30345115065574646,0.6081640720367432
+"Wearing masks is something we should consider possibly in every flu, winter season: Doctor",-0.382,0.0,0.867,0.133,0.0397685244679451,0.025823233649134636,0.9344082474708557
+3 Value Dividend Stocks for High Total Returns,1.0,0.136,0.854,0.01,0.6146937012672424,0.019739389419555664,0.3655669093132019
+FDA panel votes against Pfizer's booster shot,-0.513,0.036,0.925,0.039,0.13312816619873047,0.20958806574344635,0.6572837233543396
+Impact of NYC’s Covid-19 vaccination proof mandate for restaurants,-0.34,0.0,0.932,0.068,0.37709668278694153,0.015286767855286598,0.6076165437698364
+Doctor: This conversation about boosters doesn’t take place just in the U.S.,-0.637,0.0,0.871,0.129,0.03259946405887604,0.027188289910554886,0.9402121901512146
+Janssen Shares Erdafitinib Combo Therapy Data In Bladder Cancer,0.832,0.048,0.952,0.0,0.25431427359580994,0.011249017901718616,0.7344366908073425
+FDA vaccine advisors weigh need for booster shots,0.361,0.057,0.943,0.0,0.14978325366973877,0.049741655588150024,0.8004751205444336
+Powell orders ethics review amid trading scandal,-0.273,0.0,0.94,0.06,0.02329499088227749,0.8705289959907532,0.1061759740114212
+BioSig Expands in Electrophysiology with St. Elizabeth's Medical Center Evaluation,0.991,0.113,0.872,0.015,0.4387744069099426,0.009008431807160378,0.5522171854972839
+Is Moderna Winning on Vaccine Efficacy?,0.527,0.123,0.823,0.053,0.17771367728710175,0.01654663123190403,0.8057396411895752
+3 Top Warren Buffett Stocks to Buy and Hold,0.718,0.118,0.882,0.0,0.11413583159446716,0.01268104836344719,0.8731830716133118

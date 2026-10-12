@@ -1,0 +1,10 @@
+Titles,Polarity,Positive,Neutral,Negative,Positive_BERT,Negative_BERT,Neutral_BERT
+Netflix’s ‘Seinfeld’ Rally Doesn’t Leave Much Room for Error,0.998,0.166,0.799,0.035,0.04572225362062454,0.19061222672462463,0.7636655569076538
+Should there be a ‘Netflix tax’ to pay back cities for cable infrastructure?,-0.202,0.084,0.749,0.168,0.18097303807735443,0.04918823391199112,0.7698387503623962
+16 Most Valuable Entertainment Companies in the World,1.0,0.158,0.821,0.021,0.25377073884010315,0.019472291693091393,0.7267569899559021
+Why the Streaming Leaders Are Staying on Top,0.612,0.124,0.829,0.047,0.05524219945073128,0.07241468876600266,0.8723430633544922
+Disney+ Launches in Latin America: What That Could Mean for Disney Stock,0.34,0.116,0.814,0.07,0.0769328847527504,0.013243000023066998,0.9098240733146667
+Apple Said It Will Lower Fees for Some Media Apps Like Netflix and Spotify. Its Stock Hit a Record High.,0.202,0.087,0.913,0.0,0.8612354397773743,0.0570342056453228,0.08173030614852905
+Netflix stock rises to best-ever 2-week stretch of gains into record territory,0.649,0.189,0.811,0.0,0.9176018834114075,0.023550214245915413,0.058847974985837936
+Pagerduty Soars on Revising Guidance Again as Q2 Revenue Up 33%,0.785,0.072,0.896,0.031,0.9466376900672913,0.025759631767868996,0.027602756395936012
+A Peek Into The Markets: US Stock Futures Rise; All Eyes On Jobs Report,0.939,0.06,0.908,0.032,0.2784927785396576,0.18450124561786652,0.5370059609413147

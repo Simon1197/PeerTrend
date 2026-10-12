@@ -1,0 +1,5 @@
+Titles,Polarity,Positive,Neutral,Negative,Positive_BERT,Negative_BERT,Neutral_BERT
+Starbucks Challenges Popeyes and Wendy's With Its Latest Addition,-0.026,0.019,0.96,0.021,0.6432665586471558,0.019086213782429695,0.33764728903770447
+"Inflation: Restaurant loyalty programs key 'lever' amid uncertainty, says analyst",1.0,0.24,0.753,0.007,0.8973416090011597,0.022075843065977097,0.08058254420757294
+Starbucks Likely to Tap Board Director to Fill Top Job as Schultz Exit Looms,0.995,0.077,0.89,0.033,0.03724706172943115,0.16109107434749603,0.8016619086265564
+Restaurants lean on customer loyalty programs to drive traffic,0.681,0.211,0.789,0.0,0.0950205847620964,0.01369659323245287,0.891282856464386

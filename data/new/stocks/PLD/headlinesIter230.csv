@@ -1,0 +1,5 @@
+Titles,Polarity,Positive,Neutral,Negative,Positive_BERT,Negative_BERT,Neutral_BERT
+Blackstone has become one of the biggest warehouse landlords on earth,0.987,0.065,0.914,0.022,0.746082603931427,0.015102805569767952,0.23881462216377258
+Prologis buys 54 acres in Miami-Dade,0.681,0.07,0.913,0.017,0.06816087663173676,0.012400779873132706,0.919438362121582
+Duke Realty (DRE) Secures Lease Deal at TransDulles Centre,0.998,0.16,0.827,0.013,0.8281751275062561,0.009220941923558712,0.1626039743423462
+"Terreno Realty (TRNO) Grows Inorganically, Buys $13.8M Property",0.998,0.152,0.839,0.009,0.5728394389152527,0.009084594435989857,0.4180759787559509

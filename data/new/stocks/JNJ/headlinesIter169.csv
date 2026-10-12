@@ -1,0 +1,8 @@
+Titles,Polarity,Positive,Neutral,Negative,Positive_BERT,Negative_BERT,Neutral_BERT
+'We don’t quite know yet' if everyone will need COVID-19 booster shot: Doctor,0.999,0.123,0.854,0.023,0.04658602550625801,0.017270591109991074,0.9361433982849121
+A large prevalence rate of the virus is going to affect everyone: Doctor,0.0,0.0,1.0,0.0,0.040789443999528885,0.30523911118507385,0.6539714336395264
+Moderna says lower booster dose could free up a billion doses,0.248,0.049,0.911,0.04,0.7853034734725952,0.05537636950612068,0.15932013094425201
+"Fauci defends vaccine boosters, Moderna seeks FDA approval of booster",0.527,0.086,0.914,0.0,0.27839791774749756,0.01129655260592699,0.7103055715560913
+"Pharma Stock Roundup: New Warning Order by FDA for JAK Drugs, &amp; Pipeline Updates",0.999,0.136,0.809,0.055,0.08026472479104996,0.03368029743432999,0.8860549926757812
+10 Best-Performing Countries for COVID-19 Vaccinations,0.995,0.067,0.906,0.027,0.8063555359840393,0.011795717291533947,0.1818487048149109
+South Africa will no longer send vaccines to Europe,0.0,0.0,1.0,0.0,0.02418440766632557,0.0359991118311882,0.9398164749145508

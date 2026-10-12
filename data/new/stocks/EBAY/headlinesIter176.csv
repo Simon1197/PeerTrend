@@ -1,0 +1,4 @@
+Titles,Polarity,Positive,Neutral,Negative,Positive_BERT,Negative_BERT,Neutral_BERT
+Top Retail Stocks for Q4 2021,0.0,0.0,1.0,0.0,0.05398726090788841,0.03473383188247681,0.9112788438796997
+Why Fading Fiscal Stimulus Is Less Harmful to eBay Than Amazon,0.052,0.075,0.854,0.07,0.087901771068573,0.03714858740568161,0.8749496936798096
+eBay Celebrates its Sneakerhead Community by Releasing a Collection of the Greatest Kicks Never Sold,0.999,0.149,0.823,0.028,0.20298175513744354,0.013700965791940689,0.7833172678947449

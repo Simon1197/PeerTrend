@@ -1,0 +1,7 @@
+Titles,Polarity,Positive,Neutral,Negative,Positive_BERT,Negative_BERT,Neutral_BERT
+Video Game Publisher EA Beats June-Quarter Targets But Guides Low,-0.422,0.0,0.887,0.113,0.3554338216781616,0.598986029624939,0.04558020830154419
+Simon Sadler’s Segantii Capital is Bullish on These 10 Stocks,1.0,0.144,0.834,0.022,0.46703386306762695,0.035048771649599075,0.4979172945022583
+"Microsoft-Activision merger: ‘I think this deal closes,’ analyst says",0.999,0.157,0.81,0.033,0.1151990294456482,0.042901910841464996,0.841899037361145
+"The Game is Afoot in the Newest Hearthstone® Expansion, Murder at Castle Nathria™",0.993,0.115,0.826,0.059,0.03427494317293167,0.050510820001363754,0.9152141809463501
+"Activision (ATVI) Q2 Earnings Beat Estimates, Revenues Decline",0.993,0.064,0.925,0.011,0.4061817228794098,0.41526347398757935,0.17855478823184967
+"Investors Put Forward More Proposals, Dialing Up Pressure on Companies",0.077,0.084,0.843,0.073,0.08915317803621292,0.7551003694534302,0.15574640035629272

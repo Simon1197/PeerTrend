@@ -1,0 +1,5 @@
+Titles,Polarity,Positive,Neutral,Negative,Positive_BERT,Negative_BERT,Neutral_BERT
+"Cullinan Associates Inc Buys Crown Castle International Corp, Electronic Arts Inc, Garmin, ...",0.996,0.051,0.945,0.004,0.06877081096172333,0.014878486283123493,0.9163507223129272
+Are These Computer and Technology Stocks a Great Value Stocks Right Now?,0.995,0.115,0.871,0.015,0.06699715554714203,0.018949832767248154,0.9140529632568359
+IBM Watson Advertising Brings AI-Driven Weather Analytics to AWS Data Exchange,0.995,0.102,0.896,0.002,0.13607318699359894,0.009178752079606056,0.854748010635376
+How TBJ's 2021 People to Watch performed in a trying year,0.44,0.115,0.885,0.0,0.3451671004295349,0.04553738608956337,0.6092954277992249

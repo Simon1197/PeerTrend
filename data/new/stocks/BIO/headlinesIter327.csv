@@ -1,0 +1,2 @@
+Titles,Polarity,Positive,Neutral,Negative,Positive_BERT,Negative_BERT,Neutral_BERT
+Bio-Rad (BIO) to Report Q1 Earnings: What's in the Cards?,0.998,0.135,0.856,0.009,0.029585987329483032,0.04207248240709305,0.9283415079116821

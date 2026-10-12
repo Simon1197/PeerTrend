@@ -1,0 +1,3 @@
+Titles,Polarity,Positive,Neutral,Negative,Positive_BERT,Negative_BERT,Neutral_BERT
+Dow Jones Gains 168 Points Amid Georgia Senate Vote; These 4 Stocks Break Out,0.0,0.0,1.0,0.0,0.8466256260871887,0.061785098165273666,0.0915893018245697
+15 Largest Medical Device Companies in the World,0.999,0.116,0.864,0.021,0.12574715912342072,0.013073953799903393,0.8611788749694824

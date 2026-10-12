@@ -1,0 +1,6 @@
+Titles,Polarity,Positive,Neutral,Negative,Positive_BERT,Negative_BERT,Neutral_BERT
+Starbucks (SBUX) Dips More Than Broader Markets: What You Should Know,0.938,0.075,0.877,0.048,0.09371719509363174,0.3599039316177368,0.5463789105415344
+Are Retail Stocks A Buy After Earnings?,0.999,0.119,0.875,0.006,0.0387193039059639,0.0744483545422554,0.8868322968482971
+"Black Rifle Coffee Stock May Look Tempting, But Wait Until the Price Retreats",0.999,0.142,0.833,0.025,0.06082165613770485,0.02486199326813221,0.9143164157867432
+Starbucks (SBUX) Down 5.1% Since Last Earnings Report: Can It Rebound?,0.998,0.093,0.879,0.028,0.010523658245801926,0.9717435240745544,0.017732858657836914
+Unionization of a Mesa Starbucks could be start of larger trend,0.0,0.0,1.0,0.0,0.039469145238399506,0.40811190009117126,0.5524189472198486

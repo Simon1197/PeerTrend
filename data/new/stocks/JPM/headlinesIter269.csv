@@ -1,0 +1,5 @@
+Titles,Polarity,Positive,Neutral,Negative,Positive_BERT,Negative_BERT,Neutral_BERT
+VC says entrepreneurs are ‘shell-shocked’ over falling valuations; M&amp;A expected to accelerate,0.0,0.0,1.0,0.0,0.024857407435774803,0.9552053809165955,0.019937142729759216
+"Mitchell Sinkler &amp; Starr Buys Moody's Corporation, Union Pacific Corp, JPMorgan Chase, ...",0.993,0.06,0.936,0.004,0.06425175815820694,0.010183705016970634,0.9255645275115967
+"Defender Capital, LLC. Buys Landec Corp, Mirion Technologies Inc, Altria Group Inc, Sells ...",0.997,0.103,0.892,0.005,0.07834583520889282,0.012173611670732498,0.9094805121421814
+Bankers Making Improbable Green Claims May Soon Be Exposed,0.983,0.079,0.879,0.043,0.025194907560944557,0.8243224024772644,0.15048262476921082

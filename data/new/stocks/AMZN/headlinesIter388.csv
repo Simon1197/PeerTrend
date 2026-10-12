@@ -1,0 +1,46 @@
+Titles,Polarity,Positive,Neutral,Negative,Positive_BERT,Negative_BERT,Neutral_BERT
+A different Middle-earth is explored in Amazon's 'Lord of the Rings' series,0.973,0.087,0.899,0.014,0.03674636408686638,0.043482858687639236,0.9197707176208496
+Amazon policy executive Jay Carney leaves for Airbnb,-0.202,0.027,0.934,0.039,0.017993958666920662,0.5162236094474792,0.46578237414360046
+'A one-time thing': Analyst details Netflix's risky $200 million bet on 'The Gray Man',0.958,0.077,0.878,0.045,0.0521291121840477,0.029477985575795174,0.9183928966522217
+Progressive Caucus Asks Schumer to Set Vote on Antitrust Bills,-0.908,0.072,0.837,0.091,0.06318369507789612,0.0401289165019989,0.896687388420105
+Tesla has the largest short in the U.S. market at nearly $2.7 billion,0.896,0.068,0.901,0.031,0.17495912313461304,0.010929395444691181,0.8141114711761475
+"Inflation: The Fed 'doesn't have the guts' to raise interest rates by 6 to 7%, strategist says",-0.492,0.0,0.861,0.139,0.03545091673731804,0.8624503016471863,0.1020987331867218
+"Tech stocks: Where to find 'safety,' according to one analyst",0.997,0.083,0.892,0.025,0.04751870036125183,0.05426450073719025,0.8982167840003967
+Previewing Big Tech Earnings Ahead of a Huge Week for Wall Street,0.999,0.109,0.851,0.039,0.2828311622142792,0.0296341422945261,0.6875346899032593
+"TV rewatch podcasts exploded in a way 'we didn't predict,' iHeartMedia exec says",0.987,0.071,0.904,0.025,0.6056233048439026,0.2519012987613678,0.14247539639472961
+Amazon Loses Another Key Official Within A Month Of Losing Its Retail Chief: Report,0.956,0.12,0.831,0.049,0.018145741894841194,0.8640363216400146,0.1178179606795311
+Tesla's $100 billion rally costs short sellers at least $1 billion,0.772,0.07,0.878,0.052,0.040336351841688156,0.5705671906471252,0.3890964388847351
+Amazon Public-Policy Executive Jay Carney Leaving Tech Giant for Airbnb,0.459,0.267,0.733,0.0,0.024733204394578934,0.3826865553855896,0.592580258846283
+Amazon’s One Medical acquisition sparks data privacy backlash: ‘What could go wrong?’,0.296,0.144,0.856,0.0,0.027246415615081787,0.8786012530326843,0.09415238350629807
+10 Stocks to Buy Before Their Earnings Reports,1.0,0.135,0.848,0.017,0.03246231749653816,0.030029278248548508,0.9375084638595581
+"DEADLINE ALERT for WFC, U, OM, and AMZN: The Law Offices of Frank R. Cruz Reminds Investors of Class Actions on Behalf of Shareholders",-0.936,0.099,0.794,0.107,0.029987303540110588,0.3833862245082855,0.5866264700889587
+"Expect Two Shallow Recessions, Plus a Quick End to the Fed’s Moves to Raise Interest Rates",-0.382,0.0,0.885,0.115,0.7970985174179077,0.0808788537979126,0.12202265858650208
+Alphabet Stock Split Lands With a Thud in Worry-Filled Market,0.361,0.068,0.876,0.056,0.08856333792209625,0.4911033511161804,0.4203333258628845
+It’s the end of ‘fantasyland’ for Big Tech and its workers,0.178,0.115,0.814,0.071,0.04778902232646942,0.19404639303684235,0.7581645846366882
+"One Medical subscription likely to become Amazon Prime benefit, expert says",0.866,0.229,0.771,0.0,0.190008282661438,0.0076897889375686646,0.8023018836975098
+What Does Amazon's Africa Pivot Mean for Jumia?,0.178,0.05,0.95,0.0,0.03723570331931114,0.02988445572555065,0.9328798651695251
+Good News for Investors: Warner Bros. Discovery Grants Extension to HBO Chief,0.852,0.128,0.872,0.0,0.5770792365074158,0.016363399103283882,0.4065573215484619
+"Market check: Dow leads indices, energy stocks gain, wheat futures fall",0.0,0.0,1.0,0.0,0.512950599193573,0.18203133344650269,0.3050180673599243
+5 Electric Vehicle Stocks to Buy on the Dip,0.999,0.12,0.864,0.015,0.19535718858242035,0.016971999779343605,0.7876707911491394
+Is Amazon Stock a Buy After Acquiring One Medical for $3.9 Billion?,0.807,0.142,0.858,0.0,0.07902183383703232,0.014607016928493977,0.9063711166381836
+"‘People will freak out’: The cloud boom is coming back to Earth, and that could be scary for tech stocks",-0.361,0.048,0.84,0.112,0.025029098615050316,0.7855169177055359,0.18945401906967163
+7 Best Bull Market Stocks to Buy Now,0.999,0.108,0.879,0.013,0.07830245792865753,0.02928527444601059,0.8924122452735901
+52 Shades of Success: Triangle couple turns $200 investment into $5 million business by 'woobling',0.0,0.0,1.0,0.0,0.1645565927028656,0.010106693021953106,0.825336754322052
+"Amazon, Alibaba, Others Miss Registration Deadline In Indonesia: Bloomberg",0.865,0.122,0.807,0.07,0.018136998638510704,0.8476832509040833,0.13417980074882507
+Jerome Powell Wants a Slowdown. Snap’s Warning Shows That’s Happening.,-0.273,0.0,0.938,0.062,0.06799148768186569,0.3640457093715668,0.5679628252983093
+Amazon Stock: Bull vs. Bear,0.898,0.193,0.757,0.05,0.11725373566150665,0.033277492970228195,0.8494687676429749
+7 Growth Stocks to Buy on the Dip,0.999,0.115,0.868,0.017,0.1352195143699646,0.032091375440359116,0.8326890468597412
+3 Warren Buffett Stocks Down 15% to 36% to Buy Right Now,0.73,0.1,0.9,0.0,0.01361512579023838,0.9472882747650146,0.0390966571867466
+Is It Too Late to Buy Rivian Automotive Stock?,0.7,0.122,0.878,0.0,0.026564644649624825,0.27230218052864075,0.701133131980896
+E-Commerce Warehouses Are Springing Leaks,0.329,0.143,0.857,0.0,0.6225795745849609,0.13022848963737488,0.2471919059753418
+Invest Like a Venture Capitalist With This High-Growth Software Stock,0.0,0.0,1.0,0.0,0.10448465496301651,0.009475847706198692,0.8860394954681396
+Amazon Faces Fierce Competition in Health Ambitions After One Medical Deal,0.422,0.149,0.851,0.0,0.055652957409620285,0.9196699857711792,0.024676967412233353
+Why Teladoc Stock Crashed on Thursday but Immediately Recovered,0.612,0.13,0.87,0.0,0.0647888034582138,0.6548117399215698,0.2803994119167328
+2 Stock-Split Stocks to Buy Hand Over Fist and 1 to Avoid Like the Plague,0.052,0.11,0.789,0.101,0.038176991045475006,0.027762645855545998,0.9340603351593018
+Amazon: how ecommerce group became the world’s third largest digital advertising player,0.599,0.203,0.678,0.119,0.09282100200653076,0.013723514042794704,0.8934555053710938
+"Amazon: Growth Headwinds Result in Lower Price Target but the Stock Is Still a Winner, Says Deutsche Bank",0.986,0.098,0.868,0.034,0.9353017210960388,0.04540932551026344,0.01928890496492386
+Groups Push Schumer to Recuse Himself From Big Tech Legislation,-0.845,0.05,0.887,0.063,0.039225634187459946,0.6988170742988586,0.2619572579860687
+Amazon begins rollout of 'thousands' of Rivian electric delivery vans,0.178,0.082,0.918,0.0,0.47296571731567383,0.012430673465132713,0.5146036148071289
+"Amazon Stock Has Gotten Crushed. There’s a Case It Could Double, or Even Triple, From Here.",-0.035,0.137,0.721,0.142,0.03102278895676136,0.9307245016098022,0.038252659142017365
+Amazon to Acquire Primary Care Provider One Medical,0.178,0.072,0.928,0.0,0.07350878417491913,0.010622355155646801,0.915868878364563
+Dr. Alexa? Do I Have Cancer?,0.318,0.057,0.943,0.0,0.03193717822432518,0.1586640179157257,0.8093988299369812

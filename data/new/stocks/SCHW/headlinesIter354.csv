@@ -1,0 +1,4 @@
+Titles,Polarity,Positive,Neutral,Negative,Positive_BERT,Negative_BERT,Neutral_BERT
+Interactive Brokers (IBKR) Records an Increase in May DARTs,0.986,0.089,0.903,0.007,0.935555100440979,0.02521909773349762,0.0392257422208786
+"Schwab Report: Self-Directed 401(k) Balances Down, Investors Hold Steady as S&amp;P 500 Experiences First Correction in Two Years",0.993,0.065,0.929,0.007,0.016737140715122223,0.9714416861534119,0.011821101419627666
+Is Schwab Fundamental U.S. Large Company Index ETF (FNDX) a Strong ETF Right Now?,0.998,0.133,0.849,0.019,0.5694349408149719,0.017670176923274994,0.4128948152065277

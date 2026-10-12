@@ -1,0 +1,17 @@
+Titles,Polarity,Positive,Neutral,Negative,Positive_BERT,Negative_BERT,Neutral_BERT
+"Meta, Twitter Scrap Plans for CES in Las Vegas After Covid Surge",0.888,0.056,0.897,0.047,0.014607183635234833,0.7715867161750793,0.21380610764026642
+"Dow Jones Futures: Stock Market Rallies On Omicron Covid News; Micron, AMD, Tesla, Expedia Lead",0.0,0.0,1.0,0.0,0.09388669580221176,0.016747839748859406,0.8893654346466064
+"‘This is a critical moment,’ Biden says, while rolling out free, at-home COVID tests as omicron spreads",0.178,0.114,0.796,0.09,0.644606351852417,0.00963890552520752,0.3457547128200531
+CFPB shuts down payday lender it calls ‘a darling’ of venture capital,-0.459,0.125,0.674,0.2,0.012271374464035034,0.9176673293113708,0.07006139308214188
+Intel lays out deadlines for Covid-19 vaccine requirements for employees,0.0,0.0,1.0,0.0,0.04473062977194786,0.019578617066144943,0.9356907606124878
+AT&amp;T Sells Xandr Ad Business to Microsoft for $1 Billion,0.964,0.077,0.896,0.026,0.049565620720386505,0.012029226869344711,0.9384051561355591
+QQQ Stock Trading Risks and Rewards,0.71,0.272,0.665,0.063,0.024794915691018105,0.2221537083387375,0.7530513405799866
+"One of These Days, a Cable Company Isn't Going to Flinch at Disney's Hardballing",0.0,0.0,1.0,0.0,0.0696214884519577,0.24907787144184113,0.681300699710846
+Top Stock Picks of Michael Burry,0.999,0.108,0.864,0.028,0.04648088291287422,0.03888196498155594,0.9146370887756348
+10 Stocks to Buy and Hold According to Bill Gates,1.0,0.123,0.864,0.013,0.05968127027153969,0.017468441277742386,0.9228503108024597
+S&amp;P 500 Buybacks Set A Record High,0.998,0.054,0.939,0.007,0.7737321853637695,0.01767670176923275,0.20859114825725555
+"Micron (MU) Q1 Earnings Top, Stock Rises on Strong Outlook",0.998,0.115,0.849,0.037,0.9403412938117981,0.03255998715758324,0.0270986407995224
+Amazon stock is falling,0.996,0.181,0.763,0.056,0.02803025394678116,0.1325855702161789,0.839384138584137
+Duke Energy battles with opponents over new rules for multi-year rate plans,0.66,0.202,0.732,0.066,0.03262452781200409,0.8786050081253052,0.08877049386501312
+Husband-and-Wife Team Worth $586 Million After Map Startup’s IPO,0.989,0.062,0.916,0.022,0.1370568722486496,0.010056487284600735,0.8528866171836853
+"S&amp;P 500 faces a further skid before bottoming — but pre-Christmas fall may offer chance to buy the dip, says Fundstrat",-0.169,0.124,0.725,0.152,0.07984337955713272,0.8830503821372986,0.03710620477795601

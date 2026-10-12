@@ -1,0 +1,9 @@
+Titles,Polarity,Positive,Neutral,Negative,Positive_BERT,Negative_BERT,Neutral_BERT
+Starbucks to launch 'Heritage Market' concept at 3 Seattle stores,0.0,0.0,1.0,0.0,0.17813090980052948,0.007570276968181133,0.8142988085746765
+NLRB seeks court order to block Starbucks from interfering with union drives,-0.296,0.0,0.905,0.095,0.019502775743603706,0.8861644268035889,0.09433285892009735
+Apple Union Getting Calls From ‘All Over’ After Win in Maryland,0.983,0.113,0.804,0.083,0.40021294355392456,0.3033306896686554,0.29645639657974243
+Starbucks Wants to Take on Both Popeyes and Wendy's,-0.026,0.019,0.96,0.021,0.10300897806882858,0.009585808962583542,0.8874052166938782
+"Baltimore Apple store unionizes, Mondelez buys Clif Bar, 'Lightyear' sees $51 million opening",0.852,0.071,0.914,0.015,0.1598995476961136,0.25775086879730225,0.5823495984077454
+3 Stocks That Are Easy Wealth Builders,0.527,0.253,0.747,0.0,0.060732148587703705,0.016781801357865334,0.9224861264228821
+Starbucks' summer menu includes a Pineapple Passionfruit Refresher and a chicken sandwich,0.743,0.079,0.921,0.0,0.039916958659887314,0.021570688113570213,0.9385123252868652
+7 Stocks Seeing Significant Insider Buying,0.999,0.122,0.857,0.021,0.23828376829624176,0.5712558627128601,0.19046035408973694

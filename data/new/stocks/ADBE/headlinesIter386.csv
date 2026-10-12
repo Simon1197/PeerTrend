@@ -1,0 +1,4 @@
+Titles,Polarity,Positive,Neutral,Negative,Positive_BERT,Negative_BERT,Neutral_BERT
+3 High-Margin Businesses That Can Absorb Inflation,0.528,0.15,0.759,0.091,0.13508041203022003,0.010807476006448269,0.8541121482849121
+7 Bear Market Stocks to Buy and Hold Forever,1.0,0.136,0.838,0.026,0.04672006517648697,0.025066832080483437,0.9282131195068359
+"The Zacks Analyst Blog Highlights Chevron, Adobe, Advanced Micro Devices, ServiceNow and Dominion Energy",0.999,0.141,0.822,0.037,0.03634534031152725,0.020818030461668968,0.9428366422653198

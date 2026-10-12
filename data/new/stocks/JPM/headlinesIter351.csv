@@ -1,0 +1,5 @@
+Titles,Polarity,Positive,Neutral,Negative,Positive_BERT,Negative_BERT,Neutral_BERT
+Broadcom Secretly Eyed VMware Before $61 Billion Blockbuster Tech Deal,0.998,0.109,0.864,0.027,0.07426021248102188,0.12417872995138168,0.8015610575675964
+Brazil Kicks Off $7.4 Billion Eletrobras Privatization,0.961,0.088,0.882,0.031,0.38196977972984314,0.01823134534060955,0.5997989177703857
+10 Best Dividend Stocks According to Edgar Wachenheim’s Greenhaven Associates,1.0,0.101,0.885,0.014,0.48099735379219055,0.017561785876750946,0.5014408826828003
+JPMorgan collects data on borrowers’ race in push against wealth gap,-0.718,0.078,0.808,0.114,0.03440419211983681,0.0913471132516861,0.874248743057251

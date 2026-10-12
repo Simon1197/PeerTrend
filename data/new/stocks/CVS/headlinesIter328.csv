@@ -1,0 +1,4 @@
+Titles,Polarity,Positive,Neutral,Negative,Positive_BERT,Negative_BERT,Neutral_BERT
+Virtual health care company Biofourmis surpasses unicorn status,0.999,0.164,0.829,0.008,0.8577216863632202,0.010621120221912861,0.1316571831703186
+CVS Health (CVS) to Report Q1 Earnings: What's in the Cards?,0.999,0.145,0.85,0.005,0.0304876696318388,0.06339002400636673,0.9061222672462463
+Biofourmis Receives Significant Growth Investment from General Atlantic to Propel Company to Unicorn Status,1.0,0.219,0.755,0.027,0.9345996975898743,0.010615367442369461,0.054784972220659256

@@ -1,0 +1,10 @@
+Titles,Polarity,Positive,Neutral,Negative,Positive_BERT,Negative_BERT,Neutral_BERT
+"Fed’s Annual Stress Tests to Assume Massive Joblessness, Commercial Real Estate Crash",-0.98,0.073,0.809,0.118,0.026978859677910805,0.6463989019393921,0.3266221880912781
+Analysts Think These 10 Stocks Are Overvalued,1.0,0.131,0.842,0.026,0.805095911026001,0.0717153400182724,0.12318874150514603
+"Traders Bet on Half-Point Fed Hike, Taking 10-Year Yield Past 2%",0.981,0.084,0.874,0.042,0.47938671708106995,0.36678165197372437,0.1538316011428833
+Mario Gabelli is Selling These 10 Stocks,0.999,0.095,0.888,0.017,0.02889855019748211,0.019110752269625664,0.9519907236099243
+Market strategist: Investors will need to diversify their approach to inflation,0.361,0.102,0.898,0.0,0.2509762644767761,0.010956762358546257,0.7380669713020325
+"Stocks' Decline Steepens on Bullard Rate Comments, Inflation Data",0.0,0.0,1.0,0.0,0.029004285112023354,0.9282212257385254,0.04277458041906357
+Chase and Marriott Bonvoy® Announce Enhanced Benefits to Marriott Bonvoy Boundless® Credit Card,0.999,0.14,0.84,0.02,0.9225255846977234,0.009061552584171295,0.06841284781694412
+"UK Businesses Shoot for Growth Amid Brexit and Supply Chain Disruptions, Inaugural J.P. Morgan Survey Finds",0.995,0.093,0.877,0.031,0.6852750182151794,0.2591564953327179,0.055568479001522064
+"French Business Leaders Are Optimistic About Growth Despite Labor Shortages, Inaugural J.P. Morgan Survey Finds",0.999,0.126,0.848,0.026,0.878220796585083,0.07522401958703995,0.046555183827877045

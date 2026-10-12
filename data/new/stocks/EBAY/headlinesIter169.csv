@@ -1,0 +1,3 @@
+Titles,Polarity,Positive,Neutral,Negative,Positive_BERT,Negative_BERT,Neutral_BERT
+Better E-Commerce Stock: Shopify or eBay?,0.273,0.033,0.967,0,0.10573596507310867,0.01872365176677704,0.8755403161048889
+Is Shopify Stock A Buy After Reclaiming These Key Levels?,0.0,0.0,1.0,0,0.12756001949310303,0.030798427760601044,0.8416416049003601

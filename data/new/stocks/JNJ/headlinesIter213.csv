@@ -1,0 +1,9 @@
+Titles,Polarity,Positive,Neutral,Negative,Positive_BERT,Negative_BERT,Neutral_BERT
+"U.S. administers 432 mln COVID-19 vaccine doses, 70% adults fully vaccinated- CDC",0.599,0.032,0.968,0.0,0.11665862798690796,0.01339650247246027,0.8699448704719543
+Travel 'confidence level' is surging amid COVID-19 vaccinations: Vacasa CEO,0.402,0.137,0.863,0.0,0.4077366590499878,0.0768200159072876,0.5154433250427246
+Coronavirus: Infectious diseases physician details the latest news and therapeutics in pandemic,0.0,0.0,1.0,0.0,0.036211077123880386,0.026520466431975365,0.9372684359550476
+"IBD/TIPP Poll: Vaccine Holdouts Dig In With Pfizer, Merck Antiviral Pills Looming",-0.422,0.0,0.872,0.128,0.5600214600563049,0.05304315686225891,0.38693535327911377
+10 Dividend ETFs to Buy Now,0.999,0.109,0.855,0.035,0.11367692053318024,0.013520130887627602,0.8728029727935791
+Immunovant (IMVT) Reports Wider-Than-Expected Loss in Q2,0.981,0.081,0.895,0.023,0.016856752336025238,0.9645030498504639,0.01864018850028515
+"COVID testing costs, hospitalization to drop as treatments enter market: Analyst",0.494,0.084,0.916,0.0,0.022806676104664803,0.9303424954414368,0.04685080796480179
+2 Leading Healthcare Stocks to Buy in 2021 and Beyond,0.84,0.139,0.861,0.0,0.5463448762893677,0.010398229584097862,0.44325682520866394

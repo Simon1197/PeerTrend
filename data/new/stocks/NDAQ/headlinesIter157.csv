@@ -1,0 +1,3 @@
+Titles,Polarity,Positive,Neutral,Negative,Positive_BERT,Negative_BERT,Neutral_BERT
+Nasdaq’s Board-Diversity Plan Challenged in Court as ‘Unfair’,0.695,0.084,0.857,0.059,0.030094517394900322,0.91193687915802,0.05796855315566063
+The Zacks Rank Explained: How to Find Strong Buy Finance Stocks,0.998,0.142,0.845,0.013,0.07814089953899384,0.011631418019533157,0.9102276563644409

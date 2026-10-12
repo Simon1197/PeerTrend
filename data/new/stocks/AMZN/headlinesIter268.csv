@@ -1,0 +1,46 @@
+Titles,Polarity,Positive,Neutral,Negative,Positive_BERT,Negative_BERT,Neutral_BERT
+"SPX Equities Gestao de Recursos Ltda Buys Pershing Square Tontine Holdings, CNH Industrial NV, ...",0.996,0.063,0.934,0.004,0.2913096845149994,0.011432798579335213,0.6972575783729553
+"Gratus Capital LLC Buys Fidelity Total Bond ETF, Unity Software Inc, Elastic NV, Sells Vanguard ...",0.994,0.06,0.926,0.013,0.07557093352079391,0.01051204465329647,0.9139169454574585
+"Ieq Capital, Llc Buys Amazon.com Inc, CrowdStrike Holdings Inc, UiPath Inc, Sells Upwork Inc, , ...",0.993,0.042,0.948,0.01,0.08739779889583588,0.012565216049551964,0.9000369310379028
+"Geneva Partners, LLC Buys Amazon.com Inc, BTC iShares MSCI USA Quality Factor ETF, CVS Health ...",0.995,0.056,0.941,0.004,0.29082536697387695,0.009705071337521076,0.6994695663452148
+Plans unveiled for $2B Pearson Ranch mixed-use hub,0.0,0.0,1.0,0.0,0.3884756863117218,0.01426513958722353,0.5972591638565063
+Who gains if Spotify loses?,0.527,0.185,0.815,0.0,0.04251696914434433,0.25886720418930054,0.6986157894134521
+Why Amazon Stock Jumped on Monday,0.153,0.078,0.865,0.056,0.24660688638687134,0.045227598398923874,0.7081655263900757
+5 Things To Expect This Week,0.996,0.115,0.833,0.052,0.06614066660404205,0.04155793786048889,0.8923014402389526
+"Amazon, Target and other corporate giants pace record ‘clean’ energy buying and show little sign of stopping",0.273,0.095,0.905,0.0,0.04638569429516792,0.3479461967945099,0.6056680679321289
+"Carroll buys former Triad Macy's building for $8 million, plans new uses",0.0,0.0,1.0,0.0,0.08334721624851227,0.012773877941071987,0.9038788676261902
+"Amazon preview: Prime membership hikes could be on the way, analysts say",0.178,0.078,0.922,0.0,0.9155223369598389,0.05382022634148598,0.030657434836030006
+Alphabet and Amazon Will Make or Break the Nasdaq This Week,-0.778,0.0,0.746,0.254,0.04751009866595268,0.01828097365796566,0.9342089891433716
+The record $1 trillion trade deficit doesn’t even count hundreds of millions of small packages mailed directly from China,-0.402,0.0,0.856,0.144,0.040238600224256516,0.04849374666810036,0.9112676978111267
+Bolt’s CEO Resigns Two Weeks After Securing $11 Billion Valuation for the Fintech Startup,-0.71,0.046,0.887,0.067,0.013309063389897346,0.8368903398513794,0.14980056881904602
+"J.Safra Asset Management Corp Buys PowerShares QQQ Trust Ser 1, ProShares Short 20+ Year ...",0.999,0.142,0.854,0.004,0.18137069046497345,0.01373300515115261,0.8048962950706482
+"Allen Capital Group, LLC Buys Crocs Inc, Microsoft Corp, Alphabet Inc, Sells Verizon ...",0.994,0.055,0.936,0.009,0.06901697814464569,0.013908074237406254,0.9170750379562378
+"Beacon Harbor Wealth Advisors, Inc. Buys Invesco S&amp;P 500 Equal Weight Real Estate ETF, ...",0.999,0.146,0.85,0.004,0.13382895290851593,0.012471926398575306,0.8536990880966187
+"Westhampton Capital, LLC Buys Zimmer Biomet Holdings Inc, Marriott International Inc, Ingersoll ...",0.986,0.06,0.934,0.006,0.07458128035068512,0.014633683487772942,0.9107850193977356
+Amazon grocer in line to anchor Silver Spring mixed-use project,0.296,0.04,0.96,0.0,0.8588675260543823,0.011483713984489441,0.12964875996112823
+Retailers face pressure to disclose paid sick leave policies,-0.542,0.0,0.743,0.257,0.008780945092439651,0.9647965431213379,0.026422418653964996
+3 HBO Max Numbers Investors Need to Keep an Eye On,0.361,0.04,0.941,0.019,0.05824626609683037,0.029954921454191208,0.9117987751960754
+AMD's Q4 Earnings: Semi-Custom &amp; EPYC Demand to Aid Growth,0.996,0.133,0.845,0.022,0.8963063359260559,0.010432390496134758,0.09326118975877762
+What to expect when Google parent Alphabet reports earnings,0.0,0.0,1.0,0.0,0.021291198208928108,0.046027831733226776,0.9326809644699097
+2 Unstoppable Cryptos to Watch in February,0.778,0.302,0.698,0.0,0.09247050434350967,0.018334101885557175,0.8891953825950623
+Spotify saga has ‘more to come’ as tech platforms battle misinformation: Media reporter,-0.511,0.0,0.842,0.158,0.14194339513778687,0.03951207548379898,0.8185445070266724
+Reskilling labor is ‘biggest addressable market for learning’ in the workforce: Pearson CEO,0.998,0.099,0.895,0.006,0.09477955102920532,0.01752414181828499,0.8876963257789612
+"Alphabet, Exxon, UPS Earnings: 3 Things to Watch",0.743,0.073,0.879,0.048,0.039187535643577576,0.026917297393083572,0.9338951706886292
+"Market check: Stocks higher in early trading, oil rises, Tesla shares pop",0.0,0.0,1.0,0.0,0.9253488779067993,0.03428640589118004,0.04036468639969826
+Stocks Mixed to Start the Final Day of a Volatile Month,0.0,0.0,1.0,0.0,0.03633168712258339,0.9336722493171692,0.029996134340763092
+Tech Stocks Roundup: Have the Mega-Cap Tech Titans Become too Powerful?,0.612,0.222,0.778,0.0,0.014523833058774471,0.8320542573928833,0.15342189371585846
+"Account Management LLC Buys Blackstone Inc, ASML Holding NV, Fortinet Inc, Sells ASML Holding ...",0.98,0.05,0.944,0.006,0.06497079133987427,0.016868220642209053,0.9181609749794006
+"One Capital Management, LLC Buys PowerShares QQQ Trust Ser 1, Microsoft Corp, iShares Core ...",0.997,0.065,0.928,0.007,0.13471689820289612,0.012069839984178543,0.8532133102416992
+"SPC Financial, Inc. Buys First Trust TCW Opportunistic Fixed Income ETF, Day Hagan/Ned Davis ...",0.999,0.089,0.905,0.006,0.13356314599514008,0.010683772154152393,0.8557531237602234
+Amazon (AMZN) to Report Q4 Earnings: What's in the Cards?,0.999,0.153,0.842,0.005,0.03158410266041756,0.04000252112746239,0.9284133315086365
+"It’s Another Big Week for Big Tech. What to Expect From Google, Meta, and Amazon.",0.178,0.072,0.928,0.0,0.03608706593513489,0.028997672721743584,0.93491530418396
+"Amazon, Costco, and the Art of Pricing Power",0.827,0.176,0.783,0.041,0.0439763106405735,0.01877007819712162,0.9372535943984985
+Why Amazon Prime may cost you more soon,0.974,0.126,0.827,0.047,0.04599442332983017,0.1540781557559967,0.7999274730682373
+Netflix's Latest Earnings Report Reveals a Big Problem in a Major Market,0.296,0.106,0.836,0.057,0.016199424862861633,0.9606606364250183,0.02313992939889431
+Virgin Galactic Stock Won’t Be Rebounding Anytime Soon,0.949,0.08,0.862,0.058,0.5749664902687073,0.2584802508354187,0.1665533185005188
+7 Retail Stocks to Buy to Jump on the Industry’s Biggest Trends,1.0,0.141,0.819,0.04,0.8304896950721741,0.04083063080906868,0.12867964804172516
+"The Zacks Analyst Blog Highlights: Amazon.com, Inc., Verizon Communications Inc. and Oracle Corp",0.998,0.141,0.829,0.03,0.020839279517531395,0.04020528867840767,0.9389554262161255
+"Microsoft, Apple, Meta Platforms, Alphabet and Amazon are part of Zacks Earnings Preview",0.997,0.091,0.875,0.034,0.04915627837181091,0.012003245763480663,0.9388404488563538
+"Bill takes aim at injuries, productivity quotas in warehouses statewide",0.178,0.082,0.918,0.0,0.038874752819538116,0.138173446059227,0.8229518532752991
+"Spotify-Joe Rogan backlash widens, but economics back streaming giant's clout",0.992,0.079,0.883,0.038,0.16976219415664673,0.7762123942375183,0.05402543023228645
+‘Netflix killers’: How crypto film start-ups are using the blockchain to disrupt Hollywood,0.999,0.091,0.873,0.037,0.035529766231775284,0.08511704206466675,0.8793531656265259

@@ -1,0 +1,5 @@
+Titles,Polarity,Positive,Neutral,Negative,Positive_BERT,Negative_BERT,Neutral_BERT
+Major websites begin to come back following widespread internet outage,-0.25,0.0,0.846,0.154,0.05655109882354736,0.868091344833374,0.07535751909017563
+"How To Take A Chance On Bitcoin, Real Estate In Your IRA, 401(k)",0.569,0.206,0.794,0.0,0.04405507817864418,0.022220231592655182,0.9337247014045715
+4 Low-Effort Ways to Double Your Retirement Savings,0.935,0.177,0.775,0.048,0.18840529024600983,0.025878701359033585,0.7857159972190857
+Is Schwab International Index (SWISX) a Strong Mutual Fund Pick Right Now?,0.969,0.078,0.892,0.03,0.33090290427207947,0.013907619751989841,0.6551894545555115

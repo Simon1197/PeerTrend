@@ -1,0 +1,4 @@
+Titles,Polarity,Positive,Neutral,Negative,Positive_BERT,Negative_BERT,Neutral_BERT
+COVID-19: Doctor 'cautiously optimistic' that pandemic moving toward 'endemic phase',0.052,0.063,0.879,0.058,0.8532281517982483,0.09791462123394012,0.0488571859896183
+Morrisville drugmaker hits halfway mark toward $20M raise,0.66,0.213,0.787,0.0,0.8223274946212769,0.040275685489177704,0.13739685714244843
+Top 10 Stock Picks of Billionaire Ray Dalio,0.999,0.103,0.875,0.022,0.0379842109978199,0.02931164763867855,0.9327041506767273

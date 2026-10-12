@@ -1,0 +1,5 @@
+Titles,Polarity,Positive,Neutral,Negative,Positive_BERT,Negative_BERT,Neutral_BERT
+Coronavirus update: Biden administration increases vaccine doses to states; UK approves first human challenge trial,0.975,0.059,0.909,0.032,0.909652590751648,0.027524137869477272,0.06282327324151993
+Coronavirus update: Biden administration increases vaccine doses to states; UK approves first human challenge trial,0.975,0.059,0.909,0.032,0.909652590751648,0.027524137869477272,0.06282327324151993
+Amazon Go Rival Bets Pandemic Made Case for Cashierless Stores,0.997,0.115,0.863,0.022,0.10562439262866974,0.8506728410720825,0.04370283707976341
+Amazon Go Rival Bets Pandemic Made Case for Cashierless Stores,0.997,0.115,0.863,0.022,0.10562439262866974,0.8506728410720825,0.04370283707976341

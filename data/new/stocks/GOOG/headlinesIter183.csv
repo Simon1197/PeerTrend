@@ -1,0 +1,7 @@
+Titles,Polarity,Positive,Neutral,Negative,Positive_BERT,Negative_BERT,Neutral_BERT
+"Roku, Microsoft Join Other Counterparts In Office Space Hunt: Bloomberg",-0.297,0.04,0.909,0.05,0.07119760662317276,0.013863920234143734,0.9149385094642639
+Seth Klarman’s Portfolio: Top 10 Stock Picks,1.0,0.118,0.859,0.024,0.06517498940229416,0.02046436443924904,0.9143606424331665
+10 Stocks to Buy and Hold According to Bill Gates,1.0,0.104,0.873,0.023,0.05968127027153969,0.017468441277742386,0.9228503108024597
+"NYC Tech Push Gains Steam With Microsoft, Roku in Hunt for Space",0.988,0.092,0.866,0.042,0.8296288847923279,0.029578914865851402,0.14079219102859497
+"Amazon Working on Large Wall Echo, Sound Bar and New Auto Device",0.998,0.106,0.876,0.018,0.2320692092180252,0.010224792174994946,0.7577059268951416
+"Biz: After 2 decades, Raleigh band drops new album; MJ bets big on public company",0.0,0.0,1.0,0.0,0.04616348817944527,0.7245619893074036,0.2292744666337967

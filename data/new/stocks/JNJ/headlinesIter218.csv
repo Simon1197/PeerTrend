@@ -1,0 +1,3 @@
+Titles,Polarity,Positive,Neutral,Negative,Positive_BERT,Negative_BERT,Neutral_BERT
+U.S. administers 443.4 mln doses of COVID-19 vaccines - CDC,0.599,0.034,0.966,0,0.15365132689476013,0.011082284152507782,0.8352664113044739
+"COVID-19 booster shots are 'going to be the norm,' NewYork-Presbyterian Hospital CEO explains",0.0,0.0,1.0,0,0.12712453305721283,0.011917111463844776,0.8609583377838135

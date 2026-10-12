@@ -1,0 +1,4 @@
+Titles,Polarity,Positive,Neutral,Negative,Positive_BERT,Negative_BERT,Neutral_BERT
+CVS Health completes rollout of time delay safes in three southern states,0.997,0.174,0.749,0.077,0.640438973903656,0.04050237685441971,0.3190585970878601
+CVS names Vanderbilt University Medical Center president to board of directors,0.0,0.0,1.0,0.0,0.02576504461467266,0.037682004272937775,0.9365529417991638
+CVS Health Appoints Dr. Jeffrey Balser to Board of Directors,0.998,0.152,0.838,0.01,0.035262178629636765,0.056101374328136444,0.9086364507675171

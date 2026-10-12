@@ -1,0 +1,6 @@
+Titles,Polarity,Positive,Neutral,Negative,Positive_BERT,Negative_BERT,Neutral_BERT
+Robinhood Lays Off 340 Staff. Sign of Crypto Decline?,0.836,0.176,0.824,0.0,0.008820892311632633,0.963249683380127,0.02792944759130478
+Schwab Declares Common Stock Dividend and Declares Preferred Stock Dividends,0.896,0.037,0.963,0.0,0.017178624868392944,0.05691630765795708,0.9259050488471985
+Schwab Introduces Third-Party ESG Ratings for Individual Stocks,1.0,0.134,0.819,0.047,0.09917045384645462,0.010180295445024967,0.8906491994857788
+Should Schwab Fundamental U.S. Large Company Index ETF (FNDX) Be on Your Investing Radar?,0.997,0.142,0.828,0.03,0.08338090777397156,0.01821122132241726,0.8984078764915466
+Is it Time to Bail on Robinhood Stock After It Announced Deep Job Cuts?,0.691,0.099,0.875,0.027,0.022082075476646423,0.924433708190918,0.053484197705984116

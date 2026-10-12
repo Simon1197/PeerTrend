@@ -1,0 +1,4 @@
+Titles,Polarity,Positive,Neutral,Negative,Positive_BERT,Negative_BERT,Neutral_BERT
+Why this gift startup has been described as the 'Venmo' of gifting,0.511,0.214,0.686,0.1,0.050244905054569244,0.0261564739048481,0.92359858751297
+5 Lucky Stocks Set to Get an ‘Oprah’s Favorite Things’ Boost,1.0,0.158,0.812,0.029,0.26748546957969666,0.024182099848985672,0.7083324193954468
+Top 10 Stock Picks of Brian Scudieri’s Kehrs Ridge Capital,0.998,0.081,0.89,0.029,0.10859672725200653,0.01777985692024231,0.8736234307289124

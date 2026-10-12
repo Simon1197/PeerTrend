@@ -1,0 +1,19 @@
+Titles,Polarity,Positive,Neutral,Negative,Positive_BERT,Negative_BERT,Neutral_BERT
+2 Tech Stocks to Buy Now at Big Discounts for Long-Term Growth,1.0,0.136,0.848,0.016,0.16495120525360107,0.019504889845848083,0.8155438899993896
+2 Tech Stocks to Buy Now at Big Discounts for Long-Term Growth,1.0,0.136,0.848,0.016,0.16495120525360107,0.019504889845848083,0.8155438899993896
+"As Kardashian TV juggernaut comes to an end, the famous reality family won't be going anywhere",0.994,0.087,0.894,0.02,0.02710946463048458,0.086964450776577,0.8859260678291321
+Netflix Shopping Is Now a Thing,0.996,0.124,0.872,0.005,0.04656993970274925,0.03016265481710434,0.9232673645019531
+"Netflix Launches Its Own Online Store, Which Will Sell Exclusive Merch From Shows Like ‘Stranger Things,’ ‘Witcher’",0.975,0.102,0.893,0.006,0.1537061631679535,0.01001843623816967,0.8362753987312317
+Netflix launches a shop stocked with limited-edition items tied to its shows,0.0,0.0,1.0,0.0,0.2772520184516907,0.012760473415255547,0.7099875807762146
+Microsoft Prepares To Stream Xbox Games: Report,0.875,0.047,0.947,0.006,0.027641011402010918,0.023636093363165855,0.9487228989601135
+"Inflation is a real concern, says this Senator who is a working farmer",-0.827,0.052,0.89,0.058,0.1074560359120369,0.1116756796836853,0.7808682918548584
+"UPDATE 1-Netflix, chill and shop: New Online store offers limited-edition merchandise",0.796,0.074,0.903,0.023,0.14761218428611755,0.008504620753228664,0.8438831567764282
+"Netflix, chill and shop: New Online store offers limited-edition merchandise",0.796,0.077,0.899,0.024,0.07026229798793793,0.011258731596171856,0.9184789657592773
+"Netflix, chill and shop: New Online store offers limited-edition merchandise",0.796,0.077,0.899,0.024,0.07026229798793793,0.011258731596171856,0.9184789657592773
+"Netflix, chill and shop: New Online store offers limited-edition merchandise",0.796,0.077,0.899,0.024,0.07026229798793793,0.011258731596171856,0.9184789657592773
+"Forest Road Acquisition Corp., Beachbody to Discuss Merger in Fireside Chat June 17",0.999,0.123,0.868,0.008,0.038679491728544235,0.0247757900506258,0.9365447759628296
+"Got $1,000? Take a Look at These 2 Streaming Giants",0.7,0.137,0.863,0.0,0.04113221541047096,0.0191497802734375,0.9397180080413818
+Netflix Launches Netflix.shop to Sell Program Tie-in Products,0.128,0.028,0.972,0.0,0.09858173131942749,0.01296170987188816,0.8884565830230713
+Is Amazon Stock Worthwhile after the MGM Deal?,0.999,0.169,0.803,0.027,0.21046403050422668,0.0118405157700181,0.7776954174041748
+Is Streaming Amazon's Next Great New Frontier?,-0.128,0.0,0.927,0.073,0.08023979514837265,0.018898800015449524,0.9008614420890808
+How Does Roku Actually Make Money?,0.452,0.112,0.815,0.074,0.037427809089422226,0.0483744814991951,0.9141977429389954

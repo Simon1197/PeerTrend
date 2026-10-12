@@ -1,0 +1,10 @@
+Titles,Polarity,Positive,Neutral,Negative,Positive_BERT,Negative_BERT,Neutral_BERT
+Starbucks (SBUX) Dips More Than Broader Markets: What You Should Know,0.978,0.085,0.879,0.036,0.09371719509363174,0.3599039316177368,0.5463789105415344
+Here are the companies still doing business in Russia undeterred,-0.665,0.047,0.911,0.042,0.022860083729028702,0.02609480731189251,0.9510451555252075
+3 Restaurant Stocks to Buy as Equities Struggle Through Events,-0.972,0.102,0.788,0.111,0.5434459447860718,0.18610034883022308,0.27045372128486633
+McDonald's suspending operations in Russia will cost $50 million per month,0.935,0.061,0.906,0.033,0.009395100176334381,0.8969776630401611,0.09362715482711792
+"Stocks open lower, oil rises as Russia-Ukraine ceasefire talks stall",0.0,0.0,1.0,0.0,0.026259975507855415,0.9185791611671448,0.05516090244054794
+How Big of a Risk Is Russian Divestment?,-0.296,0.066,0.851,0.082,0.0337764210999012,0.11940224468708038,0.8468213677406311
+JD Revenue Rises 23% in Defiance of China’s Consumption Slowdown,-0.836,0.065,0.853,0.082,0.9418613314628601,0.03480282053351402,0.02333586849272251
+"JD.com Falls on Net Loss, Slowest Revenue Growth in Six Quarters",0.844,0.071,0.89,0.039,0.01177135482430458,0.9733189940452576,0.014909697696566582
+Workers at three New York Starbucks cafes vote to unionize,0.973,0.098,0.902,0.0,0.031448982656002045,0.8717625141143799,0.09678851068019867

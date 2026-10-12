@@ -1,0 +1,5 @@
+Titles,Polarity,Positive,Neutral,Negative,Positive_BERT,Negative_BERT,Neutral_BERT
+’Outside the hospital &amp; inside the emergency department are struggling for staff members’: GMR Chief Medical Officer,0.0,0.0,1.0,0.0,0.030527595430612564,0.6815608143806458,0.287911593914032
+"If You Invested $1,000 In Johnson &amp; Johnson Stock One Year Ago, Here's How Much You'd Have Now",0.961,0.103,0.819,0.078,0.04527150094509125,0.017068032175302505,0.9376605153083801
+"The Daily Biotech Pulse: Lilly Reorganizes Business Units In Neuroscience Focus, Helius Medical Spikes On Breakthrough Designation, Ra Medical Sells Dermatology Business",0.996,0.054,0.93,0.016,0.07660933583974838,0.010746218264102936,0.9126444458961487
+UPDATE 1-U.S. plans to begin administering COVID-19 booster shots in September - source,0.361,0.023,0.965,0.012,0.13080890476703644,0.010263917967677116,0.8589272499084473

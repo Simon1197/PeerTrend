@@ -1,0 +1,11 @@
+Titles,Polarity,Positive,Neutral,Negative,Positive_BERT,Negative_BERT,Neutral_BERT
+Abortion: How corporate America is responding to the Supreme Court ruling,0.0,0.0,1.0,0.0,0.09378678351640701,0.026660151779651642,0.8795530796051025
+Austin businesses react to Supreme Court decision to overturn Roe v. Wade,0.519,0.147,0.78,0.072,0.756474494934082,0.19216662645339966,0.051358792930841446
+"Disney, Amazon, Netflix among companies offering travel benefits to obtain abortions",0.818,0.309,0.691,0.0,0.10092385113239288,0.014420866034924984,0.884655237197876
+How the Supreme Court Roe v. Wade decision impacts women in the workforce,0.991,0.106,0.88,0.015,0.026118632405996323,0.33969491720199585,0.6341863870620728
+"Supreme Court’s abortion ruling has a ‘huge impact on businesses,’ expert says",0.557,0.122,0.878,0.0,0.03329472243785858,0.8215758204460144,0.14512939751148224
+Missouri becomes 1st state to end abortion access after Supreme Court ruling,0.557,0.141,0.859,0.0,0.12755581736564636,0.1480666697025299,0.7243775129318237
+New state law may open door for rush of new Apopka eateries,0.557,0.059,0.941,0.0,0.7652012705802917,0.012063657864928246,0.22273503243923187
+Buy Starbucks Stock. The Coffee Giant’s Worst Problems Are Behind It.,-0.863,0.047,0.68,0.272,0.02910853922367096,0.044421158730983734,0.9264703392982483
+7 Safe Stocks to Add to Your Q2 Buy List,1.0,0.155,0.823,0.023,0.08820202201604843,0.021130535751581192,0.8906674385070801
+Black Rifle Coffee May Recover Once the Smoke Clears,0.987,0.085,0.877,0.037,0.47002044320106506,0.08720627427101135,0.4427732825279236

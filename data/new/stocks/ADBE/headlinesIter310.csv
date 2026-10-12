@@ -1,0 +1,4 @@
+Titles,Polarity,Positive,Neutral,Negative,Positive_BERT,Negative_BERT,Neutral_BERT
+"Top Stock Reports for Walmart, Adobe &amp; Bristol Myers",0.999,0.181,0.752,0.067,0.04229002073407173,0.024113062769174576,0.9335969090461731
+10 Famous Tech Stocks Trading At Discount Today,0.999,0.125,0.823,0.052,0.05534947291016579,0.07989082485437393,0.8647596836090088
+My Top Growth Stock to Buy in April (and It's Not Even Close),0.511,0.08,0.886,0.034,0.04721981659531593,0.03723207488656044,0.9155481457710266

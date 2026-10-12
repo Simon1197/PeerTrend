@@ -1,0 +1,2 @@
+Titles,Polarity,Positive,Neutral,Negative,Positive_BERT,Negative_BERT,Neutral_BERT
+"IBM Leads in Quantum Computing, Ford in Driverless Car Patents",0.993,0.097,0.897,0.006,0.1625344455242157,0.013092510402202606,0.8243731260299683

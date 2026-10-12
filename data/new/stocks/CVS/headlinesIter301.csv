@@ -1,0 +1,4 @@
+Titles,Polarity,Positive,Neutral,Negative,Positive_BERT,Negative_BERT,Neutral_BERT
+Could This Dividend Stock Be a Fit for Your Portfolio?,0.103,0.066,0.892,0.042,0.08622154593467712,0.011718220077455044,0.9020602107048035
+Do Institutions Own CVS Health Corporation (NYSE:CVS) Shares?,0.991,0.082,0.897,0.021,0.020210128277540207,0.03447834029793739,0.9453116059303284
+7 Michael Burry Stocks to Buy as ‘The Big Short’ Investor Makes Moves,0.998,0.092,0.872,0.036,0.10029029846191406,0.02223707176744938,0.8774725794792175

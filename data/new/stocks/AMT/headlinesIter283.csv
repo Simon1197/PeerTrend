@@ -1,0 +1,3 @@
+Titles,Polarity,Positive,Neutral,Negative,Positive_BERT,Negative_BERT,Neutral_BERT
+What's in Store for American Tower (AMT) This Earnings Season?,0.999,0.124,0.866,0.009,0.06636733561754227,0.03755972161889076,0.8960729241371155
+What's in Store for Iron Mountain (IRM) This Earnings Season?,0.998,0.115,0.872,0.013,0.07062241435050964,0.0381159670650959,0.891261637210846

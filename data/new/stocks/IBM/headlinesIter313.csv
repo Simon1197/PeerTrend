@@ -1,0 +1,7 @@
+Titles,Polarity,Positive,Neutral,Negative,Positive_BERT,Negative_BERT,Neutral_BERT
+HP is betting that hybrid work is here to stay,0.998,0.098,0.879,0.024,0.3477054834365845,0.009383036755025387,0.6429115533828735
+"Top Stock Reports for Texas Instruments, Intuit &amp; Lockheed Martin",0.999,0.174,0.778,0.048,0.03772129490971565,0.02310890518128872,0.9391697645187378
+Report: One of Triangle's largest employers still operating in Russia,-0.262,0.0,0.94,0.06,0.36690008640289307,0.037060339003801346,0.5960395932197571
+IBM Banks on Lingering Relevance of Mainframes With New Model,0.992,0.085,0.894,0.021,0.7359697222709656,0.039242975413799286,0.22478725016117096
+Announcing IBM z16: Real-time AI for Transaction Processing at Scale and Industry's First Quantum-Safe System,0.998,0.136,0.794,0.07,0.5402999520301819,0.009367704391479492,0.450332373380661
+"IBM Study Finds Broad Differences in Geographical, Generational Impact of Financial Fraud and Attitudes Toward Financial Institutions",-0.999,0.065,0.753,0.182,0.08227835595607758,0.08553269505500793,0.8321889638900757

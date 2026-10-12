@@ -1,0 +1,4 @@
+Titles,Polarity,Positive,Neutral,Negative,Positive_BERT,Negative_BERT,Neutral_BERT
+"The Zacks Analyst Blog Highlights: Netflix, Honeywell, FedEx, Target and Carvana",0.999,0.138,0.836,0.026,0.025451580062508583,0.027795374393463135,0.9467530846595764
+Re-opening rotation trades are rocking the market: Morning Brief,0.998,0.101,0.853,0.046,0.1493285894393921,0.03667799383401871,0.8139934539794922
+Why iQIYI Stock Rose 16% in February,0.382,0.178,0.822,0.0,0.9525118470191956,0.017522113397717476,0.029966017231345177

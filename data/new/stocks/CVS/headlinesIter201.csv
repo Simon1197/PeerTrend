@@ -1,0 +1,3 @@
+Titles,Polarity,Positive,Neutral,Negative,Positive_BERT,Negative_BERT,Neutral_BERT
+Checking In on the Retail Sector,0,0,1,0,0.038868244737386703,0.05103816092014313,0.9100935459136963
+Why some CEOs aren’t requiring vax mandates,0,0,1,0,0.03041849099099636,0.11490136384963989,0.8546801805496216

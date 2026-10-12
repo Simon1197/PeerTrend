@@ -1,0 +1,11 @@
+Titles,Polarity,Positive,Neutral,Negative,Positive_BERT,Negative_BERT,Neutral_BERT
+"McDonald’s, Starbucks, Coke, Pepsi, GE pull out of Russia over Ukraine invasion",0.01,0.137,0.761,0.103,0.040136173367500305,0.05842462182044983,0.9014391303062439
+McDonald’s leads fresh exodus of brands from Russia,0.0,0.0,1.0,0.0,0.41074734926223755,0.5004321336746216,0.08882057666778564
+"McDonald’s, Starbucks, Amazon among latest companies to suspend business in Russia",0.0,0.0,1.0,0.0,0.008473353460431099,0.9012895226478577,0.09023718535900116
+Starbucks suspending all business activity in Russia,0.402,0.027,0.973,0.0,0.012179500423371792,0.8164875507354736,0.17133301496505737
+Starbucks Says Business Activity Suspended at 130 Stores in Russia,-0.852,0.073,0.814,0.113,0.007306769024580717,0.9549552798271179,0.03773791342973709
+Starbucks suspending all business activity in Russia,0.402,0.026,0.974,0.0,0.012179500423371792,0.8164875507354736,0.17133301496505737
+How big is McDonald's and other fast-food chains in Russia,-0.881,0.064,0.853,0.083,0.03629437834024429,0.029558725655078888,0.9341468811035156
+How Berkshire Hathaway Could Use Its $144 Billion,0.0,0.0,1.0,0.0,0.09052004665136337,0.012117004953324795,0.8973629474639893
+"Starbucks (NASDAQ:SBUX) sheds 8.0% this week, as yearly returns fall more in line with earnings growth",0.998,0.155,0.819,0.026,0.009244158864021301,0.9750369191169739,0.015718994662165642
+10 Stocks to Buy According to Peter Simmie’s Bristol Gate Capital,1.0,0.117,0.875,0.008,0.06987647712230682,0.02290274389088154,0.9072207808494568

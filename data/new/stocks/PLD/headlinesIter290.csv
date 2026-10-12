@@ -1,0 +1,3 @@
+Titles,Polarity,Positive,Neutral,Negative,Positive_BERT,Negative_BERT,Neutral_BERT
+Alexandria (ARE) &amp; Bristol Myers Boost Tie-Up With New Lease,0.996,0.12,0.864,0.016,0.7764260768890381,0.008372523821890354,0.21520142257213593
+"Prologis buys Mount Laurel office building, plans new industrial complex",0.0,0.0,1.0,0.0,0.11487767100334167,0.011544404551386833,0.873577892780304

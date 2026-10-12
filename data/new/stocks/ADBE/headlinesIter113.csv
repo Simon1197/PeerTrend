@@ -1,0 +1,4 @@
+Titles,Polarity,Positive,Neutral,Negative,Positive_BERT,Negative_BERT,Neutral_BERT
+Adobe (ADBE) to Report Q2 Earnings: What's in the Cards?,0.998,0.132,0.861,0.007,0.03167775645852089,0.03382658585906029,0.9344956874847412
+"Dow Jones Today, Stocks Open Lower; May Retail Sales Slip; Mining Stocks Under Pressure As Copper Prices Tank",0.832,0.328,0.672,0.0,0.012588695622980595,0.968149721622467,0.01926152966916561
+"Dow Jones Today, Nasdaq Futures Dip After Record Close; Cleveland Cliffs Rallies On Guidance, Copper Prices Tank",0.832,0.328,0.672,0.0,0.02860015444457531,0.9319201111793518,0.03947973996400833

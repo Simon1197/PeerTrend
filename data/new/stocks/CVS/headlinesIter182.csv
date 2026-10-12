@@ -1,0 +1,3 @@
+Titles,Polarity,Positive,Neutral,Negative,Positive_BERT,Negative_BERT,Neutral_BERT
+CVS Health (CVS) Retail Business Grows Despite Cost Pressure,0.998,0.144,0.838,0.018,0.9538730978965759,0.013081739656627178,0.0330452062189579
+"The Zacks Analyst Blog Highlights: United Parcel Service, ServiceNow, CVS Health, Booking Holdings and Altria Group",0.998,0.143,0.832,0.025,0.024996185675263405,0.032250694930553436,0.9427531361579895

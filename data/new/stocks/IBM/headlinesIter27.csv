@@ -1,0 +1,7 @@
+Titles,Polarity,Positive,Neutral,Negative,Positive_BERT,Negative_BERT,Neutral_BERT
+"Ivanti Software, Inc. -- Moody's affirms Ivanti Software's B3 CFR, outlook stable",1.0,0.129,0.814,0.057,0.19083955883979797,0.03451681509613991,0.77464359998703
+"U.S. Health Giants Form Startup to Share, Analyze Patient Data",0.997,0.107,0.877,0.016,0.04930172115564346,0.013098032213747501,0.9376002550125122
+Humana and IBM Watson Health Collaborate to Simplify and Enhance the Member Experience for Humana Employer Group Customers,1.0,0.226,0.763,0.011,0.7725121974945068,0.007701383903622627,0.2197864055633545
+Humana and IBM Watson Health Collaborate to Simplify and Enhance the Member Experience for Humana Employer Group Customers,1.0,0.226,0.763,0.011,0.7725121974945068,0.007701383903622627,0.2197864055633545
+15 Biggest Tech Hardware Companies in the World,0.998,0.074,0.918,0.007,0.12795837223529816,0.014799058437347412,0.8572425842285156
+15 Biggest Tech Hardware Companies in the World,0.998,0.074,0.918,0.007,0.12795837223529816,0.014799058437347412,0.8572425842285156

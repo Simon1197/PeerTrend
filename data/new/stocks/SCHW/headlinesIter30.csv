@@ -1,0 +1,3 @@
+Titles,Polarity,Positive,Neutral,Negative,Positive_BERT,Negative_BERT,Neutral_BERT
+Week’s Best: More Layoffs at Charles Schwab,-0.863,0.0,0.888,0.112,0.012391987256705761,0.9551939964294434,0.03241399675607681
+Tesla is on this list of 20 S&amp;P 500 companies that have produced the biggest sales increases along with pricing power,0.178,0.112,0.785,0.104,0.7861624956130981,0.009972207248210907,0.20386525988578796

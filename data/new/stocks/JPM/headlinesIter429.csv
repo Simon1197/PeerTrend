@@ -1,0 +1,13 @@
+Titles,Polarity,Positive,Neutral,Negative,Positive_BERT,Negative_BERT,Neutral_BERT
+"Bank CEOs to Go Before Congress, With Economy and High Inflation in Focus",0.0,0.0,1.0,0.0,0.25974515080451965,0.027599511668086052,0.7126553058624268
+JPMorgan Chase Declares Common Stock Dividend,0.93,0.092,0.908,0.0,0.03975100442767143,0.028136009350419044,0.9321130514144897
+JPMorgan CEO Jamie Dimon among banking executives to discuss inflation on Capitol Hill,0.925,0.062,0.923,0.014,0.07835657149553299,0.059227105230093,0.8624163269996643
+JPMorgan Wins Texas Muni Deal in Key Step After Year-Long Pause,-0.599,0.056,0.876,0.068,0.7275792360305786,0.020240912213921547,0.2521798610687256
+Jamie Dimon warns capital rules pose ‘significant economic risk’,-0.25,0.036,0.918,0.046,0.023065749555826187,0.9190378189086914,0.05789642035961151
+Jamie Dimon to criticize bank capital requirements and lament impact of inflation on regular Americans in coming Capitol Hill testimony,0.115,0.057,0.943,0.0,0.017825884744524956,0.8692930340766907,0.11288110911846161
+"JPMorgan initiates coverage of Luminar, Innoviz, and other lidar stocks",0.0,0.0,1.0,0.0,0.0983935296535492,0.010149454697966576,0.8914570212364197
+Goldman Sachs Rolls Out Transaction Banking Services In Europe,0.989,0.155,0.832,0.013,0.06091730669140816,0.011196104809641838,0.9278866052627563
+Netflix Rekindles Analyst Interest After 60% Wipeout,0.993,0.114,0.816,0.07,0.9228526949882507,0.015740910544991493,0.06140642240643501
+JPMorgan Names Wai Mei Hong Senior Country Officer for Singapore,-0.832,0.075,0.818,0.107,0.06092902645468712,0.020936066284775734,0.918134868144989
+Chinese Crypto Tycoon-Backed Bitdeer Buys Asia’s ‘Fort Knox’,-0.781,0.065,0.858,0.076,0.23616820573806763,0.016872530803084373,0.7469592690467834
+China EV Maker Leapmotor Seeks Up to $1 Billion in H.K. IPO,-0.66,0.07,0.852,0.078,0.681869387626648,0.010582735762000084,0.30754783749580383

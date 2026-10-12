@@ -1,0 +1,4 @@
+Titles,Polarity,Positive,Neutral,Negative,Positive_BERT,Negative_BERT,Neutral_BERT
+IBM (NYSE:IBM) is Stabilizing and Needs to Perform Before Investors Regain Confidence,0.996,0.112,0.824,0.064,0.9342726469039917,0.0289815254509449,0.0367458313703537
+"Were Hedge Funds Right About Applied Materials, Inc. (AMAT)?",0.997,0.088,0.897,0.015,0.04648421332240105,0.09457611292600632,0.8589397072792053
+Were Hedge Funds Right About The Charles Schwab Corporation (SCHW)?,0.997,0.093,0.889,0.018,0.03942032903432846,0.09122157096862793,0.8693580627441406

@@ -1,0 +1,2 @@
+Titles,Polarity,Positive,Neutral,Negative,Positive_BERT,Negative_BERT,Neutral_BERT
+Is Prologis a Buy?,0.226,0.099,0.835,0.066,0.045519378036260605,0.029202282428741455,0.92527836561203

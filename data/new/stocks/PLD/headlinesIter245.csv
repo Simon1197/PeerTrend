@@ -1,0 +1,2 @@
+Titles,Polarity,Positive,Neutral,Negative,Positive_BERT,Negative_BERT,Neutral_BERT
+"Financial Advisors Network, Inc. Buys VANGUARD BD IDX FD, Vanguard Value ETF, Vanguard FTSE ...",0.998,0.085,0.915,0,0.07409115135669708,0.013624130748212337,0.912284791469574

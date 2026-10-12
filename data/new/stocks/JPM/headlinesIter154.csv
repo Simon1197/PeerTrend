@@ -1,0 +1,5 @@
+Titles,Polarity,Positive,Neutral,Negative,Positive_BERT,Negative_BERT,Neutral_BERT
+JPMorgan Chase Declares Preferred Stock Dividends,0.93,0.093,0.907,0.0,0.021132154390215874,0.04933013767004013,0.9295377731323242
+'Floodgates' open on mutual funds converting into ETFs,0.986,0.107,0.884,0.009,0.03151509538292885,0.19257201254367828,0.7759129405021667
+"S&amp;P 500, Dow Grind Out Records as Stronger Earnings Keep Bulls Marching On",0.971,0.092,0.855,0.052,0.4409583806991577,0.43820154666900635,0.12084004282951355
+Dow Eases From Record on Signs of Wary Consumer,0.976,0.095,0.86,0.045,0.24991609156131744,0.6803706288337708,0.06971334666013718

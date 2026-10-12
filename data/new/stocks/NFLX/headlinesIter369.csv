@@ -1,0 +1,22 @@
+Titles,Polarity,Positive,Neutral,Negative,Positive_BERT,Negative_BERT,Neutral_BERT
+Here's how Silicon Valley's companies are responding to the Supreme Court decision on Roe,0.44,0.204,0.692,0.104,0.04699341580271721,0.02485223300755024,0.9281543493270874
+These governors believe their states’ abortion-rights stances can lure businesses,0.778,0.262,0.738,0.0,0.33879995346069336,0.14924851059913635,0.5119515061378479
+Why venture capital funding is dwindling in the tech sector,-0.178,0.0,0.906,0.094,0.023519137874245644,0.7409400343894958,0.23554082214832306
+Abortion: How corporate America is responding to the Supreme Court ruling,0.0,0.0,1.0,0.0,0.09378678351640701,0.026660151779651642,0.8795530796051025
+"Meta, Zoom, and Netflix Will Soon Count as Value Stocks as Russell Indexes Rebalance",0.0,0.0,1.0,0.0,0.0763869658112526,0.0103924460709095,0.9132205843925476
+The 3 Cheapest Blue-Chip Stocks You Can Buy Now,0.99,0.097,0.868,0.035,0.08925386518239975,0.018303966149687767,0.8924421072006226
+Netflix Lays Offs More Employees To Cut Costs,-0.103,0.056,0.88,0.065,0.010656907223165035,0.9631341099739075,0.026209058240056038
+Why Netflix Stock Jumped Higher Today,0.477,0.073,0.894,0.032,0.5200127363204956,0.026735669001936913,0.45325160026550293
+Supreme Court overturns Roe v. Wade: How some of America's biggest companies are responding,0.996,0.123,0.855,0.022,0.04727138578891754,0.2758578062057495,0.6768708229064941
+"As Netflix Explores Ad Partnerships, Google, Comcast, and Magnite Could Be Top Contenders",0.637,0.108,0.851,0.041,0.1167735606431961,0.010627561248838902,0.8725988864898682
+"Disney, Amazon, Netflix among companies offering travel benefits to obtain abortions",0.818,0.309,0.691,0.0,0.10092385113239288,0.014420866034924984,0.884655237197876
+Can Netflix Ever Recover?,0.686,0.112,0.888,0.0,0.07533112168312073,0.09745360165834427,0.8272152543067932
+Netflix's role 'as a must-have service' is 'more of a curse than a blessing': Analyst,0.985,0.104,0.848,0.047,0.07565201073884964,0.10136131942272186,0.8229867219924927
+Netflix (NFLX) Continues to Fire Employees to Cut Costs,0.959,0.069,0.889,0.042,0.007391881197690964,0.9660517573356628,0.026556340977549553
+David Harbour on 'Stranger Things' season finale: 'You'll be blown away',0.984,0.137,0.824,0.039,0.08262947201728821,0.06830001622438431,0.8490705490112305
+Why Roku Stock Jumped 17% This Week,0.931,0.206,0.756,0.039,0.877557098865509,0.021707890555262566,0.10073494166135788
+3 Cathie Wood Stocks to Buy and Hold for the Long Haul,0.843,0.139,0.827,0.034,0.1072293221950531,0.011970633640885353,0.8808000683784485
+Nasdaq Bear Market: 2 Growth Stocks You'll Regret Not Buying on the Dip,-0.153,0.0,0.954,0.046,0.06699157506227493,0.02867644652724266,0.9043319821357727
+Netflix in a Race Against Time With Advertising,0.542,0.209,0.791,0.0,0.1881721466779709,0.10075440257787704,0.7110734581947327
+Netflix Stock Gets Interesting Again,0.991,0.103,0.844,0.053,0.14371995627880096,0.015056771226227283,0.8412232995033264
+"FedEx, Netflix, Microsoft Rise Premarket; Smith &amp; Wesson Falls",-0.893,0.046,0.863,0.092,0.022666286677122116,0.030966510996222496,0.9463671445846558

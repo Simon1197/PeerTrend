@@ -1,0 +1,6 @@
+Titles,Polarity,Positive,Neutral,Negative,Positive_BERT,Negative_BERT,Neutral_BERT
+Starbucks workers in Superior vote to unionize: 'It's exciting',0.0,0.0,1.0,0.0,0.33581870794296265,0.5621305704116821,0.10205075144767761
+Fired Starbucks barista amid labor fight: 'I definitely want to go back',0.993,0.123,0.791,0.085,0.08366486430168152,0.8665953278541565,0.049739912152290344
+Starbucks calls out workers’ union amid vote recount,0.984,0.094,0.865,0.041,0.03019804321229458,0.7907459735870361,0.17905598878860474
+Amazon Union Election Kicks Off at Second New York Warehouse,0.973,0.084,0.87,0.047,0.0264754556119442,0.05488630756735802,0.9186381697654724
+3 signs that recession fears are wildly overblown: Morning Brief,0.995,0.098,0.839,0.063,0.08460366725921631,0.5212780237197876,0.3941182792186737

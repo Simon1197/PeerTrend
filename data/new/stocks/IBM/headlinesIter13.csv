@@ -1,0 +1,6 @@
+Titles,Polarity,Positive,Neutral,Negative,Positive_BERT,Negative_BERT,Neutral_BERT
+"Dow Jones Falls But Corsair Gaming, Palantir Flex Leadership; 3 Reasons Why It's Time To Sell IBM Stock",0.494,0.113,0.887,0.0,0.20867913961410522,0.013135009445250034,0.7781857848167419
+Stock Market Today With Jim Cramer: IBM and Intel Disappoint,0.0,0.0,1.0,0.0,0.01628166437149048,0.9045141339302063,0.07920417189598083
+"IBM's Q4 Earnings Beat Estimates, Stock Down on Revenue Miss",0.998,0.077,0.917,0.006,0.01126169878989458,0.9738481044769287,0.01489019300788641
+"Dow Jones Today, Stocks Slump As IBM, Intel Drag: EVgo Merger; Fortinet, Nio Buy Ratings In Focus",-0.052,0.0,0.948,0.052,0.013233224861323833,0.9436962008476257,0.043070632964372635
+"IBM, Intel, Seagate, Schlumberger - Friday's Premarket Movers",0.527,0.115,0.885,0.0,0.04750688374042511,0.017626304179430008,0.934866726398468

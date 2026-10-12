@@ -1,0 +1,3 @@
+Titles,Polarity,Positive,Neutral,Negative,Positive_BERT,Negative_BERT,Neutral_BERT
+"‘Stock picking matters now,’ Stifel Financial CEO says",0.0,0.0,1.0,0.0,0.05749712511897087,0.0498732291162014,0.8926296830177307
+"LPL Financial (LPLA) Q1 Earnings Beat, Revenues &amp; Costs Rise",0.993,0.133,0.824,0.042,0.8981091380119324,0.07183419913053513,0.03005668893456459

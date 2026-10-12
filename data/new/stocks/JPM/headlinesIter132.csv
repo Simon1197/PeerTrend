@@ -1,0 +1,7 @@
+Titles,Polarity,Positive,Neutral,Negative,Positive_BERT,Negative_BERT,Neutral_BERT
+Big banks cross their fingers for loan growth as economy bounces back,0.99,0.133,0.808,0.058,0.6963978409767151,0.01735290139913559,0.2862492501735687
+Chase Teams up With Tock to Support Local Restaurant Recovery With New Customer Offer,0.996,0.108,0.883,0.009,0.8816245198249817,0.006577375810593367,0.11179813742637634
+'Investors are on pause' with financial stocks: Analyst,0.25,0.074,0.926,0.0,0.04043608531355858,0.2524816393852234,0.7070822715759277
+Why smaller institution banks could see a poor earnings season,0.382,0.067,0.933,0.0,0.012734264135360718,0.9398106336593628,0.04745505005121231
+U.K. Inflation Surprises With Strongest Reading Since 2018,0.993,0.104,0.856,0.04,0.5995550751686096,0.361503928899765,0.03894096240401268
+"Powell Testimony, Central Bank Meetings, Bullish Apple - What's Moving Markets",-0.951,0.049,0.892,0.058,0.05497637763619423,0.03673602268099785,0.9082875847816467

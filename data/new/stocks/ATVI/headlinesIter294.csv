@@ -1,0 +1,13 @@
+Titles,Polarity,Positive,Neutral,Negative,Positive_BERT,Negative_BERT,Neutral_BERT
+"Activision Blizzard, Inc (ATVI) Stock Sinks As Market Gains: What You Should Know",0.992,0.097,0.891,0.012,0.03276823088526726,0.6493997573852539,0.31783202290534973
+"SEC, DOJ investigating Activision investment, Elon Musk scraps SEC deal",0.0,0.0,1.0,0.0,0.0319509357213974,0.6532555818557739,0.31479349732398987
+US probes Barry Diller and David Geffen over Activision trades before $75bn merger,0.823,0.099,0.901,0.0,0.012132437899708748,0.910835862159729,0.07703173160552979
+Feds probe trades by entertainment titans ahead of Microsoft-Activision deal,0.832,0.192,0.808,0.0,0.019136274233460426,0.8765644431114197,0.10429925471544266
+"Stocks Surge, Oil Eases, Feds Probe Microsoft/Activision Options Trades, Bumble, Stitch Fix - Five Things To Know",0.691,0.16,0.799,0.041,0.08402647078037262,0.030075522139668465,0.8858979940414429
+Feds Investigate Options Trades Ahead of Microsoft-Activision Deal: Report,0.296,0.151,0.757,0.092,0.022690095007419586,0.17779995501041412,0.7995098829269409
+U.S. Probes Diller’s Bets on Activision Before Microsoft Deal,-0.527,0.08,0.839,0.081,0.02479577250778675,0.4877546429634094,0.487449586391449
+U.S. Probes Diller’s Bets on Activision Before Microsoft Deal,0.91,0.082,0.87,0.048,0.02479577250778675,0.4877546429634094,0.487449586391449
+UPDATE 1-U.S. probes options trade gained on Microsoft-Activision deal - WSJ,0.918,0.074,0.903,0.023,0.793531596660614,0.15488429367542267,0.0515841580927372
+U.S. probes options trade gained on Microsoft-Activision deal - WSJ,0.918,0.077,0.899,0.024,0.7293904423713684,0.1571541428565979,0.11345537006855011
+U.S. Probes Options Trade That Gained on Microsoft-Activision Deal,0.0,0.0,1.0,0.0,0.37552231550216675,0.4724579453468323,0.15201973915100098
+"U.S. Probes Trade by Barry Diller, David Geffen Before Big Merger",0.0,0.0,1.0,0.0,0.024090906605124474,0.18023031949996948,0.7956788539886475

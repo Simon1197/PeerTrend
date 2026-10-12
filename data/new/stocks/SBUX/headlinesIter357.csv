@@ -1,0 +1,4 @@
+Titles,Polarity,Positive,Neutral,Negative,Positive_BERT,Negative_BERT,Neutral_BERT
+Memphis Starbucks Votes to Unionize After Activists’ Firing,0.422,0.114,0.79,0.096,0.08536958694458008,0.8230966329574585,0.09153381735086441
+3 Robinhood Stocks to Buy and Hold Forever,-0.077,0.086,0.825,0.089,0.0494556725025177,0.018984079360961914,0.9315602779388428
+Starbucks Is Finally Perking Up for Traders,0.727,0.107,0.868,0.024,0.7440095543861389,0.015171918086707592,0.2408185452222824

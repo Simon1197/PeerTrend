@@ -1,0 +1,3 @@
+Titles,Polarity,Positive,Neutral,Negative,Positive_BERT,Negative_BERT,Neutral_BERT
+"Top Analyst Reports for Merck, CVS Health &amp; American Tower",0.999,0.16,0.786,0.054,0.08885620534420013,0.01357455737888813,0.8975692987442017
+Should You Remain Confident in Your CVS Health (CVS) Position?,0.976,0.082,0.909,0.008,0.562380313873291,0.010774885304272175,0.4268447160720825

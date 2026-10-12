@@ -1,0 +1,4 @@
+Titles,Polarity,Positive,Neutral,Negative,Positive_BERT,Negative_BERT,Neutral_BERT
+Starbucks Adds Another Milk Alternative Beverage to Its Menu,0.226,0.038,0.924,0.039,0.20272253453731537,0.009975139051675797,0.7873023152351379
+This Explosive Coffee Shop Is Growing Faster Than Starbucks and Dunkin,0.853,0.15,0.85,0.0,0.4258863925933838,0.010406749323010445,0.5637068152427673
+"Cafe closures threaten 2,000 Sainsbury's jobs",0.915,0.059,0.912,0.029,0.006778843235224485,0.9645261168479919,0.028695151209831238

@@ -1,0 +1,7 @@
+Titles,Polarity,Positive,Neutral,Negative,Positive_BERT,Negative_BERT,Neutral_BERT
+Facebook Explores Integrating Oculus Workouts With Apple Health,0.983,0.088,0.912,0.0,0.356663316488266,0.008780432865023613,0.6345562934875488
+Why Netflix's Q2 Earnings Suggest Subscriber Growth for Disney+,0.891,0.211,0.789,0.0,0.3036489486694336,0.013329343870282173,0.6830216646194458
+How Robinhood's IPO Roadshow is different from others,0.649,0.142,0.858,0.0,0.04084821417927742,0.027591647580266,0.9315601587295532
+The two-year path back to normal,0.0,0.0,1.0,0.0,0.5776295065879822,0.09921123087406158,0.32315927743911743
+"Jane Campion, Kristen Stewart's turn as Diana headline Venice film fest",0.99,0.149,0.807,0.045,0.05140414461493492,0.026468921452760696,0.9221269488334656
+Second quarter earnings are all about 2019: Morning Brief,0.976,0.049,0.933,0.019,0.01998617686331272,0.06316514313220978,0.9168486595153809

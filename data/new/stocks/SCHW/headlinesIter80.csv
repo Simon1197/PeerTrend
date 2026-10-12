@@ -1,0 +1,3 @@
+Titles,Polarity,Positive,Neutral,Negative,Positive_BERT,Negative_BERT,Neutral_BERT
+The Argus ESG Model Portfolio,0.681,0.093,0.852,0.055,0.06807783991098404,0.015379127115011215,0.9165430665016174
+How Can Investors Use Market Cap as an Evaluation Metric?,0.848,0.139,0.81,0.051,0.11280971020460129,0.015747815370559692,0.871442437171936

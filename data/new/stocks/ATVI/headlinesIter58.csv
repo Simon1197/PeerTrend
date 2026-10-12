@@ -1,0 +1,5 @@
+Titles,Polarity,Positive,Neutral,Negative,Positive_BERT,Negative_BERT,Neutral_BERT
+"Activision Blizzard, Inc (ATVI) Gains As Market Dips: What You Should Know",0.983,0.088,0.89,0.022,0.15510694682598114,0.04714005067944527,0.7977529764175415
+Activision Blizzard Appoints Company Veteran Armin Zerza as Chief Financial Officer,0.999,0.141,0.831,0.028,0.03804812952876091,0.1427810788154602,0.8191707730293274
+"Activision Blizzard to Release First Quarter 2021 Financial Results on May 4, 2021",0.996,0.158,0.816,0.027,0.020281953737139702,0.04862270876765251,0.93109530210495
+"Got $5,000? 2 Tech Stocks to Buy in a Market Crash",0.052,0.102,0.809,0.089,0.053816474974155426,0.017045514658093452,0.9291380047798157

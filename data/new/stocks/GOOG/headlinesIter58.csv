@@ -1,0 +1,12 @@
+Titles,Polarity,Positive,Neutral,Negative,Positive_BERT,Negative_BERT,Neutral_BERT
+U.S. Abandons Four-Year Antitrust Battle Against Qualcomm,-0.913,0.086,0.791,0.124,0.07489870488643646,0.6276701092720032,0.29743117094039917
+The First 39 Companies In Cathie Wood's Ark Invest Space ETF,0.993,0.08,0.917,0.003,0.051074109971523285,0.013718390837311745,0.9352074861526489
+How to make sure your smart home camera isn’t constantly watching you,0.996,0.097,0.885,0.018,0.04111654683947563,0.025378581136465073,0.9335048198699951
+Cisco CEO predicts 'some version' of Biden's gigantic infrastructure proposal will pass,0.991,0.113,0.849,0.038,0.08964689075946808,0.014026530086994171,0.8963266015052795
+Cisco CEO on next-gen tech post-pandemic,0.0,0.0,1.0,0.0,0.048667702823877335,0.03095027431845665,0.9203819632530212
+Stocks' 'path for least resistance' is up right now: CIO,0.0,0.0,1.0,0.0,0.23960787057876587,0.018779518082737923,0.7416125535964966
+"What You Need to Know In Options this Week: Netflix, Tesla, Lululemon, Blackberry, Chewy, Gamestop, SPY And More",0.959,0.042,0.944,0.013,0.029405079782009125,0.023180022835731506,0.9474149346351624
+Ex-Google Policy Lead Founds Tech-Friendly Progressive Group,0.99,0.144,0.842,0.014,0.08678729087114334,0.018908245489001274,0.8943044543266296
+"Zoom, Other WFH Tech Darlings, Risk User Exodus as the World Reopens",0.984,0.068,0.911,0.021,0.20012789964675903,0.024127408862113953,0.7757446765899658
+"Facebook, Google Work On 2 New Undersea Cables To Boost Internet Capacity Between North America And SE Asia",0.943,0.062,0.925,0.013,0.8969744443893433,0.008877633139491081,0.09414787590503693
+"Apple Rolls Out Another Update To Fix 'Actively Exploited' WebKit Vulnerability In iPhone, iPad, and Watch Devices",0.649,0.062,0.901,0.037,0.33929067850112915,0.29260683059692383,0.368102490901947

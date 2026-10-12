@@ -1,0 +1,10 @@
+Titles,Polarity,Positive,Neutral,Negative,Positive_BERT,Negative_BERT,Neutral_BERT
+"Diversity, women and streaming dominate Oscar nominations in strange movie year",0.996,0.125,0.844,0.032,0.041476983577013016,0.03749716281890869,0.9210258722305298
+Netflix Password Crackdown May Boost Risk of User Turnover,0.979,0.114,0.863,0.023,0.05663914605975151,0.9012576341629028,0.04210319742560387
+Disney+ is a 'global predator' for Netflix subscribers: analyst,0.996,0.138,0.829,0.033,0.07059402763843536,0.0172758586704731,0.9121301174163818
+Global 'streaming predators' could potentially send 'Netflix’s stock down 50%': analyst,0.982,0.076,0.874,0.051,0.0074578565545380116,0.966559886932373,0.02598225511610508
+Is Paypal Holdings (PYPL) Stock A Buy Or Sell?,0.998,0.107,0.87,0.023,0.03182869777083397,0.03406756371259689,0.9341036677360535
+Is Adobe Inc. (ADBE) A Good Buy Now?,0.997,0.095,0.881,0.024,0.20973920822143555,0.011700060218572617,0.7785608172416687
+Is JPMorgan Chase (JPM) A Good Buy Now?,0.998,0.098,0.889,0.012,0.19176575541496277,0.013524908572435379,0.7947093844413757
+Stock market news live updates: Futures higher as Dow eyes fresh record at 33K; yields steady,0.994,0.129,0.833,0.039,0.8979500532150269,0.06313347071409225,0.03891651704907417
+"The Zacks Analyst Blog Highlights: Netflix, Toyota, AbbVie, Merck and Sinopec",0.999,0.156,0.825,0.02,0.03503194451332092,0.01998186483979225,0.9449861645698547

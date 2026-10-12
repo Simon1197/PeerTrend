@@ -1,0 +1,3 @@
+Titles,Polarity,Positive,Neutral,Negative,Positive_BERT,Negative_BERT,Neutral_BERT
+1 Surprising Stock That's Also Looking to Get Into the Metaverse,0.743,0.097,0.903,0.0,0.17579129338264465,0.010980171151459217,0.8132285475730896
+CVS Health Announces Changes to Board of Directors,0.999,0.123,0.851,0.026,0.030369523912668228,0.2124416083097458,0.7571889162063599

@@ -1,0 +1,3 @@
+Titles,Polarity,Positive,Neutral,Negative,Positive_BERT,Negative_BERT,Neutral_BERT
+'Toy flippers' capitalize on supply chain crunch for popular consumer brands,0.103,0.075,0.86,0.065,0.6663089394569397,0.015465781092643738,0.31822526454925537
+"Labor crunch: Sectors with in-person work are ‘hardest-hit by resignations,’ Charter CEO explains",0.557,0.202,0.736,0.061,0.008128248155117035,0.9606823325157166,0.03118949942290783

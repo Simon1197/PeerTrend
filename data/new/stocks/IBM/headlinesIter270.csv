@@ -1,0 +1,15 @@
+Titles,Polarity,Positive,Neutral,Negative,Positive_BERT,Negative_BERT,Neutral_BERT
+Were Hedge Funds Illusioned With Raytheon Technologies Corp (RTX)?,0.999,0.115,0.868,0.017,0.02586233802139759,0.06768260151147842,0.9064550399780273
+"Gries Financial Llc Buys iShares Commodities Select Strategy ETF, BTC iShares MSCI USA Min Vol ...",0.995,0.053,0.941,0.006,0.17060178518295288,0.010073402896523476,0.819324791431427
+"‘Big Blue’ IBM May be a Blue Chip to Buy, Even After its Big Surge",0.997,0.115,0.857,0.028,0.6377303004264832,0.01390666514635086,0.3483630418777466
+Were Hedge Funds Illusioned With The Boeing Company (BA)?,0.999,0.137,0.831,0.032,0.02676226943731308,0.042302921414375305,0.9309347867965698
+"Were Expert Investors Right About The Goldman Sachs Group, Inc. (GS)?",0.997,0.1,0.885,0.015,0.05906319245696068,0.05206059291958809,0.88887619972229
+"Nasdaq Rises on Google Earnings, Stock Split as Other Indexes Waver",0.0,0.0,1.0,0.0,0.0918588861823082,0.8160592317581177,0.09208197146654129
+Was The Smart Money Right About Union Pacific Corporation (UNP)?,0.999,0.13,0.85,0.02,0.0657544881105423,0.03822798654437065,0.8960176110267639
+"Did The Smart Money Play Advanced Micro Devices, Inc. (AMD) Correctly?",0.999,0.144,0.844,0.012,0.061353959143161774,0.0699269250035286,0.8687191009521484
+"Driver Management Nominates Three Highly-Qualified, Independent Candidates for Election to Codorus Valley Bancorp’s Board of Directors",0.998,0.111,0.849,0.04,0.5213888883590698,0.017935223877429962,0.4606759250164032
+"Family Firm, Inc. Buys Apple Inc, iShares MSCI Emerging Markets ETF, PIMCO Active Bond ETF, ...",0.994,0.064,0.929,0.007,0.13961002230644226,0.00972762517631054,0.850662350654602
+"BI Asset Management Fondsmaeglerselskab A Buys International Business Machines Corp, Visa Inc, ...",0.999,0.091,0.904,0.005,0.11000203341245651,0.014107701368629932,0.87589031457901
+"Capital Investment Counsel, Inc Buys Citrix Systems Inc, FedEx Corp, Cracker Barrel Old Country ...",0.997,0.055,0.937,0.007,0.0713360607624054,0.01605529524385929,0.9126086235046387
+"The Zacks Analyst Blog Highlights: The Procter &amp; Gamble Company, International Business Machines Corp., and Charter Communications, Inc",0.999,0.137,0.826,0.037,0.028563451021909714,0.027110585942864418,0.9443259835243225
+New Red Hat CFO talks priorities after latest C-suite shuffle,0.0,0.0,1.0,0.0,0.06696835160255432,0.03889579325914383,0.8941358327865601

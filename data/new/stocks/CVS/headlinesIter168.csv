@@ -1,0 +1,5 @@
+Titles,Polarity,Positive,Neutral,Negative,Positive_BERT,Negative_BERT,Neutral_BERT
+CVS Stock Gets Key Rating Upgrade On Rising Revenue Growth Rate For No. 1 Drugstore Chain,0.818,0.136,0.864,0.0,0.9539579153060913,0.019834881648421288,0.026207197457551956
+CVS Health to Present at the 19th Annual Morgan Stanley Global Healthcare Conference,0.988,0.178,0.804,0.018,0.06865066289901733,0.012082492001354694,0.9192668795585632
+Walmart States Readiness To Administer COVID-19 Vaccine Booster Shots,0.917,0.1,0.888,0.013,0.74504554271698,0.017709199339151382,0.23724521696567535
+These 2 Pharmacy Chains Will Benefit From COVID Vaccine Boosters,0.866,0.105,0.895,0.0,0.7979679107666016,0.005948648322373629,0.19608347117900848

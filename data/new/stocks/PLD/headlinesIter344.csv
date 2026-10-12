@@ -1,0 +1,3 @@
+Titles,Polarity,Positive,Neutral,Negative,Positive_BERT,Negative_BERT,Neutral_BERT
+"Boston Properties (BXP) Buys Madison Centre, Expands in Seattle",0.99,0.087,0.904,0.008,0.16474992036819458,0.012028049677610397,0.8232220411300659
+Here's Why Prologis (PLD) is Poised for a Turnaround After Losing 25.8% in 4 Weeks,0.991,0.124,0.848,0.028,0.9099644422531128,0.0632438212633133,0.02679174579679966

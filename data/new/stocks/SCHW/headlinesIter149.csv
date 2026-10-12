@@ -1,0 +1,3 @@
+Titles,Polarity,Positive,Neutral,Negative,Positive_BERT,Negative_BERT,Neutral_BERT
+Robinhood Takes Investors on Roller Coaster Ride,0.966,0.065,0.918,0.017,0.05899490788578987,0.07241242378950119,0.8685926198959351
+"Top Stock Reports for Medtronic, Schwab &amp; Zoom Video",0.997,0.152,0.832,0.016,0.047407373785972595,0.01871589757502079,0.9338768124580383

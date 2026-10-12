@@ -1,0 +1,5 @@
+Titles,Polarity,Positive,Neutral,Negative,Positive_BERT,Negative_BERT,Neutral_BERT
+"Jurors found retail pharmacies responsible in opioid crisis, Google amends vaccine mandate, NASA launches asteroid defense",0.0,0.0,1.0,0.0,0.15565268695354462,0.17549484968185425,0.6688524484634399
+CVS Health (CVS) Installs Time-Delay Safes in Texas Pharmacies,0.999,0.153,0.833,0.014,0.10176284611225128,0.01038967352360487,0.8878474235534668
+"Gap, Nordstrom Fall Premarket; HP, Deere Rise",0.944,0.088,0.866,0.046,0.09146202355623245,0.023707952350378036,0.8848299980163574
+"CVS, Walmart Fall as Ohio Jury Rules Them Guilty in Opioid Crisis",-0.994,0.035,0.809,0.156,0.01771676540374756,0.9360827207565308,0.04620048776268959

@@ -1,0 +1,5 @@
+Titles,Polarity,Positive,Neutral,Negative,Positive_BERT,Negative_BERT,Neutral_BERT
+The 7 Best Real Estate Stocks to Buy Now,0.999,0.12,0.865,0.015,0.13501891493797302,0.016710972413420677,0.848270058631897
+"Dow Jones Rallies After Inflation, Jobs Data; Disney Soars On Earnings",0.46,0.137,0.863,0.0,0.5046171545982361,0.22116824984550476,0.27421462535858154
+"Dow Jones Futures Rise Ahead Of Inflation, Jobs Data; Disney Soars On Earnings",0.46,0.131,0.869,0.0,0.8075258135795593,0.10492616146802902,0.08754801005125046
+5 Passive Income Stocks That Can Make You Richer,0.958,0.238,0.746,0.016,0.07640994340181351,0.020585745573043823,0.9030042886734009

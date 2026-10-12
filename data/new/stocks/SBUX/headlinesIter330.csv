@@ -1,0 +1,7 @@
+Titles,Polarity,Positive,Neutral,Negative,Positive_BERT,Negative_BERT,Neutral_BERT
+"Dunkin' Has New Drinks, a New Donut (Watch Out, Starbucks)",0.178,0.09,0.841,0.069,0.09646579623222351,0.016570203006267548,0.8869640827178955
+Why tech giants like Meta change their names,0.361,0.085,0.915,0.0,0.023242339491844177,0.055167306214571,0.9215903282165527
+These are the new rules for investors who want to buy marijuana stocks,0.202,0.091,0.831,0.078,0.038113247603178024,0.023170022293925285,0.9387167096138
+"Dunkin' Drops its Spring Collection (Watch Out, Starbucks)",0.178,0.092,0.839,0.07,0.03743331506848335,0.29018184542655945,0.6723849177360535
+Starbucks (SBUX) to Post Q2 Earnings: What's in the Offing?,0.998,0.15,0.83,0.019,0.034742362797260284,0.41604939103126526,0.5492082834243774
+Is Portillo's America's Next Great Restaurant Stock?,-0.137,0.045,0.887,0.067,0.09746323525905609,0.015421725809574127,0.8871150612831116

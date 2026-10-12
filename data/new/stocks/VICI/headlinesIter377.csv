@@ -1,0 +1,2 @@
+Titles,Polarity,Positive,Neutral,Negative,Positive_BERT,Negative_BERT,Neutral_BERT
+VICI Properties Focus of Corporate Governance Case Study,0.997,0.132,0.861,0.006,0.03682845085859299,0.027903620153665543,0.9352679252624512

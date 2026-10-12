@@ -1,0 +1,4 @@
+Titles,Polarity,Positive,Neutral,Negative,Positive_BERT,Negative_BERT,Neutral_BERT
+"Charles River (CRL) Q4 Earnings Beat Estimates, Margins Up",0.998,0.118,0.866,0.016,0.9531056880950928,0.025993790477514267,0.02090061828494072
+"Alcon's (ALC) Q4 Earnings Top Estimates, Margins Increase",0.998,0.124,0.861,0.015,0.897445023059845,0.019081689417362213,0.08347328007221222
+Wall Street Analysts Think Bio-Rad (BIO) Could Surge 42%: Read This Before Placing a Bet,0.999,0.157,0.808,0.035,0.1910826861858368,0.00973043218255043,0.7991869449615479

@@ -1,0 +1,8 @@
+Titles,Polarity,Positive,Neutral,Negative,Positive_BERT,Negative_BERT,Neutral_BERT
+Two former JPMorgan metals traders convicted at spoofing trial,-0.431,0.207,0.465,0.328,0.03633473068475723,0.8118886351585388,0.15177665650844574
+Ex-JPMorgan Traders Convicted in Federal Fraud Trial,-0.422,0.079,0.789,0.132,0.05759654939174652,0.5508246421813965,0.3915787935256958
+Credit card customers should be 'mindful of ongoing earn' benefits: Analyst,0.999,0.185,0.791,0.023,0.3671306371688843,0.009884942322969437,0.6229844689369202
+Techstars and J.P. Morgan Launch Founder Catalyst Program in Oakland,0.998,0.135,0.862,0.003,0.11698292195796967,0.012629521079361439,0.8703875541687012
+The 7 Best Mutual Funds for Your 401k,0.999,0.116,0.862,0.022,0.09643600881099701,0.01425142027437687,0.8893125653266907
+Durham tech firm's stock gets pummeled on Nasdaq following earnings report,-0.758,0.0,0.73,0.27,0.0410948172211647,0.928514838218689,0.03039035201072693
+"Poland’s Gain, Ukraine’s Loss: A Hot Job Market Welcomes Refugees",0.996,0.072,0.88,0.048,0.916918933391571,0.03116902895271778,0.05191202834248543

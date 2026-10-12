@@ -1,0 +1,4 @@
+Titles,Polarity,Positive,Neutral,Negative,Positive_BERT,Negative_BERT,Neutral_BERT
+California State University Chancellor on return to campus amid the pandemic,0.422,0.085,0.915,0,0.1253577470779419,0.5979080200195312,0.27673429250717163
+If fully vaccinated your immunity is higher than someone who's unvaccinated: ER Physician,0.0,0.0,1.0,0,0.24189090728759766,0.01640770584344864,0.7417013645172119
+"FDA nearing COVID-19 booster approval, California new vaccine rules for schools",0.477,0.048,0.952,0,0.11953115463256836,0.017415327951312065,0.8630535006523132

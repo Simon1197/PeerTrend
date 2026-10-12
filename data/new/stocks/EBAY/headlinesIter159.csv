@@ -1,0 +1,4 @@
+Titles,Polarity,Positive,Neutral,Negative,Positive_BERT,Negative_BERT,Neutral_BERT
+Why eBay sneakers have been seeing triple-digit growth over the last few quarters,0.0,0.0,1.0,0.0,0.48766568303108215,0.019656704738736153,0.49267762899398804
+3 Top Stocks That Are Cash Cows,0.44,0.095,0.86,0.045,0.03357167914509773,0.036037761718034744,0.9303905963897705
+Is It Too Late to Buy eBay Stock?,0.625,0.128,0.824,0.048,0.028879443183541298,0.2343117892742157,0.736808717250824

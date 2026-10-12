@@ -1,0 +1,6 @@
+Titles,Polarity,Positive,Neutral,Negative,Positive_BERT,Negative_BERT,Neutral_BERT
+Dow Jones Fades As Market Watches Biden's $2 Trillion Stimulus Plan; Jobless Claims Disappoint,0.34,0.098,0.902,0.0,0.01491144485771656,0.9488022923469543,0.03628626838326454
+"Dow Jones Up 130 Points As Stock Market Shrugs Off Trump Impeachment, Jobs Data",0.0,0.0,1.0,0.0,0.3662203550338745,0.35258370637893677,0.2811959385871887
+"Dow Jones Up 130 Points As Stock Market Shrugs Off Trump Impeachment, Jobs Data",0.0,0.0,1.0,0.0,0.3662203550338745,0.35258373618125916,0.2811959683895111
+"The Daily Biotech Pulse: Alexion Pauses COVID-19 Study, NantKwest Readout, Organogenesis Jumps On Guidance, Trial Updates",0.852,0.064,0.889,0.047,0.07875967025756836,0.01318775862455368,0.9080525636672974
+European Stock Futures Higher; U.S. Stimulus Eyed,-0.914,0.041,0.891,0.068,0.9520018100738525,0.024163642898201942,0.023834535852074623

@@ -1,0 +1,5 @@
+Titles,Polarity,Positive,Neutral,Negative,Positive_BERT,Negative_BERT,Neutral_BERT
+Tencent-Backed Futu Taps Singapore's Retail Trading Boom: Bloomberg,0.925,0.084,0.885,0.03,0.32268232107162476,0.009686946868896484,0.6676307320594788
+"If You Invested $1000 in The Charles Schwab Corporation 10 Years Ago, This Is How Much You'd Have Now",0.999,0.163,0.817,0.021,0.04439869523048401,0.01779150776565075,0.9378097653388977
+Schwab (SCHW) Surges 23.5% YTD: Will the Rally Continue?,0.999,0.159,0.835,0.006,0.7557650804519653,0.0466771200299263,0.19755776226520538
+LPL Financial (LPLA) Records Improvement in February Assets,0.997,0.153,0.847,0.0,0.9355791807174683,0.04392946884036064,0.020491380244493484

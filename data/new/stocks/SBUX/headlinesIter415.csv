@@ -1,0 +1,11 @@
+Titles,Polarity,Positive,Neutral,Negative,Positive_BERT,Negative_BERT,Neutral_BERT
+Starbucks board member steps down to become Foot Locker's CEO,0.202,0.083,0.917,0.0,0.020077073946595192,0.1181405708193779,0.861782431602478
+Starbuck’s Pumpkin Latte Goes on Sale Today. What It Means for the Stock.,-0.052,0.169,0.69,0.141,0.07896038144826889,0.012872729450464249,0.9081669449806213
+"Why stop at pumpkin spice lattes? Starbucks, Panera Bread push autumn menus with apple, cinnamon crunch flavors",0.0,0.0,1.0,0.0,0.06402187049388885,0.02002987265586853,0.9159482717514038
+New Study on Health Benefits of Tea Drinking Shines Light on Beverage Stocks,0.846,0.081,0.852,0.068,0.7150665521621704,0.013347122818231583,0.2715863585472107
+"Starbucks brings back pumpkin spice to fall drinks, bakery items",0.998,0.128,0.831,0.041,0.04772424325346947,0.023859618231654167,0.9284160733222961
+Starbucks’ Pumpkin Spice Latte is back — and there’s an Apple Crisp Oatmilk Macchiato too,0.0,0.0,1.0,0.0,0.11209191381931305,0.016744112595915794,0.8711640238761902
+It’s That Time Again: Starbucks Rolls Out Pumpkin Spice Everything,0.0,0.0,1.0,0.0,0.04080856218934059,0.032004937529563904,0.9271865487098694
+The New Interest Rate Outlook Could Drag Markets South for September,0.557,0.173,0.827,0.0,0.030426116660237312,0.9065011739730835,0.06307268142700195
+The Best Kinds of Investments During Times of Uncertainty,0.477,0.086,0.855,0.059,0.08208563178777695,0.014561484567821026,0.9033528566360474
+"The Bitter Fight For Unions at Starbucks, One Year Later",0.967,0.065,0.886,0.049,0.04430690035223961,0.6181248426437378,0.3375682234764099

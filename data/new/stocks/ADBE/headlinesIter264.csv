@@ -1,0 +1,7 @@
+Titles,Polarity,Positive,Neutral,Negative,Positive_BERT,Negative_BERT,Neutral_BERT
+"Braun Stacey Associates Inc Buys Marvell Technology Inc, Arista Networks Inc, Lamar Advertising ...",0.989,0.047,0.948,0.004,0.05664502829313278,0.015490618534386158,0.9278643131256104
+"Hancock Whitney Corp Buys Affiliated Managers Group Inc, Archer-Daniels Midland Co, Lululemon ...",0.995,0.047,0.947,0.006,0.06141423061490059,0.014556272886693478,0.924029529094696
+"Allred Capital Management, LLC Buys Tractor Supply Co, Equifax Inc, NextEra Energy Inc, Sells ...",0.991,0.066,0.926,0.008,0.11083624511957169,0.010747210122644901,0.8784165978431702
+"Market check: Stocks fall across the board, bitcoin rallies",-0.44,0.035,0.856,0.108,0.010691840201616287,0.9643203020095825,0.024987846612930298
+7 Best Technology Stocks to Buy After the Big Dip,0.999,0.112,0.863,0.025,0.17890067398548126,0.01939225383102894,0.8017070293426514
+Now Isn’t the Time to Panic Out of Adobe Stock,0.998,0.161,0.761,0.078,0.061159275472164154,0.44401147961616516,0.4948292076587677

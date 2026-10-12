@@ -1,0 +1,15 @@
+Titles,Polarity,Positive,Neutral,Negative,Positive_BERT,Negative_BERT,Neutral_BERT
+German researchers tie cold viruses used to deliver COVID-19 vaccine to rare blood clot risk,0.899,0.059,0.912,0.029,0.0976392924785614,0.45474258065223694,0.44761812686920166
+Yesterday was first day dining activity exceeded pre-pandemic levels in the U.S.: OpenTable CEO,0.0,0.0,1.0,0.0,0.4086624085903168,0.048057086765766144,0.5432805418968201
+U.S. has ‘a false sense of security right now’ on COVID-19: Doctor,0.0,0.0,1.0,0.0,0.058175310492515564,0.22073382139205933,0.7210908532142639
+Biden to intensify investigation into COVID-19 origin,0.0,0.0,1.0,0.0,0.05652884021401405,0.032490428537130356,0.910980761051178
+Belgium Stops JNJ COVID-19 Vaccine For Under 41 Years After One Death: Reuters,-0.915,0.034,0.88,0.086,0.060944072902202606,0.1798417568206787,0.7592142224311829
+FDA May Not Review New COVID-19 Vaccine Emergency Use Requests,-0.18,0.016,0.966,0.018,0.03535408154129982,0.1786440908908844,0.7860018610954285
+UPDATE 1-EU drug regulator reviewing woman's death in Belgium after getting J&amp;J shot,-0.955,0.031,0.863,0.105,0.03213239833712578,0.6433872580528259,0.32448041439056396
+EU drug regulator reviewing woman's death in Belgium after getting J&amp;J shot,-0.9,0.021,0.874,0.105,0.046630293130874634,0.33272042870521545,0.6206492781639099
+Doctor on Covid variants: ‘We’ve been fortunate that the vaccines have worked’,-0.382,0.0,0.915,0.085,0.9318732023239136,0.014288298785686493,0.05383848771452904
+AbbVie's (ABBV) Venclyxto Gets EU Nod for First-Line AML,0.999,0.172,0.806,0.022,0.8717196583747864,0.0065723019652068615,0.1217079684138298
+UPDATE 1-Belgium halts J&amp;J COVID jab for under 41s after one dies,-0.967,0.023,0.891,0.086,0.010794161818921566,0.9188754558563232,0.070330411195755
+Belgium says halts J&amp;J COVID jab for under 41s after one dies,-0.906,0.011,0.892,0.098,0.013581758365035057,0.8915199637413025,0.09489834308624268
+2 Smart Stocks to Pick During a Market Correction,0.818,0.362,0.638,0.0,0.14965976774692535,0.017452212050557137,0.8328880071640015
+Scientists claim to have solved Covid vaccine blood-clot puzzle,-0.599,0.0,0.961,0.039,0.1287802904844284,0.05758322402834892,0.8136365413665771

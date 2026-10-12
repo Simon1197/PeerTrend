@@ -1,0 +1,6 @@
+Titles,Polarity,Positive,Neutral,Negative,Positive_BERT,Negative_BERT,Neutral_BERT
+The Importance of Excel in Business,0.953,0.261,0.713,0.026,0.20940808951854706,0.013582471758127213,0.7770094275474548
+More than 450 airlines can now use IBM’s blockchain-based vaccine passport,0.0,0.0,1.0,0.0,0.1755608469247818,0.008278424851596355,0.8161607384681702
+More than 450 airlines can now use IBM’s blockchain-based vaccine passport,0.967,0.081,0.874,0.045,0.1755608469247818,0.008278424851596355,0.8161607384681702
+IBM and Amadeus integrate travel health platforms amid travel rebound,0.96,0.067,0.929,0.004,0.26361578702926636,0.007415268570184708,0.7289689779281616
+Amadeus Integrates IBM Digital Health Pass Into Its Digital Health Verification Technology,0.998,0.118,0.872,0.011,0.1256381869316101,0.008718293160200119,0.8656434416770935

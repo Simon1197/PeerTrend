@@ -1,0 +1,3 @@
+Titles,Polarity,Positive,Neutral,Negative,Positive_BERT,Negative_BERT,Neutral_BERT
+REIT Prologis Is Reaping the Rewards of E-Commerce,0.785,0.204,0.796,0.0,0.8076474666595459,0.008088807575404644,0.184263676404953
+"Iron Mountain (IRM) Beats on Q2 FFO, Increases '21 View",0.994,0.106,0.887,0.007,0.9288410544395447,0.02065415307879448,0.050504833459854126

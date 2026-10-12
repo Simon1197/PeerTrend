@@ -1,0 +1,4 @@
+Titles,Polarity,Positive,Neutral,Negative,Positive_BERT,Negative_BERT,Neutral_BERT
+2 Hot Real Estate Stocks That Are on Track for Major Growth,0.671,0.355,0.645,0.0,0.7926024794578552,0.021411871537566185,0.1859857141971588
+"Great America was the Bay Area's Disneyland. Now, it's a victim of Silicon Valley tech boom",0.999,0.123,0.855,0.022,0.019818810746073723,0.585440993309021,0.3947402238845825
+5 Top Stocks for July,0.979,0.256,0.732,0.011,0.039070457220077515,0.05009737238287926,0.9108322262763977

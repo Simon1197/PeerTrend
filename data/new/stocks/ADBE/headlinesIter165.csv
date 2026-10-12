@@ -1,0 +1,4 @@
+Titles,Polarity,Positive,Neutral,Negative,Positive_BERT,Negative_BERT,Neutral_BERT
+Adobe Systems (ADBE) Outpaces Stock Market Gains: What You Should Know,0.993,0.104,0.896,0.0,0.20703308284282684,0.012583263218402863,0.7803837060928345
+Goldman Sachs survey finds 9 stocks hedge &amp; mutual funds are bullish on,0.735,0.153,0.847,0.0,0.1353551149368286,0.3607270121574402,0.5039178729057312
+9 stocks hedge funds and mutual funds really love right now: Goldman,0.993,0.139,0.839,0.022,0.06330446153879166,0.018682897090911865,0.9180126786231995

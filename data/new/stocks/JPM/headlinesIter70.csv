@@ -1,0 +1,12 @@
+Titles,Polarity,Positive,Neutral,Negative,Positive_BERT,Negative_BERT,Neutral_BERT
+"Strong balance sheets, boosting profits and the reserve releases now taken characterized todays bank earnings': Analyst",0.296,0.091,0.909,0.0,0.755094051361084,0.015890244394540787,0.22901573777198792
+Bank earnings show strong industry rebound,0.994,0.135,0.839,0.026,0.9530709981918335,0.016357257962226868,0.030571768060326576
+Analyst breaks down 'very strong' earnings from big banks,0.999,0.161,0.791,0.048,0.19052858650684357,0.7875479459762573,0.021923469379544258
+Here's why investors should stick with value stocks,0.0,0.0,1.0,0.0,0.059812966734170914,0.025366969406604767,0.9148200750350952
+Banking sector to see an ‘incredible wave of innovation’: Advisors Capital,0.0,0.0,1.0,0.0,0.5372268557548523,0.01295519433915615,0.4498178958892822
+Capital markets backdrop is as good as it’s ever been: analyst,1.0,0.149,0.839,0.012,0.47683316469192505,0.02154308371245861,0.5016236901283264
+"Second Stage Of Big Bank Earnings Ahead As Bank of America, Citigroup, Morgan Stanley Report",1.0,0.129,0.824,0.047,0.5663735270500183,0.021676449105143547,0.4119499623775482
+GS posts huge earnings beat; JPM blows past estimates,0.958,0.062,0.919,0.019,0.6894583702087402,0.2610187530517578,0.04952290281653404
+JPMorgan Earnings: What Happened with JPM,0.202,0.129,0.771,0.1,0.025268428027629852,0.3560185730457306,0.6187130212783813
+"JPMorgan Q1 earnings blow past estimates; Dimon sees 'extremely robust, multi-year growth'",0.992,0.118,0.836,0.046,0.9260426163673401,0.05153040587902069,0.02242698334157467
+JPMorgan Chase Reports First-Quarter 2021 Financial Results,0.821,0.073,0.927,0.0,0.04314715787768364,0.20260854065418243,0.7542442679405212

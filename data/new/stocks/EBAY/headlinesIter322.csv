@@ -1,0 +1,2 @@
+Titles,Polarity,Positive,Neutral,Negative,Positive_BERT,Negative_BERT,Neutral_BERT
+Companies used carbon credits created in oil extraction projects,0,0,1,0,0.04621952399611473,0.022145692259073257,0.931634783744812

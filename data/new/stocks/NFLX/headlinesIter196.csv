@@ -1,0 +1,16 @@
+Titles,Polarity,Positive,Neutral,Negative,Positive_BERT,Negative_BERT,Neutral_BERT
+Netflix's Dave Chappelle controversy clouds 'Squid Game' success,-0.202,0.0,0.917,0.083,0.0420675165951252,0.5554556846618652,0.40247681736946106
+Netflix workers are planning to protest the company's airing of Dave Chappelle's transphobic comments,-0.25,0.0,0.905,0.095,0.01898588240146637,0.8919146656990051,0.08909954130649567
+"Stock Picks: Nvidia, Microsoft Reveal 7 Telltale Traits As Market Looks To Rebound",0.893,0.3,0.7,0.0,0.8070151209831238,0.0254408810287714,0.16754405200481415
+"A Surprising Collaboration for Walmart — Great Quarter, Guys",0.951,0.108,0.878,0.014,0.8474909663200378,0.010796449147164822,0.14171256124973297
+My $3.5 Million Netflix Mistake,0.178,0.172,0.687,0.142,0.056028835475444794,0.017789505422115326,0.9261816740036011
+Is Netflix the New Disney?,0.511,0.061,0.939,0.0,0.048170700669288635,0.04144876450300217,0.9103805422782898
+North Korea Blasts ‘Squid Game’ as Evidence of Capitalist Society’s ‘Hell-Like Horror’,0.889,0.097,0.838,0.065,0.0724145770072937,0.6606190204620361,0.2669663429260254
+Did Netflix's CEO Really Just Say That?,0.637,0.3,0.636,0.064,0.03326795622706413,0.26349174976348877,0.7032403349876404
+'We want our stories to travel': Netflix launches Palestinian film collection,0.758,0.064,0.898,0.037,0.0872260332107544,0.015998680144548416,0.8967752456665039
+Investors Should Make Anghami Their Jam: Middle East Tech Leader Goes Public on Nasdaq,0.999,0.113,0.867,0.02,0.13971887528896332,0.012464111670851707,0.847817063331604
+Earnings Estimates For Technology Stocks Rise Ahead Of Reports,0.178,0.069,0.931,0.0,0.21659837663173676,0.4598686397075653,0.32353299856185913
+Netflix Is Finally Taking a Hint From Disney,0.668,0.102,0.857,0.04,0.24306757748126984,0.016756625846028328,0.7401758432388306
+Netflix’s algorithm is force feeding international entertainment into western TV diets,0.572,0.198,0.802,0.0,0.07577621191740036,0.023778202012181282,0.9004455804824829
+"Stocks Jump, Oil Surges, Earnings on Tap, Squid Game Enthralls - 5 Things You Must Know",-0.382,0.051,0.858,0.091,0.0640048086643219,0.019785014912486076,0.9162101745605469
+"Elon Musk Responds To Dogecoin 'Squid Game' Meme, Backs Call For Nodes To Upgrade",0.0,0.0,1.0,0.0,0.2628434896469116,0.00931903813034296,0.7278375029563904

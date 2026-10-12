@@ -1,0 +1,22 @@
+Titles,Polarity,Positive,Neutral,Negative,Positive_BERT,Negative_BERT,Neutral_BERT
+Big U.S. banks say spending patterns show consumers are in good shape,0.795,0.078,0.873,0.049,0.9439919590950012,0.026799403131008148,0.029208630323410034
+"Mcdaniel Terry &amp; Co Buys Amphenol Corp, Thermo Fisher Scientific Inc, Adobe Inc, Sells 3M ...",0.992,0.056,0.937,0.007,0.08728211373090744,0.009641531854867935,0.9030764102935791
+"Reitz Capital Advisors LLC Buys PIMCO Enhanced Low Duration Active Exchange-Traded, Schwab U.S. ...",0.997,0.083,0.901,0.016,0.07721127569675446,0.010044950991868973,0.9127437472343445
+"Kiley Juergens Wealth Management, Llc Buys JPMorgan Chase, Oracle Corp, Schwab U.S. ...",0.999,0.132,0.862,0.005,0.054349496960639954,0.013377318158745766,0.9322731494903564
+"Lazard Freres Gestion S.A.S. Buys Procter &amp; Gamble Co, Zoetis Inc, 3M Co, Sells Linde PLC, ...",0.992,0.063,0.932,0.005,0.10265408456325531,0.011697275564074516,0.8856486678123474
+"M. Kulyk &amp; Associates, LLC Buys The Walt Disney Co, American Express Co, Coca-Cola Co, ...",0.991,0.053,0.941,0.007,0.07884229719638824,0.010477649979293346,0.9106800556182861
+"On Wall Street, Bonuses Are Up but the Mood Is Not",-0.103,0.0,0.931,0.069,0.692299485206604,0.09289073199033737,0.2148098349571228
+JPMorgan CEO Jamie Dimon Gets $3 Million Raise to $34.5 Million for 2021,0.0,0.0,1.0,0.0,0.9091691374778748,0.02390207163989544,0.06692881882190704
+7 Bull Market Stocks to Buy for a Continued Run Higher in 2022,1.0,0.114,0.88,0.006,0.875851035118103,0.019047359004616737,0.10510159283876419
+7 Bear Market Stocks to Buy If You See Trouble Ahead,1.0,0.135,0.845,0.02,0.04002905637025833,0.08518970757722855,0.8747812509536743
+Bank of America’s Job Cuts Offer a Road Map for Navigating Higher Costs,0.942,0.094,0.855,0.051,0.3955438733100891,0.4311203062534332,0.17333585023880005
+"WRAPUP 2-Goldman, JPMorgan award bumper bonuses to top bankers",0.997,0.183,0.803,0.014,0.45364806056022644,0.08514618873596191,0.46120572090148926
+The Revilla Group Joins J.P. Morgan Wealth Management in Miami,0.994,0.123,0.866,0.011,0.027143055573105812,0.021653883159160614,0.9512029886245728
+"Goldman, JPMorgan award bumper bonuses to top bankers",0.997,0.198,0.784,0.017,0.1977492719888687,0.04713734611868858,0.7551133632659912
+"Market check: Nasdaq rebounds, Dow jumps in early trading",0.99,0.1,0.86,0.04,0.41794756054878235,0.4913308620452881,0.09072156250476837
+Incoming bank cop at the Fed expected to bring a 'hawkish' touch to Wall Street,0.861,0.077,0.864,0.058,0.5052586197853088,0.10846975445747375,0.3862716257572174
+"Tandem Investment Advisors, Inc. Buys Jack Henry &amp; Associates Inc, MarketAxess Holdings ...",0.994,0.059,0.935,0.006,0.08822862058877945,0.013855197466909885,0.8979161977767944
+"Minot Wealth Management LLC Buys Schwab US Dividend Equity ETF, Goldman Sachs Group Inc, ...",0.999,0.111,0.88,0.009,0.14308284223079681,0.0134884063154459,0.8434287309646606
+"McNaughton Wealth Management, LLC Buys Invesco California AMT-Free Municipal Bond ETF, Invesco ...",0.998,0.12,0.862,0.019,0.30331307649612427,0.010016737505793571,0.6866702437400818
+"CVC Lines Up Goldman, JPMorgan, Morgan Stanley for IPO",0.566,0.037,0.937,0.026,0.1057613417506218,0.019998887553811073,0.8742396831512451
+JPMorgan Chase to use NextEra Energy Resources' Optos software platform to optimize energy and sustainable operations,0.999,0.201,0.797,0.002,0.35037386417388916,0.006586517672985792,0.6430395841598511

@@ -1,0 +1,11 @@
+Titles,Polarity,Positive,Neutral,Negative,Positive_BERT,Negative_BERT,Neutral_BERT
+Houghton Mifflin Harcourt solidified as a ‘leader in learning technology in K-12’ amid the pandemic: CEO,0.999,0.145,0.83,0.026,0.8096767067909241,0.01716233231127262,0.17316098511219025
+Russia Secures Sputnik Italy Output in European Vaccine Push,0.97,0.071,0.886,0.043,0.844353973865509,0.010860615409910679,0.1447853147983551
+Coronavirus update: Pfizer/BioNTech vaccine effective against Brazil variant; Experts weigh in on CDC rules for vaccinated people,0.985,0.076,0.896,0.027,0.22163337469100952,0.03977750614285469,0.7385890483856201
+Coronavirus update: Pfizer/BioNTech vaccine effective against Brazil variant; Experts weigh in on CDC rules for vaccinated people,0.985,0.076,0.896,0.027,0.22163337469100952,0.039777498692274094,0.7385891079902649
+New York Times Credits Report On Emergent BioSolutions For Biden's Canceled Vaccine Plant Visit,0.314,0.047,0.909,0.044,0.10455703735351562,0.019099241122603416,0.8763437867164612
+Global tally of COVID cases tops 117 million as study finds Pfizer-BioNTech vaccine works against Brazil variant,0.103,0.062,0.884,0.054,0.8092889189720154,0.04040779545903206,0.15030328929424286
+Pfizer vaccine proves effective against Brazil virus variant,0.903,0.052,0.909,0.038,0.9489577412605286,0.01757040061056614,0.03347185626626015
+Pfizer vaccine proves effective against Brazil virus variant,0.903,0.052,0.909,0.038,0.9489577412605286,0.01757040061056614,0.03347185626626015
+How Cigna plans to spend billions of dollars in cash beyond the COVID-19 pandemic,0.997,0.136,0.846,0.018,0.05417216569185257,0.015439153648912907,0.9303887486457825
+How Cigna plans to spend billions of dollars in cash beyond the COVID-19 pandemic,0.997,0.136,0.846,0.018,0.05417216569185257,0.015439153648912907,0.9303887486457825

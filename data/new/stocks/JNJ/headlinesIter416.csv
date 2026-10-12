@@ -1,0 +1,5 @@
+Titles,Polarity,Positive,Neutral,Negative,Positive_BERT,Negative_BERT,Neutral_BERT
+Curis (CRIS) Gets FDA Nod to Partly Resume Leukemia Study,0.976,0.06,0.918,0.022,0.6923611760139465,0.01862737163901329,0.2890114486217499
+10 Best Dividend Stocks Under $50 According to Hedge Funds,0.999,0.107,0.88,0.013,0.08307790756225586,0.2022790163755417,0.714643120765686
+"UPDATE 1-S.Africa's Aspen, India's Serum Institute sign vaccines deal for Africa",0.935,0.069,0.923,0.008,0.697823166847229,0.011580883525311947,0.29059597849845886
+Should Vanguard High Dividend Yield ETF (VYM) Be on Your Investing Radar?,0.997,0.142,0.821,0.037,0.06615414470434189,0.019962642341852188,0.9138832092285156

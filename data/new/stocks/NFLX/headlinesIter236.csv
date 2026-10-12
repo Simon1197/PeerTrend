@@ -1,0 +1,5 @@
+Titles,Polarity,Positive,Neutral,Negative,Positive_BERT,Negative_BERT,Neutral_BERT
+"Invesco V.I. Capital Appreciation Fund Buys Atlassian Corporation PLC, Apple Inc, Datadog Inc, ...",0.999,0.112,0.878,0.01,0.31542375683784485,0.009786982089281082,0.674789309501648
+7 Tech Stocks Worth Snatching Up After Their Tumble,1.0,0.167,0.803,0.031,0.242086723446846,0.03513779863715172,0.7227754592895508
+Software Startup Airtable Scores a $11.7 Billion Valuation,0.977,0.13,0.81,0.06,0.6449474096298218,0.05332863703370094,0.3017239272594452
+Why You Should Have a Buy Alert For AT&amp;T Stock at $21.25,0.982,0.092,0.841,0.067,0.04797346144914627,0.016768593341112137,0.9352579116821289

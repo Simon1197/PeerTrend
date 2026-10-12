@@ -1,0 +1,9 @@
+Titles,Polarity,Positive,Neutral,Negative,Positive_BERT,Negative_BERT,Neutral_BERT
+Stock market news live updates: Futures inch higher after Delta-variant selloff drags on Wall Street,0.935,0.076,0.879,0.044,0.5477402210235596,0.4145316183567047,0.03772822394967079
+Market Recap: Monday July 19,0.66,0.097,0.903,0.0,0.036428745836019516,0.07389886677265167,0.8896723985671997
+IBM Cloud Demand Lifts Sales to Best Quarter in Three Years,0.994,0.118,0.856,0.026,0.9490692019462585,0.024047374725341797,0.026883458718657494
+"10 Times Michael Burry’s Market Crash, Other Predictions were Wrong",0.976,0.091,0.837,0.071,0.030276747420430183,0.11057619750499725,0.8591470718383789
+Wedgewood Partners: “We Continue to Hold Alphabet (GOOG) as our Largest Position”,0.998,0.115,0.885,0.0,0.7347556948661804,0.007086710073053837,0.2581576108932495
+Zoom Plans To Continue Growing After The Pandemic,0.983,0.083,0.904,0.014,0.9053171277046204,0.009789632633328438,0.08489327132701874
+Stock market news live updates: Futures slide as earnings season gears up; Robinhood files to go public,0.565,0.044,0.92,0.036,0.009713349863886833,0.9565467834472656,0.033739857375621796
+Zoom to Buy Five9 for $14.7 Billion to Shore Up Video Calls,0.996,0.117,0.876,0.007,0.2957741916179657,0.008583173155784607,0.6956426501274109

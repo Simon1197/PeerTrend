@@ -1,0 +1,4 @@
+Titles,Polarity,Positive,Neutral,Negative,Positive_BERT,Negative_BERT,Neutral_BERT
+Google Cloud Reports Huge Operating Losses in New Disclosure,0.96,0.097,0.876,0.027,0.007149901706725359,0.9732076525688171,0.019642487168312073
+This Day In Market History: The First Internet Search Engine IPO,0.47,0.028,0.957,0.015,0.06102997437119484,0.020082907751202583,0.9188871383666992
+"The Daily Biotech Pulse: Vertex, Pfizer Earnings, Tiziana COVID-19 Vaccine Data, Decision Day For Mallinckrodt's Burn Treatment",0.994,0.066,0.907,0.026,0.06349233537912369,0.016606803983449936,0.9199008345603943

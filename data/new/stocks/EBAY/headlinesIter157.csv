@@ -1,0 +1,2 @@
+Titles,Polarity,Positive,Neutral,Negative,Positive_BERT,Negative_BERT,Neutral_BERT
+UPS delivered my satnav to a rubbish bin,0.562,0.06,0.885,0.055,0.08751384913921356,0.03005664236843586,0.8824295401573181

@@ -1,0 +1,4 @@
+Titles,Polarity,Positive,Neutral,Negative,Positive_BERT,Negative_BERT,Neutral_BERT
+Top 5 Moonshots for 2022 Countdown: My No. 5 Pick,0.996,0.092,0.871,0.037,0.16346469521522522,0.021096941083669662,0.8154383301734924
+Record holiday gift returns are ‘exacerbating’ supply chain issues: Optoro president,0.681,0.141,0.859,0.0,0.08093170821666718,0.7786303758621216,0.14043794572353363
+"Dangerously inaccurate thermometers sold on Amazon and eBay, Which? warns",0.978,0.099,0.857,0.044,0.011956373229622841,0.9034393429756165,0.08460430055856705

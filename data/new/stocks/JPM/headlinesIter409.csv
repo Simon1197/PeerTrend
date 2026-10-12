@@ -1,0 +1,7 @@
+Titles,Polarity,Positive,Neutral,Negative,Positive_BERT,Negative_BERT,Neutral_BERT
+JPMorgan Boosts Lending to States and Cities in Turbulent Market,0.625,0.057,0.893,0.049,0.9450080990791321,0.017355667427182198,0.03763631358742714
+7 Stocks to Buy This Week,0.997,0.089,0.874,0.037,0.07735425233840942,0.03655922785401344,0.8860865831375122
+Top 10 Stock Picks of Cinctive Capital Management,1.0,0.129,0.847,0.025,0.05045335739850998,0.025556279346346855,0.9239903688430786
+"Black and Hispanic Americans Prefer to Take More Control Over Their Investments and are Driven by Purpose, New J.P. Morgan Wealth Management Study Finds",0.999,0.136,0.849,0.016,0.07463177293539047,0.025613317266106606,0.8997549414634705
+J.P. Morgan Asset Management Hires Steve Rubino as Head of Retirement,0.999,0.148,0.852,0.0,0.03408045321702957,0.0460578054189682,0.9198617339134216
+"As Crypto Slumps, Goldman Sachs Aims for a Wall Street Built on Blockchain",0.0,0.0,1.0,0.0,0.14157366752624512,0.016197895631194115,0.8422284722328186

@@ -1,0 +1,3 @@
+Titles,Polarity,Positive,Neutral,Negative,Positive_BERT,Negative_BERT,Neutral_BERT
+Semiconductor shortage could go on for 'a couple of years': Cisco CEO,0.962,0.113,0.808,0.079,0.01970524527132511,0.7468813061714172,0.23341336846351624
+Cleveland Clinic and IBM Unveil Landmark 10-Year Partnership to Accelerate Discovery in Healthcare and Life Sciences,0.999,0.104,0.889,0.008,0.9161917567253113,0.011717387475073338,0.07209086418151855

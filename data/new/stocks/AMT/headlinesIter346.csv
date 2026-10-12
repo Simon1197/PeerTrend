@@ -1,0 +1,4 @@
+Titles,Polarity,Positive,Neutral,Negative,Positive_BERT,Negative_BERT,Neutral_BERT
+American Tower (AMT) Cheers Investors With 2% Dividend Hike,0.997,0.127,0.864,0.009,0.6543624997138977,0.009004231542348862,0.33663323521614075
+"Why These 3 Real Estate Investments Will Continue to Dominate, Even in a Recession",0.625,0.135,0.778,0.086,0.13013094663619995,0.0118314353749156,0.8580375909805298
+How to Make Money in Real Estate Without Putting Down Thousands of Dollars,0.077,0.022,0.978,0.0,0.04853781685233116,0.02558376081287861,0.9258784651756287

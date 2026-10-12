@@ -1,0 +1,3 @@
+Titles,Polarity,Positive,Neutral,Negative,Positive_BERT,Negative_BERT,Neutral_BERT
+Pfizer names CFO from Lowe's to replace Frank D'Amelio,0.727,0.071,0.915,0.014,0.028063349425792694,0.11621278524398804,0.8557238578796387
+Pfizer’s New CFO Negotiated One of the Biggest Healthcare Deals in History. Is It a Sign of Things to Come?,0.0,0.0,1.0,0.0,0.18482725322246552,0.022334791719913483,0.7928379774093628

@@ -1,0 +1,3 @@
+Titles,Polarity,Positive,Neutral,Negative,Positive_BERT,Negative_BERT,Neutral_BERT
+"Diamond Hill Capital Cuts Charles Schwab, Texas Instruments",0.999,0.147,0.835,0.018,0.025115612894296646,0.06306125223636627,0.9118231534957886
+Fidelity Gains Young Investors and Trades. Why Robinhood Should Care.,0.691,0.263,0.737,0.0,0.0725271999835968,0.03637711703777313,0.8910956978797913

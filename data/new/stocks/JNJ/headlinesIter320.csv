@@ -1,0 +1,6 @@
+Titles,Polarity,Positive,Neutral,Negative,Positive_BERT,Negative_BERT,Neutral_BERT
+7 Earnings Reports to Watch the Week of April 18,0.999,0.102,0.869,0.029,0.025492988526821136,0.06635309010744095,0.9081539511680603
+Raymond James Thinks Med Tech Investors are Somewhat 'Paralyzed' Ahead Of Q1 Earnings,0.987,0.135,0.816,0.049,0.020273393020033836,0.9467341303825378,0.03299243748188019
+"Johnson &amp; Johnson's Baby Talc Litigation, Faces Fresh Claims It Hid Evidence: Bloomberg",-0.736,0.081,0.81,0.109,0.023848960176110268,0.8430054187774658,0.13314560055732727
+"Genmab (GMAB), AbbVie's Epcoritamab Successful in LBCL Study",0.979,0.085,0.888,0.027,0.46378573775291443,0.008188631385564804,0.5280256271362305
+Poorer nations shun AstraZeneca COVID vaccine - document,-0.63,0.03,0.928,0.042,0.04318535700440407,0.04138016700744629,0.9154345393180847

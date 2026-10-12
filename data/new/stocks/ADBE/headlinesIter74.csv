@@ -1,0 +1,3 @@
+Titles,Polarity,Positive,Neutral,Negative,Positive_BERT,Negative_BERT,Neutral_BERT
+Were Hedge Funds Right About The Walt Disney Company (DIS)?,0.997,0.095,0.885,0.02,0.043386396020650864,0.07654302567243576,0.8800706267356873
+Were Hedge Funds Right About Paypal (PYPL)?,0.999,0.118,0.859,0.023,0.04192907735705376,0.07615024596452713,0.8819206357002258

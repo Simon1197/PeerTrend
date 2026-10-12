@@ -1,0 +1,3 @@
+Titles,Polarity,Positive,Neutral,Negative,Positive_BERT,Negative_BERT,Neutral_BERT
+3 REITs That Could Help Weather the Storm of Inflation,0.612,0.117,0.844,0.039,0.2987476587295532,0.009022852405905724,0.6922295093536377
+"CoreSite and CIO Release 2022 State of the Data Center Report Finding Colocation Serves as the Interconnection Hub of Choice in a Hybrid, Multicloud Landscape",0.996,0.095,0.886,0.019,0.48543277382850647,0.008432237431406975,0.5061350464820862

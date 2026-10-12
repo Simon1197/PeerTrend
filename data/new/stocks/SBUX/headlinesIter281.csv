@@ -1,0 +1,13 @@
+Titles,Polarity,Positive,Neutral,Negative,Positive_BERT,Negative_BERT,Neutral_BERT
+New tenants in the works for Elk Grove's Sheldon Place development,0.0,0.0,1.0,0.0,0.29892998933792114,0.015933264046907425,0.6851367950439453
+Ken Fisher Is Selling These 10 Stocks,1.0,0.141,0.842,0.017,0.02748624049127102,0.020858267322182655,0.9516555070877075
+Starbucks increasing efforts to recruit and maintain diverse talent,0.0,0.0,1.0,0.0,0.84404057264328,0.008665166795253754,0.14729426801204681
+Burger King CEO on Whopper: We want to reclaim the flame,0.99,0.094,0.901,0.005,0.157595694065094,0.009949280880391598,0.832455039024353
+"Starbucks union push: Arizona store vote delayed, workers 'fired up'",0.0,0.0,1.0,0.0,0.008086586371064186,0.9631097316741943,0.028803545981645584
+Starbucks union vote in Arizona delayed by National Labor Relations Board,-0.226,0.0,0.899,0.101,0.02119632251560688,0.7995656132698059,0.17923812568187714
+"Restaurant Brands CEO talks earnings, Justin Bieber collaboration, and inflation",0.743,0.142,0.858,0.0,0.034998442977666855,0.033547427505254745,0.9314541220664978
+Starbucks Faces Online Uproar in China After Coffee Price Hike,0.318,0.081,0.919,0.0,0.0696137547492981,0.9081922173500061,0.02219405025243759
+Wingstop CEO on overcoming supply chain issues: 'Use more of the chicken',0.077,0.061,0.939,0.0,0.3399408757686615,0.028688838705420494,0.6313703060150146
+Work-From-Home Coffee Breaks Boost Nestle,0.0,0.0,1.0,0.0,0.48925620317459106,0.052116673439741135,0.4586271345615387
+Top 10 Stock Picks of Billionaire Ray Dalio,0.999,0.103,0.875,0.022,0.03798419237136841,0.02931164763867855,0.9327041506767273
+"Coffee chains Starbucks, Tim Hortons raise prices in China",0.533,0.042,0.945,0.013,0.7967723608016968,0.08695019036531448,0.11627746373414993

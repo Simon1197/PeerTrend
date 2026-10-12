@@ -1,0 +1,6 @@
+Titles,Polarity,Positive,Neutral,Negative,Positive_BERT,Negative_BERT,Neutral_BERT
+Starbucks Declares Quarterly Cash Dividend,0.965,0.139,0.861,0.0,0.02451612800359726,0.7715128064155579,0.2039710432291031
+Microsoft offers employees a different kind of college program than Big Tech competitors,0.718,0.2,0.8,0.0,0.054138876497745514,0.02117394283413887,0.9246872067451477
+"Labor crunch: Sectors with in-person work are ‘hardest-hit by resignations,’ Charter CEO explains",0.557,0.202,0.736,0.061,0.008128244429826736,0.9606823325157166,0.031189491972327232
+10 Best Fast Food Stocks to Buy Now,0.999,0.108,0.874,0.017,0.12151340395212173,0.01776363141834736,0.8607230186462402
+"If I Could Buy Only 3 Stocks, It Would Be These",0.917,0.54,0.46,0.0,0.05029963329434395,0.017047662287950516,0.9326527714729309

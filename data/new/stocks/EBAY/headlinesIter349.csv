@@ -1,0 +1,4 @@
+Titles,Polarity,Positive,Neutral,Negative,Positive_BERT,Negative_BERT,Neutral_BERT
+Google Takes Yet Another Run at E-Commerce—and Amazon,0.999,0.096,0.868,0.037,0.2172810137271881,0.1731671541929245,0.6095517873764038
+"Paypal has Fallen, But Can it Get Up?",0.979,0.075,0.89,0.036,0.2582312226295471,0.08586371690034866,0.65590500831604
+Main Street’s Most Prolific Corporate Agitator Finds a New Battlefield In ESG,0.812,0.061,0.882,0.057,0.24554187059402466,0.018442757427692413,0.7360153198242188

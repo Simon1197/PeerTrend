@@ -1,0 +1,8 @@
+Titles,Polarity,Positive,Neutral,Negative,Positive_BERT,Negative_BERT,Neutral_BERT
+Cathie Wood is backing up the truck on these 3 growth stocks — should you?,0.999,0.154,0.839,0.007,0.07646863907575607,0.015319830738008022,0.9082115888595581
+Netflix employee at the center of protests against Dave Chappelle resigns,-0.915,0.116,0.733,0.151,0.013812142424285412,0.8936945796012878,0.09249324351549149
+Disney Stock Is Down. This Analyst Sees Streaming as a Buying Opportunity.,0.751,0.301,0.639,0.06,0.012880804017186165,0.8845914602279663,0.10252775996923447
+Kevin Spacey Loses Arbitration Case Against ‘House of Cards’ Production Company,-0.052,0.091,0.811,0.098,0.07647469639778137,0.8292862176895142,0.09423918277025223
+"Fed Chair Powell renomination 'is good news for long duration growth assets,' analyst says",0.0,0.0,1.0,0.0,0.8140881061553955,0.016405493021011353,0.1695064753293991
+"Apple encourages employees to discuss wages, working conditions",0.44,0.121,0.879,0.0,0.02780868113040924,0.051942989230155945,0.92024827003479
+4 Stocks Insiders Are Selling,0.969,0.066,0.926,0.009,0.02401183731853962,0.08169762045145035,0.894290566444397

@@ -1,0 +1,4 @@
+Titles,Polarity,Positive,Neutral,Negative,Positive_BERT,Negative_BERT,Neutral_BERT
+Power strains 'an implicit cost of doing business' in California: San Jose Mayor,0.99,0.081,0.88,0.039,0.06293798238039017,0.3601713478565216,0.5768907070159912
+Oracle Stock Makes Key Test Ahead Of Quarterly Results; Adobe Stock Struggles Amid Growth Concerns,0.202,0.107,0.82,0.074,0.021997855976223946,0.9620105624198914,0.015991659834980965
+"Investing Action Plan: Consumer Inflation Data In Focus; Adobe, Oracle Earnings Due",0.0,0.0,1.0,0.0,0.14241598546504974,0.021997759118676186,0.8355862498283386

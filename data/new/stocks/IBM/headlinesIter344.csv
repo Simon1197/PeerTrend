@@ -1,0 +1,4 @@
+Titles,Polarity,Positive,Neutral,Negative,Positive_BERT,Negative_BERT,Neutral_BERT
+IBM Investors: Class action lawsuit filed on behalf of investors; the Portnoy Law Firm,-0.689,0.084,0.829,0.087,0.02625429257750511,0.40340912342071533,0.570336639881134
+3 Blue-Chip Tech Stocks to Buy Now,0.999,0.146,0.829,0.025,0.08999396115541458,0.016093343496322632,0.893912672996521
+"ROSEN, A LEADING NATIONAL FIRM, Encourages International Business Machines Corporation Investors with Losses to Secure Counsel Before Important Deadline in Securities Class Action – IBM",0.994,0.125,0.816,0.059,0.1452472060918808,0.017368821427226067,0.8373839855194092

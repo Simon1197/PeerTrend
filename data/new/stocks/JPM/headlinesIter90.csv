@@ -1,0 +1,8 @@
+Titles,Polarity,Positive,Neutral,Negative,Positive_BERT,Negative_BERT,Neutral_BERT
+Asian Stocks Down After Bigger-Than-Expected Rise in U.S. Consumer Prices,0.935,0.081,0.867,0.052,0.01489128265529871,0.9655148386955261,0.01959393545985222
+More companies speak out against laws targeting transgender kids,-0.361,0.0,0.848,0.152,0.03705614432692528,0.7583342790603638,0.20460957288742065
+"Dow Jones Sells Off 460 Points As Inflation Fears Boost Bond Yields, Maul Stocks",-0.612,0.0,0.8,0.2,0.022844800725579262,0.9391403198242188,0.03801484778523445
+Diversity Initiatives Launch Goldman Sachs Into New Buy Zone,0.0,0.0,1.0,0.0,0.8735610246658325,0.01119032222777605,0.11524870246648788
+"James Murdoch, Disney Alum Seek $300 Million for Asia Media SPAC",0.942,0.066,0.927,0.007,0.10918313264846802,0.010264098644256592,0.8805527687072754
+"James Murdoch, Disney Alum Seek $300 Million for Asia Media SPAC",0.942,0.066,0.927,0.007,0.10918313264846802,0.010264098644256592,0.8805527687072754
+Increases to JPMorgan Chase &amp; Co.'s (NYSE:JPM) CEO Compensation Might Cool off for now,0.998,0.132,0.844,0.024,0.5506365299224854,0.3450208008289337,0.10434269905090332

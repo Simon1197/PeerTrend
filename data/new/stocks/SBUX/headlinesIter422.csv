@@ -1,0 +1,5 @@
+Titles,Polarity,Positive,Neutral,Negative,Positive_BERT,Negative_BERT,Neutral_BERT
+Starbucks (SBUX) Stock Sinks As Market Gains: What You Should Know,0.979,0.091,0.877,0.032,0.044596776366233826,0.36574068665504456,0.589662492275238
+Saudi Wealth Fund Leads Bidding for Starbucks Franchise Stake,0.874,0.055,0.914,0.031,0.27704668045043945,0.009942609816789627,0.7130107283592224
+Here's how much the new Starbucks CEO could make in his first year,0.0,0.0,1.0,0.0,0.044617753475904465,0.015413492918014526,0.9399687051773071
+"Letter: Try ordering a 3D-printed martini shaken, not stirred",0.0,0.0,1.0,0.0,0.02939450927078724,0.05568311735987663,0.914922297000885

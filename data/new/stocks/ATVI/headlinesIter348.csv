@@ -1,0 +1,4 @@
+Titles,Polarity,Positive,Neutral,Negative,Positive_BERT,Negative_BERT,Neutral_BERT
+7 Safe Stocks to Buy and Hold Onto Forever,0.999,0.134,0.8,0.065,0.08685019612312317,0.019567454233765602,0.8935823440551758
+"Klarna lays off 10% of workforce, Raven Software forms union, U.S. births rise for first time since 2014",0.0,0.0,1.0,0.0,0.0782410278916359,0.8943274617195129,0.027431519702076912
+Activision Blizzard Employees Proceed Towards Unionization,0.865,0.103,0.838,0.059,0.0261811725795269,0.7002491354942322,0.2735697627067566

@@ -1,0 +1,2 @@
+Titles,Polarity,Positive,Neutral,Negative,Positive_BERT,Negative_BERT,Neutral_BERT
+George Soros’ Top 10 Stock Picks,0.997,0.076,0.896,0.028,0.07216428220272064,0.028475528582930565,0.8993602395057678

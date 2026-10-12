@@ -1,0 +1,6 @@
+Titles,Polarity,Positive,Neutral,Negative,Positive_BERT,Negative_BERT,Neutral_BERT
+'We build a financial system for the next generation of people who have been overlooked by traditional banking system:' CapWay CEO,0.823,0.217,0.783,0.0,0.15770640969276428,0.013719510287046432,0.8285740613937378
+Don't Be Surprised if Warren Buffett Has Bought This Stock,0.313,0.033,0.967,0.0,0.05949617177248001,0.01458180695772171,0.9259219765663147
+New LinkedIn Live series with Soledad O’Brien to deliver career tips and opportunities to early- and mid-career Black professionals,0.998,0.152,0.848,0.0,0.14807288348674774,0.010886406525969505,0.8410406708717346
+Chase Ultimate Rewards® Adds Air Canada Aeroplan Loyalty Program to its Lineup of Point Transfer Partners,0.999,0.19,0.805,0.004,0.24427446722984314,0.008005253039300442,0.7477203011512756
+Chase Ultimate Rewards® Adds Air Canada Aeroplan Loyalty Program to its Lineup of Point Transfer Partners,0.999,0.186,0.809,0.004,0.24427446722984314,0.008005253039300442,0.7477203011512756

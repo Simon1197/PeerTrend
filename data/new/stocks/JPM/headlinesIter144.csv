@@ -1,0 +1,5 @@
+Titles,Polarity,Positive,Neutral,Negative,Positive_BERT,Negative_BERT,Neutral_BERT
+"Proxy Season Is Winding Down, but Activist Opportunities Still Abound",0.527,0.108,0.892,0.0,0.16974976658821106,0.3192877471446991,0.5109624266624451
+10 Best Financial Stocks that Pay Dividends,0.999,0.103,0.873,0.025,0.11578415334224701,0.01790815405547619,0.8663076758384705
+"Nasdaq Futures 150 Pts Lower; Amazon, Pinterest Results Drag",-0.125,0.078,0.852,0.07,0.013658936135470867,0.950212299823761,0.03612873703241348
+"Amazon Falls After Record Growth Give Way, Spending Slows",0.965,0.117,0.834,0.049,0.01140234712511301,0.9587268829345703,0.029870739206671715

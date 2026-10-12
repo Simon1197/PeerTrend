@@ -1,0 +1,3 @@
+Titles,Polarity,Positive,Neutral,Negative,Positive_BERT,Negative_BERT,Neutral_BERT
+"How NYSE, Nasdaq’s battle with SEC over market data could affect retail investors",0.202,0.071,0.887,0.042,0.020939750596880913,0.6068095564842224,0.37225067615509033
+"Nasdaq, New York Stock Exchange sue SEC over planned overhaul of public data feeds",0.791,0.069,0.898,0.033,0.011034054681658745,0.9315957427024841,0.05737019702792168

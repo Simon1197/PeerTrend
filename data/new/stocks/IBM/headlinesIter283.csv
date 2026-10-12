@@ -1,0 +1,6 @@
+Titles,Polarity,Positive,Neutral,Negative,Positive_BERT,Negative_BERT,Neutral_BERT
+Costco Stock Has Become the Safest Haven Investment as a Retailer,0.973,0.073,0.875,0.051,0.43336233496665955,0.012974344193935394,0.5536633729934692
+Patient Investors Should See Significant Growth in International Business Machines,0.998,0.114,0.875,0.011,0.9110603332519531,0.008722038939595222,0.080217644572258
+Stand By an Across-the-Board Revenue Runner with IBM,0.997,0.131,0.81,0.059,0.5105103254318237,0.011625519953668118,0.4778641164302826
+"Worley, ABB, and IBM to collaborate to create an end-to-end green hydrogen solution",0.998,0.15,0.83,0.019,0.7434456944465637,0.00759777519851923,0.24895651638507843
+The Secret to Getting a Better Job After 50,0.649,0.306,0.694,0.0,0.09734722971916199,0.04265777766704559,0.8599950075149536

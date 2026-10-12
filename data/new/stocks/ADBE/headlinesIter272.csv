@@ -1,0 +1,5 @@
+Titles,Polarity,Positive,Neutral,Negative,Positive_BERT,Negative_BERT,Neutral_BERT
+"Hills Bank &amp; Trust Co Buys Vanguard FTSE Developed Markets ETF, WillScot Mobile Mini ...",0.999,0.12,0.875,0.005,0.315710186958313,0.00769257266074419,0.6765972375869751
+"Corbett Road Capital Management, Llc Buys Adobe Inc, S&amp;P Global Inc, Shopify Inc, Sells ...",0.994,0.068,0.926,0.006,0.09008942544460297,0.011990147642791271,0.8979204297065735
+Did The Smart Money Play ASML Holding N.V. (ASML) Correctly?,0.996,0.095,0.881,0.024,0.057084836065769196,0.06572666019201279,0.877188503742218
+"Savior LLC Buys Invesco DWA Emerging Markets Momentum ETF, ETCT EMQQ The Emerging Markets ...",0.998,0.068,0.928,0.004,0.13624000549316406,0.010408557020127773,0.8533514738082886

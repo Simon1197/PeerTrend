@@ -1,0 +1,8 @@
+Titles,Polarity,Positive,Neutral,Negative,Positive_BERT,Negative_BERT,Neutral_BERT
+"Q1 Earnings Scorecard and Analyst Reports for AbbVie, QUALCOMM &amp; Linde",0.999,0.152,0.787,0.061,0.025405149906873703,0.03167589008808136,0.9429189562797546
+RPT-UPDATE 2-Major U.S. retailers limit infant formula purchases on shortage,0.128,0.049,0.896,0.054,0.021097663789987564,0.6410066485404968,0.33789563179016113
+"UPDATE 1-Pharmacy chains should pay $878 mln for opioid epidemic role, Ohio counties say",-0.96,0.045,0.876,0.08,0.16900353133678436,0.4098162353038788,0.42118024826049805
+UPDATE 1-Major U.S. retailers limit baby formula purchases on shortage,-0.691,0.02,0.916,0.064,0.015754137188196182,0.7349389791488647,0.24930688738822937
+Major U.S. retailers limit infant formula purchases on shortage,0.402,0.054,0.895,0.051,0.017527412623167038,0.6355134844779968,0.34695911407470703
+"Walgreens, CVS, Walmart begin $878 million opioid trial in Ohio",-0.934,0.052,0.871,0.077,0.48675620555877686,0.025884412229061127,0.4873594343662262
+"Walgreens, CVS, Walmart begin $878 million opioid trial in Ohio",-0.934,0.051,0.872,0.077,0.48675620555877686,0.025884414091706276,0.48735931515693665

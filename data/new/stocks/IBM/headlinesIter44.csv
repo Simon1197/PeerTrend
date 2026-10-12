@@ -1,0 +1,5 @@
+Titles,Polarity,Positive,Neutral,Negative,Positive_BERT,Negative_BERT,Neutral_BERT
+Minister Ng participates in Canada's Feminist Response and Recovery Summit,0.998,0.153,0.836,0.011,0.14776083827018738,0.01517262402921915,0.8370665311813354
+Smaato's Digital Ad Tech Platform Launches OTT Solution Giving Publishers Complete Control Over Their OTT Monetization Strategy,0.996,0.136,0.849,0.015,0.7011809945106506,0.008731012232601643,0.29008805751800537
+15 Most Valuable Australian Companies,1.0,0.119,0.865,0.016,0.14490139484405518,0.03144090995192528,0.823657751083374
+15 Most Valuable Australian Companies,1.0,0.119,0.865,0.016,0.14490139484405518,0.03144090995192528,0.823657751083374

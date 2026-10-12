@@ -1,0 +1,5 @@
+Titles,Polarity,Positive,Neutral,Negative,Positive_BERT,Negative_BERT,Neutral_BERT
+Cannabis Dispensary Shopping With New Cashless Payments: Rewards à la Starbucks With App Available Via Apple And Google,0.999,0.204,0.789,0.007,0.23261627554893494,0.00940811075270176,0.7579756379127502
+"Dow Jones Today Retakes 35,000 As Stocks Climb On Retail Sales Data; Moderna Spikes; Starbucks Tops Buy Point",0.71,0.258,0.742,0.0,0.912087082862854,0.04299749806523323,0.04491541534662247
+"Dow Jones Today, Futures Climb On Strong Retail Sales Data; Moderna Spikes; Starbucks, DocuSign Eye Buy Points",0.527,0.173,0.827,0.0,0.9284485578536987,0.028648419305682182,0.04290295019745827
+Facebook’s Frustrated Critics Take Their Fight to Washington,-0.946,0.089,0.816,0.096,0.03266533091664314,0.4951988458633423,0.47213584184646606

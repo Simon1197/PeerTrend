@@ -1,0 +1,4 @@
+Titles,Polarity,Positive,Neutral,Negative,Positive_BERT,Negative_BERT,Neutral_BERT
+VICI Properties Inc. (VICI) Gains As Market Dips: What You Should Know,0.991,0.102,0.873,0.025,0.17015613615512848,0.05259913578629494,0.7772447466850281
+"VAUGHAN &amp; Co SECURITIES, INC. Buys ISHARES TRUST, Gaming and Leisure Properties Inc, VICI ...",0.999,0.129,0.868,0.004,0.07529433071613312,0.011809028685092926,0.9128966331481934
+"Las Vegas Sands Logged Narrower Loss in 2021, and Remains Optimistic on Asia",0.0,0.0,1.0,0.0,0.036273740231990814,0.9295174479484558,0.03420878201723099

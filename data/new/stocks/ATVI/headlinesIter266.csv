@@ -1,0 +1,18 @@
+Titles,Polarity,Positive,Neutral,Negative,Positive_BERT,Negative_BERT,Neutral_BERT
+"Cambiar Investors Llc Buys iShares MSCI EAFE ETF, Barclays PLC, Constellation Brands Inc, Sells ...",0.997,0.065,0.931,0.004,0.124748095870018,0.010011534206569195,0.8652403354644775
+"Activision Blizzard, Inc (ATVI) Reports Next Week: Wall Street Expects Earnings Growth",0.996,0.119,0.835,0.046,0.8762556910514832,0.034326497465372086,0.08941780030727386
+"Close Asset Management Ltd Buys Avantor Inc, Costco Wholesale Corp, Moody's Corporation, Sells ...",0.999,0.094,0.902,0.004,0.09015415608882904,0.011240527965128422,0.8986052870750427
+"Seascape Capital Management Buys PIMCO Dynamic Income Fund, Sony Group Corp, Canadian Pacific ...",0.997,0.082,0.913,0.005,0.07878842204809189,0.01171273272484541,0.9094988703727722
+"Manning &amp; Napier Group, Llc Buys Activision Blizzard Inc, Anaplan Inc, United Parcel ...",0.995,0.052,0.943,0.006,0.11612681299448013,0.011786344461143017,0.8720868825912476
+"Plimoth Trust Co Llc Buys iShares MSCI Intl Quality Factor ETF, The Walt Disney Co, Activision ...",0.999,0.117,0.877,0.006,0.13989323377609253,0.008892339654266834,0.8512144088745117
+"Hunter Perkins Capital Management, LLC Buys Canadian Pacific Railway, U.S. ...",0.997,0.076,0.918,0.006,0.05904239043593407,0.012671217322349548,0.9282864332199097
+"Meridian Financial Partners LLC Buys Telos Corp, WisdomTree U.S. ...",0.995,0.062,0.934,0.004,0.07777294516563416,0.010882880538702011,0.9113441705703735
+7 Metaverse Stocks That Future-Thinking Investors Need to Know About,1.0,0.118,0.867,0.014,0.038244567811489105,0.024077793583273888,0.9376776814460754
+"SHAREHOLDER INVESTIGATION: Halper Sadeh LLP Investigates VCRA, ATVI, FLMN; Shareholders are Encouraged to Contact the Firm",0.46,0.089,0.84,0.071,0.04085763171315193,0.01661851815879345,0.9425238370895386
+4 Stock Winners and 4 Losers in the Microsoft-Activision Deal,0.998,0.109,0.84,0.051,0.1891588717699051,0.4393882155418396,0.3714529573917389
+Shufro Rose &amp; Co Llc Buys Distillate U.S. ...,0.998,0.069,0.928,0.003,0.12753760814666748,0.010027146898210049,0.8624352216720581
+"First Merchants Corp Buys Communication Services Select Sector SPDR Fund, Vanguard Short-Term ...",0.997,0.051,0.946,0.003,0.3285607695579529,0.010286135599017143,0.6611530780792236
+Microsoft Should Play Antitrust Game Well,-0.572,0.0,0.887,0.113,0.04062531888484955,0.04294498264789581,0.9164296984672546
+Why Activision Blizzard Is Worth Buying Even After the Microsoft Acquisition,0.625,0.267,0.733,0.0,0.0734233483672142,0.016051722690463066,0.9105249643325806
+Investors Are Getting Increasingly Nervous About Microsoft’s Activision Deal,0.649,0.249,0.751,0.0,0.01327886339277029,0.9332717657089233,0.05344933271408081
+Investors Are Getting More Nervous About Microsoft’s Activision Deal,0.649,0.249,0.751,0.0,0.02110690250992775,0.8976308703422546,0.08126217871904373

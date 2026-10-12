@@ -1,0 +1,12 @@
+Titles,Polarity,Positive,Neutral,Negative,Positive_BERT,Negative_BERT,Neutral_BERT
+Netflix Changes The Way It Measures Ratings,0.527,0.058,0.942,0.0,0.026327816769480705,0.044544119387865067,0.929128110408783
+"Oakland’s CNote hits milestone raising millions from Apple, Netflix, others to support minority-owned businesses",0.459,0.143,0.857,0.0,0.8602343797683716,0.009672936052083969,0.13009275496006012
+"Tesla, Apple, Microsoft, Peloton: All of tech companies hitting the brakes on hiring",0.995,0.088,0.865,0.047,0.03070152923464775,0.5122575759887695,0.45704084634780884
+Market check: Stocks in the red following May jobs report,-0.823,0.0,0.785,0.215,0.019680188968777657,0.9030271172523499,0.07729268819093704
+3 Nasdaq 100 Stocks to Beat the Market,0.991,0.11,0.849,0.041,0.7702575922012329,0.02084360457956791,0.2088988870382309
+"Here's What's You Can Stream On Netflix, Disney+, Hulu And More This Month",0.0,0.0,1.0,0.0,0.03283132612705231,0.02085946314036846,0.9463092088699341
+Bad news about hiring trends in tech is 'misleading': Economist,-0.289,0.053,0.901,0.046,0.017177332192659378,0.8149511218070984,0.16787157952785492
+"With Its Stock Down 66%, Here Are 3 Ways Netflix Can Improve Growth Moving Forward",0.382,0.114,0.886,0.0,0.07672209292650223,0.6042293310165405,0.31904858350753784
+Why This 1 Strategy Could Help Netflix Stop its Subscriber Losses,0.45,0.134,0.866,0.0,0.1807493269443512,0.015323484316468239,0.8039271831512451
+Bill Ackman Stocks: 7 Top Picks From the Pershing Square Portfolio,0.999,0.083,0.899,0.018,0.1017281711101532,0.025051811710000038,0.8732200264930725
+How the Media Business Changed During the Pandemic—and 4 Stocks to Play It,0.557,0.159,0.841,0.0,0.0284055694937706,0.04006512090563774,0.9315293431282043

@@ -1,0 +1,6 @@
+Titles,Polarity,Positive,Neutral,Negative,Positive_BERT,Negative_BERT,Neutral_BERT
+JPMorgan's new CFO described as pensive Excel expert with a knack for mentoring,0.995,0.101,0.889,0.01,0.09932263940572739,0.023953355848789215,0.8767240643501282
+$750 Million UBS Team Quits to Join J.P. Morgan,0.0,0.0,1.0,0.0,0.019963080063462257,0.6507604122161865,0.32927650213241577
+JPMorgan (JPM) Forms a Business Unit to Improve Healthcare,0.999,0.17,0.814,0.016,0.331609845161438,0.008019767701625824,0.6603704690933228
+Microsoft exec says CEOs that force workers back into the office ‘are missing the point’,0.997,0.117,0.859,0.025,0.011778764426708221,0.9349609613418579,0.05326031148433685
+The slow-motion succession battles atop the Houses of Morgan,0.296,0.065,0.885,0.049,0.05389784649014473,0.2508128583431244,0.6952892541885376

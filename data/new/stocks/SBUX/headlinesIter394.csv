@@ -1,0 +1,10 @@
+Titles,Polarity,Positive,Neutral,Negative,Positive_BERT,Negative_BERT,Neutral_BERT
+Starbucks excludes unionized stores from pay hikes and benefits,0.984,0.12,0.811,0.069,0.02094377763569355,0.35047510266304016,0.6285811066627502
+"Dow Futures Little Changed, Earnings and NFP in Focus",0.226,0.03,0.937,0.033,0.13370747864246368,0.06504229456186295,0.8012502789497375
+Starbucks earnings preview: Here's what to expect,0.128,0.05,0.903,0.047,0.0359632708132267,0.041333429515361786,0.9227033257484436
+"Bolthouse Farms Finalizes the Acquisition of Evolution Fresh from Starbucks, Strengthening Leadership Position in the Juice and Refrigerated Beverage Categories",0.996,0.13,0.863,0.007,0.942492663860321,0.0111904451623559,0.04631684347987175
+"Bolthouse Farms Finalizes the Acquisition of Evolution Fresh from Starbucks, Strengthening Leadership Position in the Juice and Refrigerated Beverage Categories",0.997,0.128,0.862,0.01,0.942492663860321,0.0111904451623559,0.04631684347987175
+"Starbucks, PayPal, Robinhood, AMC to report earnings this week",0.361,0.161,0.839,0.0,0.10245111584663391,0.04140498861670494,0.8561438322067261
+Illumina and Best Buy have been highlighted as Zacks Bull and Bear of the Day,1.0,0.133,0.829,0.038,0.5405911803245544,0.019400961697101593,0.4400078356266022
+Tech Stocks Are Hot on Wall Street. Main Street’s Worries Are Elsewhere.,-0.402,0.038,0.822,0.14,0.08489639312028885,0.21290484070777893,0.7021987438201904
+Investors Await Another Busy Week of Earnings,0.34,0.029,0.971,0.0,0.09661711752414703,0.16694983839988708,0.7364330291748047

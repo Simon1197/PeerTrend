@@ -1,0 +1,3 @@
+Titles,Polarity,Positive,Neutral,Negative,Positive_BERT,Negative_BERT,Neutral_BERT
+American Tower (AMT) Closes Acquisition of CoreSite Realty,0.998,0.167,0.823,0.01,0.03589494526386261,0.028975147753953934,0.9351298809051514
+"The Zacks Analyst Blog Highlights: Simon Property Group, Federal Realty Investment Trust, Prologis and Rexford Industrial Realty",1.0,0.188,0.795,0.017,0.02449452504515648,0.030134139582514763,0.9453713297843933

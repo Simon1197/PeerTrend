@@ -1,0 +1,11 @@
+Titles,Polarity,Positive,Neutral,Negative,Positive_BERT,Negative_BERT,Neutral_BERT
+Dow Rallies As Netflix Sinks; Full Steam Ahead For Cruise Stock; Leader Up With Earnings Due,-0.572,0.0,0.817,0.183,0.9333856105804443,0.022186994552612305,0.04442744702100754
+"Dow Jones Jumps 250 Points, Led By Caterpillar, Visa; ASML's Blowout Quarter Lifts Chip-Equipment Stocks",0.0,0.0,1.0,0.0,0.9006569385528564,0.04757195711135864,0.05177110806107521
+"Dow Jones Rallies 230 Points As Stock Market Rebounds, But Netflix Gets Slammed",0.0,0.0,1.0,0.0,0.3288688063621521,0.5911005735397339,0.08003060519695282
+IBM Stock Is Trading Higher On Rolling Out New Watson Abilities For Reliable AI Building,0.946,0.114,0.875,0.011,0.9467945098876953,0.014604255557060242,0.038601167500019073
+"Mastercard (MA), IBM to Aid Instant Payments in Saudi Arabia",0.997,0.144,0.854,0.003,0.4971444606781006,0.007740738335996866,0.4951147735118866
+IBM Launches New Watson Capabilities to Help Businesses Build Trustworthy AI,0.999,0.116,0.867,0.017,0.7952133417129517,0.008651070296764374,0.19613556563854218
+Wells Fargo &amp; Company (WFC): Are Hedge Funds Right About This Stock?,0.997,0.111,0.874,0.015,0.04251225292682648,0.042103614658117294,0.9153841733932495
+5 Things to Know About IBM's Earnings Report,0.681,0.093,0.907,0.0,0.033831823617219925,0.03419359028339386,0.9319745898246765
+IBM (IBM) Surges 3.8%: Is This an Indication of Further Gains?,0.995,0.167,0.833,0.0,0.8634403347969055,0.04765385761857033,0.08890573680400848
+Saudi Payments Launches Instant Payments System 'sarie' in Cooperation with IBM and Mastercard,0.999,0.135,0.864,0.001,0.5586473345756531,0.008991139940917492,0.4323616027832031

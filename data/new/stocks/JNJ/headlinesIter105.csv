@@ -1,0 +1,7 @@
+Titles,Polarity,Positive,Neutral,Negative,Positive_BERT,Negative_BERT,Neutral_BERT
+U.S. COVID-19 cases hits a new low but ‘we still have gaps to close’: Doctor,0.226,0.081,0.861,0.058,0.13241060078144073,0.6491972208023071,0.21839222311973572
+UPDATE 1-Mexico says U.S. to send it 1 mln J&amp;J COVID-19 vaccines,0.91,0.103,0.883,0.014,0.17370472848415375,0.01171201840043068,0.8145833015441895
+Mexico says U.S. to send it 1 mln J&amp;J COVID-19 vaccines,0.818,0.105,0.895,0.0,0.1399901807308197,0.010921377688646317,0.8490884304046631
+AstraZeneca Seeks Switching COVID-19 Vaccine Production to Catalent Plant: NYT,-0.477,0.023,0.94,0.037,0.1208290308713913,0.012034893967211246,0.8671361207962036
+AstraZeneca Seeks Switching COVID-19 Vaccine Production to Catalent Plant: NYT,-0.477,0.023,0.94,0.037,0.1208290234208107,0.012034893967211246,0.8671361207962036
+"Moody's: J&amp;J faces 'litigation exposure' from talc lawsuits, proposed opioid settlement",0.751,0.181,0.687,0.132,0.00951943825930357,0.9346370697021484,0.05584356188774109

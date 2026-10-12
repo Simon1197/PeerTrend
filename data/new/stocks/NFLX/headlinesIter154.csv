@@ -1,0 +1,8 @@
+Titles,Polarity,Positive,Neutral,Negative,Positive_BERT,Negative_BERT,Neutral_BERT
+Disney CEO Bob Chapek defends Disney+ releases amid Scarlett Johansson lawsuit,0.995,0.138,0.836,0.026,0.016131088137626648,0.9025671482086182,0.08130177855491638
+Forget Netflix (NFLX): 10 Better Streaming Stocks to Buy Now,0.999,0.091,0.896,0.012,0.2912238538265228,0.012096045538783073,0.6966800689697266
+Disney’s film business is still very much ‘a work in progress’: analyst,0.0,0.0,1.0,0.0,0.056941986083984375,0.0734810158610344,0.8695769309997559
+3 No-Brainer Stocks to Consider if You're Worried About Inflation,0.7,0.122,0.811,0.066,0.042579639703035355,0.040015559643507004,0.9174047708511353
+Walt Disney's Streaming Subscriber Count Is Catching Up With Netflix's,0.0,0.0,1.0,0.0,0.9336445927619934,0.011324076913297176,0.05503126233816147
+"Disney Stock Leaps to 4-Month High as Streaming Gains, Theme Parks Power Earnings",0.859,0.253,0.747,0.0,0.8805139660835266,0.02202000841498375,0.09746609628200531
+"Disney Jumps; Theme Parks, Streaming Users Help It Impress",0.977,0.076,0.919,0.005,0.14658568799495697,0.011922989971935749,0.8414912819862366

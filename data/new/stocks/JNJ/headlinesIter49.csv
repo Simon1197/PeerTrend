@@ -1,0 +1,13 @@
+Titles,Polarity,Positive,Neutral,Negative,Positive_BERT,Negative_BERT,Neutral_BERT
+Is Taiwan Semiconductor Mfg. (TSM) Stock A Buy or Sell?,0.996,0.085,0.9,0.015,0.04019239544868469,0.03201308846473694,0.9277945756912231
+States prep for COVID-19 vaccines for all adults in May if promised supplies arrive,0.989,0.115,0.852,0.033,0.45144903659820557,0.0146845867857337,0.5338663458824158
+Enseo technology makes staying in a hotel contactless amid pandemic,0.999,0.119,0.876,0.005,0.06966016441583633,0.13246303796768188,0.7978768348693848
+59% of small businesses say health of economy is poor: U.S. Chamber of Commerce,0.999,0.133,0.843,0.024,0.025355618447065353,0.7644868493080139,0.21015746891498566
+The COVID-19 rescue plan ‘isn’t nearly enough’ for the housing sector: NAA CEO,0.994,0.084,0.87,0.046,0.09134607762098312,0.057487063109874725,0.8511669039726257
+Is Johnson &amp; Johnson (JNJ) Stock A Buy or Sell?,0.999,0.114,0.859,0.027,0.034691955894231796,0.02774534560739994,0.9375627040863037
+"Moderna starts COVID-19 vaccine candidate testing on children, as U.S. cases and deaths tick up",0.226,0.083,0.855,0.062,0.1967816948890686,0.020847294479608536,0.7823710441589355
+UPDATE 1-South Africa approves Pfizer-BioNTech COVID vaccine for emergency use,0.883,0.084,0.874,0.042,0.7865344882011414,0.012955733574926853,0.20050987601280212
+J&amp;J (JNJ) Outperforms the Industry Year to Date: Here's Why,0.999,0.172,0.804,0.023,0.5494759678840637,0.05672686547040939,0.3937971591949463
+"The Daily Biotech Pulse: Fulgent Nabs CDC Contract, Enzo Rallies, Solid Biosciences Releases Gene Therapy Data, Moderna Begins Pediatric Vaccine Study",0.999,0.103,0.881,0.016,0.11178697645664215,0.01481617335230112,0.8733968138694763
+"The Daily Biotech Pulse: Fulgent Nabs CDC Contract, Enzo Rallies, Solid Biosciences Releases Gene Therapy Data, Moderna Begins Pediatric Vaccine Study",0.999,0.103,0.881,0.016,0.11178697645664215,0.01481617335230112,0.8733968138694763
+European Commission to accelerate delivery of 10 million doses from Pfizer and BioNTech,-0.103,0.025,0.944,0.03,0.81205815076828,0.009576982818543911,0.1783648133277893

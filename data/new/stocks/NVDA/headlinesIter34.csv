@@ -1,0 +1,3 @@
+Titles,Polarity,Positive,Neutral,Negative,Positive_BERT,Negative_BERT,Neutral_BERT
+Tech Stocks Likely to Be in Focus Over the Weeks Ahead,0.402,0.119,0.881,0.0,0.19530366361141205,0.04321865364909172,0.7614775896072388
+"Lithium Prices Soar As Tesla, Apple And Google Fight For Supply",1.0,0.118,0.836,0.045,0.5623103976249695,0.19148287177085876,0.24620680510997772

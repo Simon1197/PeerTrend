@@ -1,0 +1,5 @@
+Titles,Polarity,Positive,Neutral,Negative,Positive_BERT,Negative_BERT,Neutral_BERT
+Bill Ackman Swaps Starbucks for Domino's,1.0,0.131,0.843,0.026,0.03976357728242874,0.028721729293465614,0.9315146207809448
+Retailers loosen mask restrictions,0.0,0.0,1.0,0.0,0.056979864835739136,0.5982703566551208,0.3447498381137848
+Retailers loosen mask restrictions,0.993,0.081,0.894,0.026,0.056979864835739136,0.5982703566551208,0.3447498381137848
+Mask mandate: These retailers will now let you shop without a mask,0.996,0.089,0.888,0.024,0.05105050280690193,0.015267844311892986,0.9336816668510437

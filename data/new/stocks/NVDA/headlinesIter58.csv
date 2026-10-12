@@ -1,0 +1,5 @@
+Titles,Polarity,Positive,Neutral,Negative,Positive_BERT,Negative_BERT,Neutral_BERT
+Nvidia (NVDA) Gains As Market Dips: What You Should Know,0.991,0.106,0.867,0.027,0.15823610126972198,0.053678520023822784,0.788085401058197
+The First 39 Companies In Cathie Wood's Ark Invest Space ETF,0.993,0.08,0.917,0.003,0.051074109971523285,0.013718390837311745,0.9352074861526489
+"The Zacks Analyst Blog Highlights: Maxim Integrated Products, NXP Semiconductors, NVIDIA, Texas Instruments and Micron Tech",0.998,0.108,0.845,0.047,0.027802759781479836,0.02516240067780018,0.9470348358154297
+"The Zacks Analyst Blog Highlights: NVIDIA, Accenture, Goldman Sachs, Becton, Dickinson and Co and Southern Copper",0.999,0.183,0.791,0.026,0.02613440528512001,0.02946433611214161,0.944401204586029

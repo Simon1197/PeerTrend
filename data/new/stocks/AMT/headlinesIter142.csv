@@ -1,0 +1,5 @@
+Titles,Polarity,Positive,Neutral,Negative,Positive_BERT,Negative_BERT,Neutral_BERT
+Why American Tower (AMT) Might Surprise This Earnings Season,0.997,0.187,0.813,0.0,0.09228235483169556,0.035435110330581665,0.8722825050354004
+What's in the Cards for SBA Communications' (SBAC) Q2 Earnings?,0.998,0.144,0.853,0.004,0.04586001858115196,0.0895293578505516,0.8646106123924255
+Key Factors to Impact Medical Properties' (MPW) Q2 Earnings,0.999,0.147,0.853,0.0,0.05143510550260544,0.02351236343383789,0.9250525832176208
+Desktop Metal Announces Appointment of James Eisenstein as New Director,-0.019,0.046,0.914,0.04,0.04213029891252518,0.06863746792078018,0.8892322778701782

@@ -1,0 +1,4 @@
+Titles,Polarity,Positive,Neutral,Negative,Positive_BERT,Negative_BERT,Neutral_BERT
+"GE stock sinks after proposing reverse stock split, confirming $30 billion AerCap deal",0.527,0.15,0.85,0.0,0.057060759514570236,0.6854958534240723,0.2574433982372284
+"The Zacks Analyst Blog Highlights: Berkshire Hathaway, Oracle, BHP, Starbucks and Altria Group",0.998,0.139,0.823,0.038,0.024915244430303574,0.03461793437600136,0.9404668807983398
+"Zacks Industry Outlook Highlights: Jack in the Box, Starbucks, Yum! Brands and McDonald's",0.999,0.104,0.875,0.021,0.058330707252025604,0.021069226786494255,0.9206000566482544

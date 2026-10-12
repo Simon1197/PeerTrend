@@ -1,0 +1,14 @@
+Titles,Polarity,Positive,Neutral,Negative,Positive_BERT,Negative_BERT,Neutral_BERT
+Data analytics firm warns online threats have ‘changed substantially’ due to pandemic,0.853,0.1,0.82,0.08,0.04091468080878258,0.9080275297164917,0.051057763397693634
+Will Huawei’s Android knockoff appease China’s technology hawks?,0.527,0.174,0.759,0.066,0.18649768829345703,0.03674931824207306,0.7767530083656311
+Amazon's Latest Advertising Move Could Fill a Vacuum Left by Alphabet,-0.178,0.039,0.914,0.047,0.08999734371900558,0.19289885461330414,0.7171037793159485
+Google Will Let Crypto Wallets Run Ads; ICO Ads to Remain Banned,0.518,0.06,0.902,0.038,0.045093219727277756,0.012215881608426571,0.9426909685134888
+Apple defends App Store in new study finding developers made $643B on it last year,0.946,0.06,0.91,0.03,0.14563889801502228,0.28316530585289,0.5711957216262817
+The coronavirus pandemic has revealed capitalism’s greatest weakness,0.823,0.35,0.65,0.0,0.1709265559911728,0.2670188248157501,0.5620545744895935
+The coronavirus pandemic has revealed capitalism’s greatest weakness,0.997,0.138,0.795,0.067,0.1709265559911728,0.2670188248157501,0.5620545744895935
+10 Best Tech ETFs to Buy According to Reddit,1.0,0.116,0.874,0.01,0.2373647689819336,0.012136285193264484,0.7504989504814148
+"Twitter Begins Testing Full Screen Vertical Format Ad to Compete Facebook, Snap",0.827,0.063,0.915,0.022,0.27238577604293823,0.009245777502655983,0.718368411064148
+Huawei Unveils New Software to Overcome Trump Blacklist,0.997,0.125,0.852,0.022,0.8465540409088135,0.011505454778671265,0.14194053411483765
+Huawei Unveils New Software to Overcome Trump Blacklist,0.997,0.125,0.852,0.022,0.8465540409088135,0.011505454778671265,0.14194053411483765
+Huawei Launches Harmony OS to Take On Google's Android: WSJ,0.991,0.148,0.82,0.032,0.37350520491600037,0.011255097575485706,0.6152396202087402
+"Alibaba, Warburg Want Piece of Vietnam’s Online Boom",0.996,0.087,0.873,0.04,0.07501783967018127,0.019615037366747856,0.9053671956062317

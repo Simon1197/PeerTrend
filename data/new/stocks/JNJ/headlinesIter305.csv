@@ -1,0 +1,6 @@
+Titles,Polarity,Positive,Neutral,Negative,Positive_BERT,Negative_BERT,Neutral_BERT
+Pfizer's (PFE) Etrasimod Meets Ulcerative Colitis Study Goals,0.996,0.117,0.874,0.009,0.13549478352069855,0.015090059489011765,0.849415123462677
+Here's Why Johnson &amp; Johnson (JNJ) is a Strong Momentum Stock,0.996,0.169,0.821,0.01,0.3742082715034485,0.009871396236121655,0.6159203052520752
+Moderna CEO: COVID-19 vaccine approval for kids under 6 expected in a 'couple months',0.382,0.067,0.933,0.0,0.5316823124885559,0.021961668506264687,0.44635605812072754
+10 Best Buy and Hold Forever Dividend Stocks,0.996,0.094,0.875,0.031,0.044414300471544266,0.017379922792315483,0.9382058382034302
+Meet The Guy Who's Got More Patents Than Thomas Edison,0.0,0.0,1.0,0.0,0.10991824418306351,0.011908589862287045,0.8781731724739075

@@ -1,0 +1,5 @@
+Titles,Polarity,Positive,Neutral,Negative,Positive_BERT,Negative_BERT,Neutral_BERT
+Goldman Sachs: These 3 Stocks Have Over 40% Upside Despite Market Uncertainty,1.0,0.123,0.862,0.015,0.8754370212554932,0.01162026822566986,0.11294270306825638
+Analysts Just Revised Their Ratings for These 10 Companies,0.998,0.137,0.832,0.031,0.05343632027506828,0.25363850593566895,0.692925214767456
+"Top Research Reports for Adobe, Southern Company &amp; Northrop Grumman",0.998,0.154,0.786,0.06,0.03524923324584961,0.022456347942352295,0.9422943592071533
+Buy the Dip: 3 Stocks to Buy Today and Hold for the Next 3 Years,0.542,0.2,0.8,0.0,0.07431226968765259,0.013548631221055984,0.9121391177177429

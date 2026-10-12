@@ -1,0 +1,6 @@
+Titles,Polarity,Positive,Neutral,Negative,Positive_BERT,Negative_BERT,Neutral_BERT
+"Exclusive: JPMorgan Chase CEO Jamie Dimon visits Nashville — his biggest concern isn't inflation, it's war",-0.527,0.03,0.893,0.077,0.06732501834630966,0.035870056599378586,0.8968048691749573
+Bosch-Backed Lidar Firm Hesai Seeking Funding Ahead of IPO,0.612,0.042,0.931,0.028,0.3964563012123108,0.010590675286948681,0.5929530262947083
+U.S. Probes Diller’s Bets on Activision Before Microsoft Deal,0.91,0.082,0.87,0.048,0.02479577250778675,0.4877546429634094,0.487449586391449
+U.S. Probes Options Trade That Gained on Microsoft-Activision Deal,0.0,0.0,1.0,0.0,0.37552231550216675,0.4724579453468323,0.15201973915100098
+"U.S. Probes Trade by Barry Diller, David Geffen Before Big Merger",0.0,0.0,1.0,0.0,0.024090906605124474,0.18023031949996948,0.7956788539886475

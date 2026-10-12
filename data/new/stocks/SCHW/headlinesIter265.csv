@@ -1,0 +1,4 @@
+Titles,Polarity,Positive,Neutral,Negative,Positive_BERT,Negative_BERT,Neutral_BERT
+"Trust Co Of Virginia  Buys Realty Income Corp, Berkshire Hathaway Inc, Markel Corp, Sells ...",0.999,0.121,0.875,0.004,0.06626199930906296,0.012864148244261742,0.9208738207817078
+Schwab Declares 11% Increase in Quarterly Common Stock Dividend and Declares Preferred Stock Dividends,0.942,0.052,0.948,0.0,0.8986217379570007,0.02911543846130371,0.07226275652647018
+Retail stocks trading slower but still above pre-pandemic levels: Study,0.994,0.107,0.868,0.025,0.023096660152077675,0.9361282587051392,0.04077514261007309

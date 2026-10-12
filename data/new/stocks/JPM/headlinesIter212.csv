@@ -1,0 +1,6 @@
+Titles,Polarity,Positive,Neutral,Negative,Positive_BERT,Negative_BERT,Neutral_BERT
+"The Week In Cannabis: Canopy's Earnings, JPMorgan's Restrictions, A Slew Of Earnings, Big Policy Moves",1.0,0.091,0.891,0.018,0.06064098700881004,0.13949711620807648,0.7998619079589844
+Big banks ‘getting in the game’ of hiring crypto talent,0.988,0.101,0.849,0.05,0.09163103997707367,0.026786085218191147,0.8815828561782837
+Dow Jones Rallies On Strong Jobs Report; Peloton Crashes 30% On Earnings; Pfizer Surges On Covid-19 Pill,0.0,0.0,1.0,0.0,0.8799962997436523,0.08135244250297546,0.038651298731565475
+Ethereum falls from all-time high but Solana on track to hit $250,0.621,0.056,0.899,0.044,0.8923587799072266,0.061157070100307465,0.046484220772981644
+Here's What Investors Should Know About JPMorgan Chase's Third-Quarter Earnings,0.791,0.113,0.887,0.0,0.03297613188624382,0.03530554473400116,0.9317183494567871

@@ -1,0 +1,7 @@
+Titles,Polarity,Positive,Neutral,Negative,Positive_BERT,Negative_BERT,Neutral_BERT
+"Indiana Bell Telephone Company, Inc. -- Moody's affirms AT&amp;T's ratings following $27 billion C-Band spectrum investment and sale of a 30% stake in DirecTV; outlook is stable",1.0,0.136,0.795,0.069,0.844308078289032,0.013449153862893581,0.14224277436733246
+AMC Entertainment Stock Has A Rough Ride Ahead,0.954,0.116,0.787,0.097,0.009307857602834702,0.9581233859062195,0.032568711787462234
+Today’s Most-Shorted Stocks Worth Buying,0.996,0.096,0.871,0.034,0.11808671802282333,0.028641991317272186,0.8532712459564209
+"Top Stock Reports for Netflix, Toyota &amp; AbbVie",1.0,0.174,0.785,0.041,0.05180919170379639,0.013982342556118965,0.9342084527015686
+AT&amp;T Stock Is Rising on a Bigger HBO Max Target,0.0,0.0,1.0,0.0,0.9461568593978882,0.016580883413553238,0.03726222366094589
+"Tech, Growth Stocks Under Pressure As Treasury Yields Rise",0.998,0.11,0.849,0.041,0.7198806405067444,0.2150932252407074,0.06502611935138702

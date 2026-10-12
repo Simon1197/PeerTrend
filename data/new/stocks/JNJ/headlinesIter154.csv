@@ -1,0 +1,11 @@
+Titles,Polarity,Positive,Neutral,Negative,Positive_BERT,Negative_BERT,Neutral_BERT
+UPDATE 8-U.S. authorizes third shot of COVID-19 vaccines for the immunocompromised,0.978,0.063,0.914,0.024,0.4161803126335144,0.013287377543747425,0.5705323219299316
+Novavax: Bronze Medal May Be Good Enough in COVID Race,0.975,0.081,0.87,0.049,0.905290961265564,0.008411732502281666,0.08629729598760605
+Doctor on COVID: ‘We have to react to the public health information’,0.0,0.0,1.0,0.0,0.05479941889643669,0.030036283656954765,0.9151642918586731
+Why Johnson &amp; Johnson (JNJ) is a Top Dividend Stock for Your Portfolio,0.992,0.13,0.863,0.007,0.09639821946620941,0.009807727299630642,0.8937940001487732
+"Musical Past, Cannabis Innovation And 'Buying Without Seeing': Meet Carlos Vives Jr., Avicanna's Director Of Genetics",0.993,0.062,0.924,0.015,0.13780389726161957,0.009621172212064266,0.85257488489151
+CDC says authorization of COVID-19 vaccine boosters not applicable to J&amp;J shot,0.296,0.03,0.97,0.0,0.046855904161930084,0.027018345892429352,0.9261257648468018
+"FDA approves booster shot, Moderna’s vaccine effectiveness on variants, Facebook delays return to office",0.612,0.105,0.855,0.039,0.10024518519639969,0.03459092974662781,0.8651638627052307
+Moderna's Shot Seems To Have A Better Shot Against Delta Than Pfizer's,0.885,0.073,0.867,0.059,0.8830602765083313,0.009057221002876759,0.10788250714540482
+Johnson &amp; Johnson's (NYSE:JNJ) Strong ROE Continues the Bullish Run,0.999,0.175,0.814,0.011,0.943219006061554,0.027154888957738876,0.02962600067257881
+India set for huge boost in COVID vaccine supplies - ruling party chief,0.971,0.082,0.898,0.021,0.8672633171081543,0.014324864372611046,0.11841185390949249

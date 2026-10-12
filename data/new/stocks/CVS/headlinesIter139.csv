@@ -1,0 +1,3 @@
+Titles,Polarity,Positive,Neutral,Negative,Positive_BERT,Negative_BERT,Neutral_BERT
+"The Zacks Analyst Blog Highlights: BHP Group, Booking Holdings, CVS Health, Chipotle Mexican Grill and Exelon",0.998,0.117,0.85,0.034,0.0315927155315876,0.025588111951947212,0.9428191781044006
+What Will an Unexpected Revenue Boost Mean for This Leading Pharmacy Stock's Bottom Line?,0.273,0.03,0.97,0.0,0.19000530242919922,0.020923705771565437,0.7890709638595581

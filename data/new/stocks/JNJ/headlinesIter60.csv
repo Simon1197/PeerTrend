@@ -1,0 +1,4 @@
+Titles,Polarity,Positive,Neutral,Negative,Positive_BERT,Negative_BERT,Neutral_BERT
+J&amp;J Covid Vaccine Shipments Halted As Plant Mix-Up Ruins 15 Million Doses,0.0,0.0,1.0,0.0,0.007760776672512293,0.9639716744422913,0.0282675102353096
+UPDATE 1-J&amp;J says batch of COVID-19 vaccine ingredient fails to meet quality standards,-0.34,0.042,0.903,0.055,0.00852896273136139,0.9661172032356262,0.02535392716526985
+Here's What You Need to Know About COVID Variants' Impact on Vaccine Efficacy,-0.382,0.0,0.852,0.148,0.04128839820623398,0.02188248187303543,0.936829149723053

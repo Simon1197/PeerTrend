@@ -1,0 +1,11 @@
+Titles,Polarity,Positive,Neutral,Negative,Positive_BERT,Negative_BERT,Neutral_BERT
+"Lsv Asset Management Buys Dell Technologies Inc, Lockheed Martin Corp, Ryder System Inc, Sells ...",0.999,0.085,0.911,0.004,0.07347340136766434,0.014611703343689442,0.9119148254394531
+"Americana Partners, LLC Buys Adobe Inc, Apple Inc, Meta Platforms Inc, Sells Amazon. ...",0.997,0.062,0.933,0.005,0.08031035214662552,0.010840512812137604,0.9088490605354309
+"Arrow Financial Corp Buys iShares Core MSCI International Developed Markets , PowerShares QQQ ...",0.995,0.055,0.937,0.007,0.11979813128709793,0.00973553117364645,0.870466411113739
+"RPG Investment Advisory, LLC Buys VanEck Oil Services ETF, Activision Blizzard Inc, PulteGroup ...",0.99,0.046,0.944,0.01,0.0642140582203865,0.013113734312355518,0.9226722121238708
+"Everence Capital Management Inc Buys LyondellBasell Industries NV, Colgate-Palmolive Co, Match ...",0.997,0.056,0.936,0.007,0.09068405628204346,0.012331107631325722,0.896984875202179
+"First Interstate Bank Buys iShares China Large-Cap ETF, iShares Core S&amp;P Small-Cap ETF, ...",0.988,0.059,0.932,0.009,0.10888124257326126,0.009817112237215042,0.8813016414642334
+"Stableford Capital Ii Llc Buys SPDR Blackstone Senior Loan ETF, iShares U.S. ...",0.991,0.046,0.947,0.007,0.13149935007095337,0.010919718071818352,0.8575809597969055
+"Highland Capital Management, Llc Buys Lithia Motors Inc, The Kroger Co, Marvell Technology Inc, ...",0.995,0.05,0.947,0.003,0.07200799882411957,0.013965945690870285,0.9140260815620422
+What Microsoft's Big Deal Means for Metaverse Investors,0.026,0.066,0.868,0.065,0.04777436703443527,0.018144767731428146,0.9340808391571045
+Microsoft Is Now the Dominant Force in Gaming,-0.042,0.021,0.956,0.023,0.17446018755435944,0.008439093828201294,0.8171006441116333

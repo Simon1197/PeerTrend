@@ -1,0 +1,4 @@
+Titles,Polarity,Positive,Neutral,Negative,Positive_BERT,Negative_BERT,Neutral_BERT
+Leidos-anchored Gaithersburg office building sells for $119M,0.0,0.0,1.0,0.0,0.07745169848203659,0.014938397333025932,0.9076098799705505
+Should I Buy CVS Health Corporation (CVS)?,0.997,0.09,0.896,0.014,0.03851354122161865,0.02530609257519245,0.9361804127693176
+"Where Do Hedge Funds Stand On Advanced Micro Devices, Inc. (AMD)?",0.999,0.128,0.864,0.008,0.02756757289171219,0.07370471954345703,0.8987277746200562

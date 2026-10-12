@@ -1,0 +1,5 @@
+Titles,Polarity,Positive,Neutral,Negative,Positive_BERT,Negative_BERT,Neutral_BERT
+"Stock Market Today: Big Energy, Clean Energy Keep Stocks Aloft",0.995,0.126,0.856,0.018,0.4210836589336395,0.014555642381310463,0.5643606781959534
+Alphabet Jumps 8% as Wall Street Lifts Price Targets,-0.214,0.08,0.852,0.068,0.8497156500816345,0.08065968006849289,0.0696246325969696
+Google Co-Founder Brin’s Family Office to Open in Singapore,0.991,0.106,0.879,0.015,0.03955872356891632,0.017542170360684395,0.9428991675376892
+Google Co-Founder Brin’s Family Office to Open in Singapore,0.991,0.106,0.879,0.015,0.03955872356891632,0.017542170360684395,0.9428991675376892

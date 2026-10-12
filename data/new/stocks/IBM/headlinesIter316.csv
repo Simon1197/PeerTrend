@@ -1,0 +1,4 @@
+Titles,Polarity,Positive,Neutral,Negative,Positive_BERT,Negative_BERT,Neutral_BERT
+SHAREHOLDER ALERT: Pomerantz Law Firm Investigates Claims On Behalf of Investors International Business Machines Corporation - IBM,0.892,0.079,0.878,0.043,0.029136136174201965,0.1182904988527298,0.8525733351707458
+Is Trending Stock International Business Machines Corporation (IBM) a Buy Now?,0.999,0.13,0.864,0.006,0.06729868799448013,0.027012215927243233,0.9056890606880188
+These 6 ‘Dividend Aristocrats’ Have a Strong Pipeline for Cash. That’s a Plus.,0.681,0.211,0.789,0.0,0.843726396560669,0.01001746766269207,0.14625614881515503

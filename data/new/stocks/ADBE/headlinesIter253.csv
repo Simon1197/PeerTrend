@@ -1,0 +1,5 @@
+Titles,Polarity,Positive,Neutral,Negative,Positive_BERT,Negative_BERT,Neutral_BERT
+How to find the silver lining in downfall of cloud stocks,0.527,0.139,0.78,0.08,0.06170652434229851,0.0304865725338459,0.907806932926178
+"Alteryx (AYX) Acquires Trifacta, Boosts Cloud Solutions Footing",0.998,0.14,0.858,0.002,0.5381692051887512,0.007785507943481207,0.4540453255176544
+Box Refocuses on Hunt for Growth After Winning Starboard Fight,0.997,0.111,0.868,0.021,0.28109243512153625,0.017231745645403862,0.7016758918762207
+Adobe (NASDAQ:ADBE) Seems To Use Debt Rather Sparingly,0.986,0.152,0.724,0.124,0.04255733639001846,0.03301750123500824,0.9244251251220703

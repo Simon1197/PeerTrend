@@ -1,0 +1,8 @@
+Titles,Polarity,Positive,Neutral,Negative,Positive_BERT,Negative_BERT,Neutral_BERT
+"Market check: Nasdaq stocks stage comeback, Dow and S&amp;P 500 close near all-time highs",0.0,0.0,1.0,0.0,0.3289008140563965,0.445343941450119,0.22575527429580688
+Starbucks workers at second Buffalo-area store vote to unionize,0.0,0.0,1.0,0.0,0.02915922924876213,0.9044266939163208,0.06641419976949692
+Starbuck commits to spend $1.5 billion with diverse suppliers by 2030,0.0,0.0,1.0,0.0,0.743932843208313,0.007175075821578503,0.248892143368721
+New York restaurateur Philippe Chow is among the tenants coming to The Wharf's second phase,0.0,0.0,1.0,0.0,0.06380626559257507,0.017940405756235123,0.9182533621788025
+"First American Trust, Fsb Buys Nike Inc, Tesla Inc, Teradyne Inc, Sells Starbucks Corp, Newmont ...",1.0,0.123,0.875,0.003,0.10485668480396271,0.014124949462711811,0.8810184001922607
+Starbucks to nearly double spending with diverse suppliers by 2030,0.178,0.053,0.909,0.038,0.9137380719184875,0.0100317457690835,0.07623013854026794
+"Starbucks expands diversity efforts, commits $1.5B to diverse suppliers by 2030",0.993,0.095,0.888,0.016,0.9006727337837219,0.008522714488208294,0.09080453962087631

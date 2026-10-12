@@ -1,0 +1,5 @@
+Titles,Polarity,Positive,Neutral,Negative,Positive_BERT,Negative_BERT,Neutral_BERT
+‘A mouthful of hot water with sugar’: Why Starbucks’ Pumpkin Spice Latte and other fall offerings may not be worth the hype,-0.077,0.0,0.981,0.019,0.04826067015528679,0.07522188127040863,0.8765174746513367
+3 Reasons Why Starbucks Could Win as Students Return to Classrooms,0.422,0.049,0.951,0.0,0.1418379843235016,0.01659897156059742,0.8415630459785461
+1 Popular Stock Warren Buffett Should Have Bought a Decade Ago,0.459,0.089,0.879,0.032,0.09540526568889618,0.018725916743278503,0.8858687877655029
+"As The Restaurant Industry Serves Up A Comeback, Will Vaccine Mandates Spoil Gains?",0.671,0.277,0.723,0.0,0.03314024955034256,0.702430009841919,0.2644297480583191

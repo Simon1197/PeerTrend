@@ -1,0 +1,3 @@
+Titles,Polarity,Positive,Neutral,Negative,Positive_BERT,Negative_BERT,Neutral_BERT
+The Call of Duty Endowment Announces #CODEMedicalHeroes Campaign to Raise $3 Million for Veteran Employment,0.997,0.121,0.856,0.023,0.2828027307987213,0.018664153292775154,0.6985331177711487
+Activision Blizzard Earnings: 1 Key Metric You'll Want to Know,0.851,0.153,0.847,0.0,0.05993640050292015,0.0195575263351202,0.9205061197280884

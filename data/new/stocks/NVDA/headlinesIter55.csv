@@ -1,0 +1,6 @@
+Titles,Polarity,Positive,Neutral,Negative,Positive_BERT,Negative_BERT,Neutral_BERT
+Intel CEO: 'There is competitive fun going on with Apple',0.998,0.176,0.815,0.009,0.3552088141441345,0.027006009593605995,0.6177851557731628
+Intel CEO: Semiconductor shortage will take 'a couple years' to fix,0.989,0.132,0.822,0.046,0.02004106156527996,0.8267672061920166,0.15319181978702545
+"Dow Rallies, Tech Stocks Rebound As Yields Bounce; GME Stock Dives On Earnings, While Tesla Reverses Amid Bitcoin News",0.0,0.0,1.0,0.0,0.03785685449838638,0.9286467432975769,0.033496368676424026
+Investing In Stocks: See How To Invest In 3 Simple Steps,0.818,0.288,0.712,0.0,0.0565885528922081,0.013929365202784538,0.9294820427894592
+"Dow Rallies, Tech Stocks Fall As Yields Bounce; GME Stock Dives On Earnings, While Tesla Reverses Amid Bitcoin News",0.0,0.0,1.0,0.0,0.015856878831982613,0.9523600339889526,0.03178314492106438

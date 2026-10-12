@@ -1,0 +1,24 @@
+Titles,Polarity,Positive,Neutral,Negative,Positive_BERT,Negative_BERT,Neutral_BERT
+Brazil looks at extending expiry date of J&amp;J COVID vaccines,-0.502,0.042,0.916,0.043,0.046599745750427246,0.015220923349261284,0.9381793737411499
+Seattle becomes first major U.S.city with 70% fully vaccinated,0.0,0.0,1.0,0.0,0.7635215520858765,0.014221441000699997,0.22225704789161682
+COVID SCIENCE-Vaccines effective vs variants despite diminished antibodies; kids may be as contagious as adults,0.96,0.054,0.919,0.027,0.5510619878768921,0.1870916336774826,0.2618464529514313
+"FDA Authorizes 10M JNJ COVID-19 Vaccine Doses, Asks To Discard 60M From Emergent Plant: NYT",0.869,0.066,0.898,0.036,0.11784061044454575,0.014585478231310844,0.8675739169120789
+"Johnson &amp; Johnson Can’t Use 60 Million Covid Doses Because of Possible Contamination, FDA Rules",-0.402,0.0,0.87,0.13,0.02277037873864174,0.37245088815689087,0.6047787666320801
+"J&amp;J Can’t Use 60 Million Covid Doses Because of Possible Contamination, FDA Rules",-0.402,0.0,0.87,0.13,0.02310595102608204,0.38729262351989746,0.5896013975143433
+"Dow Slips, Small Caps Lead Upside, Nasdaq Holds Gain; These Biotech Stocks Make Notable Moves",0.169,0.121,0.746,0.133,0.8717806935310364,0.0731886625289917,0.05503067374229431
+"New daily COVID-19 cases and deaths fall for first time in 4 days, while vaccine concerns grow with reports of side effects",0.417,0.128,0.757,0.114,0.019291173666715622,0.9599231481552124,0.020785756409168243
+CDC plans 'emergency meeting' over COVID-19 vaccine side effects,-0.382,0.0,0.909,0.091,0.029633687809109688,0.43647509813308716,0.5338911414146423
+Dow Jones Slips As These 2 Key Stocks Weigh; Nasdaq Aims For Big Weekly Gain,-0.329,0.0,0.895,0.105,0.09280946850776672,0.7659856677055359,0.141204833984375
+UPDATE 2-U.S. FDA asks J&amp;J to discard 60 mln vaccine doses made at Baltimore plant -NYT,-0.323,0.025,0.943,0.031,0.18127155303955078,0.19495084881782532,0.6237776279449463
+"Ocugen (OCGN) to File Coronavirus Vaccine BLA in US, Stock Tanks",0.998,0.159,0.825,0.015,0.05777275189757347,0.01611384004354477,0.9261133670806885
+Warren Buffett’s Most Profitable Investments of All Time,1.0,0.118,0.858,0.024,0.12444500625133514,0.020755033940076828,0.8547999262809753
+Warren Buffett’s Most Profitable Investments of All Time,1.0,0.118,0.858,0.024,0.12444500625133514,0.020755033940076828,0.8547999262809753
+J&amp;J stock drops after report FDA said millions of COVID-19 vaccine doses need to be discarded,0.052,0.027,0.948,0.025,0.008907882496714592,0.9641606211662292,0.026931580156087875
+UPDATE 1-EU won't use J&amp;J COVID shots from time of U.S. contamination issue,-0.009,0.018,0.963,0.018,0.033560581505298615,0.022269418463110924,0.9441700577735901
+"BeiGene Touts Initial Brukinsa Efficacy, Safety Profile For Leukemia, Compared To Imbruvica",0.099,0.073,0.858,0.068,0.9391510486602783,0.01786179654300213,0.04298711568117142
+"BeiGene Touts Initial Brukinsa Efficacy, Safety Profile For Leukemia, Compared To Imbruvica",0.099,0.073,0.858,0.068,0.9391510486602783,0.01786179654300213,0.04298711568117142
+Johnson &amp; Johnson says FDA has extended shelf life of single-dose COVID vaccine by six weeks,0.422,0.069,0.931,0.0,0.49459901452064514,0.1742531806230545,0.3311477601528168
+J&amp;J Slips As FDA Wants 60 Million Doses From Troubled Plant Discarded,0.093,0.032,0.938,0.03,0.04858557507395744,0.9072564840316772,0.04415794089436531
+Better Buy: Verizon Communications vs. Johnson &amp; Johnson,0.318,0.071,0.929,0.0,0.44160163402557373,0.019463686272501945,0.5389347076416016
+PRESS DIGEST- Wall Street Journal - June 11,0.527,0.062,0.907,0.032,0.03144119307398796,0.04016544297337532,0.9283933639526367
+The next generation Covid-19 vaccines seeking a slice of the market,0.922,0.166,0.801,0.032,0.396226167678833,0.007611751090735197,0.5961620807647705

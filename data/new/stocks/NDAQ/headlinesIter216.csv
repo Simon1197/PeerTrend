@@ -1,0 +1,5 @@
+Titles,Polarity,Positive,Neutral,Negative,Positive_BERT,Negative_BERT,Neutral_BERT
+Nasdaq Adds Retail-Trading Tracker in Wake of Meme-Stock Craze,0.92,0.106,0.846,0.047,0.06597770005464554,0.2725972831249237,0.661424994468689
+New tracker shows which stocks retail investors are picking,0.92,0.063,0.937,0.0,0.04023745283484459,0.023434478789567947,0.9363280534744263
+"Nasdaq Launches Retail Trading Activity Tracker, Available via Nasdaq Data Link",0.993,0.119,0.881,0.0,0.028050268068909645,0.032299626618623734,0.9396501183509827
+"Nasdaq Launches Retail Trading Activity Tracker, Available via Nasdaq Data Link",0.992,0.12,0.88,0.0,0.028050268068909645,0.032299626618623734,0.9396501183509827

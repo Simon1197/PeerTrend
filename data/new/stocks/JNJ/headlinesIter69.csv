@@ -1,0 +1,51 @@
+Titles,Polarity,Positive,Neutral,Negative,Positive_BERT,Negative_BERT,Neutral_BERT
+S&amp;P 500 Hits Another New All-Time High,0.997,0.124,0.87,0.005,0.7951686382293701,0.05012574419379234,0.15470558404922485
+Johnson &amp; Johnson Vaccine Pause: What to Know If You Got or Scheduled the Shot,-0.331,0.0,0.864,0.136,0.031190060079097748,0.025600682944059372,0.9432092905044556
+"5 at 5: Your Daily Digest for Real Estate Investing, 4/13/21",0.691,0.081,0.896,0.024,0.03100701980292797,0.02805151231586933,0.9409414529800415
+Dow Jones Closes Near Session High Despite J&amp;J News; Bitcoin Soars,-0.38,0.0,0.906,0.094,0.8065038919448853,0.13635027408599854,0.05714588239789009
+Why Emergent BioSolutions Stock Fell Today,0.0,0.036,0.927,0.036,0.013372267596423626,0.9353103637695312,0.05131739005446434
+Why Airline Shares Are Down Today,-0.077,0.068,0.876,0.056,0.012708059512078762,0.9207150340080261,0.06657685339450836
+Why Bad COVID-19 News Didn't Stop the Nasdaq From Rising Tuesday,0.665,0.152,0.777,0.071,0.12176330387592316,0.4656621217727661,0.4125745892524719
+Why Zoom Video Stock Jumped Today,-0.103,0.031,0.932,0.037,0.1758033186197281,0.07120665907859802,0.7529900670051575
+Why Okta Stock Is Rising Today,0.0,0.0,1.0,0.0,0.518538773059845,0.023218005895614624,0.4582432210445404
+UPDATE 1-U.S. has more than enough vaccine to maintain pace of inoculations as  J&amp;J shot paused,0.691,0.034,0.966,0.0,0.866875171661377,0.009394216351211071,0.12373065203428268
+Dow Jones Lags As 'Inflation Domino' Falls; J&amp;J Dips On Covid Vaccine News; Nvidia Passes Buy,0.0,0.0,1.0,0.0,0.07119699567556381,0.8884619474411011,0.04034103825688362
+Stay-at-home ETFs benefit from J&amp;J vaccine pause,0.318,0.057,0.918,0.026,0.26224690675735474,0.007960259914398193,0.7297928333282471
+Could the Johnson &amp; Johnson Vaccine Pause Hurt Real Estate Investors?,0.422,0.113,0.887,0.0,0.020089780911803246,0.8583171963691711,0.12159300595521927
+Italy health min says thinks J&amp;J vaccine will have to be used -agency,0.572,0.064,0.903,0.033,0.04007574915885925,0.046806465834379196,0.9131178259849548
+Airline stocks stumble after vaccine rollout snag,-0.128,0.0,0.949,0.051,0.015982583165168762,0.9536699652671814,0.030347373336553574
+Johnson &amp; Johnson vaccine setback sends shares of stay-at-home stocks like Zoom higher,0.974,0.077,0.882,0.041,0.1785910278558731,0.766089141368866,0.05531977489590645
+EU Governments to Seek Deal on Controversial Covid Passports,0.964,0.093,0.876,0.031,0.6700584292411804,0.03518707677721977,0.2947545051574707
+We’re not seeing anything that is outside the bounds of what we typically see with new vaccines: Dr. Howard Forman ,0.0,0.0,1.0,0.0,0.07787132263183594,0.025223778560757637,0.8969048857688904
+Johnson &amp; Johnson (JNJ) Earnings Expected to Grow: Should You Buy?,0.998,0.149,0.806,0.045,0.33531564474105835,0.017063003033399582,0.6476214528083801
+Dow Jones Lags Amid Inflation Data; J&amp;J Falls On Covid Vaccine News; Nvidia Passes Buy Point,0.0,0.0,1.0,0.0,0.3786293566226959,0.5341458320617676,0.0872248113155365
+"Why Peloton, Teladoc, DocuSign, and Other Stay-at-Home Stocks Are Rising Today",0.273,0.091,0.909,0.0,0.5529987812042236,0.0901559516787529,0.35684525966644287
+The Johnson &amp; Johnson COVID Vaccine Halt: Here's What Investors Need to Know,-0.273,0.079,0.84,0.081,0.035725049674510956,0.024003468453884125,0.9402715563774109
+"Stocks trade mixed, Dow under pressure as U.S. pauses Johnson &amp; Johnson COVID vaccine rollout",0.0,0.0,1.0,0.0,0.051363926380872726,0.8896068930625916,0.05902907997369766
+Doctor on J&amp;J vaccine: 'We’re talking about one in a million for these clots',-0.202,0.054,0.868,0.078,0.09347733855247498,0.028999174013733864,0.8775234222412109
+UPDATE 1-EU seeking clarification from J&amp;J after rollout delay news - source,-0.935,0.021,0.911,0.068,0.03501121699810028,0.13099220395088196,0.833996593952179
+UPDATE 1-EXPLAINER-How worried should we be about blood clots linked to AstraZeneca and J&amp;J vaccines?,-0.483,0.048,0.906,0.046,0.03595437854528427,0.07677537947893143,0.8872702717781067
+"Johnson &amp; Johnson pause ‘will not have a significant impact on our vaccination plan,’ White House says",0.361,0.082,0.918,0.0,0.03451833501458168,0.04045126214623451,0.9250304102897644
+"U.S. Calls for Pause of J&amp;J Shot on Clots, Roiling Rollout",-0.969,0.061,0.855,0.083,0.013427521102130413,0.9395691752433777,0.04700325056910515
+U.S. Gives Johnson &amp; Johnson's COVID-19 Vaccine a Timeout,0.202,0.063,0.938,0.0,0.1982841044664383,0.010356881655752659,0.791359007358551
+EU seeking clarification from J&amp;J after rollout delay news - source,-0.747,0.006,0.953,0.041,0.03004453331232071,0.11309771984815598,0.8568577170372009
+"U.S. COVID vaccine program faces setback with J&amp;J jab, as experts say there is no cause for alarm",0.402,0.085,0.915,0.0,0.01810232736170292,0.9645512700080872,0.01734638772904873
+Why Novavax and BioNTech Stocks Are Jumping Today,0.66,0.083,0.917,0.0,0.09969106316566467,0.029794855043292046,0.8705140948295593
+U.S. recommends pausing use of J&amp;J’s COVID-19 vaccine after reports of rare blood clots,0.0,0.0,1.0,0.0,0.013314642012119293,0.9193071722984314,0.06737817823886871
+How COVID-19 transformed the biotech industry,0.296,0.061,0.939,0.0,0.0959695354104042,0.015784945338964462,0.8882454633712769
+"Dow Jones Slides, Tech Stocks Rally As FDA Calls For Pause On J&amp;J Covid Vaccine; Bitcoin Surges To Record Highs",0.0,0.0,1.0,0.0,0.34575632214546204,0.5487964153289795,0.10544732958078384
+U.S. pauses J&amp;J COVID-19 vaccine over rare blood clots,0.587,0.058,0.886,0.056,0.6463014483451843,0.02986886166036129,0.323829710483551
+Vaccine expert: The US doesn't need to rely on J&amp;J vaccine,-0.946,0.035,0.909,0.057,0.08432213217020035,0.009199761785566807,0.9064781069755554
+Consumer Price Index Rise 0.6%,0.997,0.117,0.864,0.019,0.5102149248123169,0.37408265471458435,0.11570242792367935
+UPDATE 1-Spain unaware of any delays in J&amp;J COVID vaccine deliveries,0.881,0.077,0.888,0.036,0.05641521140933037,0.15715017914772034,0.786434531211853
+Why American Airlines Stock Is Falling Today,0.0,0.053,0.894,0.053,0.012917958199977875,0.9254721403121948,0.0616099014878273
+"CPI +0.6%: Higher, but Not Scary; JNJ Vax on Hold?",0.998,0.12,0.86,0.019,0.21209309995174408,0.6887418031692505,0.09916505962610245
+The J&amp;J Vaccine Just Got Paused. ‘These Adverse Events Appear to Be Extremely Rare.’,-0.382,0.0,0.874,0.126,0.1297408640384674,0.14799030125141144,0.72226881980896
+EXPLAINER-How worried should we be about blood clots linked to AstraZeneca and J&amp;J vaccines?,0.689,0.047,0.912,0.041,0.03688377887010574,0.08719227463006973,0.8759239315986633
+"Moderna, BioNTech stocks surge after regulators halt use of J&amp;J vaccine",0.527,0.029,0.971,0.0,0.040191542357206345,0.9457381963729858,0.014070320874452591
+Consumer Prices in U.S. Advance by Most in Nearly Nine Years,0.974,0.075,0.883,0.042,0.740654468536377,0.0986555740237236,0.16068993508815765
+White House adviser says J&amp;J pause to have little impact on U.S. vaccination plan,0.482,0.051,0.922,0.027,0.08208312839269638,0.031763989478349686,0.8861529231071472
+J&amp;J says delaying rollout of COVID-19 vaccine in Europe,0.202,0.046,0.928,0.026,0.02957022190093994,0.7229691743850708,0.24746060371398926
+Tech shares rise but Dow under pressure as U.S. pauses Johnson &amp; Johnson COVID vaccine rollout,0.0,0.0,1.0,0.0,0.12074511498212814,0.822702169418335,0.0565526969730854
+Stock market reaction to J&amp;J vaccine pause is ‘pretty modest’: economist,0.0,0.0,1.0,0.0,0.10999126732349396,0.06141768768429756,0.8285910487174988
+"Moderna Rises, Johnson &amp; Johnson Falls After Its Vaccine Pause Dents Stocks",-0.572,0.0,0.928,0.072,0.055647898465394974,0.9202204346656799,0.024131691083312035

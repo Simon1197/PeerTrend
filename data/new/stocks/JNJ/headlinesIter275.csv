@@ -1,0 +1,6 @@
+Titles,Polarity,Positive,Neutral,Negative,Positive_BERT,Negative_BERT,Neutral_BERT
+Super Bowl 2022: Soaring COVID-era ad spots a 'sign of the times' for brands,0.997,0.118,0.878,0.004,0.7129465341567993,0.016019213944673538,0.27103421092033386
+"COVID-19 variants: U.S. 'would be more relaxed’ if vaccination rates were higher, doctor says",0.0,0.0,1.0,0.0,0.2674578130245209,0.017978427931666374,0.71456378698349
+"Omicron cases ‘mirroring where we were with Delta’ over the summer, doctor says",0.153,0.087,0.842,0.071,0.13115356862545013,0.025726888328790665,0.8431195616722107
+CDC Director Dr. Rochelle Walensky ‘cautiously optimistic’ about declining Omicron cases,0.0,0.0,1.0,0.0,0.6599821448326111,0.19883400201797485,0.14118386805057526
+ARWR: New Pulmonary Programs Announced…,0.993,0.059,0.906,0.034,0.6086846590042114,0.009505873546004295,0.3818095028400421

@@ -1,0 +1,4 @@
+Titles,Polarity,Positive,Neutral,Negative,Positive_BERT,Negative_BERT,Neutral_BERT
+Roth IRA Fund Options From Charles Schwab,0.44,0.139,0.861,0.0,0.05376971513032913,0.021236790344119072,0.9249935150146484
+Is Schwab MarketTrack Allocation Equity Portfolio (SWEGX) a Strong Mutual Fund Pick Right Now?,0.966,0.076,0.884,0.04,0.31425654888153076,0.011187847703695297,0.6745555996894836
+Is Schwab Fundamental U.S. Broad Market Index ETF (FNDB) a Strong ETF Right Now?,0.997,0.124,0.859,0.016,0.5718237161636353,0.01654696837067604,0.411629319190979

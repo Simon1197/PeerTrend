@@ -1,0 +1,4 @@
+Titles,Polarity,Positive,Neutral,Negative,Positive_BERT,Negative_BERT,Neutral_BERT
+Biden’s Russian Bond Ban Gives a Jolt to Global Debt Traders,-0.989,0.065,0.832,0.104,0.6169148087501526,0.24180001020431519,0.1412852257490158
+"JPMorgan Chase Files Form 10-K for the Fiscal Year Ended December 31, 2021",0.821,0.052,0.948,0.0,0.020166752859950066,0.038261376321315765,0.9415718913078308
+Analysts Are Downgrading These 10 Stocks,0.999,0.105,0.88,0.015,0.008362896740436554,0.9375030994415283,0.054134003818035126

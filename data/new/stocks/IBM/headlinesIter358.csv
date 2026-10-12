@@ -1,0 +1,5 @@
+Titles,Polarity,Positive,Neutral,Negative,Positive_BERT,Negative_BERT,Neutral_BERT
+One of the Best-Performing Tech Stocks Will Surprise You,0.0,0.0,1.0,0.0,0.5079280734062195,0.02457832731306553,0.46749362349510193
+"Why IBM, Red Hat are ready for the next recession",-0.422,0.0,0.882,0.118,0.10782824456691742,0.011753843165934086,0.8804179430007935
+A Look At The Intrinsic Value Of International Business Machines Corporation (NYSE:IBM),1.0,0.165,0.817,0.018,0.08180943131446838,0.011696122586727142,0.9064944386482239
+Microsoft Goes Aggressive In Its Protest Against Russia's Ukraine Invasion - Read How,0.978,0.135,0.835,0.03,0.045722875744104385,0.18301643431186676,0.7712607383728027

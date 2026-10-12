@@ -1,0 +1,2 @@
+Titles,Polarity,Positive,Neutral,Negative,Positive_BERT,Negative_BERT,Neutral_BERT
+Palantir Stock Is Not a Buy Yet,0.995,0.109,0.871,0.02,0.035403840243816376,0.022383294999599457,0.9422128796577454

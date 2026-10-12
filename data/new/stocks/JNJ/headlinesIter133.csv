@@ -1,0 +1,21 @@
+Titles,Polarity,Positive,Neutral,Negative,Positive_BERT,Negative_BERT,Neutral_BERT
+News on the Move: JNJ recalls spray sunscreen,0.068,0.051,0.889,0.059,0.054118674248456955,0.3213984966278076,0.6244828104972839
+Coronavirus vaccines are a ‘miracle of science’: Doctor,0.0,0.0,1.0,0.0,0.1495034247636795,0.014528968371450901,0.8359676003456116
+J&amp;J and CVS recall select sunscreens due to presence of benzene,0.0,0.0,1.0,0.0,0.011491416022181511,0.9276902079582214,0.06081836670637131
+Johnson &amp; Johnson Faces Class-Action Lawsuit Over Benzene-Tainted Neutrogena and Aveeno Sunscreen Products,-0.477,0.072,0.848,0.081,0.026410359889268875,0.8029419183731079,0.1706477552652359
+"Bronstein, Gewirtz &amp; Grossman, LLC Notifies Shareholders of Johnson &amp; Johnson (JNJ) Investigation",0.512,0.067,0.874,0.059,0.01870526559650898,0.044215526431798935,0.9370792508125305
+Johnson &amp; Johnson Is Recalling Sunscreen. Now the Stock Is Down.,0.259,0.14,0.793,0.067,0.008105352520942688,0.9376272559165955,0.05426735803484917
+"J&amp;J issues spray sunscreen recall, GM warns Bolt EV owners, clinics reject Alzheimer’s drug, Twitter shutting down fleets",-0.34,0.0,0.947,0.053,0.010096050798892975,0.9158881902694702,0.07401571422815323
+"More Than Vaccines: Tonix Programs Address the Spectrum of Covid-19 Problems from Prevention, to Infection to Post-Viral Syndrome",0.992,0.075,0.87,0.054,0.07141510397195816,0.011320354416966438,0.9172645211219788
+U.S. begins shipping 3.2 mln COVID shots to the Philippines -White House,0.971,0.097,0.895,0.008,0.49707889556884766,0.024018891155719757,0.47890225052833557
+UPDATE 1-Vietnam approves Johnson &amp; Johnson's COVID-19 vaccine as daily cases hit record,-0.332,0.066,0.867,0.067,0.9242007732391357,0.03639240935444832,0.039406754076480865
+10 Best Dividend Kings to Buy Now According to Hedge Funds,1.0,0.13,0.847,0.023,0.17219632863998413,0.013216922990977764,0.8145867586135864
+J&amp;J (JNJ) Recalls Some Sunscreens Due to Benzene Presence,0.969,0.088,0.866,0.046,0.008367343805730343,0.9647200107574463,0.026912642642855644
+"Johnson &amp; Johnson Recalls Aveeno, Neutrogena Spray Sunscreens After Finding Benzene Traces",-0.226,0.057,0.882,0.061,0.14085327088832855,0.021954026073217392,0.837192714214325
+UPDATE 1-J&amp;J recalls sunscreens after carcinogen found in some sprays,-0.966,0.033,0.867,0.1,0.016506288200616837,0.9415405988693237,0.04195309430360794
+Netflix. AIG Rise Premarket; Morgan Stanley Falls,0.383,0.044,0.92,0.036,0.037921346724033356,0.07576354593038559,0.886315107345581
+"J&amp;J Slips On Recall Of Aveeno, Neutrogena Spray Sunscreens",-0.909,0.008,0.907,0.085,0.03167391195893288,0.9429746270179749,0.025351442396640778
+"Sunscreen, Netflix, Morgan Stanley, NortonLifeLock - 5 Things You Must Know",0.586,0.11,0.89,0.0,0.03200814127922058,0.022088496014475822,0.9459033608436584
+"Netflix, J&amp;J Sunscreen, Morgan Stanley, NortonLifeLock - 5 Things You Must Know",0.586,0.11,0.89,0.0,0.04038521274924278,0.017058826982975006,0.9425560235977173
+"J&amp;J recalls Aveeno, Neutrogena sunscreens after carcinogen found in some sprays",-0.863,0.034,0.889,0.076,0.14494185149669647,0.044635217636823654,0.8104228973388672
+"J&amp;J recalls Aveeno, Neutrogena sunscreens after carcinogen found in some sprays",-0.863,0.034,0.89,0.076,0.14494185149669647,0.044635217636823654,0.8104228973388672

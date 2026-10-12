@@ -1,0 +1,5 @@
+Titles,Polarity,Positive,Neutral,Negative,Positive_BERT,Negative_BERT,Neutral_BERT
+"Yes, Nvidia Stock is Expensive — But Oppenheimer Says It’s Worth the Price",0.998,0.152,0.82,0.027,0.17476725578308105,0.011170696467161179,0.8140619993209839
+Why Nvidia Stock Cratered on Friday,-0.103,0.086,0.799,0.115,0.014940724708139896,0.9330272078514099,0.05203206092119217
+10 Best Buy-the-Dip Tech Stocks According to Billionaire Ken Fisher,1.0,0.168,0.804,0.028,0.28133678436279297,0.018074646592140198,0.700588583946228
+Opinion: These Will Be the 3 Largest Stocks by 2030,0.0,0.0,1.0,0.0,0.05801837146282196,0.014034424908459187,0.9279471635818481

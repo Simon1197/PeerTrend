@@ -1,0 +1,8 @@
+Titles,Polarity,Positive,Neutral,Negative,Positive_BERT,Negative_BERT,Neutral_BERT
+"Hamilton Capital, LLC Buys Vanguard S&amp;P 500 Value ETF, iShares Core S&amp;P Mid-Cap ETF, ...",0.997,0.074,0.921,0.006,0.1412363052368164,0.011926038190722466,0.8468376994132996
+"Ninepoint Partners LP Buys Crescent Point Energy Corp, Enerplus Corp, iShares iBoxx USD High ...",0.996,0.072,0.914,0.014,0.9018872976303101,0.01361509133130312,0.08449762314558029
+Was The Smart Money Right About GlaxoSmithKline plc (GSK)?,0.999,0.119,0.864,0.018,0.052671242505311966,0.03854179382324219,0.908786952495575
+Prologis sells Palm Beach County warehouses for $41M,0.772,0.143,0.857,0.0,0.0586368702352047,0.012666638940572739,0.9286965131759644
+"WFA of San Diego, LLC Buys Lincoln Electric Holdings Inc, Invesco BulletShares 2024 High Yield ...",0.988,0.049,0.932,0.019,0.41053757071495056,0.010692433454096317,0.5787699818611145
+"DT Investment Partners, LLC Buys BTC iShares Intermediate Government/Credit Bond ET, Amgen Inc, ...",0.995,0.066,0.923,0.011,0.10667484253644943,0.010204006917774677,0.883121132850647
+Was The Smart Money Right About Prologis Inc (PLD)?,0.998,0.118,0.857,0.025,0.061820387840270996,0.027931826189160347,0.910247802734375

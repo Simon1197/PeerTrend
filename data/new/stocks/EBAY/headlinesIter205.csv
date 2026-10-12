@@ -1,0 +1,10 @@
+Titles,Polarity,Positive,Neutral,Negative,Positive_BERT,Negative_BERT,Neutral_BERT
+"Investors Book Profits Late; Q3 Reports for Ford, eBay, Teladoc",0.996,0.146,0.815,0.039,0.08439820259809494,0.5673136115074158,0.3482881784439087
+EBay Stock Slips as Earnings Top Forecasts and Guidance Falls Short,-0.262,0.146,0.659,0.195,0.008520909585058689,0.9662618637084961,0.02521725930273533
+Ebay slides on guidance despite earnings beat,0.0,0.0,1.0,0.0,0.016040949150919914,0.9580097198486328,0.02594935894012451
+"Dow Jones Futures: Stock Market Rally Fizzles Again Despite Google, Microsoft, Tesla; Ford Leads 6 Earnings Movers",-0.298,0.0,0.833,0.167,0.288588285446167,0.5927359461784363,0.1186758279800415
+EBay Slides After Disappointing Forecast for Holiday Sales,0.988,0.124,0.831,0.045,0.01644386537373066,0.9561757445335388,0.027380507439374924
+"EBay earnings beat expectations, but forecast underwhelms",0.747,0.196,0.804,0.0,0.8112419843673706,0.16531461477279663,0.02344338595867157
+eBay Inc. Reports Better Than Expected Third Quarter 2021 Results,1.0,0.098,0.875,0.028,0.8333205580711365,0.14482682943344116,0.021852608770132065
+5 Stocks Insiders Are Selling,0.994,0.107,0.883,0.009,0.026935148984193802,0.08234438300132751,0.8907204866409302
+Shift in Strategy Will Hurt ContextLogic Stock in the Short Run,0.998,0.136,0.809,0.055,0.01842229813337326,0.9452683329582214,0.0363093800842762

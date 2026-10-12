@@ -1,0 +1,4 @@
+Titles,Polarity,Positive,Neutral,Negative,Positive_BERT,Negative_BERT,Neutral_BERT
+Nasdaq Announces 2021 Annual Meeting of Shareholders,0.917,0.077,0.923,0.0,0.020874999463558197,0.07892255485057831,0.9002023935317993
+Nasdaq Announces 2021 Annual Meeting of Shareholders,0.917,0.063,0.937,0.0,0.020874999463558197,0.07892255485057831,0.9002023935317993
+Boards Are Adding More Women and Minorities Ahead of Nasdaq Rule,0.983,0.071,0.881,0.048,0.13809293508529663,0.01935080997645855,0.8425562381744385

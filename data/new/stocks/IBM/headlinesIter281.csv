@@ -1,0 +1,5 @@
+Titles,Polarity,Positive,Neutral,Negative,Positive_BERT,Negative_BERT,Neutral_BERT
+International Business Machine’s Outperformance Is Poised to Continue,0.999,0.15,0.838,0.012,0.9360524415969849,0.04022636637091637,0.023721162229776382
+IBM launches 2-year global pro bono environmental program for non-profits,0.998,0.163,0.82,0.017,0.6249116659164429,0.011287896893918514,0.36380040645599365
+Alta Fox Capital Management Nominates Five Highly Qualified and Independent Candidates for Election to Hasbro’s Board of Directors,1.0,0.164,0.798,0.037,0.5597738027572632,0.01572403870522976,0.4245021939277649
+IBM spinoff Kyndryl signs 'beachhead' networking deal with Nokia,0.934,0.07,0.917,0.013,0.603408932685852,0.011644267477095127,0.38494673371315

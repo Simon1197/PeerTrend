@@ -1,0 +1,8 @@
+Titles,Polarity,Positive,Neutral,Negative,Positive_BERT,Negative_BERT,Neutral_BERT
+Analysts Estimate JPMorgan Chase &amp; Co. (JPM) to Report a Decline in Earnings: What to Look Out for,0.998,0.148,0.797,0.055,0.011284622363746166,0.9574295282363892,0.03128586336970329
+U.S. Stock Futures Little Changed After Hawkish FOMC Minutes,0.268,0.086,0.834,0.08,0.12939247488975525,0.7123054265975952,0.1583021581172943
+Russia to make dollar bond payments in roubles after US blockade,0.44,0.221,0.691,0.088,0.10156423598527908,0.014611286111176014,0.8838244676589966
+Russia Skirts Nearer Default After Dollar Bond Payment Blocked,-0.962,0.046,0.863,0.091,0.09860994666814804,0.7804591655731201,0.12093087285757065
+Jamie Dimon's Greek Foray Offers JPMorgan a Gateway to Europe,-0.743,0.041,0.91,0.049,0.6439425945281982,0.007582864258438349,0.34847453236579895
+"HSBC, JPMorgan lead global banks into metaverse with gaming, immersive experiences as consumer preferences shift",0.99,0.064,0.918,0.018,0.16720758378505707,0.010263853706419468,0.8225284814834595
+JPMorgan Chase Notches an Amazon Win,0.93,0.241,0.691,0.068,0.7550500631332397,0.08059319853782654,0.16435666382312775

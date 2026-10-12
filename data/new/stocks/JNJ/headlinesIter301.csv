@@ -1,0 +1,4 @@
+Titles,Polarity,Positive,Neutral,Negative,Positive_BERT,Negative_BERT,Neutral_BERT
+What's in Store for J&amp;J's (JNJ) Segments &amp; Pipeline in 2022?,0.997,0.126,0.854,0.02,0.05502191558480263,0.015440628863871098,0.9295374751091003
+10 Dividend Aristocrats Hedge Funds Love,0.999,0.118,0.878,0.004,0.03176401928067207,0.035278186202049255,0.9329578280448914
+7 Stagflation Stocks to Buy to Combat Slow Growth and Inflation,0.998,0.132,0.773,0.095,0.12844498455524445,0.02100534923374653,0.8505496382713318

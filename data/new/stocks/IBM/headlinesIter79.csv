@@ -1,0 +1,10 @@
+Titles,Polarity,Positive,Neutral,Negative,Positive_BERT,Negative_BERT,Neutral_BERT
+"Tech Stocks' Apr 28 Earnings Roster: FB, SHOP, NOW, TYL &amp; PTC",0.999,0.148,0.819,0.032,0.03323600813746452,0.042298540472984314,0.9244654774665833
+"Tech Stocks' Apr 28 Earnings Roster: FB, SHOP, NOW, TYL &amp; PTC",0.999,0.148,0.819,0.032,0.03323600813746452,0.042298540472984314,0.9244654774665833
+"IBM lifts quarterly dividend by a penny, as yield increases to more than triple the S&amp;P 500",0.875,0.075,0.925,0.0,0.9430989623069763,0.02762395143508911,0.02927699312567711
+IBM Launches Advanced Storage Solutions Designed to Simplify Data Accessibility &amp; Availability Across Hybrid Clouds,0.998,0.092,0.889,0.019,0.8714429140090942,0.007710600271821022,0.12084649503231049
+IBM Board Approves Increase in Quarterly Cash Dividend for the 26th Consecutive Year,0.92,0.125,0.875,0.0,0.9312320351600647,0.026512157171964645,0.04225579649209976
+"The Zacks Analyst Blog Highlights: Lam Research, ASML Holding, Plexus Corp and CACI International",1.0,0.144,0.813,0.042,0.02878735587000847,0.0203066635876894,0.950905978679657
+"The Zacks Analyst Blog Highlights: Lam Research, ASML Holding, Plexus Corp and CACI International",1.0,0.144,0.813,0.042,0.02878735587000847,0.0203066635876894,0.950905978679657
+Fortune and IBM Watson Health Recognize Top-Performing U.S. Hospitals and Health Systems,1.0,0.134,0.85,0.015,0.8685444593429565,0.01950730010867119,0.11194829642772675
+HCL Technologies and IBM Collaborate to Modernize Security Operations,0.998,0.16,0.805,0.035,0.7287020087242126,0.007918664254248142,0.26337936520576477

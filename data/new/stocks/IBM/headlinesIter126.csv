@@ -1,0 +1,5 @@
+Titles,Polarity,Positive,Neutral,Negative,Positive_BERT,Negative_BERT,Neutral_BERT
+IBM Stock Is Falling. What’s Behind the Downward Move.,0.0,0.0,1.0,0.0,0.011877006851136684,0.9164139032363892,0.07170911878347397
+Tuesday’s Pre-Market: Here’s What You Need to Know Before the Market Opens,0.987,0.086,0.893,0.021,0.029110008850693703,0.029605919495224953,0.9412840604782104
+"Zacks Industry Outlook Highlights: International Business Machines, ZoomInfo, Hewlett Packard and NCR Corp",1.0,0.135,0.843,0.022,0.05003828555345535,0.0180027037858963,0.9319590330123901
+IBM Shares Fall 5% as President Steps Down,0.99,0.141,0.845,0.014,0.007887089625000954,0.9610902667045593,0.03102273866534233

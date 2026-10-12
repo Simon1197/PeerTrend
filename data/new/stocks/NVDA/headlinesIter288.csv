@@ -1,0 +1,12 @@
+Titles,Polarity,Positive,Neutral,Negative,Positive_BERT,Negative_BERT,Neutral_BERT
+Dow Jones Futures: Fed Chief Powell On Tap As Market Starts To Doubt Rate Hikes Amid Russia's Ukraine Invasion,0.0,0.0,1.0,0.0,0.06594964861869812,0.6585768461227417,0.2754735052585602
+"Dow Jones Futures: Stocks Fall, Oil Spikes Amid Russia's Ukraine Invasion; Fed Chief Powell On Tap",-0.572,0.0,0.837,0.163,0.014494028873741627,0.8926690220832825,0.09283692389726639
+Apple pauses all product sales in Russia,0.0,0.0,1.0,0.0,0.018870029598474503,0.5346531271934509,0.44647690653800964
+"NVIDIA Announces Cyber Attack, Leak of Company Information",-0.318,0.119,0.697,0.184,0.0113524179905653,0.8869199752807617,0.10172760486602783
+"Nvidia Suffers Leak of Company, Employee Information in Cyberattack",-0.318,0.119,0.697,0.184,0.009694899432361126,0.9433882236480713,0.04691691696643829
+"HP CEO Enrique Lores on big earnings beat, stopping Russia shipments",-0.296,0.0,0.947,0.053,0.7868941426277161,0.06090296059846878,0.15220285952091217
+7 Metaverse Stocks to Make a Move on Right Now,0.999,0.082,0.893,0.025,0.04164106398820877,0.030104119330644608,0.9282547831535339
+Nvidia calls in authorities after hackers steal workers' log-ins and leak them online,0.97,0.1,0.842,0.059,0.009166989475488663,0.95749831199646,0.0333346351981163
+"Nvidia says employee, company information leaked online after cyber attack",-0.249,0.06,0.874,0.066,0.017536476254463196,0.6240039467811584,0.35845959186553955
+"CORRECTED-Nvidia says employee, company information leaked online after cyber attack",-0.249,0.061,0.872,0.067,0.012331653386354446,0.8910133242607117,0.09665502607822418
+"Target, Chevron Rise Premarket; Zoom, Lucid Fall",0.477,0.058,0.894,0.049,0.09800026565790176,0.013898232951760292,0.8881015181541443

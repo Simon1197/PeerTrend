@@ -1,0 +1,5 @@
+Titles,Polarity,Positive,Neutral,Negative,Positive_BERT,Negative_BERT,Neutral_BERT
+"AmericaFirst Defensive Growth Fund Buys HCA Healthcare Inc, Bio-Rad Laboratories Inc, Pfizer ...",0.999,0.142,0.853,0.005,0.14881029725074768,0.012898088432848454,0.838291585445404
+"Hedge Funds Are Selling Bio-Rad Laboratories, Inc. (BIO)",0.995,0.085,0.895,0.02,0.03669919818639755,0.061860330402851105,0.901440441608429
+Is Bio-Rad Laboratories (BIO) Stock Outpacing Its Medical Peers This Year?,0.996,0.135,0.842,0.023,0.511430025100708,0.030271491035819054,0.4582984447479248
+"Zacks Industry Outlook Highlights: Abbott Lab, Bio-Rad Lab and Hill-Rom Holdings",1.0,0.144,0.833,0.023,0.050599221140146255,0.01785510964691639,0.9315456748008728

@@ -1,0 +1,5 @@
+Titles,Polarity,Positive,Neutral,Negative,Positive_BERT,Negative_BERT,Neutral_BERT
+Agilent (A) to Provide Genomics Innovation Via New Tie-Ups,0.998,0.168,0.819,0.013,0.4597378671169281,0.006762177683413029,0.5334999561309814
+"If You Invested $1,000 in Nvidia in 2015, This Is How Much You Would Have Today",0.937,0.165,0.821,0.014,0.0477629192173481,0.01971547119319439,0.9325215816497803
+Advanced Micro Devices Stock’s Overlooked Upside: The Metaverse,0.995,0.101,0.889,0.01,0.2153439223766327,0.09487451612949371,0.6897814869880676
+Nvidia Stock Still Looks Fairly Valued as It Shows Signs of Breaking Out,0.994,0.112,0.865,0.023,0.9385404586791992,0.02997424639761448,0.03148529306054115

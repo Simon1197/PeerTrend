@@ -1,0 +1,5 @@
+Titles,Polarity,Positive,Neutral,Negative,Positive_BERT,Negative_BERT,Neutral_BERT
+IBM (IBM) Gains But Lags Market: What You Should Know,0.994,0.113,0.871,0.016,0.13219471275806427,0.03608955442905426,0.8317157030105591
+SHAREHOLDER ALERT: Pomerantz Law Firm Investigates Claims On Behalf of Investors International Business Machines Corporation - IBM,0.892,0.079,0.878,0.043,0.029136141762137413,0.11829051375389099,0.8525733351707458
+Davos 2022: 3 themes being discussed among power brokers,0.96,0.064,0.897,0.039,0.07297331839799881,0.012810725718736649,0.9142159819602966
+IBM and MBZUAI join forces to advance AI research with new center of excellence,0.999,0.17,0.822,0.008,0.8088295459747314,0.00831922423094511,0.18285128474235535

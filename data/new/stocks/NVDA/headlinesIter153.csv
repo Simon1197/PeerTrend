@@ -1,0 +1,10 @@
+Titles,Polarity,Positive,Neutral,Negative,Positive_BERT,Negative_BERT,Neutral_BERT
+Micron Stock Downgraded; Semiconductor Stocks Fall As Sentiment Turns,0.0,0.0,1.0,0.0,0.012830319814383984,0.966934323310852,0.02023538388311863
+"Micron Stock Downgraded, Semiconductor Stocks Fall As Sentiment Turns",0.0,0.0,1.0,0.0,0.0123489024117589,0.965579628944397,0.022071458399295807
+10 Penny Stocks Redditors are Buying in August,0.999,0.088,0.896,0.017,0.07740367949008942,0.02291147969663143,0.8996847867965698
+NVIDIA Founder and CEO Jensen Huang to Receive Semiconductor Industry's Top Honor,0.999,0.165,0.83,0.006,0.6588494181632996,0.010271471925079823,0.33087900280952454
+Dow Jones Falls As Jobless Claims Drop; Tesla Rival Nio Slides On Earnings,-0.103,0.075,0.833,0.091,0.015359749086201191,0.9648457169532776,0.019794540479779243
+Dow Jones Falls Despite Declining Jobless Claims; Tesla Rival Nio Slides On Earnings,-0.103,0.075,0.833,0.091,0.023916851729154587,0.9625489115715027,0.013534223660826683
+Dow Jones Drops Despite Declining Jobless Claims; Tesla Rival Nio Slides On Earnings,-0.103,0.075,0.833,0.091,0.024460505694150925,0.9614891409873962,0.014050371944904327
+"Dow Jones Today, Stocks Fade After Jobs, Price Reports; Palantir, Organon Surge On Earnings; 5 Breakout-Ready Leaders",-0.296,0.0,0.891,0.109,0.4791913628578186,0.1420503407716751,0.3787582516670227
+"Dow Jones Today, Futures Mixed After Jobs, Price Reports; Palantir, Celsius, eBay Earnings; 5 Breakout-Ready Leaders",0.0,0.0,1.0,0.0,0.5108281373977661,0.2059941589832306,0.2831777334213257

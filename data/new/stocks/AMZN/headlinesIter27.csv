@@ -1,0 +1,9 @@
+Titles,Polarity,Positive,Neutral,Negative,Positive_BERT,Negative_BERT,Neutral_BERT
+Podz app helps consumers discover podcasts via a newsfeed,0.998,0.089,0.9,0.011,0.08757323771715164,0.011326152831315994,0.9011006355285645
+Climate change will cause industry disruptions at ‘unprecedented rate’: Gro Intelligence CEO,0.927,0.072,0.895,0.034,0.03954186290502548,0.24879993498325348,0.7116581797599792
+Climate change will cause industry disruptions at ‘unprecedented rate’: Gro Intelligence CEO,0.927,0.072,0.895,0.034,0.03954186290502548,0.24879993498325348,0.7116581797599792
+Amazon-Backed Rivian Plans Electric-Vehicle Plant in Europe,0.957,0.057,0.935,0.008,0.15364886820316315,0.007669440004974604,0.8386817574501038
+Amazon-Backed Rivian Plans Electric-Vehicle Plant in Europe,0.957,0.057,0.935,0.008,0.15364886820316315,0.007669440004974604,0.8386817574501038
+15 Fastest-Growing Software Companies,1.0,0.131,0.85,0.019,0.33079859614372253,0.02219572849571705,0.6470056176185608
+15 Fastest-Growing Software Companies,1.0,0.131,0.85,0.019,0.33079859614372253,0.02219572849571705,0.6470056176185608
+"UPDATE 2-Amazon takes battle with Future Group to India's top court, fearing ""irreparable harm""",0.842,0.14,0.771,0.089,0.02528246119618416,0.9273826479911804,0.04733484238386154

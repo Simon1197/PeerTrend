@@ -1,0 +1,3 @@
+Titles,Polarity,Positive,Neutral,Negative,Positive_BERT,Negative_BERT,Neutral_BERT
+Jim Simons' Firm's Top Trades of the 4th Quarter,0.999,0.148,0.802,0.05,0.09136132150888443,0.03096213936805725,0.8776765465736389
+"With Earnings Due, IBD 50 Stock With 107% Growth Steps Up To Buy Zone",0.778,0.262,0.738,0.0,0.8161799907684326,0.011209201067686081,0.172610804438591

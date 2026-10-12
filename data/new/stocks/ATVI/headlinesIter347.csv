@@ -1,0 +1,14 @@
+Titles,Polarity,Positive,Neutral,Negative,Positive_BERT,Negative_BERT,Neutral_BERT
+"Quality assurance workers at Activision Blizzard subsidiary unionize, a first at a major U.S. gaming company",0.899,0.07,0.876,0.054,0.0719413086771965,0.8630937933921814,0.0649648904800415
+Activision Blizzard Employees Win Union Vote,0.422,0.073,0.884,0.044,0.2233736515045166,0.43466275930404663,0.34196358919143677
+Workers at Activision Blizzard-owned game publisher vote to unionize,0.637,0.191,0.809,0.0,0.015401630662381649,0.9169362783432007,0.0676620677113533
+Activision Union Gets Legal Recognition in Gaming First,0.965,0.089,0.853,0.057,0.8366060853004456,0.008133966475725174,0.15525998175144196
+UPDATE 1-Workers at 'Call of Duty' creator Activision Blizzard vote to join union,0.995,0.129,0.85,0.021,0.10161537677049637,0.18730202317237854,0.7110825777053833
+Workers at 'Call of Duty' creator Activision Blizzard vote to join union,0.995,0.128,0.852,0.021,0.051676664501428604,0.14063484966754913,0.8076884746551514
+Workers at 'Call of Duty' creator Activision Blizzard vote to join union,0.982,0.113,0.882,0.005,0.051676664501428604,0.14063484966754913,0.8076884746551514
+"UPDATE 2-Videogame publisher Activision illegally threatened staff, U.S. agency says",0.861,0.071,0.887,0.042,0.009697897359728813,0.9551239013671875,0.03517814353108406
+"Videogame publisher Activision illegally threatened staff, U.S. agency says",0.821,0.073,0.875,0.052,0.008946540765464306,0.9420619010925293,0.04899151995778084
+"Activision Illegally Threatened Staff, Labor Officials Find",-0.891,0.054,0.875,0.07,0.008236803114414215,0.9605034589767456,0.031259629875421524
+Electronic Arts Stock Jumps On Report of Takeover Interest In FIFA Video Game Maker,-0.402,0.0,0.903,0.097,0.21099413931369781,0.4901495575904846,0.298856258392334
+Billionaire George Soros is Selling These 10 Stocks in 2022,0.999,0.099,0.88,0.021,0.026456644758582115,0.020838400349020958,0.9527049660682678
+EA Stock Rises on Reports the Videogame Maker is Pursuing a Sale or Merger,0.092,0.055,0.908,0.037,0.11330891400575638,0.8066183924674988,0.08007271587848663

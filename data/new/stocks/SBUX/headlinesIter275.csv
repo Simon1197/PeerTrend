@@ -1,0 +1,11 @@
+Titles,Polarity,Positive,Neutral,Negative,Positive_BERT,Negative_BERT,Neutral_BERT
+Yum Brands CEO on Dolly Parton's big Taco Bell request: Tune into Super Bowl,0.995,0.138,0.839,0.023,0.06440775096416473,0.021839497610926628,0.9137527942657471
+"Labor challenges ‘aren’t as prevalent outside the U.S.,’ Yum! Brands CEO says",0.636,0.158,0.842,0.0,0.048301439732313156,0.6042559146881104,0.347442626953125
+Chipotle CFO: ‘We’ve never had resistance when we raise prices’,0.0,0.0,1.0,0.0,0.8091366291046143,0.016929244622588158,0.17393413186073303
+Starbucks Fires 7 Employees Who Appeared In Unionization Interview,0.0,0.0,1.0,0.0,0.010817752219736576,0.8757087588310242,0.11347344517707825
+Chipotle joins Starbucks and McDonald’s in raising prices,0.25,0.093,0.852,0.056,0.5220728516578674,0.013947974890470505,0.46397921442985535
+Starbucks Corporation -- Moody's assigns Baa1 to Starbucks' proposed $1.5 billion notes offering,0.999,0.109,0.843,0.048,0.2575525641441345,0.01481378823518753,0.7276337146759033
+Here comes a Chipotle to your small town,0.984,0.088,0.897,0.016,0.11291790753602982,0.05451788380742073,0.8325641751289368
+Chipotle Soars as Strong 4Q Shows Its Pricing Power,0.91,0.112,0.834,0.054,0.9456689953804016,0.01708952710032463,0.03724141791462898
+"Starbucks, fired Memphis workers trade accusations amid bitter union fight",-0.982,0.044,0.868,0.089,0.01458778791129589,0.9594521522521973,0.025960110127925873
+"Starbucks Illegally Fired Seven Activists, Union Says in Complaint",-0.993,0.061,0.789,0.15,0.008016541600227356,0.9649767875671387,0.027006687596440315

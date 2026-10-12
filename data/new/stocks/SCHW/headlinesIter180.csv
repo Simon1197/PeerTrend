@@ -1,0 +1,2 @@
+Titles,Polarity,Positive,Neutral,Negative,Positive_BERT,Negative_BERT,Neutral_BERT
+Mitsubishi (MUFG) U.S. Arm Gets OCC's Cease-and-Desist Order,0.996,0.133,0.823,0.044,0.2204166054725647,0.034939151257276535,0.7446442246437073

@@ -1,0 +1,4 @@
+Titles,Polarity,Positive,Neutral,Negative,Positive_BERT,Negative_BERT,Neutral_BERT
+Has Starbucks (SBUX) Outpaced Other Retail-Wholesale Stocks This Year?,0.988,0.111,0.874,0.015,0.8992627263069153,0.06829020380973816,0.03244701027870178
+Has Starbucks (SBUX) Outpaced Other Retail-Wholesale Stocks This Year?,0.988,0.111,0.874,0.015,0.8992627263069153,0.06829020380973816,0.03244701027870178
+Is AstraZeneca plc (AZN) Stock A Buy Here?,0.997,0.093,0.902,0.006,0.06898012012243271,0.017308957874774933,0.91371089220047

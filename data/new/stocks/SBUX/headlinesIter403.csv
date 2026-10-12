@@ -1,0 +1,5 @@
+Titles,Polarity,Positive,Neutral,Negative,Positive_BERT,Negative_BERT,Neutral_BERT
+Trader Joe’s Employees at Minneapolis Store Vote for Union,0.976,0.109,0.84,0.051,0.07875869423151016,0.19729435443878174,0.7239469885826111
+10 EV Stocks that Will Benefit from Climate Change Bill 2022,1.0,0.131,0.847,0.022,0.3056720197200775,0.007799731567502022,0.6865282654762268
+A 33-year-old who worked at Starbucks for 13 years got fired over a month-old violation. It led to a union walkout and a viral video that has racked up 21 million views on TikTok,-0.915,0.04,0.903,0.057,0.012227087281644344,0.9459843635559082,0.041788551956415176
+Starbucks Has Faced Union Strikes in 17 States Amid Wage Disputes,-0.637,0.0,0.802,0.198,0.016479527577757835,0.9553599953651428,0.028160443529486656

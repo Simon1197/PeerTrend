@@ -1,0 +1,15 @@
+Titles,Polarity,Positive,Neutral,Negative,Positive_BERT,Negative_BERT,Neutral_BERT
+Drugmaker Galapagos names former J&amp;J exec Paul Stoffels as CEO,0.962,0.11,0.89,0.0,0.02822725661098957,0.06322059035301208,0.9085522294044495
+Drugmaker Galapagos names former J&amp;J exec Paul Stoffels as CEO,0.962,0.109,0.891,0.0,0.02822725661098957,0.06322059035301208,0.9085522294044495
+"Tcw Group Inc Buys Nike Inc, Twilio Inc, Roblox Corp, Sells Splunk Inc, Schlumberger, Zimmer ...",0.997,0.058,0.939,0.003,0.06472540646791458,0.015995273366570473,0.9192793369293213
+"Landmark Financial Advisors, LLC Buys Vanguard FTSE Developed Markets ETF, Vanguard FTSE ...",0.997,0.084,0.912,0.004,0.0944676473736763,0.011594514362514019,0.8939378261566162
+"Polaris Wealth Advisory Group, LLC Buys iShares 7-10 Year Treasury Bond ETF, PulteGroup Inc, ...",0.999,0.107,0.886,0.007,0.129168301820755,0.011194099672138691,0.8596375584602356
+UPDATE 1-Most U.S. local governments opt to join $26 bln opioid settlement,-0.859,0.058,0.87,0.072,0.47829490900039673,0.04859428107738495,0.47311076521873474
+Most U.S. local governments opt to join $26 bln opioid settlement,-0.705,0.056,0.884,0.06,0.16818490624427795,0.024020234122872353,0.8077948689460754
+"'We have critical nursing shortages across the country,' doctor warns",-0.273,0.061,0.827,0.112,0.01680339127779007,0.9566280245780945,0.026568513363599777
+"Childress Capital Advisors, Llc Buys Fidelity Blue Chip Growth ETF, Vanguard Mid-Cap ETF, ...",0.995,0.057,0.939,0.004,0.11708369851112366,0.010369395837187767,0.8725468516349792
+"The pandemic will end, but the virus isn't going away: Gregory Zuckerman",-0.942,0.063,0.843,0.094,0.04039605334401131,0.06760982424020767,0.8919941186904907
+"Company News for Jan 26, 2022",0.988,0.235,0.735,0.03,0.020609181374311447,0.0590791329741478,0.920311689376831
+"ACR Alpine Capital Research, LLC Buys Johnson &amp; Johnson, VMware Inc, IAC/InterActiveCorp, Sells",0.986,0.08,0.912,0.008,0.046911805868148804,0.014387723989784718,0.9387004375457764
+2 Top Dividend Kings to Buy for the Long Haul,0.527,0.15,0.85,0.0,0.16453805565834045,0.01698574423789978,0.818476140499115
+2 Charts That Show Why Investors Might Be More Conservative in 2022,0.8,0.168,0.803,0.028,0.12633371353149414,0.03675749897956848,0.8369088172912598

@@ -1,0 +1,7 @@
+Titles,Polarity,Positive,Neutral,Negative,Positive_BERT,Negative_BERT,Neutral_BERT
+‘People are very excited to return’ to live concerts: Bethel Woods CEO,0.0,0.0,1.0,0.0,0.1826949119567871,0.012654297053813934,0.8046507239341736
+‘People are very excited to return’ to live concerts: Bethel Woods CEO,0.999,0.136,0.841,0.024,0.1826949119567871,0.012654297053813934,0.8046507239341736
+15 Fastest Growing E-Commerce Companies in 2020,0.999,0.111,0.874,0.015,0.44842061400413513,0.020852627232670784,0.5307267308235168
+eBay Cuts Listing Time in Half for Trading Card Sellers with New Feature Coming April 2021,0.998,0.114,0.875,0.011,0.06116549298167229,0.35074737668037415,0.5880870819091797
+eBay Announces Expiration and Results of Tender Offer for Any and All of its 2.60% Notes due 2022,0.986,0.076,0.905,0.019,0.020983517169952393,0.0610499270260334,0.9179665446281433
+Deconstructing MercadoLibre's Business Model,-0.296,0.04,0.889,0.071,0.05950426310300827,0.028424641117453575,0.9120711088180542

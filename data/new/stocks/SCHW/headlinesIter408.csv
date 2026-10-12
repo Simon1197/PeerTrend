@@ -1,0 +1,6 @@
+Titles,Polarity,Positive,Neutral,Negative,Positive_BERT,Negative_BERT,Neutral_BERT
+Retiree Wins $800K Arbitration Award Over Apple Options Strategy,0.527,0.146,0.781,0.074,0.8052785992622375,0.09618455916643143,0.09853681921958923
+LPL Financial's (LPLA) July Metrics Up on Robust Markets,0.993,0.11,0.887,0.004,0.9481278657913208,0.022132478654384613,0.029739612713456154
+The Case For and Against Investing in Crypto ETFs,0.0,0.0,1.0,0.0,0.07849348336458206,0.019036361947655678,0.9024701714515686
+"The Zacks Analyst Blog Highlights Schwab U.S. Dividend Equity ETF, Vanguard High Dividend Yield ETF, iShares Core High Dividend ETF, iShares Core Dividend Growth ETF and iShares Select Dividend ETF",0.997,0.115,0.837,0.048,0.11965669691562653,0.012818110175430775,0.8675252199172974
+What’s All the Fuss About Direct Indexing?,1.0,0.179,0.793,0.028,0.026860181242227554,0.11384309828281403,0.8592967391014099

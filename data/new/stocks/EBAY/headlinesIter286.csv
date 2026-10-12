@@ -1,0 +1,4 @@
+Titles,Polarity,Positive,Neutral,Negative,Positive_BERT,Negative_BERT,Neutral_BERT
+10 Companies That Topped Profit Expectations,0.998,0.111,0.877,0.013,0.5348323583602905,0.06532981991767883,0.3998378813266754
+"Etsy CEO talks earnings, raising seller fees, and advertising to men",0.477,0.107,0.893,0.0,0.15111860632896423,0.010517087765038013,0.83836430311203
+These 10 Companies Just Increased Their Dividends By Over 10%,1.0,0.146,0.833,0.021,0.9040732383728027,0.013220256194472313,0.0827064961194992

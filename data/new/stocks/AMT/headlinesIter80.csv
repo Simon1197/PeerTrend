@@ -1,0 +1,3 @@
+Titles,Polarity,Positive,Neutral,Negative,Positive_BERT,Negative_BERT,Neutral_BERT
+Should You Buy American Tower (AMT) Ahead of Earnings?,0.997,0.163,0.837,0.0,0.054421599954366684,0.017503218725323677,0.9280751943588257
+REITs: the Perfect Investment Asset for Biden’s Tax Plans?,-0.382,0.019,0.931,0.049,0.13723182678222656,0.011851781979203224,0.8509163856506348

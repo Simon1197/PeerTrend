@@ -1,0 +1,14 @@
+Titles,Polarity,Positive,Neutral,Negative,Positive_BERT,Negative_BERT,Neutral_BERT
+U.S. FDA agrees to extend J&amp;J COVID-19 vaccine's shelf-life to 6 months,0.44,0.037,0.963,0.0,0.8602491021156311,0.01621885783970356,0.12353206425905228
+Judge to Consider Blocking J&amp;J from Giving Talc Claims to Unit,0.861,0.091,0.829,0.081,0.027897033840417862,0.4499777853488922,0.522125244140625
+UPDATE 1-U.S. House panel seeks J&amp;J documents on baby powder bankruptcy plans,-0.976,0.039,0.868,0.093,0.028272973373532295,0.33889240026474,0.6328346729278564
+"Pfizer authorizes $1 billion for oral COVID-19 treatment, CEO says",0.354,0.053,0.892,0.054,0.49572646617889404,0.011010691523551941,0.49326279759407043
+U.S. House subcommittee asks J&amp;J for info on baby powder bankruptcy plans - letter,-0.985,0.015,0.856,0.13,0.017827680334448814,0.07000143826007843,0.9121708869934082
+Covid-19 vaccine booster shots will become a reality: Doctor,-0.637,0.0,0.816,0.184,0.06409867107868195,0.01565750315785408,0.9202438592910767
+Ripple effects of the CDC indoor mask guidance,0.0,0.0,1.0,0.0,0.04045234993100166,0.3225155770778656,0.6370320916175842
+WHO Is Currently Not In Favor Of COVID Booster Shots Citing Lack Of Data: CNBC,-0.163,0.03,0.932,0.037,0.04243840277194977,0.2054000049829483,0.7521615624427795
+Mega Caps Could Lead the S&amp;P 500 Higher,0.0,0.0,1.0,0.0,0.5124828219413757,0.3360585868358612,0.15145863592624664
+Why Johnson &amp; Johnson (JNJ) is a Great Dividend Stock Right Now,0.995,0.149,0.842,0.009,0.22652007639408112,0.010033806785941124,0.7634460926055908
+Zimbabwe approves J&amp;J COVID-19 vaccine for emergency use,0.34,0.034,0.945,0.021,0.6852157711982727,0.013886709697544575,0.3008975386619568
+Legal wrangles hold up U.S. vaccine donations to India,0.502,0.054,0.919,0.027,0.03490929305553436,0.8288198113441467,0.1362709105014801
+"UPDATE 1-Guatemala renegotiates Sputnik V contract to receive 8 mln doses, says president",-0.55,0.016,0.948,0.036,0.9258602857589722,0.020799167454242706,0.05334045737981796

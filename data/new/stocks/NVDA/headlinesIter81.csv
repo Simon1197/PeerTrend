@@ -1,0 +1,14 @@
+Titles,Polarity,Positive,Neutral,Negative,Positive_BERT,Negative_BERT,Neutral_BERT
+AMD CEO Lisa Su: 'This is a very unique time in the semiconductor market',0.979,0.089,0.888,0.024,0.8609684705734253,0.011690234765410423,0.12734119594097137
+"Dow Rallies, Tech Stocks Slide As Apple Breakout Fades; Tesla Skids Again, While Nio, Twitter Set To Report",0.0,0.0,1.0,0.0,0.026526600122451782,0.879589855670929,0.09388358891010284
+"Dow, Tech Stocks Slide As Apple Breakout Fades; Tesla Skids Again, While Nio, Twitter Set To Report",0.0,0.0,1.0,0.0,0.016067182645201683,0.921912670135498,0.0620202012360096
+Is NVIDIA a Buy?,0.965,0.266,0.701,0.033,0.05045448616147041,0.028055233880877495,0.9214902520179749
+"Stock Picks: Google, Facebook, Nvidia Reveal 7 Telltale Traits Of Top Stocks To Buy",0.893,0.3,0.7,0.0,0.12699422240257263,0.018363812938332558,0.8546419143676758
+"Dow Rallies As Apple Breaks Out On Blowout Earnings; Facebook Surges, While Nio, Twitter Set To Report",0.0,0.0,1.0,0.0,0.5303390622138977,0.11061392724514008,0.35904696583747864
+Why Cloudflare and NVIDIA Are Bringing AI to the Edge,0.848,0.13,0.87,0.0,0.09234555810689926,0.012169147841632366,0.8954852819442749
+"Logitech (LOGI) Beats on Q4 Earnings, Raises FY22 Outlook",0.997,0.096,0.89,0.013,0.8218457698822021,0.04993486776947975,0.12821929156780243
+Alphawave founders set for $2bn payday in London float,-0.856,0.039,0.909,0.051,0.10749504715204239,0.011498172767460346,0.8810067772865295
+"The Zacks Analyst Blog Highlights: NVIDIA, Booking Holdings, Altria Group, Moderna and Phillips 66",0.998,0.13,0.849,0.021,0.02824528142809868,0.02628512866795063,0.9454695582389832
+"The Zacks Analyst Blog Highlights: NVIDIA, Booking Holdings, Altria Group, Moderna and Phillips 66",0.998,0.128,0.851,0.021,0.02824528142809868,0.02628512866795063,0.9454695582389832
+Semiconductor Watchlist: AMD Is Dominating the Semiconductors,0.0,0.0,1.0,0.0,0.15191741287708282,0.01064919214695692,0.837433397769928
+"UPDATE 4-Samsung sees chip profits up, mobile profits down in Q2 on chip shortage",0.997,0.136,0.823,0.04,0.0263519324362278,0.9621503353118896,0.01149765495210886

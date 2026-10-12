@@ -1,0 +1,4 @@
+Titles,Polarity,Positive,Neutral,Negative,Positive_BERT,Negative_BERT,Neutral_BERT
+Why Microsoft could be ‘extremely well-positioned’ for metaverse success,0.0,0.0,1.0,0.0,0.16539405286312103,0.010466871783137321,0.8241391181945801
+Better Buy: DocuSign vs. Adobe,0.765,0.134,0.866,0.0,0.09346350282430649,0.017549140378832817,0.8889873027801514
+"Cottage Street Advisors LLC Buys PIMCO Enhanced Short Maturity Active Exchange-Trad, SPDR ...",0.998,0.064,0.933,0.003,0.201532244682312,0.0091036856174469,0.7893640398979187

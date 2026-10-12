@@ -1,0 +1,5 @@
+Titles,Polarity,Positive,Neutral,Negative,Positive_BERT,Negative_BERT,Neutral_BERT
+U.S. Probes Meeting Between Activision CEO and Option Buyer,0.0,0.0,1.0,0.0,0.030240101739764214,0.49164336919784546,0.478116512298584
+Activision CEO's meeting with options trader under U.S. probe - WSJ,0.947,0.09,0.89,0.019,0.028259465470910072,0.04998605698347092,0.9217544794082642
+Activision Tries to Fix Its Big Problem Before Microsoft Takeover,-0.896,0.026,0.835,0.139,0.3813493549823761,0.07963664084672928,0.5390139818191528
+Activision’s Merger With Microsoft Is Getting New Pushback From U.S. Senators,-0.511,0.0,0.864,0.136,0.9285082817077637,0.04154539108276367,0.029946327209472656

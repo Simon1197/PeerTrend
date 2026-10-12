@@ -1,0 +1,3 @@
+Titles,Polarity,Positive,Neutral,Negative,Positive_BERT,Negative_BERT,Neutral_BERT
+"'Halftime Report' Traders Share Their Thoughts On ViacomCBS, General Electric And More",0.92,0.089,0.882,0.029,0.04390464350581169,0.021954990923404694,0.9341403841972351
+"American Tower Corporation Appoints Sanjay Goel as Executive Vice President and President, Asia-Pacific",0.992,0.128,0.872,0.0,0.05473994091153145,0.02518799528479576,0.920072078704834

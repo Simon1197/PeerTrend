@@ -1,0 +1,5 @@
+Titles,Polarity,Positive,Neutral,Negative,Positive_BERT,Negative_BERT,Neutral_BERT
+IBM (IBM) Outpaces Stock Market Gains: What You Should Know,0.992,0.096,0.896,0.008,0.13466370105743408,0.017359239980578423,0.8479770421981812
+IBM Tackles Growing Attack Surface Risks with Plans to Acquire Randori,0.978,0.153,0.728,0.119,0.19418106973171234,0.45639729499816895,0.3494216799736023
+IBM zSystems Solutions Boost Siam Commercial Bank Security,0.999,0.165,0.804,0.031,0.8715751767158508,0.009085681289434433,0.11933910101652145
+"IBM CEO Krishna wants more Red Hat cost savings, AI efficiencies",0.0,0.0,1.0,0.0,0.692398726940155,0.02008631080389023,0.28751498460769653

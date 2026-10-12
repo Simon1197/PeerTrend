@@ -1,0 +1,17 @@
+Titles,Polarity,Positive,Neutral,Negative,Positive_BERT,Negative_BERT,Neutral_BERT
+Why Starbucks Stock Tasted Sour on Tuesday,0.494,0.071,0.929,0.0,0.018176646903157234,0.8827909231185913,0.09903246909379959
+UPDATE 1-Starbucks general counsel to leave as Schultz returns as CEO,0.866,0.092,0.882,0.026,0.017508195713162422,0.6903584599494934,0.29213324189186096
+Starbucks general counsel to leave as Schultz returns as CEO,0.818,0.085,0.887,0.028,0.015623539686203003,0.7300554513931274,0.25432100892066956
+Wall Street Just Rained on These 2 Nasdaq Stocks' Parades,0.767,0.124,0.821,0.055,0.1152798980474472,0.11258066445589066,0.7721394300460815
+10 Dividend Growth Stocks Popular on Robinhood,1.0,0.144,0.828,0.028,0.3523794412612915,0.03324434161186218,0.6143761873245239
+Employees at two additional St. Louis-area Starbucks file for unionization,0.296,0.095,0.905,0.0,0.008664253167808056,0.9595609903335571,0.03177473321557045
+"Starbucks downgraded after returning CEO Schultz halts share buybacks, but focus on workers amid unionizing efforts gets support",0.296,0.091,0.909,0.0,0.028548600152134895,0.9488579034805298,0.02259347401559353
+Amazon Executive Who Led ‘Earth’s Best Employer’ Push Is Leaving,0.982,0.112,0.852,0.037,0.13341133296489716,0.032004084438085556,0.8345845341682434
+"Company News for Apr 5, 2022",0.989,0.24,0.737,0.023,0.020124712958931923,0.061396509408950806,0.918478786945343
+Starbucks Is Charting a New Course. But the Stock Still Got Downgraded.,0.296,0.115,0.885,0.0,0.013171308673918247,0.9397754669189453,0.04705318808555603
+Starbucks baristas react to 'threat of unionization' comments from interim CEO Schultz,0.977,0.09,0.856,0.053,0.011421860195696354,0.9619606733322144,0.02661745995283127
+Is Starbucks a Buy or Sell After Suspending Its Share Repurchase Program?,-0.599,0.0,0.92,0.08,0.028911927714943886,0.12621979415416718,0.8448683023452759
+Starbucks Radioactive after CEO Suspends Buybacks,0.643,0.115,0.781,0.103,0.017045045271515846,0.922238826751709,0.06071612983942032
+"Starbucks Stock Extends Slide As Wedbush, BMO Lower Price Targets On Buyback Suspension",-0.226,0.091,0.782,0.128,0.019897304475307465,0.9480856657028198,0.032017093151807785
+"Stocks of the Week: Twitter, Starbucks, BlackBerry",-0.226,0.091,0.79,0.119,0.04083884507417679,0.02420932427048683,0.9349517822265625
+Starbucks suspends buybacks as Howard Schultz returns as chief,0.796,0.096,0.883,0.021,0.02278219722211361,0.6302281022071838,0.3469896614551544

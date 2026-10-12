@@ -1,0 +1,4 @@
+Titles,Polarity,Positive,Neutral,Negative,Positive_BERT,Negative_BERT,Neutral_BERT
+Nasdaq Issues Statement on Political Action Committee Donations,0.982,0.173,0.797,0.03,0.02990776114165783,0.0830148458480835,0.8870773315429688
+Nasdaq Launches New Risk Platform for the Sell-Side and Broker Clearing Industries,0.955,0.113,0.799,0.088,0.2836724817752838,0.011735794134438038,0.7045917510986328
+Nasdaq Welcomed 79 Listings to its European Markets in 2020,0.999,0.126,0.869,0.005,0.7960508465766907,0.009391380473971367,0.1945578008890152

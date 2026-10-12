@@ -1,0 +1,8 @@
+Titles,Polarity,Positive,Neutral,Negative,Positive_BERT,Negative_BERT,Neutral_BERT
+"New England Research &amp; Management, Inc. ...",0.997,0.052,0.948,0.0,0.038585368543863297,0.016920004040002823,0.9444946050643921
+"Top Analyst Reports for JPMorgan, Toyota &amp; Netflix",0.997,0.142,0.847,0.011,0.05095818266272545,0.018822159618139267,0.9302196502685547
+HBO Max shows growth despite industry slowdown,0.974,0.093,0.907,0.0,0.946160614490509,0.014017273671925068,0.039822161197662354
+"‘The Fed is going to reverse again,’ DoubleLine’s Gundlach says, ‘and this might be the last time’",-0.422,0.0,0.922,0.078,0.03464088961482048,0.6420806646347046,0.32327836751937866
+7 Stocks to Buy That Will Benefit From Biden’s Big Antitrust Plans,1.0,0.131,0.83,0.039,0.7896116375923157,0.007569612003862858,0.20281881093978882
+"Comcast (CMCSA) Focuses on Broadband Business, Launches Gateway",0.997,0.136,0.864,0.0,0.08071044832468033,0.008968252688646317,0.9103212952613831
+Why an online ticketing platform considers Netflix its competition,0.987,0.125,0.875,0.0,0.031669795513153076,0.05404236912727356,0.914287805557251

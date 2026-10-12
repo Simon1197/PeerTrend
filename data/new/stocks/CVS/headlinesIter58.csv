@@ -1,0 +1,6 @@
+Titles,Polarity,Positive,Neutral,Negative,Positive_BERT,Negative_BERT,Neutral_BERT
+CVS to start administering COVID-19 vaccinations in 4 additional states on March 31,0.382,0.031,0.969,0.0,0.18459710478782654,0.010331437923014164,0.8050714731216431
+CVS Health to Administer No-Cost COVID-19 Vaccines at Select CVS Pharmacy Locations in Washington,0.994,0.097,0.897,0.006,0.13964568078517914,0.009523466229438782,0.8508309125900269
+CVS Health to Administer No-Cost COVID-19 Vaccines at Select CVS Pharmacy Locations in Delaware,0.994,0.093,0.901,0.006,0.15509706735610962,0.01000730600208044,0.8348956108093262
+CVS Health to Administer No-Cost COVID-19 Vaccines at Select CVS Pharmacy Locations in West Virginia,0.994,0.097,0.897,0.006,0.15406464040279388,0.010378955863416195,0.8355564475059509
+CVS Health to Administer No-Cost COVID-19 Vaccines at Select CVS Pharmacy Locations in New Mexico,0.994,0.095,0.899,0.006,0.17527851462364197,0.01023288257420063,0.8144885897636414
