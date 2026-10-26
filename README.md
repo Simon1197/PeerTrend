@@ -53,5 +53,39 @@ Results are written to `outputs/stock_info/2dcnn/<trend>_stackModelTrain_<ticker
 | `diff_p` | predicted direction (`1` if `predicted_CNN` > 0.5) |
 | `diff` | actual direction (`1` if next-day close > close) |
 | `actual` | closing price on that day |
+| `NextDayInfoNorm` | standardized previous-day close |
 
 A confusion matrix per ticker is printed at the end of the run.
+
+------
+# Node2vec clustering
+
+`node2vec-clustering/node2vec_clustering.py` groups the 18 tickers into clusters of similar stocks. It is a standalone script; the 2D-CNN does not read its output.
+
+It uses its own copy of the price data, `node2vec-clustering/data/S&P500/<SECTOR>/<TICKER>/stocks_ts_<TICKER>_2021-1-4_2022-9-20.csv`, with three tickers from each of six sectors (communication services, consumer discretionary, financials, healthcare, information technology, real estate).
+
+Steps:
+
+1. **Price graph.** Computes the Pearson correlation of closing prices between every pair of stocks. Negative correlations are set to 0, the diagonal is removed, and edges below `tau = 0.3` are dropped.
+2. **Indicator graph.** Computes a stock-by-stock correlation matrix for each of 10 indicators (RSI, 12/26-day EMA, MACD, SAR, Bollinger upper/middle/lower band, slow %K/%D) and averages them into one matrix. The same clipping is applied, with `tau = 0.1`.
+3. **Node2vec embeddings.** Embeds each graph with node2vec (`walk_length=30`, `num_walks=200`, window 10). Dimensions 4, 8 and 16 are compared by the Spearman correlation between graph edge weights and embedding cosine similarity.
+4. **K-means.** Concatenates the two embeddings per stock and runs K-means for K = 2 to 9. The cluster assignment for each K is printed, and the best K is chosen by silhouette score.
+
+Run it from inside the folder, because the input paths are relative and the plots are saved to the current directory:
+
+```
+cd node2vec-clustering
+python node2vec_clustering.py
+```
+
+Extra dependencies: `node2vec` (in `requirements.txt`; it also installs `networkx`) and `seaborn`.
+
+Output (PDF; a copy is kept in `node2vec_clustering_output/`):
+
+| File | Content |
+|---|---|
+| `corr_matrix_original.pdf` | closing-price correlation matrix |
+| `corr_matrix_mod.pdf` | the same matrix with negative values set to 0 |
+| `corr_matrix_indicators.pdf` | averaged indicator correlation matrix |
+| `kmeans_elbow.pdf` | K-means inertia vs K |
+| `kmeans_silhouette.pdf` | silhouette score vs K |
