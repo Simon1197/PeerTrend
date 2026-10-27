@@ -77,7 +77,18 @@ epochsFollowingIterations = 1  # ⬇️ Reduced from 50 to 5 for faster daily up
 numDaysToTest = 10
 minTimeStepsWindow = 365
 
-learningRateInitial = 0.01  # ⬆️ Decreased from 0.005 to 0.001 (too high)
+# Phase 1 learning rate (0.01 drove the LSTM gates into saturation).
+learningRateInitial = 0.001
+# Gradient clipping for both phases (LayerNormalization sits in front of the LSTM).
+_CLIPNORM = 1.0
+# LSTM hidden units; one LSTM step per pooled time position of the conv map.
+_LSTM_UNITS = 64
+# One model per ticker group: each ticker is an input channel
+# (40, features, n_tickers) and the output layer has one sigmoid per ticker.
+# CNN2D_SEED=N: seed python / numpy / tensorflow (unset = unseeded).
+if os.environ.get('CNN2D_SEED'):
+  tf.keras.utils.set_random_seed(int(os.environ['CNN2D_SEED']))
+  print('Random seed:', os.environ['CNN2D_SEED'])
 learningRateFollowingIterations = 0.001  # ⬆️ Decreased from 0.001 for stability
 
 # ticker = 'aapl'
@@ -110,7 +121,7 @@ trend = sys.argv[2].lower() if len(sys.argv) > 2 else 'downtrend'
 def _env(key, default):
   _env_path = os.path.join(os.path.dirname(os.path.abspath(__file__)), 'experiment.env')
   if os.path.exists(_env_path):
-    with open(_env_path) as _f:
+    with open(_env_path, encoding='utf-8') as _f:
       for _line in _f:
         _line = _line.strip()
         if _line.startswith(f'{key}='):
@@ -149,11 +160,31 @@ phase1_config = {
 }
 phase1_cfg = phase1_config[trend]
 
+# CNN2D_TUNE=1: hyperparameter tuning without touching the test period. The
+# whole schedule shifts 3 months earlier: Phase 2 runs over the 3 months
+# between the Phase 1 end and the warm-up end, with the same Phase 1 ->
+# 3-month gap -> Phase 2 layout as the real run.
+_TUNE = os.environ.get('CNN2D_TUNE') == '1'
+if _TUNE:
+  _gap_cutoff = phase1_cfg['end']
+  _gap_end = phase1_cfg['train_cutoff']
+  if trend == 'uptrend':
+    # uptrend's test_end is exclusive (see the Phase 2 filter below)
+    _gap_end = (pd.Timestamp(_gap_end) + pd.Timedelta(days=1)).strftime('%Y-%m-%d')
+  phase1_cfg = {
+    'start': phase1_cfg['start'],
+    'end': _bulk_train_end(_gap_cutoff),
+    'test_start': (pd.Timestamp(_gap_cutoff) + pd.Timedelta(days=1)).strftime('%Y-%m-%d'),
+    'test_end': _gap_end,
+    'train_cutoff': _gap_cutoff,
+  }
+  print('Tuning (gap) windows:', phase1_cfg)
+
 text_threshold = 0.4
 
 train_from_files = True
 
-slicingFV = 40  # ⬆️ Increased from 20 to 40 (larger temporal context)
+slicingFV = 40  # input window in trading days
 slicingFactor = slicingFV
 noOfColumns = 18
 
@@ -163,7 +194,17 @@ _BASE = str(_pl.Path(__file__).resolve().parent)
 PATH = _BASE + '/data/new/stocks/'
 _NEWS = _BASE + '/data/new/news/'
 _OUT = _BASE + '/outputs/stock_info/2dcnn/'
+# Optional override so a re-run can write to a fresh folder instead of
+# overwriting earlier results (default path above is unchanged when unset).
+if os.environ.get('CNN2D_OUT_DIR'):
+  _OUT = os.environ['CNN2D_OUT_DIR'].rstrip('/\\') + '/'
 os.makedirs(_OUT, exist_ok=True)
+# Optional: CNN2D_SAVE_VIZ=1 dumps models / LSTM states for visualize_layers.py
+# into <_OUT>/viz_artifacts/ (nothing extra is written when unset).
+_SAVE_VIZ = os.environ.get('CNN2D_SAVE_VIZ') == '1'
+_VIZ = _OUT + 'viz_artifacts/'
+if _SAVE_VIZ:
+  os.makedirs(_VIZ, exist_ok=True)
 # PATH = 'D:/2DCNN/stock_data/'
 
 # drive.mount('/content/drive')
@@ -682,9 +723,18 @@ seq_len=1
 #   #return(X_train,y_train)
 #   return(X_train,classes,y_train,X_train_full,a)
 
-def trainingData(trainingDays, slicingFactor, current_ticker, startingDay=False):
+def trainingData(trainingDays, slicingFactor, current_ticker, startingDay=False, rolling=False, anchorDay=None):
     """
     修正版本：確保嚴格的時間邊界，避免資料洩漏
+
+    rolling=False: training windows stop at the fixed train_cutoff (Phase 1).
+    rolling=True : walk-forward. trainingDays[0] is the test day t; windows may
+                   end on day t-1 at the latest, whose label (close(t) >
+                   close(t-1)) is already known when predicting day t+1.
+    anchorDay    : with rolling=True, expanding window. The start stays fixed at
+                   minTimeStepsWindow rows before anchorDay (the first test day)
+                   while the end moves forward, so one sample is added per day
+                   (the first test day included).
     """
     X_train = []
     y_train = []
@@ -732,10 +782,15 @@ def trainingData(trainingDays, slicingFactor, current_ticker, startingDay=False)
     try:
         train_cutoff_index = testData[current_ticker][testData[current_ticker]['date'] <= train_cutoff_date].index[-1]
         # 確保不超過訓練資料的截止日期
-        upperBound = min(upperBound, train_cutoff_index)
+        if not rolling:
+            upperBound = min(upperBound, train_cutoff_index)
     except IndexError:
         print(f"No data found before train_cutoff_date {train_cutoff_date}")
         return
+
+    if rolling and anchorDay:
+        anchor_index = testData[current_ticker][testData[current_ticker]['date'] <= datetime.strftime(anchorDay, '%Y-%m-%d')].index[-1]
+        sliceFrom = max(0, anchor_index - minTimeStepsWindow)
 
     print("startingDay: " + str(startingDay))
     print("sliceFrom: " + str(sliceFrom))
@@ -774,7 +829,12 @@ def trainingData(trainingDays, slicingFactor, current_ticker, startingDay=False)
     # (independent of trainIDs -- trainIDs/classesIDs above are diagnostic
     # only; hoisted out of that loop so an empty trainIDs, e.g. because
     # trainingDays[0] lands on a non-trading day, doesn't leave this unset)
-    safe_upper_bound = min(upperBound - slicingFactor, train_cutoff_index - slicingFactor)
+    if rolling:
+        # upperBound is the test day's own row: the last window ends on the row
+        # before it, so the test day's (still unknown) label is never used.
+        safe_upper_bound = upperBound
+    else:
+        safe_upper_bound = min(upperBound - slicingFactor, train_cutoff_index - slicingFactor)
 
     for i in range(sliceFrom, safe_upper_bound):
       if i + slicingFactor <= safe_upper_bound:  # 確保序列不會包含測試期間的數據
@@ -810,6 +870,13 @@ def runCalculations(actual,predictions):
 
 len(tickers)
 
+def _chronological_validation_split(X_train, y_train, validation_fraction=0.15):
+  validation_size = max(1, int(len(X_train) * validation_fraction))
+  if len(X_train) - validation_size < 1:
+    return X_train, y_train, None, None
+  return (X_train[:-validation_size], y_train[:-validation_size],
+          X_train[-validation_size:], y_train[-validation_size:])
+
 def trainModel_CNN(X_train,y_train,epochs,model=False, batch_size=2, **kwargs):
   verbose = 1  # Logic fix: Show progress bar
 
@@ -827,7 +894,7 @@ def trainModel_CNN(X_train,y_train,epochs,model=False, batch_size=2, **kwargs):
     model = Sequential()
 
     conv2d_layer = Conv2D(filters=64, kernel_size=(3, 3), padding='same', activation='relu',
-                          input_shape=(40, X_train.shape[2], num_tickers_in_batch),
+                          input_shape=(slicingFV, X_train.shape[2], num_tickers_in_batch),
                           kernel_regularizer=regularizers.l2(0.0001))  # ✨ Added L2 regularization
 
     model.add(conv2d_layer)
@@ -851,31 +918,38 @@ def trainModel_CNN(X_train,y_train,epochs,model=False, batch_size=2, **kwargs):
     
     # --- LSTM Layer ---
     # Reshape flattened features into sequences for LSTM processing
-    # We'll use a simple approach: treat features as time steps
     from keras.layers import Reshape
-    lstm_units = 128
     flattened_size = model.output_shape[1]
-    # Reshape to (batch, timesteps, features_per_timestep)
-    # Use a reasonable split, e.g., 16 timesteps
-    timesteps = 16
+    # Flatten is row-major over (time, feature, channel), so splitting on the
+    # conv map's time dimension keeps each LSTM step to one time position.
+    timesteps = model.layers[-2].output.shape[1]
     features_per_timestep = flattened_size // timesteps
     model.add(Reshape((timesteps, features_per_timestep)))
+    # conv3's raw ReLU output is unbounded and saturated every LSTM gate
+    model.add(tf.keras.layers.LayerNormalization())
+    model.add(Dense(64))  # per-step projection: 1024 -> 64
     print('3 (after reshape for LSTM)',model.output_shape)
-    
+
     # LSTM layer with dropout for regularization
-    model.add(LSTM(lstm_units, dropout=0.2))  # (batch, lstm_units)
+    model.add(LSTM(_LSTM_UNITS, dropout=0.2))  # (batch, lstm_units)
     print('4 (after LSTM)',model.output_shape)
-    
+
     # --- Head ---
     model.add(Dense(256, activation='relu', kernel_regularizer=regularizers.l2(0.0001)))
     model.add(Dropout(0.3))
-    
+
     # 動態輸出層：根據實際 ticker 數量
     model.add(Dense(num_tickers_in_batch, activation='sigmoid'))
 
   # Compile 和訓練邏輯對所有模型都適用（無論新建或已存在）
+  X_fit, y_fit, X_val, y_val = (
+      _chronological_validation_split(X_train, y_train) if epochs > 1
+      else (X_train, y_train, None, None)
+  )
+  validation_data = (X_val, y_val) if X_val is not None else None
+  monitor = 'val_loss' if validation_data is not None else 'loss'
   es = tf.keras.callbacks.EarlyStopping(
-      monitor='loss', 
+      monitor=monitor,
       patience=5,  # ⬆️ Reduced patience from 25 to 15 (stop sooner if not improving)
       min_delta=1e-4,  # ✨ Only count improvement if loss decreases by 0.0001
       restore_best_weights=True,  # ✨ Restore weights from best epoch
@@ -895,7 +969,7 @@ def trainModel_CNN(X_train,y_train,epochs,model=False, batch_size=2, **kwargs):
 
   if not has_optimizer:
       loss=tf.keras.losses.BinaryCrossentropy()
-      myopt=tf.keras.optimizers.Adam(learning_rate=learningRateInitial)
+      myopt=tf.keras.optimizers.Adam(learning_rate=learningRateInitial, clipnorm=_CLIPNORM)
       model.compile(loss=loss, optimizer=myopt, metrics=['mse'])
       print(model.summary())
 
@@ -908,21 +982,28 @@ def trainModel_CNN(X_train,y_train,epochs,model=False, batch_size=2, **kwargs):
   # 確保 y_train 的形狀與模型輸出匹配
   if len(y_train.shape) == 1:
     y_train = y_train.reshape(-1, 1)  # (batch,) -> (batch, 1)
+  if len(y_fit.shape) == 1:
+    y_fit = y_fit.reshape(-1, 1)
+  if y_val is not None and len(y_val.shape) == 1:
+    y_val = y_val.reshape(-1, 1)
+  if y_val is not None:
+    validation_data = (X_val, y_val)
 
   print(f"DEBUG: y_train min={np.min(y_train)}, max={np.max(y_train)}, mean={np.mean(y_train)}")
   
   # X_train 已經是正確的形狀 (batch, 40, features, num_tickers)，不需要 expand_dims
+  fit_kwargs = {'validation_data': validation_data} if validation_data is not None else {}
   if 'class_weight' in kwargs:
       print("Using class weights for training")
-      model.fit(X_train, y_train, epochs=epochs,batch_size=batch_size, callbacks=[es,lr], verbose=verbose, shuffle=False, class_weight=kwargs['class_weight'])
+      model.fit(X_fit, y_fit, epochs=epochs,batch_size=batch_size, callbacks=[es,lr], verbose=verbose, shuffle=False, class_weight=kwargs['class_weight'], **fit_kwargs)
   else:
-      model.fit(X_train, y_train, epochs=epochs,batch_size=batch_size, callbacks=[es,lr], verbose=verbose, shuffle=False)
+      model.fit(X_fit, y_fit, epochs=epochs,batch_size=batch_size, callbacks=[es,lr], verbose=verbose, shuffle=False, **fit_kwargs)
   return model
 
 def trainModel_CNN2(X_train,y_train,epochs,model=False,batch_size=2):
   verbose = 1 # Logic fix: Show progress bar
   if (model==False):
-    myopt=tf.keras.optimizers.Adam(learning_rate=learningRateFollowingIterations)
+    myopt=tf.keras.optimizers.Adam(learning_rate=learningRateFollowingIterations, clipnorm=_CLIPNORM)
     print('X_train',X_train.shape[1])
     print('X_train 2',X_train.shape[2])
     print('y_train',y_train.shape[0])
@@ -936,7 +1017,7 @@ def trainModel_CNN2(X_train,y_train,epochs,model=False,batch_size=2):
     model = Sequential()
 
     conv2d_layer = Conv2D(filters=64, kernel_size=(3, 3), padding='same', activation='relu',
-                          input_shape=(40, X_train.shape[2], num_tickers_in_batch),
+                          input_shape=(slicingFV, X_train.shape[2], num_tickers_in_batch),
                           kernel_regularizer=regularizers.l2(0.0001))  # ✨ Added L2
 
     model.add(conv2d_layer)
@@ -961,18 +1042,21 @@ def trainModel_CNN2(X_train,y_train,epochs,model=False,batch_size=2):
     # --- LSTM Layer ---
     # Reshape flattened features into sequences for LSTM processing
     from keras.layers import Reshape
-    lstm_units = 128
     flattened_size = model.output_shape[1]
-    # Reshape to (batch, timesteps, features_per_timestep)
-    timesteps = 16
+    # Flatten is row-major over (time, feature, channel), so splitting on the
+    # conv map's time dimension keeps each LSTM step to one time position.
+    timesteps = model.layers[-2].output.shape[1]
     features_per_timestep = flattened_size // timesteps
     model.add(Reshape((timesteps, features_per_timestep)))
+    # conv3's raw ReLU output is unbounded and saturated every LSTM gate
+    model.add(tf.keras.layers.LayerNormalization())
+    model.add(Dense(64))  # per-step projection: 1024 -> 64
     print('3 (after reshape for LSTM)',model.output_shape)
-    
+
     # LSTM layer with dropout for regularization
-    model.add(LSTM(lstm_units, dropout=0.2))  # (batch, lstm_units)
+    model.add(LSTM(_LSTM_UNITS, dropout=0.2))  # (batch, lstm_units)
     print('4 (after LSTM)',model.output_shape)
-    
+
     # --- Head ---
     model.add(Dense(256, activation='relu', kernel_regularizer=regularizers.l2(0.0001)))
     model.add(Dropout(0.3))
@@ -996,8 +1080,14 @@ def trainModel_CNN2(X_train,y_train,epochs,model=False,batch_size=2):
 
 
 
+  X_fit, y_fit, X_val, y_val = (
+      _chronological_validation_split(X_train, y_train) if epochs > 1
+      else (X_train, y_train, None, None)
+  )
+  validation_data = (X_val, y_val) if X_val is not None else None
+  monitor = 'val_loss' if validation_data is not None else 'loss'
   es = tf.keras.callbacks.EarlyStopping(
-      monitor='loss', 
+      monitor=monitor,
       patience=5,  # ⬇️ Reduced patience from 15 to 5 for faster stopping
       min_delta=1e-4,  # ✨ Only count improvement if loss decreases by 0.0001
       restore_best_weights=True,  # ✨ Restore weights from best epoch
@@ -1017,15 +1107,13 @@ def trainModel_CNN2(X_train,y_train,epochs,model=False,batch_size=2):
 
   if not has_optimizer:
       loss=tf.keras.losses.BinaryCrossentropy()
-      myopt=tf.keras.optimizers.Adam(learning_rate=learningRateFollowingIterations)
+      myopt=tf.keras.optimizers.Adam(learning_rate=learningRateFollowingIterations, clipnorm=_CLIPNORM)
       model.compile(loss=loss, optimizer=myopt, metrics=['mse'])
       print(model.summary())
   else:
-      # Manually set learning rate for existing optimizer
-      try:
-          tf.keras.backend.set_value(model.optimizer.learning_rate, learningRateFollowingIterations)
-      except Exception as e:
-          print(f"Warning: Could not set learning rate: {e}")
+      # Manually set learning rate for existing optimizer. No try/except: a
+      # silent failure here leaves fine-tuning on Phase 1's last learning rate.
+      model.optimizer.learning_rate.assign(learningRateFollowingIterations)
 
   print('shape',X_train.shape[1])
   print('x shape 2',X_train.shape[2])
@@ -1036,9 +1124,16 @@ def trainModel_CNN2(X_train,y_train,epochs,model=False,batch_size=2):
   # 確保 y_train 的形狀與模型輸出匹配
   if len(y_train.shape) == 1:
     y_train = y_train.reshape(-1, 1)  # (batch,) -> (batch, 1)
+  if len(y_fit.shape) == 1:
+    y_fit = y_fit.reshape(-1, 1)
+  if y_val is not None and len(y_val.shape) == 1:
+    y_val = y_val.reshape(-1, 1)
+  if y_val is not None:
+    validation_data = (X_val, y_val)
   
   # X_train 已經是正確的形狀 (batch, 40, features, num_tickers)，不需要 expand_dims
-  model.fit(X_train, y_train, epochs=epochs,batch_size=batch_size, callbacks=[es,lr], verbose=verbose, shuffle=False)
+  fit_kwargs = {'validation_data': validation_data} if validation_data is not None else {}
+  model.fit(X_fit, y_fit, epochs=epochs,batch_size=batch_size, callbacks=[es,lr], verbose=verbose, shuffle=False, **fit_kwargs)
   # print(model.summary()) # Reduce log noise
   return model
 
@@ -1046,16 +1141,21 @@ def trainModel_CNN2(X_train,y_train,epochs,model=False,batch_size=2):
 
 # dfObserve['atvi']['label']
 
-def testTrainData(dfObserve):
+def testTrainData(dfObserve, rawDf):
   df=dfObserve
-  testData  = df.iloc[33:,0:noOfColumns]
+  # NextDayClose is dropped from the model inputs: the label is
+  # NextDayClose > close, so leaving it in puts the answer in the window.
+  testData  = df.iloc[33:,0:noOfColumns].drop(columns=['NextDayClose'])
   # testData  = dfObserve.iloc[33:,0:]
   print(len(testData))
   #allLabels = dfObserve.loc[date(2010,8,16):,"NextDayClose"]
 
   # allLabels = df.loc[dfObserve.index.get_level_values(level = 'date') >= '08/16/2010', "NextDayClose"]
   # df = df[(df['date'] > '2010-08-16')]
-  df['label'] = (df['NextDayClose'] - df['close'] > 0).astype(int)
+  # Label = 1 if next day's close is above today's close, else 0 -- taken from
+  # the raw (unscaled) prices. close and NextDayClose are standardized with
+  # separate mean/std, so their scaled difference can have the wrong sign.
+  df['label'] = (rawDf['NextDayClose'] - rawDf['close'] > 0).astype(int).values
   allLabels = df['label']
   print('en',allLabels)
   # pL = 1
@@ -1102,8 +1202,8 @@ for ticker in tickers:
   scaledData[ticker] = scalingFunc(dfObserve[ticker], train_end_date)
   enc1[ticker] = scaledData[ticker][1]  # Only one encoder now (StandardScaler)
   scaledDataFrame[ticker] = scaledData[ticker][0]
-  testData[ticker] = testTrainData(scaledDataFrame[ticker])[0]
-  allLabels[ticker] = testTrainData(scaledDataFrame[ticker])[1]
+  testData[ticker] = testTrainData(scaledDataFrame[ticker], dfObserve[ticker])[0]
+  allLabels[ticker] = testTrainData(scaledDataFrame[ticker], dfObserve[ticker])[1]
   print(len(allLabels[ticker]))
 
 gtLabelsAll={}
@@ -1194,73 +1294,38 @@ print("="*80)
 # site.
 phase1_models = {}
 
+def _joint_training_data(day, startingDay=False, **kw):
+    # Stack the group's tickers as channels. Every ticker's windows end on the
+    # same dates, so the shorter histories are aligned on the most recent rows.
+    parts = [trainingData([day], slicingFV, t, startingDay, **kw) for t in tickers]
+    if any(d is None or len(d[0]) == 0 for d in parts):
+        return None, None
+    n = min(len(d[0]) for d in parts)
+    X = np.stack([d[0][-n:] for d in parts], axis=3)   # (n, 40, features, tickers)
+    y = np.stack([d[2][-n:] for d in parts], axis=1)   # (n, tickers)
+    return X, y
+
 print(f"Trend: {trend.upper()}")
 print(f"Phase 1 training: {phase1_cfg['start']} ~ {phase1_cfg['end']}")
 print(f"Phase 2 testing:  {phase1_cfg['test_start']} ~ {phase1_cfg['test_end']}")
 
-# 為每個 ticker 訓練 Phase 1 初始模型
-for ticker_idx, ticker in enumerate(tickers):
-    # ==============================================================================
-    # ⚡ MODIFIED PHASE 1: BULK TRAINING (一次性訓練歷史資料)
-    # ==============================================================================
-    print(f"\n[{ticker_idx+1}/{len(tickers)}] {ticker}: Phase 1 BULK training")
-    
-    # 1. 獲取 Phase 1 結束日期 (作為訓練資料的截止點)
-    phase1_end_date = datetime.strptime(phase1_cfg['end'], '%Y-%m-%d').date()
-    
-    # 2. 準備全量歷史訓練數據 (從資料起始點 ~ Phase 1 結束點)
-    try:
-        # passing startingDay=False (default) ensure sliceFrom=0
-        print(f"  Generating bulk training data up to {phase1_end_date}...")
-        tData = trainingData([phase1_end_date], slicingFV, ticker)
-        
-        if tData is None or len(tData[0]) == 0:
-            print(f"  ❌ Error: No training data generated for {ticker} (Target: {phase1_end_date})")
-            phase1_models[ticker] = None
-            continue
-
-        X_train = np.expand_dims(tData[0], axis=3)
-        y_train = tData[2] # Corrected from tData[1] (which is classes/normalized trend)
-        
-        print(f"  Data shape: X={X_train.shape}, y={y_train.shape}")
-        print(f"  Training model on {len(X_train)} historical samples...")
-
-        # 3. Calculate Class Weights to handle imbalance
-        from sklearn.utils import class_weight
-        unique_classes = np.unique(y_train)
-        class_weights_val = class_weight.compute_class_weight(
-            class_weight='balanced',
-            classes=unique_classes,
-            y=y_train
-        )
-        class_weights_dict = dict(zip(unique_classes, class_weights_val))
-        print(f"  Class Weights: {class_weights_dict}")
-
-        # 3. 訓練模型 (一次性訓練)
-        # 使用 epochsFirstIteration 進行充分訓練
-        # 批量大小設為較大值 (例如 32 或 64) 以穩定梯度
-        phase1_model = trainModel_CNN(
-            X_train, 
-            y_train, 
-            epochsFirstIteration,
-            batch_size=512,
-            # class_weight=class_weights_dict  # Pass weights
-        )
-        
-        phase1_models[ticker] = phase1_model
-        print(f"  ✅ Phase 1 BULK training complete for {ticker}")
-        
-    except Exception as e:
-        print(f"  ❌ Phase 1 training failed for {ticker}: {e}")
-        phase1_models[ticker] = None
-        import traceback
-        traceback.print_exc()
-
-    # 清理記憶體
-    if 'X_train' in locals(): del X_train
-    if 'y_train' in locals(): del y_train
-    if 'tData' in locals(): del tData
-    gc.collect()
+# ==============================================================================
+# PHASE 1: BULK TRAINING (一次性訓練歷史資料)
+# ==============================================================================
+# tail alignment in _joint_training_data needs identical trading calendars
+_cal = [testData[t]['date'][testData[t]['date'] <= phase1_cfg['test_end']].tolist() for t in tickers]
+_n = min(len(c) for c in _cal)
+assert all(c[-_n:] == _cal[0][-_n:] for c in _cal), 'tickers in the group have different trading dates'
+print(f"Phase 1 BULK training, joint model for {tickers}")
+X_train, y_train = _joint_training_data(datetime.strptime(phase1_cfg['end'], '%Y-%m-%d').date())
+if X_train is None:
+    sys.exit(f"No Phase 1 training data up to {phase1_cfg['end']}")
+print(f"  Data shape: X={X_train.shape}, y={y_train.shape}")
+phase1_models['__group__'] = trainModel_CNN(X_train, y_train, epochsFirstIteration, batch_size=512)
+if _SAVE_VIZ:
+    phase1_models['__group__'].save(_VIZ + f'{trend}_group_phase1.keras')
+del X_train, y_train
+gc.collect()
 
 print("\n" + "="*80)
 print("PHASE 2: TEST PERIOD WITH TRAIN/TEST SPLIT")
@@ -1404,8 +1469,11 @@ def getXtest(testDay, slicingFactor, ticker):
     cols_to_drop.append('dividends')
   tempDf = tempDf.drop(cols_to_drop, axis=1).reset_index(drop=True)
 
-  start_index = max(0, testDay_index - slicingFactor)
-  for i in range(start_index, testDay_index):
+  # Window = the slicingFactor rows ending ON the test day (its close is known
+  # when predicting the next day's direction). This matches trainingData(),
+  # where each window's label belongs to the window's last row.
+  start_index = max(0, testDay_index - slicingFactor + 1)
+  for i in range(start_index, testDay_index + 1):
     if i + slicingFactor <= len(tempDf):
       X_test.append(tempDf.iloc[i:i + slicingFactor].values)
       Y_test_closing_only.append(tempDf['close'].iloc[i])
@@ -1486,6 +1554,30 @@ len(newDates)
 
 import psutil
 
+# --- CNN2D_SAVE_VIZ helpers -------------------------------------------------
+_viz_probe, _viz_h, _viz_p = {}, {}, {}
+
+def _viz_record(ticker, day_idx, model, x, pred_value):
+    # Per test day: the LSTM output for that day's window, from the model as it
+    # was when it made the prediction; plus a model snapshot every 30 days.
+    if ticker not in _viz_probe or _viz_probe[ticker][0] is not model:
+        lstm_layer = [l for l in model.layers if l.__class__.__name__ == 'LSTM'][0]
+        _viz_probe[ticker] = (model, tf.keras.Model(model.inputs, lstm_layer.output))
+    h = np.asarray(_viz_probe[ticker][1](x, training=False))[0]
+    _viz_h.setdefault(ticker, []).append(h)
+    _viz_p.setdefault(ticker, []).append(pred_value)
+    if day_idx % 30 == 0 or day_idx == len(newDates) - 1:
+        model.save(_VIZ + f'{trend}_{ticker}_day{day_idx:03d}.keras')
+
+def _viz_dump():
+    for idx, ticker in enumerate(tickers):
+        np.savez(_VIZ + f'{trend}_{ticker}_data.npz',
+                 X_test=X_test[:, :, :, idx],
+                 dates=np.array([str(d) for d in newDates]),
+                 features=np.array([c for c in testData[ticker].columns if c not in ('date', 'symbol')]),
+                 lstm_h=np.array(_viz_h.get(ticker, _viz_h.get('group', []))),
+                 preds=np.array(_viz_p.get(ticker, _viz_p.get('group', []))))
+
 def tpcNewXTest(NextDayInfo, enc1, nextDayNorm, X_test, Y_test, newDates, forecastingFlag):
     """
     修正版本：避免資料洩漏的模型訓練與預測流程
@@ -1527,8 +1619,8 @@ def tpcNewXTest(NextDayInfo, enc1, nextDayNorm, X_test, Y_test, newDates, foreca
     before_memory = psutil.Process(pid).memory_info().rss
     base_batch_size = 64 # Optimized fixed batch size
     
-    # 為每個日期訓練和預測（每個 ticker 獨立處理）
-    models_dict = {}  # 存儲每個 ticker 的模型
+    # 為每個日期訓練和預測（整組 ticker 共用一個模型）
+    models_dict = {}  # 存儲 group 模型
     
     for i in range(len(newDates)):
         days_left = len(newDates) - (i + 1)
@@ -1540,92 +1632,26 @@ def tpcNewXTest(NextDayInfo, enc1, nextDayNorm, X_test, Y_test, newDates, foreca
         
         date_predictions = []  # 當天所有 ticker 的預測
         
-        # 為每個 ticker 獨立訓練和預測
-        for ticker_idx, ticker in enumerate(tickers):
-            print(f"\n--- Processing ticker {ticker} ({ticker_idx+1}/{len(tickers)}) ---")
-            
-            # 準備當前 ticker 的訓練資料
-            if i == 0:
-                tData = trainingData([newDates[i]], slicingFV, ticker)
-            else:
-                tData = trainingData([newDates[i]], slicingFV, ticker, newDates[i-1])
-            
-            no_training_data = tData is None or len(tData[0]) == 0
-            if no_training_data:
-                print(f"Warning: No training data for {ticker} on {newDates[i]}, skipping training for this step")
-                # Can't build a training batch from empty data -- reuse the
-                # most recent model for prediction only (skip the
-                # training-data-prep / fit block below entirely).
-                if ticker in models_dict:
-                     model = models_dict[ticker] # Use previous model
-                elif ticker in phase1_models and phase1_models[ticker] is not None:
-                     model = phase1_models[ticker]
-                else:
-                     print("No model available for prediction.")
-                     date_predictions.append(0.5)
-                     continue
-
-            if not no_training_data:
-                # 準備訓練資料 (單個 ticker)
-                X_train = np.expand_dims(tData[0], axis=3)  # (samples, timesteps, features, 1)
-                y_train = tData[2]  # (samples,) - Corrected from tData[1] (classes)
-
-                print(f"Training data for {ticker}: X={X_train.shape}, y={y_train.shape}")
-
-                # 動態批次大小 - FIXED to optimal value
-                current_batch_size = base_batch_size
-
-                # 模型訓練：為每個 ticker 使用獨立的模型
-                if i == 0:
-                    # 第一天：使用 Phase 1 預訓練的模型（如果有）
-                    if ticker in phase1_models and phase1_models[ticker] is not None:
-                        print(f"Using Phase 1 pre-trained model for {ticker}")
-                        model = trainModel_CNN2(X_train, y_train, epochsFollowingIterations,
-                                              phase1_models[ticker], batch_size=current_batch_size)
-                    else:
-                        print(f"Training new initial model for {ticker}")
-                        model = trainModel_CNN(X_train, y_train, epochsFirstIteration,
-                                             batch_size=current_batch_size)
-                    models_dict[ticker] = model
-                else:
-                    # 後續日期：使用前一天訓練好的模型繼續訓練
-                    if ticker in models_dict:
-                        print(f"Fine-tuning model for {ticker}, day: {i}, batch_size: {current_batch_size}")
-                        model = trainModel_CNN2(X_train, y_train, epochsFollowingIterations,
-                                              models_dict[ticker], batch_size=current_batch_size)
-                        models_dict[ticker] = model
-                    else:
-                        print(f"Warning: No existing model for {ticker}, training new one")
-                        model = trainModel_CNN(X_train, y_train, epochsFirstIteration,
-                                             batch_size=current_batch_size)
-                        models_dict[ticker] = model
-
-            # 進行預測（使用當前 ticker 的測試數據）
-            try:
-                if i < len(X_test):
-                    # X_test shape: (samples, time, features, tickers)
-                    # Correctly slice: [sample_idx, :, :, ticker_idx]
-                    X_test_ticker = X_test[i, :, :, ticker_idx]
-                    
-                    # Reshape to (1, 40, 18, 1) for prediction
-                    X_test_ticker = X_test_ticker[np.newaxis, :, :, np.newaxis]
-                    
-                    pred = model.predict(X_test_ticker, verbose=0)
-                    pred_value = float(pred[0][0]) if pred.shape[-1] == 1 else float(pred[0])
-                    print(f"Prediction for {ticker}: {pred_value:.4f}")
-                    date_predictions.append(pred_value)
-                else:
-                    print(f"Warning: No test data for {ticker} on {newDates[i]}")
-                    date_predictions.append(0.5)
-            except Exception as e:
-                print(f"Prediction error for {ticker} on day {i}: {e}")
-                date_predictions.append(0.5)
-            
-            # 清理記憶體
-            if not no_training_data:
-                del X_train, y_train
-            del tData
-            gc.collect()
+        # Every day (the first included) fine-tunes on the same expanding
+        # window: fixed start minTimeStepsWindow rows before the first test day.
+        X_train, y_train = _joint_training_data(newDates[i], rolling=True, anchorDay=newDates[0])
+        model = models_dict.get('__group__', phase1_models['__group__'])
+        if X_train is None:
+            print(f"Warning: No training data for the group on {newDates[i]}, skipping training for this step")
+        else:
+            print(f"Training data for group: X={X_train.shape}, y={y_train.shape}")
+            model = trainModel_CNN2(X_train, y_train, epochsFollowingIterations, model,
+                                    batch_size=base_batch_size)
+            models_dict['__group__'] = model
+            del X_train, y_train
+        x_day = X_test[i][np.newaxis]          # (1, 40, features, tickers)
+        pred = model.predict(x_day, verbose=0)[0]
+        for t, pv in zip(tickers, pred):
+            print(f"Prediction for {t}: {float(pv):.4f}")
+            date_predictions.append(float(pv))
+        if _SAVE_VIZ:
+            _viz_record('group', i, model, x_day, [float(v) for v in pred])
+        gc.collect()
         
         # 記憶體監控
         after_memory = psutil.Process(pid).memory_info().rss
@@ -2150,6 +2176,8 @@ dfPrevDayClose={}
 dfPrevDayClose[ticker] = dfObserve[ticker]["PrevDayClose"]
 
 outputDf = tpcNewXTest(dfPrevDayClose, enc1, prevDayNorm, X_test, Y_test, newDates, forecastingFlag)
+if _SAVE_VIZ:
+    _viz_dump()
 
 # actualDf = outputDf[0]
 # print('completed model')
@@ -2172,8 +2200,9 @@ outputDf[0].reshape(len(newDates), len(tickers))
 
 outputDf_d = {}  # Dictionary to store DataFrames for each ticker
 
-actual = outputDf[3]
-NextDayInfoNorm = outputDf[4]
+# tpcNewXTest returns (..., NextDayInfoNorm, actual) -- index 3 is the norm.
+NextDayInfoNorm = outputDf[3]
+actual = outputDf[4]
 
 for num_col, ticker in enumerate(tickers):
     outputDf_d[ticker] = pd.DataFrame(index=newDates)

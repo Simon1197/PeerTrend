@@ -1,6 +1,11 @@
 # 2D-CNN
 
-A 2D-CNN + LSTM model that predicts next-day stock price direction (up / down) from a 40-day window of prices and technical indicators. One model is trained per ticker.
+A 2D-CNN + LSTM model that predicts next-day stock price direction (up / down) from a 40-day window of prices and technical indicators. The tickers passed in one run are trained as a group: one model, with each ticker as an input channel and one output per ticker.
+
+Training runs in two phases:
+
+- **Phase 1**: bulk training on the history up to 3 months before the training cutoff. The last 15% of these samples is held out for early stopping.
+- **Phase 2**: walk-forward over the test window. The Phase 1 model is fine-tuned for one epoch every day on an expanding window, which starts 365 rows before the first test day and ends the day before the predicted day. It then predicts the next-day direction.
 
 ![Architecture](docs/architecture.svg)
 
@@ -30,6 +35,19 @@ Example:
 
 ```
 python multi_stock_d2-3-2_newtickers.py adbe,ibm downtrend
+```
+
+Optional environment variables:
+
+| Variable | Effect |
+|---|---|
+| `CNN2D_TUNE=1` | Tuning mode, which never touches the test window. The whole schedule moves 3 months earlier, so Phase 2 runs over the 3 months between the Phase 1 end and the training cutoff. |
+| `CNN2D_SEED=N` | Seeds Python, NumPy and TensorFlow. |
+| `CNN2D_OUT_DIR=path` | Writes the results to `path` instead of `outputs/stock_info/2dcnn/`. |
+| `CNN2D_SAVE_VIZ=1` | Saves models and LSTM states to `<output dir>/viz_artifacts/` for `visualize_layers.py`. |
+
+```
+CNN2D_TUNE=1 CNN2D_SEED=1 python multi_stock_d2-3-2_newtickers.py pld,vici downtrend
 ```
 
 ------
