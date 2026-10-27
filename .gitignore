@@ -1,2 +1,5 @@
 docs/openspec/
 __pycache__/
+# only the 2D-CNN prediction files of outputs/ are tracked
+outputs/*
+!outputs/stock_info/

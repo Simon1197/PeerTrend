@@ -8,7 +8,7 @@
 #
 # Writes RUN_DIR/viz/{conv,lstm,drift}_<trend>_<ticker>.png and summary_<trend>.txt
 #
-# Channel-joint runs (CNN2D_JOINT=1, one model per group): pass the whole group
+# Channel-joint runs (one model per group): pass the whole group
 # in the same order it was trained with, e.g. "pld,vici". Channel k / output k
 # is ticker k. conv_/lstm_ are written per ticker; the weights are shared, so
 # there is one drift_<trend>_group_<first>-<last>.png per group.
