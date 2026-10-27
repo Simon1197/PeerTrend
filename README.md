@@ -80,6 +80,10 @@ A confusion matrix per ticker is printed at the end of the run.
 
 `node2vec-clustering/node2vec_clustering.py` groups the 18 tickers into clusters of similar stocks. It is a standalone script; the 2D-CNN does not read its output.
 
+![Node2vec clustering](docs/node2vec_clustering.svg)
+
+The diagram source is [`docs/node2vec_clustering.drawio`](docs/node2vec_clustering.drawio).
+
 It uses its own copy of the price data, `node2vec-clustering/data/S&P500/<SECTOR>/<TICKER>/stocks_ts_<TICKER>_2021-1-4_2022-9-20.csv`, with three tickers from each of six sectors (communication services, consumer discretionary, financials, healthcare, information technology, real estate).
 
 Steps:
