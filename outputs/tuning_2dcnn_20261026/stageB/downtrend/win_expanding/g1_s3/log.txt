@@ -1,0 +1,97 @@
+Random seed: 3
+adbe: 3149 rows (2010-06-29 00:00:00 to 2022-12-29 00:00:00)
+ibm: 3149 rows (2010-06-29 00:00:00 to 2022-12-29 00:00:00)
+Base feature columns (20): ['low', 'close', 'high', 'volume', 'open', 'adjclose', 'rsi', '12-Day EMA', '26-Day EMA', 'MACD', 'SAR', 'Upper Band', 'Middle Band', 'Lower Band', 'Slow k', 'Slow d', 'NextDayClose', 'PrevDayClose', 'NextDayTrend', 'PrevDayTrend']
+WARNING: Feature mismatch for ibm. Got 20 columns vs base 20
+ibm cols: ['volume', 'high', 'low', 'close', 'open', 'adjclose', 'rsi', '12-Day EMA', '26-Day EMA', 'MACD', 'SAR', 'Upper Band', 'Middle Band', 'Lower Band', 'Slow k', 'Slow d', 'NextDayClose', 'PrevDayClose', 'NextDayTrend', 'PrevDayTrend']
+22
+Index(['date', 'symbol', 'low', 'close', 'high', 'volume', 'open', 'adjclose',
+       'rsi', '12-Day EMA', '26-Day EMA', 'MACD', 'SAR', 'Upper Band',
+       'Middle Band', 'Lower Band', 'Slow k', 'Slow d', 'NextDayClose',
+       'PrevDayClose', 'NextDayTrend', 'PrevDayTrend'],
+      dtype='object')
+22
+Index(['date', 'symbol', 'volume', 'high', 'low', 'close', 'open', 'adjclose',
+       'rsi', '12-Day EMA', '26-Day EMA', 'MACD', 'SAR', 'Upper Band',
+       'Middle Band', 'Lower Band', 'Slow k', 'Slow d', 'NextDayClose',
+       'PrevDayClose', 'NextDayTrend', 'PrevDayTrend'],
+      dtype='object')
+2022-01-17 00:00:00
+2022-07-04 00:00:00
+2022-06-20
+close 3149
+close 3149
+3116
+en date        symbol
+2010-06-29  adbe      0
+2010-06-30  adbe      1
+2010-07-01  adbe      1
+2010-07-02  adbe      0
+2010-07-06  adbe      1
+                     ..
+2022-12-22  adbe      1
+2022-12-23  adbe      0
+2022-12-27  adbe      0
+2022-12-28  adbe      1
+2022-12-29  adbe      0
+Name: label, Length: 3149, dtype: int32
+DEBUG: allLabels shape=(3116,), unique=[1 0]
+3116
+en date        symbol
+2010-06-29  adbe      0
+2010-06-30  adbe      1
+2010-07-01  adbe      1
+2010-07-02  adbe      0
+2010-07-06  adbe      1
+                     ..
+2022-12-22  adbe      1
+2022-12-23  adbe      0
+2022-12-27  adbe      0
+2022-12-28  adbe      1
+2022-12-29  adbe      0
+Name: label, Length: 3149, dtype: int32
+DEBUG: allLabels shape=(3116,), unique=[1 0]
+3116
+3116
+en date        symbol
+2010-06-29  ibm       0
+2010-06-30  ibm       0
+2010-07-01  ibm       0
+2010-07-02  ibm       1
+2010-07-06  ibm       1
+                     ..
+2022-12-22  ibm       1
+2022-12-23  ibm       1
+2022-12-27  ibm       0
+2022-12-28  ibm       1
+2022-12-29  ibm       0
+Name: label, Length: 3149, dtype: int32
+DEBUG: allLabels shape=(3116,), unique=[1 0]
+3116
+en date        symbol
+2010-06-29  ibm       0
+2010-06-30  ibm       0
+2010-07-01  ibm       0
+2010-07-02  ibm       1
+2010-07-06  ibm       1
+                     ..
+2022-12-22  ibm       1
+2022-12-23  ibm       1
+2022-12-27  ibm       0
+2022-12-28  ibm       1
+2022-12-29  ibm       0
+Name: label, Length: 3149, dtype: int32
+DEBUG: allLabels shape=(3116,), unique=[1 0]
+3116
+
+================================================================================
+PHASE 1: INITIAL PRE-TRAINING
+================================================================================
+Trend: DOWNTREND
+Phase 1 training: 2010-06-29 ~ 2021-09-30
+Phase 2 testing:  2022-01-01 ~ 2022-09-20
+Traceback (most recent call last):
+  File "C:\Users\joy09\2D-CNN\2dcnn_multi_stock\multi_stock_d2-3-2_newtickers.py", line 1320, in <module>
+    if _JOINT:
+       ^^^^^^
+NameError: name '_JOINT' is not defined

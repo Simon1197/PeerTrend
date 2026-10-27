@@ -1,0 +1,172 @@
+% Explainability figures of the proposed 2D-CNN for SBUX.
+% * Active version: downtrend only. Everything about the uptrend is kept but commented
+%   out (lines starting with "% [uptrend]"): the uptrend \includegraphics, the two-panel
+%   captions and the uptrend sentences. To restore the two-period version, uncomment
+%   those lines and use the commented captions instead of the active ones.
+% * Figures: sbux_panels/*.png (one panel per file). Copy them next to the paper source
+%   or adjust \graphicspath.
+% * Model: channel-joint 2D-CNN of the 14-stock group (ATVI, GOOG, NFLX, AMZN, EBAY, SBUX,
+%   JPM, NDAQ, SCHW, BIO, JNJ, CVS, NVDA, AMT), seed 1; the model shown is the snapshot of
+%   the last test day (downtrend 2022-09-20, uptrend 2021-12-30).
+% * NOTE: in the result tables, SBUX-downtrend comes from this model, but SBUX-uptrend
+%   comes from the previous 2D-CNN, for which no model files are available. The uptrend
+%   panels therefore explain this configuration, not the reported uptrend SBUX numbers.
+% * All numbers quoted below are in sbux_panels/sbux_panel_stats.json.
+
+\paragraph{Input window}
+Figure~\ref{fig:xai:2dcnn:input} shows the 40-day window that the 2D-CNN receives on the last test day of the downtrend period (2022-09-20), with the 17 standardized features of SBUX on the vertical axis and the days of the window on the horizontal axis.
+% [uptrend] Figure~\ref{fig:xai:2dcnn:input} shows the 40-day window that the 2D-CNN receives on the last test day of each period, with the 17 standardized features of SBUX on the vertical axis and the days of the window on the horizontal axis.
+The price-level features (\textit{open}, \textit{high}, \textit{low}, \textit{close}, the Bollinger Bands and \textit{SAR}) form nearly uniform horizontal bands, because they move together and change little within 40 days. Most of the visible structure is in the oscillators: \textit{MACD}, \textit{Slow k} and \textit{Slow d} turn strongly negative around days 19--30 and recover towards the end of the window, and a single volume spike appears at day 35. These are the regions in which the convolutional filters can find local patterns.
+
+\begin{figure}[H]
+    \centering
+    \includegraphics[width=0.7\textwidth]{sbux_downtrend_a_input_window.png}
+% [uptrend]    \includegraphics[width=0.48\textwidth]{sbux_uptrend_a_input_window.png}
+    \caption{Explainability plot: 2D-CNN input window for SBUX on the last test day of the downtrend period (2022-09-20). Each cell is the standardized value of a feature on one day of the 40-day window.}
+% [uptrend]    \caption{Explainability plot: 2D-CNN input window for SBUX on the last test day of the downtrend (left, 2022-09-20) and uptrend (right, 2021-12-30) periods. Each cell is the standardized value of a feature on one day of the 40-day window.}
+    \label{fig:xai:2dcnn:input}
+\end{figure}
+
+\paragraph{Convolutional activations}
+Figures~\ref{fig:xai:2dcnn:conv1}--\ref{fig:xai:2dcnn:conv3} show the mean activation of the three convolutional layers for the same window, averaged over the filters of each layer. The first layer (64 filters) keeps the $40 \times 17$ resolution of the input, so its rows can be read as features: it responds most strongly to the \textit{12-Day EMA}, \textit{26-Day EMA} and \textit{MACD} rows in the second half of the window (peak around day 29) and to the stochastic oscillators between days 20 and 33, i.e.\ to the region where the oscillators move sharply in Figure~\ref{fig:xai:2dcnn:input}. The second ($20 \times 8$, 128 filters) and third ($10 \times 4$, 256 filters) layers summarise the window at a coarser scale after pooling; their strongest responses lie in the most recent part of the window (time positions 9 of 20 and 7 of 10), so the information passed to the LSTM is dominated by the last two to three weeks.
+
+\begin{figure}[H]
+    \centering
+    \includegraphics[width=0.7\textwidth]{sbux_downtrend_b1_conv1_activation.png}
+% [uptrend]    \includegraphics[width=0.48\textwidth]{sbux_uptrend_b1_conv1_activation.png}
+    \caption{Explainability plot: mean activation of the first convolutional layer (64 filters) for the SBUX input window (downtrend).}
+% [uptrend]    \caption{Explainability plot: mean activation of the first convolutional layer (64 filters) for the SBUX input window, downtrend (left) and uptrend (right).}
+    \label{fig:xai:2dcnn:conv1}
+\end{figure}
+
+\begin{figure}[H]
+    \centering
+    \includegraphics[width=0.6\textwidth]{sbux_downtrend_b2_conv2_activation.png}
+% [uptrend]    \includegraphics[width=0.48\textwidth]{sbux_uptrend_b2_conv2_activation.png}
+    \caption{Explainability plot: mean activation of the second convolutional layer (128 filters, after $2\times2$ pooling) for SBUX (downtrend).}
+% [uptrend]    \caption{Explainability plot: mean activation of the second convolutional layer (128 filters, after $2\times2$ pooling), downtrend (left) and uptrend (right).}
+    \label{fig:xai:2dcnn:conv2}
+\end{figure}
+
+\begin{figure}[H]
+    \centering
+    \includegraphics[width=0.6\textwidth]{sbux_downtrend_b3_conv3_activation.png}
+% [uptrend]    \includegraphics[width=0.48\textwidth]{sbux_uptrend_b3_conv3_activation.png}
+    \caption{Explainability plot: mean activation of the third convolutional layer (256 filters, after two $2\times2$ poolings) for SBUX (downtrend). This is the representation that is passed to the LSTM.}
+% [uptrend]    \caption{Explainability plot: mean activation of the third convolutional layer (256 filters, after two $2\times2$ poolings), downtrend (left) and uptrend (right). This is the representation that is passed to the LSTM.}
+    \label{fig:xai:2dcnn:conv3}
+\end{figure}
+
+\paragraph{Contribution of the stocks in the group}
+Because the 2D-CNN is trained on all stocks of a Node2Vec cluster at once, with one input channel per stock, the prediction for SBUX can depend on the windows of the other stocks. Figure~\ref{fig:xai:2dcnn:stocks} splits the saliency of the SBUX output, i.e.\ the mean absolute gradient $|\partial \hat{p}_{\text{SBUX}} / \partial x|$ over all test days, by the stock the input belongs to. SBUX's own window accounts for $8.6\%$ of the saliency, close to AMZN ($8.7\%$) and ATVI ($8.3\%$) and only slightly above the uniform share of $7.1\%$ (dashed line); the smallest contribution comes from CVS ($5.5\%$).
+% [uptrend] In the uptrend, SCHW ($8.7\%$), SBUX ($8.4\%$) and GOOG ($8.3\%$) contribute most.
+The model therefore uses information from the whole cluster rather than mainly from the target stock, although the largest external contribution comes from AMZN, which belongs to the same sector as SBUX.
+
+\begin{figure}[H]
+    \centering
+    \includegraphics[width=0.5\textwidth]{sbux_downtrend_c_saliency_by_source_stock.png}
+% [uptrend]    \includegraphics[width=0.40\textwidth]{sbux_uptrend_c_saliency_by_source_stock.png}
+    \caption{Explainability plot: share of the saliency of the SBUX prediction that comes from the input window of each stock in the cluster (downtrend). SBUX is highlighted; the dashed line marks a uniform share.}
+% [uptrend]    \caption{Explainability plot: share of the saliency of the SBUX prediction that comes from the input window of each stock in the cluster, downtrend (left) and uptrend (right). SBUX is highlighted; the dashed line marks a uniform share.}
+    \label{fig:xai:2dcnn:stocks}
+\end{figure}
+
+\paragraph{Saliency maps}
+Figure~\ref{fig:xai:2dcnn:saliency} shows, for SBUX's own channel, how strongly each feature on each day of the window affects the predicted probability, averaged over all test days, for the model at the start of the test period (after Phase~1, top) and at its end (bottom). After Phase~1 the map is almost flat. After the daily fine-tuning the total saliency is about nine times larger ($0.57$ against $0.06$) and is concentrated in the last ten days of the window, so the fine-tuned model has become far more sensitive to recent inputs.
+% [uptrend] In the uptrend the increase is similar ($0.20$ against $0.02$).
+The strongest cells are \textit{rsi}, \textit{Slow k} and \textit{close} on the most recent day and \textit{Slow k} and \textit{Slow d} over the last six days.
+
+\begin{figure}[H]
+    \centering
+    \includegraphics[width=0.6\textwidth]{sbux_downtrend_d1_saliency_phase1.png}
+% [uptrend]    \includegraphics[width=0.48\textwidth]{sbux_uptrend_d1_saliency_phase1.png}
+
+    \includegraphics[width=0.6\textwidth]{sbux_downtrend_d2_saliency_final.png}
+% [uptrend]    \includegraphics[width=0.48\textwidth]{sbux_uptrend_d2_saliency_final.png}
+    \caption{Explainability plot: saliency maps of the SBUX prediction (mean $|\partial \hat{p} / \partial x|$ over the downtrend test days) for the model after Phase~1 (top) and after the last daily update (bottom). Both maps share the same colour scale.}
+% [uptrend]    \caption{Explainability plot: saliency maps of the SBUX prediction (mean $|\partial \hat{p} / \partial x|$ over the test days) for the model after Phase~1 (top) and after the last daily update (bottom), downtrend (left) and uptrend (right). Both rows of a column share the same colour scale.}
+    \label{fig:xai:2dcnn:saliency}
+\end{figure}
+
+\paragraph{Feature importance}
+Figure~\ref{fig:xai:2dcnn:features} aggregates the final saliency map by feature. The most influential features are the stochastic oscillators \textit{Slow k} ($11.5\%$) and \textit{Slow d} ($10.0\%$), followed by the \textit{Lower Band} ($8.7\%$), the \textit{Middle Band} ($6.6\%$), \textit{rsi} ($6.4\%$) and \textit{MACD} ($6.2\%$); the least influential are \textit{adjclose} ($4.2\%$), \textit{PrevDayClose} ($3.9\%$) and \textit{low} ($2.3\%$).
+% [uptrend] In the uptrend \textit{Slow k} is again first ($9.9\%$), followed by the two moving-average features (\textit{26-Day EMA} and \textit{12-Day EMA}, $9.4\%$ each), \textit{Slow d} ($8.5\%$) and \textit{MACD} ($7.8\%$), while \textit{open}, \textit{volume} and \textit{low} matter least.
+The model therefore relies mainly on momentum and oscillator features rather than on the raw price levels, which are nearly constant within the window (Figure~\ref{fig:xai:2dcnn:input}).
+% [uptrend] (replace the sentence above with) In both regimes the model relies mainly on momentum and oscillator features rather than on the raw price levels, which are nearly constant within the window (Figure~\ref{fig:xai:2dcnn:input}).
+
+\begin{figure}[H]
+    \centering
+    \includegraphics[width=0.5\textwidth]{sbux_downtrend_e_saliency_by_feature.png}
+% [uptrend]    \includegraphics[width=0.40\textwidth]{sbux_uptrend_e_saliency_by_feature.png}
+    \caption{Explainability plot: 2D-CNN feature importance for SBUX, measured as the share of the final saliency per feature (downtrend). The dashed line marks a uniform share.}
+% [uptrend]    \caption{Explainability plot: 2D-CNN feature importance for SBUX, measured as the share of the final saliency per feature, downtrend (left) and uptrend (right). The dashed line marks a uniform share.}
+    \label{fig:xai:2dcnn:features}
+\end{figure}
+
+\paragraph{Time steps relevance}
+Figure~\ref{fig:xai:2dcnn:days} aggregates the same saliency by day of the window. The last five days carry $47\%$ of the saliency, compared with $12.5\%$ for a uniform distribution, and the last ten days carry $73\%$.
+% [uptrend] In the uptrend the concentration is even stronger: $57\%$ for the last five days and $85\%$ for the last ten.
+The first half of the window has almost no influence. The prediction is thus driven by the most recent one to two weeks, while the older part of the window acts mainly as context.
+
+\begin{figure}[H]
+    \centering
+    \includegraphics[width=0.6\textwidth]{sbux_downtrend_f_saliency_by_day.png}
+% [uptrend]    \includegraphics[width=0.48\textwidth]{sbux_uptrend_f_saliency_by_day.png}
+    \caption{Explainability plot: 2D-CNN time steps relevance for SBUX, measured as the share of the final saliency per day of the 40-day window (downtrend). The dashed line marks a uniform share.}
+% [uptrend]    \caption{Explainability plot: 2D-CNN time steps relevance for SBUX, measured as the share of the final saliency per day of the 40-day window, downtrend (left) and uptrend (right). The dashed line marks a uniform share.}
+    \label{fig:xai:2dcnn:days}
+\end{figure}
+
+\paragraph{LSTM hidden state}
+Figure~\ref{fig:xai:2dcnn:lstm-state} shows the hidden state of the 64 LSTM units across the ten steps into which the convolutional output is unrolled, for the last test day; the units are sorted by their correlation with the predicted probability over the test period. Many units hold a stable sign across several steps and others switch between positive and negative values, which indicates that the LSTM accumulates information over the sequence rather than reacting to the last step only. Only $6$ of the $64$ units are saturated at the last step ($|h| > 0.9$), so the layer is not stuck at its bounds.
+% [uptrend] In the uptrend only $3$ units are saturated.
+
+\begin{figure}[H]
+    \centering
+    \includegraphics[width=0.6\textwidth]{sbux_downtrend_g_lstm_hidden_state.png}
+% [uptrend]    \includegraphics[width=0.48\textwidth]{sbux_uptrend_g_lstm_hidden_state.png}
+    \caption{Explainability plot: LSTM hidden state of the 2D-CNN for SBUX across its ten steps on the last downtrend test day. Units are sorted by their correlation with the predicted probability.}
+% [uptrend]    \caption{Explainability plot: LSTM hidden state of the 2D-CNN across its ten steps on the last test day, downtrend (left) and uptrend (right). Units are sorted by their correlation with the predicted probability.}
+    \label{fig:xai:2dcnn:lstm-state}
+\end{figure}
+
+\paragraph{LSTM gates}
+Figure~\ref{fig:xai:2dcnn:lstm-gates} shows the mean opening of the forget, input and output gates at each step. All gates stay in a moderate range (on average $0.52$, $0.56$ and $0.41$) instead of being fully open or closed, so the cell state both keeps part of its memory and admits new information at every step.
+% [uptrend] The uptrend values are similar ($0.52$, $0.51$ and $0.39$).
+The input gate is most open at the first step ($0.64$) and closes gradually ($0.46$ at the last step), meaning that later steps change the memory less.
+
+\begin{figure}[H]
+    \centering
+    \includegraphics[width=0.6\textwidth]{sbux_downtrend_h_lstm_gates.png}
+% [uptrend]    \includegraphics[width=0.48\textwidth]{sbux_uptrend_h_lstm_gates.png}
+    \caption{Explainability plot: mean opening of the LSTM gates per step on the last downtrend test day (SBUX).}
+% [uptrend]    \caption{Explainability plot: mean opening of the LSTM gates per step on the last test day, downtrend (left) and uptrend (right).}
+    \label{fig:xai:2dcnn:lstm-gates}
+\end{figure}
+
+\paragraph{Predicted probability over the test period}
+Figure~\ref{fig:xai:2dcnn:pup} shows the probability of an up move that the model assigned to SBUX on each test day. It starts below $0.5$ (mean $0.45$ over the first 30 days), rises to around $0.7$ in the second half (mean $0.69$ over the last 30 days) and predicts an up move on $70\%$ of the days, with values between $0.24$ and $0.95$. The model therefore leans towards ``up'' in a falling market, which is consistent with the gap between balanced and directional accuracy discussed in Section~\ref{sec:discussion}.
+% [uptrend] In the uptrend the probability stays below $0.5$ for most of the period (mean $0.34$, up predicted on $11\%$ of the days, range $0.09$--$0.63$).
+% [uptrend] (replace the last active sentence with) The model therefore leans against the prevailing regime in both periods, which is consistent with the gap between balanced and directional accuracy discussed in Section~\ref{sec:discussion}.
+
+\begin{figure}[H]
+    \centering
+    \includegraphics[width=0.7\textwidth]{sbux_downtrend_i_predicted_probability.png}
+% [uptrend]    \includegraphics[width=0.48\textwidth]{sbux_uptrend_i_predicted_probability.png}
+    \caption{Explainability plot: predicted probability of an up move for SBUX on each downtrend test day. The dashed line is the 0.5 decision threshold.}
+% [uptrend]    \caption{Explainability plot: predicted probability of an up move for SBUX on each test day, downtrend (left) and uptrend (right). The dashed line is the 0.5 decision threshold.}
+    \label{fig:xai:2dcnn:pup}
+\end{figure}
+
+\paragraph{LSTM output over the test period}
+Figure~\ref{fig:xai:2dcnn:lstm-time} shows the output of the 64 LSTM units on every test day, each computed with the model as it was on that day, in the same unit order as Figure~\ref{fig:xai:2dcnn:lstm-state}. Units at the top and bottom of the plot are the ones most negatively and most positively correlated with the predicted probability (correlations down to $-0.75$ and up to $0.70$), and their colour changes follow the swings of Figure~\ref{fig:xai:2dcnn:pup}. No unit is constant over the test period, so the representation keeps adapting as the model is updated every day.
+% [uptrend] In the uptrend only one unit barely changes.
+
+\begin{figure}[H]
+    \centering
+    \includegraphics[width=0.7\textwidth]{sbux_downtrend_j_lstm_output_over_time.png}
+% [uptrend]    \includegraphics[width=0.48\textwidth]{sbux_uptrend_j_lstm_output_over_time.png}
+    \caption{Explainability plot: LSTM output of the 2D-CNN for SBUX on each downtrend test day, with units in the same order as in Figure~\ref{fig:xai:2dcnn:lstm-state}.}
+% [uptrend]    \caption{Explainability plot: LSTM output of the 2D-CNN for SBUX on each test day, downtrend (left) and uptrend (right), with units in the same order as in Figure~\ref{fig:xai:2dcnn:lstm-state}.}
+    \label{fig:xai:2dcnn:lstm-time}
+\end{figure}

@@ -1,0 +1,6 @@
+quartile,n_days,accuracy_pct,avg_abs_move,weighted_acc_pct,lift_pct
+"Q1 (≤25%, small)",45,46.67,0.2762,,
+Q2,45,40.0,1.0538,,
+Q3,45,44.44,2.1119,,
+"Q4 (≥75%, large)",45,55.56,3.9522,,
+ALL,180,46.67,1.8485,50.05,3.38

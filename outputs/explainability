@@ -1,0 +1,88 @@
+{
+\color{brown}
+\subsection{Explainability}
+To provide experts with enhanced decision support capabilities, we devise an explainability component that extracts relevant information from each stage of the 2D-CNN: the input window, the convolutional layers, and the LSTM layer.
+In the following, we formally describe how we extract relevance scores and artifacts responsible for explaining model predictions. Examples of extracted visualizations are presented and discussed in Section \ref{sec:xai}. The resulting visualizations are designed to let stakeholders verify which inputs a prediction relies on and judge whether it should be trusted.
+
+Throughout this section, the input of the model on test day $d$ is the tensor $\mathbf{X}^{(d)} \in \mathbb{R}^{T \times F \times N}$, where $T = 40$ is the number of days in the input window, $F = 17$ the number of features, and $N$ the number of stocks in the Node2Vec cluster, each stock being an input channel. The model outputs, for each stock $k$ of the cluster, the probability $\hat{p}_k^{(d)} = P(y_k^{(d)} = 1 \mid \mathbf{X}^{(d)})$ that its closing price rises on the next day. $\mathcal{D}$ denotes the set of test days of an evaluation period.
+
+%%%%%%%%%%%%%%%%%
+%%%%%% INPUT %%%%%%
+%%%%%%%%%%%%%%%%%
+
+\paragraph{Input Window}
+The first visualization is the input itself: the slice $\mathbf{X}^{(d)}_{:,:,k} \in \mathbb{R}^{T \times F}$ of the target stock, drawn as a heatmap with the features on one axis and the days of the window on the other. Since each feature is standardized with the statistics of the training data, a cell shows how far the value of a feature on a given day is from its training mean, in units of standard deviations. This plot is the reference for all the following ones, as it shows which parts of the window contain visible patterns that the convolutional filters can respond to.
+
+%%%%%%%%%%%%%%%%%
+%%%%%% CNN %%%%%%
+%%%%%%%%%%%%%%%%%
+
+\paragraph{Convolutional Activations}
+To show which regions of the window the convolutional layers respond to, we extract the mean activation map of each layer $l \in \{1, 2, 3\}$ as:
+\begin{equation}
+\bar{A}^{(l)}_{t,f} = \frac{1}{C_l} \sum_{c=1}^{C_l} A^{(l)}_{t,f,c},
+\end{equation}
+where $A^{(l)} \in \mathbb{R}^{T_l \times F_l \times C_l}$ is the output of the $l$-th convolutional layer after its ReLU activation for the input window of the last test day, $C_l$ is the number of filters of the layer ($64$, $128$ and $256$), and $T_l \times F_l$ is its spatial size ($40 \times 17$, $20 \times 8$ and $10 \times 4$, since each of the first two layers is followed by a $2 \times 2$ max pooling). Because the activations are non-negative, $\bar{A}^{(l)}_{t,f}$ measures how strongly the filters of layer $l$ respond, on average, to the region of the window around day $t$ and feature $f$. The first layer keeps the resolution of the input, so its map can be read feature by feature; the deeper layers describe the window at a coarser scale, and the time axis of the third layer is the sequence that is passed to the LSTM.
+
+%%%%%%%%%%%%%%%%%
+%%%%%% SALIENCY %%%%%%
+%%%%%%%%%%%%%%%%%
+
+\paragraph{Saliency}
+We measure how sensitive the prediction for stock $k$ is to each element of the input with the gradient-based saliency method, as:
+\begin{equation}
+G_{t,f,n}^{(d)} = \frac{\partial \hat{p}_k^{(d)}}{\partial X_{t,f,n}^{(d)}},
+\qquad
+S_{t,f,n} = \frac{1}{|\mathcal{D}|} \sum_{d \in \mathcal{D}} \left| G_{t,f,n}^{(d)} \right|,
+\end{equation}
+where $G_{t,f,n}^{(d)}$ is the gradient of the predicted probability with respect to the value of feature $f$ of stock $n$ on day $t$ of the window; it measures how much the prediction would change after a small change of that input. $S_{t,f,n}$ is the saliency of that input element, computed as the average absolute gradient over all test days, so that a single map summarizes the behavior of the model over the whole evaluation period. Since the model is fine-tuned every day, the gradients are computed both for the model obtained after the initial training phase (Phase~1) and for the model obtained after the last daily update; comparing the two maps shows how the daily fine-tuning changes the sensitivity of the model.
+
+\paragraph{Contribution of the Stocks in the Cluster}
+Since all stocks of a cluster are input channels of the same model, the prediction for stock $k$ can depend on the windows of the other stocks. We quantify the contribution of each stock $n$ as its share of the total saliency:
+\begin{equation}
+R_n = \frac{\sum_{t=1}^{T} \sum_{f=1}^{F} S_{t,f,n}}{\sum_{n'=1}^{N} \sum_{t=1}^{T} \sum_{f=1}^{F} S_{t,f,n'}},
+\end{equation}
+where $\sum_{n} R_n = 1$. A value of $R_k$ close to the uniform share $1/N$ indicates that the model uses the target stock no more than the other stocks of its cluster, while values of $R_n$ well above $1/N$ identify the stocks whose recent behavior drives the prediction.
+
+\paragraph{Feature Importance}
+Restricting the saliency to the channel of the target stock, $S_{t,f,k}$ gives a $T \times F$ saliency map with the same layout as the input window. We aggregate it by feature as:
+\begin{equation}
+I_f = \frac{\sum_{t=1}^{T} S_{t,f,k}}{\sum_{t=1}^{T} \sum_{f'=1}^{F} S_{t,f',k}},
+\end{equation}
+where $I_f$ is the importance score of feature $f$, i.e.\ the share of the saliency of the target stock that falls on that feature over the whole window. Features with $I_f$ above the uniform share $1/F$ influence the prediction more than an average feature.
+
+\paragraph{Time Steps Relevance}
+In the same way, we aggregate the saliency map of the target stock by day of the window:
+\begin{equation}
+I_t = \frac{\sum_{f=1}^{F} S_{t,f,k}}{\sum_{t'=1}^{T} \sum_{f=1}^{F} S_{t',f,k}},
+\end{equation}
+where $I_t$ is the relevance of the $t$-th day of the window ($t = 1$ being the oldest and $t = T$ the most recent day). The distribution of $I_t$ shows how far back in time the model looks: a uniform distribution ($I_t = 1/T$) means that all days are equally relevant, whereas a concentration of $I_t$ on the last days means that the prediction is driven by the most recent movements and the older part of the window acts mainly as context.
+
+%%%%%%%%%%%%%%%%%
+%%%%%% LSTM %%%%%%
+%%%%%%%%%%%%%%%%%
+
+\paragraph{LSTM Hidden State and Gates}
+The output of the third convolutional layer is split along its time axis into a sequence of $S = 10$ steps, each step is projected to $64$ values, and the sequence is processed by an LSTM layer with $U = 64$ units. To explain how the LSTM uses this sequence, we record, for the last test day, its internal variables at every step $s = 1, \dots, S$:
+\begin{equation}
+\begin{aligned}
+\mathbf{i}_s &= \sigma(W_i \mathbf{z}_s + U_i \mathbf{h}_{s-1} + \mathbf{b}_i), &
+\mathbf{f}_s &= \sigma(W_f \mathbf{z}_s + U_f \mathbf{h}_{s-1} + \mathbf{b}_f), \\
+\mathbf{o}_s &= \sigma(W_o \mathbf{z}_s + U_o \mathbf{h}_{s-1} + \mathbf{b}_o), &
+\mathbf{g}_s &= \tanh(W_g \mathbf{z}_s + U_g \mathbf{h}_{s-1} + \mathbf{b}_g), \\
+\mathbf{c}_s &= \mathbf{f}_s \odot \mathbf{c}_{s-1} + \mathbf{i}_s \odot \mathbf{g}_s, &
+\mathbf{h}_s &= \mathbf{o}_s \odot \tanh(\mathbf{c}_s),
+\end{aligned}
+\end{equation}
+where $\mathbf{z}_s$ is the $s$-th step of the input sequence, $\mathbf{i}_s$, $\mathbf{f}_s$ and $\mathbf{o}_s \in (0,1)^U$ are the input, forget and output gates, $\mathbf{c}_s$ is the cell state (the memory of the layer), $\mathbf{h}_s \in (-1,1)^U$ is the hidden state, and $\odot$ denotes the element-wise product. The hidden states $\mathbf{h}_1, \dots, \mathbf{h}_S$ are drawn as a heatmap of units by steps, which shows whether the units accumulate information along the sequence or react only to its last step; units with $|h_{S,u}| > 0.9$ are saturated, i.e.\ stuck close to the bounds of the $\tanh$ function. For the gates, we report their mean opening at each step,
+\begin{equation}
+\bar{g}_s = \frac{1}{U} \sum_{u=1}^{U} g_{s,u}, \qquad g \in \{i, f, o\},
+\end{equation}
+where values close to $1$ mean that the gate is fully open (the forget gate keeps the memory, the input gate admits new information, the output gate exposes the memory) and values close to $0$ that it is closed.
+
+\paragraph{Prediction and LSTM Output over Time}
+Finally, we follow the model over the whole test period. For each test day $d \in \mathcal{D}$ we record the predicted probability $\hat{p}_k^{(d)}$, which is compared with the decision threshold of $0.5$, and the final hidden state $\mathbf{h}_S^{(d)}$ of the LSTM, which is the representation that the dense layers turn into the prediction; both are computed with the model as it was on day $d$, i.e.\ after the daily updates up to that day. To make the plot of $\mathbf{h}_S^{(d)}$ readable, the units are sorted by their correlation with the predicted probability,
+\begin{equation}
+\rho_u = \mathrm{corr}_{d \in \mathcal{D}} \left( h_{S,u}^{(d)}, \, \hat{p}_k^{(d)} \right),
+\end{equation}
+where $\mathrm{corr}$ is the Pearson correlation coefficient over the test days. Units with $\rho_u$ close to $1$ or $-1$ are the ones whose activity follows, or opposes, the predicted probability of an up move, and the same unit order is used for the hidden state of the last test day, so that the two LSTM plots can be read together.

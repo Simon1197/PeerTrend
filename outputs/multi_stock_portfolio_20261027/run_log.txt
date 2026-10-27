@@ -1,0 +1,43 @@
+single-stock check: max |difference| to pf_rc = 0.00e+00 percentage points
+uptrend: 118 common decision days, 2021-07-01 to 2021-12-29
+downtrend: 172 common decision days, 2022-01-03 to 2022-09-19
+
+=== cost 0 bps ===
+trend               downtrend                                                                                        uptrend                                                                                      
+strategy             buy_hold ew_long share_rule (mean of 6) share_rule separate accounts (mean of 6) topk_3 topk_5 buy_hold ew_long share_rule (mean of 6) share_rule separate accounts (mean of 6) topk_3 topk_5
+model                                                                                                                                                                                                             
+2D-CNN (all new)          NaN   -8.27                 -13.76                                    -4.39  15.64 -15.26      NaN   36.50                  15.05                                     7.50  26.43  27.51
+2D-CNN (best-of)          NaN  -16.08                 -10.01                                    -2.88   0.55 -11.81      NaN   26.52                  12.31                                    10.02  29.06  27.90
+ARIMA                     NaN  -29.86                 -21.23                                    -9.38    NaN    NaN      NaN    0.13                   3.20                                     1.68    NaN    NaN
+Attention-CNN-LSTM        NaN  -22.11                 -12.95                                    -4.40    NaN    NaN      NaN    2.53                   2.28                                     1.53    NaN    NaN
+Bi-LSTM                   NaN  -18.72                 -13.76                                    -7.72    NaN    NaN      NaN    3.86                   0.05                                     0.99    NaN    NaN
+Buy and hold           -21.67     NaN                    NaN                                      NaN    NaN    NaN     8.78     NaN                    NaN                                      NaN    NaN    NaN
+CNN-LSTM                  NaN  -15.54                  -6.07                                    -2.39    NaN    NaN      NaN    9.43                   7.81                                     4.93    NaN    NaN
+CNN-Seq2Seq               NaN  -26.87                 -14.33                                    -4.21    NaN    NaN      NaN    5.31                   7.01                                     3.60    NaN    NaN
+Dilated CNN Seq2Seq       NaN  -22.38                  -8.85                                    -5.26    NaN    NaN      NaN    1.97                   4.31                                     3.11    NaN    NaN
+Ensemble                  NaN  -23.43                 -13.70                                    -7.39    NaN    NaN      NaN    7.83                   6.37                                     2.72    NaN    NaN
+GBTs (leak-free)          NaN  -17.66                 -28.78                                   -12.09 -18.40 -23.92      NaN    7.51                   5.58                                     3.85   5.24   2.86
+GRU-CNN                   NaN  -25.14                 -20.82                                    -9.36    NaN    NaN      NaN    5.35                   5.59                                     3.93    NaN    NaN
+LSTM                      NaN  -29.16                 -13.37                                    -8.11 -43.98 -44.92      NaN    5.38                   4.89                                     1.48   4.08   7.65
+Multimodal                NaN  -20.81                 -20.24                                    -9.55    NaN    NaN      NaN    7.16                   6.47                                     4.09    NaN    NaN
+Polarity                  NaN  -12.10                 -27.33                                   -16.03 -25.20 -16.40      NaN   13.72                   5.79                                     8.58  17.24  17.19
+
+=== cost 10 bps ===
+trend               downtrend                                                                                        uptrend                                                                                      
+strategy             buy_hold ew_long share_rule (mean of 6) share_rule separate accounts (mean of 6) topk_3 topk_5 buy_hold ew_long share_rule (mean of 6) share_rule separate accounts (mean of 6) topk_3 topk_5
+model                                                                                                                                                                                                             
+2D-CNN (all new)          NaN  -16.44                 -14.45                                    -5.18  -0.10 -25.61      NaN   25.62                  14.30                                     7.01  16.07  19.00
+2D-CNN (best-of)          NaN  -22.91                 -10.75                                    -3.65 -12.55 -21.76      NaN   22.14                  11.90                                     9.67  19.95  21.13
+ARIMA                     NaN  -40.25                 -22.10                                   -10.32    NaN    NaN      NaN   -9.13                   2.21                                     0.85    NaN    NaN
+Attention-CNN-LSTM        NaN  -25.01                 -13.27                                    -4.59    NaN    NaN      NaN    1.52                   1.93                                     1.24    NaN    NaN
+Bi-LSTM                   NaN  -21.92                 -14.27                                    -8.04    NaN    NaN      NaN    1.69                  -0.41                                     0.65    NaN    NaN
+Buy and hold           -21.84     NaN                    NaN                                      NaN    NaN    NaN     8.58     NaN                    NaN                                      NaN    NaN    NaN
+CNN-LSTM                  NaN  -19.10                  -6.35                                    -2.53    NaN    NaN      NaN    7.69                   7.56                                     4.73    NaN    NaN
+CNN-Seq2Seq               NaN  -29.88                 -14.63                                    -4.42    NaN    NaN      NaN    4.33                   6.70                                     3.40    NaN    NaN
+Dilated CNN Seq2Seq       NaN  -24.74                  -9.15                                    -5.46    NaN    NaN      NaN    0.72                   4.00                                     2.84    NaN    NaN
+Ensemble                  NaN  -28.64                 -14.14                                    -7.72    NaN    NaN      NaN    5.10                   5.94                                     2.42    NaN    NaN
+GBTs (leak-free)          NaN  -29.02                 -29.47                                   -13.06 -36.69 -39.01      NaN   -1.14                   4.72                                     2.95 -11.04 -11.04
+GRU-CNN                   NaN  -30.68                 -21.20                                    -9.82    NaN    NaN      NaN    1.80                   5.23                                     3.53    NaN    NaN
+LSTM                      NaN  -42.76                 -14.57                                    -9.23 -56.00 -55.46      NaN   -8.49                   3.67                                     0.42 -10.83  -6.77
+Multimodal                NaN  -33.97                 -21.14                                   -10.48    NaN    NaN      NaN   -4.35                   5.54                                     3.25    NaN    NaN
+Polarity                  NaN  -17.81                 -27.59                                   -16.60 -37.20 -27.02      NaN    9.42                   5.41                                     8.06   3.14   5.61

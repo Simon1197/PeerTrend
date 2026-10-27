@@ -1,0 +1,293 @@
+C:\Users\joy09\miniconda3\envs\2d-cnn\Lib\site-packages\keras\src\layers\convolutional\base_conv.py:113: UserWarning: Do not pass an `input_shape`/`input_dim` argument to a layer. When using Sequential models, prefer using an `Input(shape)` object as the first layer in the model instead.
+  super().__init__(activity_regularizer=activity_regularizer, **kwargs)
+Random seed: 2
+adbe: 3149 rows (2010-06-29 00:00:00 to 2022-12-29 00:00:00)
+ibm: 3149 rows (2010-06-29 00:00:00 to 2022-12-29 00:00:00)
+Base feature columns (20): ['low', 'close', 'high', 'volume', 'open', 'adjclose', 'rsi', '12-Day EMA', '26-Day EMA', 'MACD', 'SAR', 'Upper Band', 'Middle Band', 'Lower Band', 'Slow k', 'Slow d', 'NextDayClose', 'PrevDayClose', 'NextDayTrend', 'PrevDayTrend']
+WARNING: Feature mismatch for ibm. Got 20 columns vs base 20
+ibm cols: ['volume', 'high', 'low', 'close', 'open', 'adjclose', 'rsi', '12-Day EMA', '26-Day EMA', 'MACD', 'SAR', 'Upper Band', 'Middle Band', 'Lower Band', 'Slow k', 'Slow d', 'NextDayClose', 'PrevDayClose', 'NextDayTrend', 'PrevDayTrend']
+22
+Index(['date', 'symbol', 'low', 'close', 'high', 'volume', 'open', 'adjclose',
+       'rsi', '12-Day EMA', '26-Day EMA', 'MACD', 'SAR', 'Upper Band',
+       'Middle Band', 'Lower Band', 'Slow k', 'Slow d', 'NextDayClose',
+       'PrevDayClose', 'NextDayTrend', 'PrevDayTrend'],
+      dtype='object')
+22
+Index(['date', 'symbol', 'volume', 'high', 'low', 'close', 'open', 'adjclose',
+       'rsi', '12-Day EMA', '26-Day EMA', 'MACD', 'SAR', 'Upper Band',
+       'Middle Band', 'Lower Band', 'Slow k', 'Slow d', 'NextDayClose',
+       'PrevDayClose', 'NextDayTrend', 'PrevDayTrend'],
+      dtype='object')
+2022-01-17 00:00:00
+2022-07-04 00:00:00
+2022-06-20
+close 3149
+close 3149
+3116
+en date        symbol
+2010-06-29  adbe      0
+2010-06-30  adbe      1
+2010-07-01  adbe      1
+2010-07-02  adbe      0
+2010-07-06  adbe      1
+                     ..
+2022-12-22  adbe      1
+2022-12-23  adbe      0
+2022-12-27  adbe      0
+2022-12-28  adbe      1
+2022-12-29  adbe      0
+Name: label, Length: 3149, dtype: int32
+DEBUG: allLabels shape=(3116,), unique=[1 0]
+3116
+en date        symbol
+2010-06-29  adbe      0
+2010-06-30  adbe      1
+2010-07-01  adbe      1
+2010-07-02  adbe      0
+2010-07-06  adbe      1
+                     ..
+2022-12-22  adbe      1
+2022-12-23  adbe      0
+2022-12-27  adbe      0
+2022-12-28  adbe      1
+2022-12-29  adbe      0
+Name: label, Length: 3149, dtype: int32
+DEBUG: allLabels shape=(3116,), unique=[1 0]
+3116
+3116
+en date        symbol
+2010-06-29  ibm       0
+2010-06-30  ibm       0
+2010-07-01  ibm       0
+2010-07-02  ibm       1
+2010-07-06  ibm       1
+                     ..
+2022-12-22  ibm       1
+2022-12-23  ibm       1
+2022-12-27  ibm       0
+2022-12-28  ibm       1
+2022-12-29  ibm       0
+Name: label, Length: 3149, dtype: int32
+DEBUG: allLabels shape=(3116,), unique=[1 0]
+3116
+en date        symbol
+2010-06-29  ibm       0
+2010-06-30  ibm       0
+2010-07-01  ibm       0
+2010-07-02  ibm       1
+2010-07-06  ibm       1
+                     ..
+2022-12-22  ibm       1
+2022-12-23  ibm       1
+2022-12-27  ibm       0
+2022-12-28  ibm       1
+2022-12-29  ibm       0
+Name: label, Length: 3149, dtype: int32
+DEBUG: allLabels shape=(3116,), unique=[1 0]
+3116
+
+================================================================================
+PHASE 1: INITIAL PRE-TRAINING
+================================================================================
+Trend: DOWNTREND
+Phase 1 training: 2010-06-29 ~ 2021-09-30
+Phase 2 testing:  2022-01-01 ~ 2022-09-20
+Phase 1 BULK training, joint model for ['adbe', 'ibm']
+train 2021-09-30
+train 2021-09-30
+testData[current_ticker]:            date symbol       low  ...    Slow k    Slow d  PrevDayClose
+0    2010-08-16   adbe -0.867794  ... -1.882567 -1.953570     -0.864525
+1    2010-08-17   adbe -0.866536  ... -1.498409 -1.933214     -0.868370
+2    2010-08-18   adbe -0.866117  ... -0.602643 -1.442700     -0.864820
+3    2010-08-19   adbe -0.867434  ... -0.109061 -0.800527     -0.863992
+4    2010-08-20   adbe -0.866596  ...  0.185063 -0.190954     -0.866418
+...         ...    ...       ...  ...       ...       ...           ...
+3111 2022-12-22   adbe  0.950619  ... -0.485091 -0.830255      0.989326
+3112 2022-12-23   adbe  0.964688  ... -0.211219 -0.551227      0.960574
+3113 2022-12-27   adbe  0.959719  ... -0.318972 -0.367887      0.971992
+3114 2022-12-28   adbe  0.928168  ... -0.757722 -0.466605      0.952115
+3115 2022-12-29   adbe  0.943556  ... -0.529709 -0.581928      0.912124
+
+[3116 rows x 19 columns]
+upperBound:            date symbol       low  ...    Slow k    Slow d  PrevDayClose
+0    2010-08-16   adbe -0.867794  ... -1.882567 -1.953570     -0.864525
+1    2010-08-17   adbe -0.866536  ... -1.498409 -1.933214     -0.868370
+2    2010-08-18   adbe -0.866117  ... -0.602643 -1.442700     -0.864820
+3    2010-08-19   adbe -0.867434  ... -0.109061 -0.800527     -0.863992
+4    2010-08-20   adbe -0.866596  ...  0.185063 -0.190954     -0.866418
+...         ...    ...       ...  ...       ...       ...           ...
+2797 2021-09-24   adbe  2.670546  ... -1.413703 -1.382891      2.701728
+2798 2021-09-27   adbe  2.577808  ... -1.683993 -1.539886      2.653632
+2799 2021-09-28   adbe  2.431727  ... -2.110380 -1.886066      2.540876
+2800 2021-09-29   adbe  2.418196  ... -2.343726 -2.222820      2.393689
+2801 2021-09-30   adbe  2.401253  ... -2.308608 -2.448988      2.387359
+
+[2802 rows x 19 columns]
+startingDay: False
+sliceFrom: 0
+train_cutoff_date: 2021-12-31
+upperBound (after cutoff): 2801
+<class 'str'>
+-1.074882799271505
+1
+3116
+0
+0
+train id 1
+sssss
+2801
+Final X_train shape: (2762, 20, 17)
+Final y_train shape: (2762,)
+X_train_full shape: (2781, 17)
+train 2021-09-30
+train 2021-09-30
+testData[current_ticker]:            date symbol    volume  ...    Slow k    Slow d  PrevDayClose
+0    2010-08-16    ibm -0.270145  ... -1.520287 -1.169104     -1.176382
+1    2010-08-17    ibm -0.159145  ... -1.201531 -1.462260     -1.180311
+2    2010-08-18    ibm  0.065429  ... -0.353325 -1.108230     -1.153592
+3    2010-08-19    ibm  0.264776  ...  0.241139 -0.473487     -1.116658
+4    2010-08-20    ibm  0.588794  ... -0.064836 -0.063871     -1.135911
+...         ...    ...       ...  ...       ...       ...           ...
+3111 2022-12-22    ibm -0.584546  ... -0.319719 -0.997788     -0.358773
+3112 2022-12-23    ibm -1.041398  ...  0.308739 -0.365764     -0.410558
+3113 2022-12-27    ibm -0.802841  ...  0.886512  0.315425     -0.378912
+3114 2022-12-28    ibm -0.877319  ...  0.476980  0.602521     -0.347265
+3115 2022-12-29    ibm -0.957376  ...  0.249365  0.581126     -0.445904
+
+[3116 rows x 19 columns]
+upperBound:            date symbol    volume  ...    Slow k    Slow d  PrevDayClose
+0    2010-08-16    ibm -0.270145  ... -1.520287 -1.169104     -1.176382
+1    2010-08-17    ibm -0.159145  ... -1.201531 -1.462260     -1.180311
+2    2010-08-18    ibm  0.065429  ... -0.353325 -1.108230     -1.153592
+3    2010-08-19    ibm  0.264776  ...  0.241139 -0.473487     -1.116658
+4    2010-08-20    ibm  0.588794  ... -0.064836 -0.063871     -1.135911
+...         ...    ...       ...  ...       ...       ...           ...
+2797 2021-09-24    ibm -0.671298  ...  0.618628 -0.357264     -0.828253
+2798 2021-09-27    ibm -0.539795  ...  1.353301  0.559485     -0.798391
+2799 2021-09-28    ibm -0.152886  ...  1.079650  1.099580     -0.756348
+2800 2021-09-29    ibm -0.360489  ...  1.106760  1.275482     -0.799177
+2801 2021-09-30    ibm  0.426036  ...  0.694195  1.037968     -0.731987
+
+[2802 rows x 19 columns]
+startingDay: False
+sliceFrom: 0
+train_cutoff_date: 2021-12-31
+upperBound (after cutoff): 2801
+<class 'str'>
+-1.0280202352970853
+1
+3116
+0
+0
+train id 1
+sssss
+2801
+Final X_train shape: (2762, 20, 17)
+Final y_train shape: (2762,)
+X_train_full shape: (2781, 17)
+  Data shape: X=(2762, 20, 17, 2), y=(2762, 2)
+X_train 20
+X_train 2 17
+y_train 2328
+20
+0 (None, 20, 17, 64)
+1 (None, 5, 4, 256)
+2 (None, 5120)
+3 (after reshape for LSTM) (None, 5, 64)
+4 (after LSTM) (None, 64)
+Model: "sequential"
+┌─────────────────────────────────┬────────────────────────┬───────────────┐
+│ Layer (type)                    │ Output Shape           │       Param # │
+├─────────────────────────────────┼────────────────────────┼───────────────┤
+│ conv2d (Conv2D)                 │ (None, 20, 17, 64)     │         1,216 │
+├─────────────────────────────────┼────────────────────────┼───────────────┤
+│ batch_normalization             │ (None, 20, 17, 64)     │           256 │
+│ (BatchNormalization)            │                        │               │
+├─────────────────────────────────┼────────────────────────┼───────────────┤
+│ max_pooling2d (MaxPooling2D)    │ (None, 10, 8, 64)      │             0 │
+├─────────────────────────────────┼────────────────────────┼───────────────┤
+│ dropout (Dropout)               │ (None, 10, 8, 64)      │             0 │
+├─────────────────────────────────┼────────────────────────┼───────────────┤
+│ conv2d_1 (Conv2D)               │ (None, 10, 8, 128)     │        73,856 │
+├─────────────────────────────────┼────────────────────────┼───────────────┤
+│ batch_normalization_1           │ (None, 10, 8, 128)     │           512 │
+│ (BatchNormalization)            │                        │               │
+├─────────────────────────────────┼────────────────────────┼───────────────┤
+│ max_pooling2d_1 (MaxPooling2D)  │ (None, 5, 4, 128)      │             0 │
+├─────────────────────────────────┼────────────────────────┼───────────────┤
+│ dropout_1 (Dropout)             │ (None, 5, 4, 128)      │             0 │
+├─────────────────────────────────┼────────────────────────┼───────────────┤
+│ conv2d_2 (Conv2D)               │ (None, 5, 4, 256)      │       295,168 │
+├─────────────────────────────────┼────────────────────────┼───────────────┤
+│ flatten (Flatten)               │ (None, 5120)           │             0 │
+├─────────────────────────────────┼────────────────────────┼───────────────┤
+│ reshape (Reshape)               │ (None, 5, 1024)        │             0 │
+├─────────────────────────────────┼────────────────────────┼───────────────┤
+│ layer_normalization             │ (None, 5, 1024)        │         2,048 │
+│ (LayerNormalization)            │                        │               │
+├─────────────────────────────────┼────────────────────────┼───────────────┤
+│ dense (Dense)                   │ (None, 5, 64)          │        65,600 │
+├─────────────────────────────────┼────────────────────────┼───────────────┤
+│ lstm (LSTM)                     │ (None, 64)             │        33,024 │
+├─────────────────────────────────┼────────────────────────┼───────────────┤
+│ dense_1 (Dense)                 │ (None, 256)            │        16,640 │
+├─────────────────────────────────┼────────────────────────┼───────────────┤
+│ dropout_2 (Dropout)             │ (None, 256)            │             0 │
+├─────────────────────────────────┼────────────────────────┼───────────────┤
+│ dense_2 (Dense)                 │ (None, 2)              │           514 │
+└─────────────────────────────────┴────────────────────────┴───────────────┘
+ Total params: 488,834 (1.86 MB)
+ Trainable params: 488,450 (1.86 MB)
+ Non-trainable params: 384 (1.50 KB)
+None
+shape 20
+x shape 2 17
+shape y (2328, 2)
+X_train shape before fit: (2328, 20, 17, 2)
+y_train shape before fit: (2328, 2)
+DEBUG: y_train min=0, max=1, mean=0.5255584192439863
+Epoch 1/25
+
+[1m1/4[0m [32m━━━━━[0m[37m━━━━━━━━━━━━━━━[0m [1m21s[0m 7s/step - loss: 0.7513 - mse: 0.2608
+[1m2/4[0m [32m━━━━━━━━━━[0m[37m━━━━━━━━━━[0m [1m0s[0m 138ms/step - loss: 0.7493 - mse: 0.2594
+[1m3/4[0m [32m━━━━━━━━━━━━━━━[0m[37m━━━━━[0m [1m0s[0m 141ms/step - loss: 0.7504 - mse: 0.2593
+[1m4/4[0m [32m━━━━━━━━━━━━━━━━━━━━[0m[37m[0m [1m0s[0m 135ms/step - loss: 0.7520 - mse: 0.2595
+[1m4/4[0m [32m━━━━━━━━━━━━━━━━━━━━[0m[37m[0m [1m8s[0m 274ms/step - loss: 0.7568 - mse: 0.2600 - val_loss: 0.7612 - val_mse: 0.2552 - learning_rate: 0.0100
+Epoch 2/25
+
+[1m1/4[0m [32m━━━━━[0m[37m━━━━━━━━━━━━━━━[0m [1m0s[0m 164ms/step - loss: 0.7729 - mse: 0.2607
+[1m2/4[0m [32m━━━━━━━━━━[0m[37m━━━━━━━━━━[0m [1m0s[0m 136ms/step - loss: 0.7680 - mse: 0.2577
+[1m3/4[0m [32m━━━━━━━━━━━━━━━[0m[37m━━━━━[0m [1m0s[0m 141ms/step - loss: 0.7667 - mse: 0.2565
+[1m4/4[0m [32m━━━━━━━━━━━━━━━━━━━━[0m[37m[0m [1m0s[0m 133ms/step - loss: 0.7661 - mse: 0.2557
+[1m4/4[0m [32m━━━━━━━━━━━━━━━━━━━━[0m[37m[0m [1m1s[0m 170ms/step - loss: 0.7644 - mse: 0.2532 - val_loss: 0.7654 - val_mse: 0.2480 - learning_rate: 0.0100
+Epoch 3/25
+
+[1m1/4[0m [32m━━━━━[0m[37m━━━━━━━━━━━━━━━[0m [1m0s[0m 236ms/step - loss: 0.7715 - mse: 0.2511
+[1m2/4[0m [32m━━━━━━━━━━[0m[37m━━━━━━━━━━[0m [1m0s[0m 144ms/step - loss: 0.7716 - mse: 0.2507
+[1m3/4[0m [32m━━━━━━━━━━━━━━━[0m[37m━━━━━[0m [1m0s[0m 143ms/step - loss: 0.7720 - mse: 0.2505
+[1m4/4[0m [32m━━━━━━━━━━━━━━━━━━━━[0m[37m[0m [1m0s[0m 137ms/step - loss: 0.7723 - mse: 0.2503
+[1m4/4[0m [32m━━━━━━━━━━━━━━━━━━━━[0m[37m[0m [1m1s[0m 156ms/step - loss: 0.7730 - mse: 0.2496 - val_loss: 0.7769 - val_mse: 0.2486 - learning_rate: 0.0100
+Epoch 4/25
+
+[1m1/4[0m [32m━━━━━[0m[37m━━━━━━━━━━━━━━━[0m [1m0s[0m 163ms/step - loss: 0.7801 - mse: 0.2502
+[1m2/4[0m [32m━━━━━━━━━━[0m[37m━━━━━━━━━━[0m [1m0s[0m 142ms/step - loss: 0.7797 - mse: 0.2499
+[1m3/4[0m [32m━━━━━━━━━━━━━━━[0m[37m━━━━━[0m [1m0s[0m 149ms/step - loss: 0.7796 - mse: 0.2497
+[1m4/4[0m [32m━━━━━━━━━━━━━━━━━━━━[0m[37m[0m [1m0s[0m 144ms/step - loss: 0.7794 - mse: 0.2495
+[1m4/4[0m [32m━━━━━━━━━━━━━━━━━━━━[0m[37m[0m [1m1s[0m 163ms/step - loss: 0.7788 - mse: 0.2490 - val_loss: 0.7768 - val_mse: 0.2477 - learning_rate: 0.0100
+Epoch 5/25
+
+[1m1/4[0m [32m━━━━━[0m[37m━━━━━━━━━━━━━━━[0m [1m0s[0m 220ms/step - loss: 0.7804 - mse: 0.2495
+[1m2/4[0m [32m━━━━━━━━━━[0m[37m━━━━━━━━━━[0m [1m0s[0m 184ms/step - loss: 0.7803 - mse: 0.2495
+[1m3/4[0m [32m━━━━━━━━━━━━━━━[0m[37m━━━━━[0m [1m0s[0m 170ms/step - loss: 0.7799 - mse: 0.2494
+[1m4/4[0m [32m━━━━━━━━━━━━━━━━━━━━[0m[37m[0m [1m0s[0m 153ms/step - loss: 0.7797 - mse: 0.2494
+[1m4/4[0m [32m━━━━━━━━━━━━━━━━━━━━[0m[37m[0m [1m1s[0m 169ms/step - loss: 0.7790 - mse: 0.2493 - val_loss: 0.7751 - val_mse: 0.2489 - learning_rate: 0.0100
+Epoch 6/25
+
+[1m1/4[0m [32m━━━━━[0m[37m━━━━━━━━━━━━━━━[0m [1m0s[0m 161ms/step - loss: 0.7791 - mse: 0.2509
+[1m2/4[0m [32m━━━━━━━━━━[0m[37m━━━━━━━━━━[0m [1m0s[0m 139ms/step - loss: 0.7776 - mse: 0.2503
+[1m3/4[0m [32m━━━━━━━━━━━━━━━[0m[37m━━━━━[0m [1m0s[0m 136ms/step - loss: 0.7765 - mse: 0.2500
+[1m4/4[0m [32m━━━━━━━━━━━━━━━━━━━━[0m[37m[0m [1m0s[0m 130ms/step - loss: 0.7755 - mse: 0.2497
+[1m4/4[0m [32m━━━━━━━━━━━━━━━━━━━━[0m[37m[0m [1m1s[0m 149ms/step - loss: 0.7725 - mse: 0.2489 - val_loss: 0.7668 - val_mse: 0.2485 - learning_rate: 0.0100
+Epoch 6: early stopping
+Restoring model weights from the end of the best epoch: 1.
+Tuning (phase1) result: {'adbe': {'DA': 0.5700483091787439, 'BA': 0.5, 'AUC': 0.49964292515711295, 'BCE': 0.7035070297626388, 'pred_up': 1.0}, 'ibm': {'DA': 0.5193236714975845, 'BA': 0.5, 'AUC': 0.5155545167698959, 'BCE': 0.7004060728194065, 'pred_up': 1.0}}

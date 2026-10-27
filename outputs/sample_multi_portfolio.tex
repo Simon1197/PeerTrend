@@ -1,0 +1,94 @@
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+%%%%%%%%%  conservative strategy %%%%%%%%%%%
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+
+% \begin{table*}
+% \setlength{\tabcolsep}{4pt}
+% \centering
+% \begin{tabular}{l|llll|llll}
+% \textbf{Method} &  \textbf{Gain} &  \textbf{Gain} &  \textbf{Gain} & \textbf{Avg}  &  \textbf{Gain} &  \textbf{Gain} &  \textbf{Gain} & \textbf{Avg} \\  & \textbf{\% (1)} & \textbf{\% (5)}  & \textbf{\% (10)} & \textbf{\%} & \textbf{\% (1)} & \textbf{\% (5)}  & \textbf{\% (10)} & \textbf{\%} \\
+% \hline
+
+\begin{table*}
+\setlength{\tabcolsep}{4pt}
+\centering
+\scriptsize 
+\begin{tabular}{l|llll|llll}
+\textbf{Method} &  \textbf{Gain} &  \textbf{Gain} &  \textbf{Gain} & \textbf{Avg}  &  \textbf{Gain} &  \textbf{Gain} &  \textbf{Gain} & \textbf{Avg} \\  & \textbf{\% (1)} & \textbf{\% (5)}  & \textbf{\% (10)} & \textbf{\%} & \textbf{\% (1)} & \textbf{\% (5)}  & \textbf{\% (10)} & \textbf{\%} \\
+\hline
+ARIMA &   21.84 &   11.52 &    12.37 & 15.24 &  -30.21 &   -5.93 &   -10.07 & -15.40 \\
+    Attention-CNN-LSTM &   19.22 &     0.50 &     3.89 &  7.87 &  -42.97 &   -3.47 &    -2.59 & -16.34 \\
+               Bi-LSTM &   22.77 &    1.82 &     4.37 &  9.66 &  -37.9 &  -29.39 &   -32.36 & -33.22 \\
+              CNN-LSTM &   24.62 &    9.35 &     7.43 & 13.80 &  -12.3 &  -18.83 &   -17.41 & -16.18 \\
+           CNN-Seq2Seq &   17.4 &    4.8 &     9.25& 10.48 &  -34.95 &  -25.91 &   -24.80 & -28.55 \\
+   Dilated CNN Seq2Seq &   17.97 &    9.23 &    11.94 & 13.04 &  -38.26 &   -6.12 &     1.49 & -14.29 \\
+             GBTs &   16.43 &   12.75 &     9.30 & 12.83 &  -24.19 &    -0.63 &    -8.18 & -11.00 \\
+               GRU-CNN &   13.35 &   22.78 &    22.49 & 19.54 &  -25.59 &  -28.41 &   -29.28 & -27.76 \\
+               GCN-LSTM &   20.00 &   2.79 &    5.4 & 9.40 &  -13.22 &  -25.13 &   -22.77 & -20.37 \\
+      LSTM  &   23.96 &   -3.46 &    -1.44 &  6.35 &  -14.47 &  -15.23 &   -15.38 & -15.03\\
+  Polarity &   17.76 &    -0.32 &    -3.77 &  4.56 &  -16.45 &  -23.53 &   -23.39 & -21.13 \\
+Proposed &   16.64 &    4.77 &     1.51 &  7.64 &   -7.16 &    3.61 &     2.52 &   -0.34 \\
+
+
+\hline
+Buy and hold & NA &  & 	& 27.01 & NA&  & 	&	-40.3\\
+\hline
+\\
+\end{tabular}
+\caption{Simulated portfolio gains (All 17 stocks) in Uptrend (left) and Downtrend (right) based on the Multi-Stock Swing Trading strategy: relative (percentage) with respect to the initial investment, with all models and different Max Shares configurations. The last column highlights average gains for each model computed across all Max Shares configurations.}
+\label{tab:portfolio-ALL_Stock}
+\end{table*}
+
+\newpage
+\clearpage
+\subsection{Portfolio Analysis: Multi-Stock Swing Trading}
+In the realm of portfolio strategies (Table \ref{tab:portfolio-ALL_Stock}), we collect 17 stocks in our experiment. Our analysis explores the performance of various models when used to trade multiple stocks simultaneously, under different market conditions (uptrend and downtrend scenarios). Specifically, this strategy involves dividing the total budget evenly among the stocks and making daily trading decisions based on single-day predictions. Moreover, the strategy adopts a more conservative approach than the previously analyzed single-stock strategy, where trading signals are not used immediately but, instead, we wait for three days of trend confirmation before initiating trades.
+
+The models under scrutiny encompass LSTM, Polarity, GBTs (Gradient Boosting Trees), ARIMA, Attention-CNN-LSTM, Bi-LSTM, CNN-LSTM, CNN-Seq2Seq, Dilated CNN Seq2Seq, GRU-CNN, GCN-LSTM and the "Proposed" multi-modal model. The comparative analysis reveals noteworthy insights into their performance. Notably, in both uptrend and downtrend scenarios, LSTM exhibits a modest average percentage gain (Avg \%) of $6.35\%$ in uptrend and a loss of $-15.03\%$ in downtrend conditions. Polarity, on the other hand, delivers a substantial average percentage gain of $4.56\%$ in uptrend but faces challenges with a significant decrease of $-21.13\%$ in downtrend conditions.
+
+Remarkably, GBTs demonstrate strong performance, especially in uptrend scenarios, with an impressive average percentage gain of $12.83\%$. In downtrend conditions, they still exhibit resilience, recording a modest decrease of $-11\%$. Similarly, ARIMA models perform admirably with an average percentage gain of $15.24\%$ in uptrend conditions and a slight decline of $-15.4\%$ in downtrend scenarios.
+
+Notably, Attention-CNN-LSTM models demonstrate a robust performance, particularly during periods of upward market trends, achieving a noteworthy average percentage gain of $7.87\%$. Even in market downturns, they exhibit resilience, experiencing a modest decrease of $-16.34\%$. Similarly, Bi-LSTM models perform commendably with an average percentage gain of $9.66\%$ during uptrends and a loss of $-33.22\%$ in downtrend scenarios.
+
+Furthermore, CNN-LSTM models exhibit  notable performance, particularly in bullish market conditions, achieving a remarkable average percentage gain of $13.80\%$. Despite downtrend conditions, they display resilience, with a modest decrease of $-16.18\%$. Similarly, CNN-Seq2Seq models perform well with an average percentage gain of $10.48\%$ during uptrends and a loss of $-28.55\%$ during downtrends.
+
+Additionally, Dilated CNN Seq2Seq models show strong performance, especially in uptrend scenarios, with an impressive average percentage gain of $13.04\%$. In downtrend conditions, they also exhibit resilience, experiencing a modest decrease of $-14.29\%$ when compared to the catastrophic losses of $-40.3\%$ observed with the buy and hold strategy. Similarly, GRU-CNN models perform admirably with an average percentage gain of $19.54\%$ during uptrends and a loss of $-27.76\%$ during downtrends.
+
+{
+\color{blue}
+For GCN-LSTM model in uptrend market conditions, the model achieved relative gains of $20.00\%$, $2.79\%$, and $5.40\%$ for Max Shares of 1, 5, and 10, respectively, resulting in an average gain of $9.40\%$. This indicates that while the model can capture upward market movements, its performance is sensitive to the share allocation strategy, with diminishing returns observed at higher Max Shares settings. Conversely, during downtrend conditions, the GCN-LSTM exhibited losses of $-13.22\%$, $-25.13\%$, and $-22.77\%$ across the same Max Shares configurations, yielding an average loss of $-20.37\%$. These results suggest that the static adjacency matrix used in the GCN-LSTM is less effective in adapting to declining market conditions, leading to pronounced downside exposure when compared to more dynamic approaches. 
+}
+
+Most notably, the "Proposed" model emerges as a standout performer, with a respectable average percentage gain of $7.64\%$ in uptrend conditions and displaying remarkable resilience with a mere $-0.34\%$ decrease in downtrend situations. These findings underscore that the "Proposed" model presents a robust performance across varying market conditions, positioning it as a promising choice for effective portfolio management, and the best option in a downtrend market phase. % This comprehensive analysis provides valuable insights into the comparative strengths and weaknesses of these models, offering critical guidance to both academics and practitioners in the field of investment and portfolio management.
+
+\begin{table*}
+\scriptsize
+\caption{Ablation study: Portfolio analysis (each score is the percentage gain averaged over different "Max Shares" configurations: 1, 5, 10) with all stocks in two market conditions (Uptrend, Downtrend). The complete model is compared with two variants where the GCN and FinBERT components are mutually excluded. The best performance for each stock and market condition is marked in bold.}
+\begin{tabular}{l|ll|ll|ll}
+        & \textbf{LSTM}  &        & \multicolumn{2}{l}{\textbf{FinBERT-LSTM}} & \multicolumn{2}{l}{\textbf{GCN-FinBERT-LSTM}} \\
+        &   &        & \multicolumn{2}{l}{\textbf{}} & \multicolumn{2}{l}{\textbf{(Proposed)}} \\
+        \hline
+        & \textbf{Uptrend}    & \textbf{Downtrend}   & \textbf{Uptrend}            & \textbf{Downtrend}          & \textbf{Uptrend}              & \textbf{Downtrend} \\
+        \hline
+ATVI    & -8.33 & 4.59   & \textbf{-7.63}         & 5.33          & -7.76           & \textbf{6.21}            \\
+GOOG    & 4.12  & -7.94  & 9.32          & -14.34        & \textbf{10.29}           & \textbf{3.95}            \\
+NFLX    & 7.49  & -22.65 & \textbf{19.43}         & \textbf{0.67}          & 17.59           & 0.10            \\
+AMZN    & \textbf{-2.53} & -10.83 & -9.39         & -12.25        & -3.88           & \textbf{-2.23}           \\
+EBAY    & -0.85 & \textbf{-2.90}  & -4.45         & -10.66        & \textbf{0.30}            & -6.80           \\
+SBUX    & -2.15 & 2.56   & 1.03          & \textbf{7.11}          & \textbf{1.79}            & 5.72            \\
+TSLA    & 40.54 & -10.71 & 44.02         & 12.86         & \textbf{46.50}           & -4.39           \\
+ADBE    & -1.62 & \textbf{-15.73} & -1.40         & -26.70        & \textbf{1.90}            & -20.11          \\
+IBM     & -4.91 & -4.63  & -2.77         & -6.03         & \textbf{-1.61}           & \textbf{-4.25}           \\
+NVDA    & 22.29 & -22.15 & \textbf{46.36}         & -16.49        & 40.57           & \textbf{-9.75}           \\
+AAPL    & 16.08 & -2.96  & 20.50         & \textbf{13.49}         & \textbf{24.23}           & 3.96            \\
+AMT     & -1.44 & -4.45  & -0.76         & -15.24        & \textbf{0.25}            & \textbf{-4.09}           \\
+PLD     & 14.29 & -9.35  & 22.74         & -5.58         & \textbf{23.66}           & \textbf{-0.39}           \\
+VICI    & -0.47 & 0.45   & -0.73         & -2.58         & \textbf{0.54}            & \textbf{9.37}            \\
+JNJ     & -4.15 & -1.26  & -2.43         & -1.41         & \textbf{-0.89}           & \textbf{-0.19}           \\
+CVS     & 2.79  & 4.14   & 2.43          & 0.61          & \textbf{9.28}            & \textbf{5.03}            \\
+BIO     & 2.93  & -22.40 & 10.38         & \textbf{-3.75}         & \textbf{14.11}           & -20.82          \\
+\hline
+Average & 4.95  & -7.42  & 8.63          & -4.41         & \textbf{10.40}           & \textbf{-2.28}          
+\end{tabular}
+\label{tbl:ablation}
+\end{table*}

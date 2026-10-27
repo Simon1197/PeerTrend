@@ -1,0 +1,192 @@
+{
+ "downtrend": {
+  "day": "2022-09-20",
+  "n_days": 180,
+  "input_range": [
+   -2.568134307861328,
+   2.372036933898926
+  ],
+  "conv_shapes": [
+   [
+    40,
+    17,
+    64
+   ],
+   [
+    20,
+    8,
+    128
+   ],
+   [
+    10,
+    4,
+    256
+   ]
+  ],
+  "conv_peak_time": [
+   29,
+   9,
+   7
+  ],
+  "sal_by_stock": {
+   "amzn": 8.7,
+   "sbux": 8.6,
+   "atvi": 8.3,
+   "goog": 7.6,
+   "schw": 7.6,
+   "jpm": 7.2,
+   "ndaq": 7.1,
+   "amt": 6.8,
+   "jnj": 6.8,
+   "ebay": 6.8,
+   "nflx": 6.6,
+   "bio": 6.3,
+   "nvda": 6.2,
+   "cvs": 5.5
+  },
+  "sal_top_features": {
+   "Slow k": 11.5,
+   "Slow d": 10.0,
+   "Lower Band": 8.7,
+   "Middle Band": 6.6,
+   "rsi": 6.4,
+   "MACD": 6.2
+  },
+  "sal_bottom_features": {
+   "adjclose": 4.2,
+   "PrevDayClose": 3.9,
+   "low": 2.3
+  },
+  "sal_last5": 47.3,
+  "sal_last10": 73.2,
+  "sal_phase1_total": 0.061796605587005615,
+  "sal_final_total": 0.5711199641227722,
+  "gates_mean": {
+   "forget": 0.52,
+   "input": 0.56,
+   "output": 0.41
+  },
+  "gates_first_last": {
+   "forget": [
+    0.6,
+    0.51
+   ],
+   "input": [
+    0.64,
+    0.46
+   ],
+   "output": [
+    0.48,
+    0.4
+   ]
+  },
+  "lstm_steps": 10,
+  "units": 64,
+  "saturated_last": 6,
+  "p_up_min": 0.243,
+  "p_up_max": 0.947,
+  "p_up_mean": 0.616,
+  "share_pred_up": 0.7,
+  "p_first30": 0.449,
+  "p_last30": 0.685,
+  "flat_units": 0,
+  "corr_max": 0.7,
+  "corr_min": -0.75,
+  "final_pred": 0.705
+ },
+ "uptrend": {
+  "day": "2021-12-30",
+  "n_days": 127,
+  "input_range": [
+   -2.0032670497894287,
+   2.734074115753174
+  ],
+  "conv_shapes": [
+   [
+    40,
+    17,
+    64
+   ],
+   [
+    20,
+    8,
+    128
+   ],
+   [
+    10,
+    4,
+    256
+   ]
+  ],
+  "conv_peak_time": [
+   0,
+   16,
+   8
+  ],
+  "sal_by_stock": {
+   "schw": 8.7,
+   "sbux": 8.4,
+   "goog": 8.3,
+   "amzn": 7.4,
+   "nflx": 7.3,
+   "amt": 7.1,
+   "ndaq": 6.9,
+   "nvda": 6.9,
+   "jpm": 6.9,
+   "atvi": 6.7,
+   "cvs": 6.6,
+   "bio": 6.5,
+   "ebay": 6.3,
+   "jnj": 6.0
+  },
+  "sal_top_features": {
+   "Slow k": 9.9,
+   "26-Day EMA": 9.4,
+   "12-Day EMA": 9.4,
+   "Slow d": 8.5,
+   "MACD": 7.8,
+   "Lower Band": 7.0
+  },
+  "sal_bottom_features": {
+   "open": 3.0,
+   "volume": 2.2,
+   "low": 1.3
+  },
+  "sal_last5": 57.0,
+  "sal_last10": 85.1,
+  "sal_phase1_total": 0.0235957782715559,
+  "sal_final_total": 0.20116238296031952,
+  "gates_mean": {
+   "forget": 0.52,
+   "input": 0.51,
+   "output": 0.39
+  },
+  "gates_first_last": {
+   "forget": [
+    0.51,
+    0.5
+   ],
+   "input": [
+    0.49,
+    0.51
+   ],
+   "output": [
+    0.38,
+    0.33
+   ]
+  },
+  "lstm_steps": 10,
+  "units": 64,
+  "saturated_last": 3,
+  "p_up_min": 0.091,
+  "p_up_max": 0.632,
+  "p_up_mean": 0.339,
+  "share_pred_up": 0.11,
+  "p_first30": 0.375,
+  "p_last30": 0.316,
+  "flat_units": 1,
+  "corr_max": 0.69,
+  "corr_min": -0.6,
+  "final_pred": 0.362
+ }
+}

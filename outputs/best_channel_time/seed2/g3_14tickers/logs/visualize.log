@@ -1,0 +1,168 @@
+== atvi downtrend  (180 test days, snapshots at days [0, 30, 60, 90, 120, 150, 179])
+numpy LSTM re-run vs Keras LSTM output, max abs diff: 8.57e-08
+saved per-day p(up) vs final-snapshot p(up) on last day: 0.695023 vs 0.695023
+top-5 features by saliency share (final): Slow k 11.4%, Slow d 8.0%, Lower Band 8.0%, MACD 6.6%, Middle Band 6.3%
+saliency share of the last 5 days of the window: 46.3% (uniform would be 12.5%)
+LSTM units whose output barely varies across test days (std < 0.01): 1 / 64
+LSTM units saturated on the shown day (|h| > 0.9 at last step): 2 / 64
+mean gates on the shown day: forget 0.42, input 0.48, output 0.27
+p(up) range over test days: 0.215 .. 0.930, std 0.132
+weight change vs Phase 1 at last snapshot: Conv2D 1 82.6%, Conv2D 2 154.0%, Conv2D 3 207.4%, LayerNormalization 1 6.8%, Dense 1 95.5%, LSTM 1 83.6%, Dense 2 116.4%, Dense 3 102.0%
+saliency share by source ticker (final): ebay 8.5%, schw 8.0%, sbux 7.9%, amzn 7.6%, atvi 7.6%, cvs 7.3%, jpm 7.2%, nflx 7.1%, ndaq 7.0%, goog 6.9%, amt 6.8%, bio 6.3%, jnj 6.1%, nvda 5.8%
+
+== goog downtrend  (180 test days, snapshots at days [0, 30, 60, 90, 120, 150, 179])
+numpy LSTM re-run vs Keras LSTM output, max abs diff: 8.57e-08
+saved per-day p(up) vs final-snapshot p(up) on last day: 0.746381 vs 0.746381
+top-5 features by saliency share (final): Slow k 13.7%, Slow d 9.1%, Lower Band 7.4%, Middle Band 6.9%, rsi 6.3%
+saliency share of the last 5 days of the window: 56.4% (uniform would be 12.5%)
+LSTM units whose output barely varies across test days (std < 0.01): 1 / 64
+LSTM units saturated on the shown day (|h| > 0.9 at last step): 2 / 64
+mean gates on the shown day: forget 0.42, input 0.48, output 0.27
+p(up) range over test days: 0.223 .. 0.925, std 0.178
+weight change vs Phase 1 at last snapshot: Conv2D 1 82.6%, Conv2D 2 154.0%, Conv2D 3 207.4%, LayerNormalization 1 6.8%, Dense 1 95.5%, LSTM 1 83.6%, Dense 2 116.4%, Dense 3 102.0%
+saliency share by source ticker (final): ebay 8.2%, schw 7.9%, sbux 7.9%, amzn 7.9%, atvi 7.5%, nflx 7.4%, ndaq 7.2%, jpm 7.1%, cvs 7.0%, goog 7.0%, amt 6.8%, bio 6.3%, jnj 6.1%, nvda 5.6%
+
+== nflx downtrend  (180 test days, snapshots at days [0, 30, 60, 90, 120, 150, 179])
+numpy LSTM re-run vs Keras LSTM output, max abs diff: 8.57e-08
+saved per-day p(up) vs final-snapshot p(up) on last day: 0.679913 vs 0.679913
+top-5 features by saliency share (final): Slow k 15.1%, Slow d 9.0%, Lower Band 7.7%, rsi 6.6%, Middle Band 6.3%
+saliency share of the last 5 days of the window: 51.5% (uniform would be 12.5%)
+LSTM units whose output barely varies across test days (std < 0.01): 1 / 64
+LSTM units saturated on the shown day (|h| > 0.9 at last step): 2 / 64
+mean gates on the shown day: forget 0.42, input 0.48, output 0.27
+p(up) range over test days: 0.198 .. 0.875, std 0.160
+weight change vs Phase 1 at last snapshot: Conv2D 1 82.6%, Conv2D 2 154.0%, Conv2D 3 207.4%, LayerNormalization 1 6.8%, Dense 1 95.5%, LSTM 1 83.6%, Dense 2 116.4%, Dense 3 102.0%
+saliency share by source ticker (final): ebay 8.1%, schw 8.0%, sbux 7.9%, amzn 7.9%, atvi 7.6%, nflx 7.3%, ndaq 7.2%, cvs 7.1%, goog 7.0%, jpm 7.0%, amt 6.8%, bio 6.4%, jnj 6.1%, nvda 5.7%
+
+== amzn downtrend  (180 test days, snapshots at days [0, 30, 60, 90, 120, 150, 179])
+numpy LSTM re-run vs Keras LSTM output, max abs diff: 8.57e-08
+saved per-day p(up) vs final-snapshot p(up) on last day: 0.789716 vs 0.789716
+top-5 features by saliency share (final): Slow k 13.7%, Slow d 8.8%, Lower Band 8.3%, Middle Band 6.8%, rsi 6.1%
+saliency share of the last 5 days of the window: 58.2% (uniform would be 12.5%)
+LSTM units whose output barely varies across test days (std < 0.01): 1 / 64
+LSTM units saturated on the shown day (|h| > 0.9 at last step): 2 / 64
+mean gates on the shown day: forget 0.42, input 0.48, output 0.27
+p(up) range over test days: 0.241 .. 0.938, std 0.165
+weight change vs Phase 1 at last snapshot: Conv2D 1 82.6%, Conv2D 2 154.0%, Conv2D 3 207.4%, LayerNormalization 1 6.8%, Dense 1 95.5%, LSTM 1 83.6%, Dense 2 116.4%, Dense 3 102.0%
+saliency share by source ticker (final): ebay 8.3%, sbux 8.0%, amzn 8.0%, schw 7.9%, atvi 7.5%, nflx 7.4%, ndaq 7.2%, cvs 7.0%, jpm 6.9%, goog 6.9%, amt 6.8%, bio 6.3%, jnj 6.2%, nvda 5.7%
+
+== ebay downtrend  (180 test days, snapshots at days [0, 30, 60, 90, 120, 150, 179])
+numpy LSTM re-run vs Keras LSTM output, max abs diff: 8.57e-08
+saved per-day p(up) vs final-snapshot p(up) on last day: 0.819188 vs 0.819188
+top-5 features by saliency share (final): Slow k 12.4%, Lower Band 10.3%, Slow d 8.7%, Middle Band 8.4%, rsi 6.2%
+saliency share of the last 5 days of the window: 57.2% (uniform would be 12.5%)
+LSTM units whose output barely varies across test days (std < 0.01): 1 / 64
+LSTM units saturated on the shown day (|h| > 0.9 at last step): 2 / 64
+mean gates on the shown day: forget 0.42, input 0.48, output 0.27
+p(up) range over test days: 0.307 .. 0.990, std 0.156
+weight change vs Phase 1 at last snapshot: Conv2D 1 82.6%, Conv2D 2 154.0%, Conv2D 3 207.4%, LayerNormalization 1 6.8%, Dense 1 95.5%, LSTM 1 83.6%, Dense 2 116.4%, Dense 3 102.0%
+saliency share by source ticker (final): ebay 8.5%, sbux 8.0%, schw 8.0%, amzn 7.9%, nflx 7.5%, atvi 7.4%, cvs 7.1%, ndaq 7.1%, jpm 6.9%, goog 6.8%, amt 6.8%, bio 6.3%, jnj 6.1%, nvda 5.7%
+
+== sbux downtrend  (180 test days, snapshots at days [0, 30, 60, 90, 120, 150, 179])
+numpy LSTM re-run vs Keras LSTM output, max abs diff: 8.57e-08
+saved per-day p(up) vs final-snapshot p(up) on last day: 0.805098 vs 0.805098
+top-5 features by saliency share (final): Slow k 12.7%, Slow d 8.8%, Lower Band 7.5%, Middle Band 6.9%, rsi 6.3%
+saliency share of the last 5 days of the window: 60.4% (uniform would be 12.5%)
+LSTM units whose output barely varies across test days (std < 0.01): 1 / 64
+LSTM units saturated on the shown day (|h| > 0.9 at last step): 2 / 64
+mean gates on the shown day: forget 0.42, input 0.48, output 0.27
+p(up) range over test days: 0.234 .. 0.970, std 0.190
+weight change vs Phase 1 at last snapshot: Conv2D 1 82.6%, Conv2D 2 154.0%, Conv2D 3 207.4%, LayerNormalization 1 6.8%, Dense 1 95.5%, LSTM 1 83.6%, Dense 2 116.4%, Dense 3 102.0%
+saliency share by source ticker (final): ebay 8.5%, schw 8.0%, sbux 8.0%, amzn 7.9%, atvi 7.5%, nflx 7.4%, ndaq 7.1%, cvs 7.1%, goog 7.0%, jpm 6.9%, amt 6.9%, bio 6.2%, jnj 6.1%, nvda 5.5%
+
+== jpm downtrend  (180 test days, snapshots at days [0, 30, 60, 90, 120, 150, 179])
+numpy LSTM re-run vs Keras LSTM output, max abs diff: 8.57e-08
+saved per-day p(up) vs final-snapshot p(up) on last day: 0.822255 vs 0.822255
+top-5 features by saliency share (final): Slow k 12.4%, Lower Band 8.1%, Slow d 7.8%, MACD 6.7%, Middle Band 6.6%
+saliency share of the last 5 days of the window: 53.0% (uniform would be 12.5%)
+LSTM units whose output barely varies across test days (std < 0.01): 1 / 64
+LSTM units saturated on the shown day (|h| > 0.9 at last step): 2 / 64
+mean gates on the shown day: forget 0.42, input 0.48, output 0.27
+p(up) range over test days: 0.214 .. 0.923, std 0.174
+weight change vs Phase 1 at last snapshot: Conv2D 1 82.6%, Conv2D 2 154.0%, Conv2D 3 207.4%, LayerNormalization 1 6.8%, Dense 1 95.5%, LSTM 1 83.6%, Dense 2 116.4%, Dense 3 102.0%
+saliency share by source ticker (final): ebay 8.5%, amzn 8.0%, sbux 7.9%, schw 7.9%, nflx 7.5%, atvi 7.5%, cvs 7.1%, ndaq 7.1%, goog 7.0%, jpm 6.9%, amt 6.8%, bio 6.2%, jnj 6.1%, nvda 5.6%
+
+== ndaq downtrend  (180 test days, snapshots at days [0, 30, 60, 90, 120, 150, 179])
+numpy LSTM re-run vs Keras LSTM output, max abs diff: 8.57e-08
+saved per-day p(up) vs final-snapshot p(up) on last day: 0.879917 vs 0.879917
+top-5 features by saliency share (final): Slow k 13.8%, Slow d 9.6%, rsi 7.2%, Lower Band 7.1%, Middle Band 7.0%
+saliency share of the last 5 days of the window: 56.9% (uniform would be 12.5%)
+LSTM units whose output barely varies across test days (std < 0.01): 1 / 64
+LSTM units saturated on the shown day (|h| > 0.9 at last step): 2 / 64
+mean gates on the shown day: forget 0.42, input 0.48, output 0.27
+p(up) range over test days: 0.264 .. 0.883, std 0.145
+weight change vs Phase 1 at last snapshot: Conv2D 1 82.6%, Conv2D 2 154.0%, Conv2D 3 207.4%, LayerNormalization 1 6.8%, Dense 1 95.5%, LSTM 1 83.6%, Dense 2 116.4%, Dense 3 102.0%
+saliency share by source ticker (final): ebay 8.4%, sbux 8.0%, amzn 8.0%, schw 7.9%, nflx 7.6%, atvi 7.4%, ndaq 7.2%, goog 7.0%, cvs 7.0%, amt 6.8%, jpm 6.7%, bio 6.2%, jnj 6.1%, nvda 5.5%
+
+== schw downtrend  (180 test days, snapshots at days [0, 30, 60, 90, 120, 150, 179])
+numpy LSTM re-run vs Keras LSTM output, max abs diff: 8.57e-08
+saved per-day p(up) vs final-snapshot p(up) on last day: 0.787268 vs 0.787268
+top-5 features by saliency share (final): Slow k 12.7%, Lower Band 9.0%, Slow d 8.1%, MACD 6.5%, rsi 6.1%
+saliency share of the last 5 days of the window: 50.5% (uniform would be 12.5%)
+LSTM units whose output barely varies across test days (std < 0.01): 1 / 64
+LSTM units saturated on the shown day (|h| > 0.9 at last step): 2 / 64
+mean gates on the shown day: forget 0.42, input 0.48, output 0.27
+p(up) range over test days: 0.190 .. 0.908, std 0.138
+weight change vs Phase 1 at last snapshot: Conv2D 1 82.6%, Conv2D 2 154.0%, Conv2D 3 207.4%, LayerNormalization 1 6.8%, Dense 1 95.5%, LSTM 1 83.6%, Dense 2 116.4%, Dense 3 102.0%
+saliency share by source ticker (final): ebay 8.6%, schw 8.0%, sbux 7.9%, amzn 7.9%, atvi 7.5%, nflx 7.3%, jpm 7.1%, cvs 7.1%, ndaq 7.0%, goog 7.0%, amt 6.8%, bio 6.2%, jnj 6.1%, nvda 5.7%
+
+== bio downtrend  (180 test days, snapshots at days [0, 30, 60, 90, 120, 150, 179])
+numpy LSTM re-run vs Keras LSTM output, max abs diff: 8.57e-08
+saved per-day p(up) vs final-snapshot p(up) on last day: 0.660348 vs 0.660348
+top-5 features by saliency share (final): Slow k 10.5%, Lower Band 8.8%, Slow d 7.1%, MACD 6.9%, 12-Day EMA 6.7%
+saliency share of the last 5 days of the window: 53.7% (uniform would be 12.5%)
+LSTM units whose output barely varies across test days (std < 0.01): 1 / 64
+LSTM units saturated on the shown day (|h| > 0.9 at last step): 2 / 64
+mean gates on the shown day: forget 0.42, input 0.48, output 0.27
+p(up) range over test days: 0.194 .. 0.938, std 0.171
+weight change vs Phase 1 at last snapshot: Conv2D 1 82.6%, Conv2D 2 154.0%, Conv2D 3 207.4%, LayerNormalization 1 6.8%, Dense 1 95.5%, LSTM 1 83.6%, Dense 2 116.4%, Dense 3 102.0%
+saliency share by source ticker (final): ebay 8.3%, schw 7.9%, sbux 7.7%, amzn 7.7%, jpm 7.5%, atvi 7.5%, cvs 7.2%, nflx 7.2%, ndaq 7.1%, goog 6.9%, amt 6.8%, bio 6.4%, jnj 6.1%, nvda 5.6%
+
+== jnj downtrend  (180 test days, snapshots at days [0, 30, 60, 90, 120, 150, 179])
+numpy LSTM re-run vs Keras LSTM output, max abs diff: 8.57e-08
+saved per-day p(up) vs final-snapshot p(up) on last day: 0.770752 vs 0.770752
+top-5 features by saliency share (final): Slow k 10.6%, Slow d 8.4%, Lower Band 7.4%, close 6.9%, volume 6.5%
+saliency share of the last 5 days of the window: 49.3% (uniform would be 12.5%)
+LSTM units whose output barely varies across test days (std < 0.01): 1 / 64
+LSTM units saturated on the shown day (|h| > 0.9 at last step): 2 / 64
+mean gates on the shown day: forget 0.42, input 0.48, output 0.27
+p(up) range over test days: 0.192 .. 0.979, std 0.202
+weight change vs Phase 1 at last snapshot: Conv2D 1 82.6%, Conv2D 2 154.0%, Conv2D 3 207.4%, LayerNormalization 1 6.8%, Dense 1 95.5%, LSTM 1 83.6%, Dense 2 116.4%, Dense 3 102.0%
+saliency share by source ticker (final): ebay 8.8%, sbux 8.0%, schw 7.9%, amzn 7.7%, cvs 7.5%, atvi 7.3%, nflx 7.3%, jpm 7.1%, ndaq 6.9%, goog 6.9%, amt 6.8%, bio 6.2%, jnj 6.1%, nvda 5.6%
+
+== cvs downtrend  (180 test days, snapshots at days [0, 30, 60, 90, 120, 150, 179])
+numpy LSTM re-run vs Keras LSTM output, max abs diff: 8.57e-08
+saved per-day p(up) vs final-snapshot p(up) on last day: 0.833993 vs 0.833993
+top-5 features by saliency share (final): Slow k 9.7%, Lower Band 8.5%, Middle Band 7.8%, Slow d 6.8%, adjclose 6.3%
+saliency share of the last 5 days of the window: 49.5% (uniform would be 12.5%)
+LSTM units whose output barely varies across test days (std < 0.01): 1 / 64
+LSTM units saturated on the shown day (|h| > 0.9 at last step): 2 / 64
+mean gates on the shown day: forget 0.42, input 0.48, output 0.27
+p(up) range over test days: 0.234 .. 0.953, std 0.170
+weight change vs Phase 1 at last snapshot: Conv2D 1 82.6%, Conv2D 2 154.0%, Conv2D 3 207.4%, LayerNormalization 1 6.8%, Dense 1 95.5%, LSTM 1 83.6%, Dense 2 116.4%, Dense 3 102.0%
+saliency share by source ticker (final): ebay 8.7%, schw 8.0%, sbux 7.9%, amzn 7.8%, atvi 7.3%, cvs 7.3%, nflx 7.3%, jpm 7.1%, ndaq 6.9%, goog 6.9%, amt 6.8%, bio 6.2%, jnj 6.1%, nvda 5.6%
+
+== nvda downtrend  (180 test days, snapshots at days [0, 30, 60, 90, 120, 150, 179])
+numpy LSTM re-run vs Keras LSTM output, max abs diff: 8.57e-08
+saved per-day p(up) vs final-snapshot p(up) on last day: 0.740727 vs 0.740727
+top-5 features by saliency share (final): Slow k 11.8%, Slow d 7.9%, Lower Band 7.6%, MACD 7.1%, Middle Band 7.0%
+saliency share of the last 5 days of the window: 52.9% (uniform would be 12.5%)
+LSTM units whose output barely varies across test days (std < 0.01): 1 / 64
+LSTM units saturated on the shown day (|h| > 0.9 at last step): 2 / 64
+mean gates on the shown day: forget 0.42, input 0.48, output 0.27
+p(up) range over test days: 0.238 .. 0.904, std 0.159
+weight change vs Phase 1 at last snapshot: Conv2D 1 82.6%, Conv2D 2 154.0%, Conv2D 3 207.4%, LayerNormalization 1 6.8%, Dense 1 95.5%, LSTM 1 83.6%, Dense 2 116.4%, Dense 3 102.0%
+saliency share by source ticker (final): ebay 8.2%, schw 8.0%, amzn 7.9%, sbux 7.9%, atvi 7.5%, nflx 7.4%, ndaq 7.2%, jpm 7.0%, cvs 7.0%, goog 7.0%, amt 6.7%, bio 6.4%, jnj 6.1%, nvda 5.7%
+
+== amt downtrend  (180 test days, snapshots at days [0, 30, 60, 90, 120, 150, 179])
+numpy LSTM re-run vs Keras LSTM output, max abs diff: 8.57e-08
+saved per-day p(up) vs final-snapshot p(up) on last day: 0.891528 vs 0.891528
+top-5 features by saliency share (final): Slow k 9.7%, Lower Band 7.8%, Slow d 7.0%, volume 6.7%, Upper Band 6.5%
+saliency share of the last 5 days of the window: 55.7% (uniform would be 12.5%)
+LSTM units whose output barely varies across test days (std < 0.01): 1 / 64
+LSTM units saturated on the shown day (|h| > 0.9 at last step): 2 / 64
+mean gates on the shown day: forget 0.42, input 0.48, output 0.27
+p(up) range over test days: 0.161 .. 0.958, std 0.205
+weight change vs Phase 1 at last snapshot: Conv2D 1 82.6%, Conv2D 2 154.0%, Conv2D 3 207.4%, LayerNormalization 1 6.8%, Dense 1 95.5%, LSTM 1 83.6%, Dense 2 116.4%, Dense 3 102.0%
+saliency share by source ticker (final): ebay 8.5%, sbux 8.0%, schw 8.0%, amzn 7.8%, atvi 7.5%, nflx 7.3%, cvs 7.2%, ndaq 7.1%, goog 7.0%, amt 7.0%, jpm 6.8%, bio 6.2%, jnj 6.1%, nvda 5.6%
+

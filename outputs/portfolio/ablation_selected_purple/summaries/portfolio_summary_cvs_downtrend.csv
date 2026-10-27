@@ -1,0 +1,8 @@
+model,conf_mode,force_buy,max_stocks,gains_usd,gains_perc,trade_count,sharpe,max_drawdown,DA,BA,MCC,ROC_AUC,Brier
+downtrend_stackModelTrain_cvs,none,True,1,225.4102,2.2541,94,0.7966,3.2933,0.5278,0.5271,0.0542,0.5275,0.2727
+downtrend_stackModelTrain_cvs,none,False,1,225.5402,2.2554,93,0.7971,3.2933,0.5278,0.5271,0.0542,0.5275,0.2727
+downtrend_stackModelTrain_cvs,none,True,5,837.9104,8.3791,62,0.9956,7.5827,0.5278,0.5271,0.0542,0.5275,0.2727
+downtrend_stackModelTrain_cvs,none,False,5,838.5604,8.3856,61,0.9964,7.5822,0.5278,0.5271,0.0542,0.5275,0.2727
+downtrend_stackModelTrain_cvs,none,True,10,777.1905,7.7719,52,0.8549,7.4092,0.5278,0.5271,0.0542,0.5275,0.2727
+downtrend_stackModelTrain_cvs,none,False,10,778.4905,7.7849,51,0.8563,7.4083,0.5278,0.5271,0.0542,0.5275,0.2727
+buy_and_hold (downtrend_stackModelTrain_cvs dates),NA,NA,NA,-238.4495,-2.3845,1,-0.033,17.9753,,,,,

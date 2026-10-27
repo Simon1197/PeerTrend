@@ -1,2 +1,6 @@
 docs/openspec/
 __pycache__/
+# model weights and per-layer records are too large for git
+outputs/**/*.keras
+outputs/**/*.npz
+outputs/archive/ablation_multiseed_runs/

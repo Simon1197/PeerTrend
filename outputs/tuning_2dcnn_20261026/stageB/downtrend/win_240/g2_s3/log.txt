@@ -1,0 +1,97 @@
+Random seed: 3
+pld: 3149 rows (2010-06-29 00:00:00 to 2022-12-29 00:00:00)
+vici: 1258 rows (2018-01-02 00:00:00 to 2022-12-29 00:00:00)
+Base feature columns (20): ['high', 'open', 'low', 'close', 'volume', 'adjclose', 'rsi', '12-Day EMA', '26-Day EMA', 'MACD', 'SAR', 'Upper Band', 'Middle Band', 'Lower Band', 'Slow k', 'Slow d', 'NextDayClose', 'PrevDayClose', 'NextDayTrend', 'PrevDayTrend']
+WARNING: Feature mismatch for vici. Got 20 columns vs base 20
+vici cols: ['low', 'high', 'close', 'volume', 'open', 'adjclose', 'rsi', '12-Day EMA', '26-Day EMA', 'MACD', 'SAR', 'Upper Band', 'Middle Band', 'Lower Band', 'Slow k', 'Slow d', 'NextDayClose', 'PrevDayClose', 'NextDayTrend', 'PrevDayTrend']
+22
+Index(['date', 'symbol', 'high', 'open', 'low', 'close', 'volume', 'adjclose',
+       'rsi', '12-Day EMA', '26-Day EMA', 'MACD', 'SAR', 'Upper Band',
+       'Middle Band', 'Lower Band', 'Slow k', 'Slow d', 'NextDayClose',
+       'PrevDayClose', 'NextDayTrend', 'PrevDayTrend'],
+      dtype='object')
+22
+Index(['date', 'symbol', 'low', 'high', 'close', 'volume', 'open', 'adjclose',
+       'rsi', '12-Day EMA', '26-Day EMA', 'MACD', 'SAR', 'Upper Band',
+       'Middle Band', 'Lower Band', 'Slow k', 'Slow d', 'NextDayClose',
+       'PrevDayClose', 'NextDayTrend', 'PrevDayTrend'],
+      dtype='object')
+2022-01-17 00:00:00
+2022-07-04 00:00:00
+2022-06-20
+close 3149
+close 1258
+3116
+en date        symbol
+2010-06-29  pld       0
+2010-06-30  pld       0
+2010-07-01  pld       0
+2010-07-02  pld       0
+2010-07-06  pld       1
+                     ..
+2022-12-22  pld       1
+2022-12-23  pld       0
+2022-12-27  pld       0
+2022-12-28  pld       1
+2022-12-29  pld       0
+Name: label, Length: 3149, dtype: int32
+DEBUG: allLabels shape=(3116,), unique=[1 0]
+3116
+en date        symbol
+2010-06-29  pld       0
+2010-06-30  pld       0
+2010-07-01  pld       0
+2010-07-02  pld       0
+2010-07-06  pld       1
+                     ..
+2022-12-22  pld       1
+2022-12-23  pld       0
+2022-12-27  pld       0
+2022-12-28  pld       1
+2022-12-29  pld       0
+Name: label, Length: 3149, dtype: int32
+DEBUG: allLabels shape=(3116,), unique=[1 0]
+3116
+1225
+en date        symbol
+2018-01-02  vici      1
+2018-01-03  vici      1
+2018-01-04  vici      0
+2018-01-05  vici      0
+2018-01-08  vici      1
+                     ..
+2022-12-22  vici      1
+2022-12-23  vici      1
+2022-12-27  vici      0
+2022-12-28  vici      1
+2022-12-29  vici      0
+Name: label, Length: 1258, dtype: int32
+DEBUG: allLabels shape=(1225,), unique=[0 1]
+1225
+en date        symbol
+2018-01-02  vici      1
+2018-01-03  vici      1
+2018-01-04  vici      0
+2018-01-05  vici      0
+2018-01-08  vici      1
+                     ..
+2022-12-22  vici      1
+2022-12-23  vici      1
+2022-12-27  vici      0
+2022-12-28  vici      1
+2022-12-29  vici      0
+Name: label, Length: 1258, dtype: int32
+DEBUG: allLabels shape=(1225,), unique=[0 1]
+1225
+
+================================================================================
+PHASE 1: INITIAL PRE-TRAINING
+================================================================================
+Trend: DOWNTREND
+Phase 1 training: 2010-06-29 ~ 2021-09-30
+Phase 2 testing:  2022-01-01 ~ 2022-09-20
+Traceback (most recent call last):
+  File "C:\Users\joy09\2D-CNN\2dcnn_multi_stock\multi_stock_d2-3-2_newtickers.py", line 1320, in <module>
+    X_train, y_train = _joint_training_data(datetime.strptime(phase1_cfg['end'], '%Y-%m-%d').date())
+       ^^^^^^
+NameError: name '_JOINT' is not defined

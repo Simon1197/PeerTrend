@@ -1,0 +1,1469 @@
+Random seed: 1
+atvi: 3187 rows (2010-06-29 00:00:00 to 2023-02-24 00:00:00)
+goog: 3187 rows (2010-06-29 00:00:00 to 2023-02-24 00:00:00)
+nflx: 3187 rows (2010-06-29 00:00:00 to 2023-02-24 00:00:00)
+amzn: 3202 rows (2010-06-29 00:00:00 to 2023-03-17 00:00:00)
+ebay: 3202 rows (2010-06-29 00:00:00 to 2023-03-17 00:00:00)
+sbux: 3202 rows (2010-06-29 00:00:00 to 2023-03-17 00:00:00)
+jpm: 3216 rows (2010-06-29 00:00:00 to 2023-04-06 00:00:00)
+ndaq: 3216 rows (2010-06-29 00:00:00 to 2023-04-06 00:00:00)
+schw: 3216 rows (2010-06-29 00:00:00 to 2023-04-06 00:00:00)
+bio: 3221 rows (2010-06-29 00:00:00 to 2023-04-14 00:00:00)
+jnj: 3221 rows (2010-06-29 00:00:00 to 2023-04-14 00:00:00)
+cvs: 3221 rows (2010-06-29 00:00:00 to 2023-04-14 00:00:00)
+nvda: 3149 rows (2010-06-29 00:00:00 to 2022-12-29 00:00:00)
+amt: 3149 rows (2010-06-29 00:00:00 to 2022-12-29 00:00:00)
+Base feature columns (20): ['low', 'volume', 'close', 'high', 'open', 'adjclose', 'rsi', '12-Day EMA', '26-Day EMA', 'MACD', 'SAR', 'Upper Band', 'Middle Band', 'Lower Band', 'Slow k', 'Slow d', 'NextDayClose', 'PrevDayClose', 'NextDayTrend', 'PrevDayTrend']
+WARNING: Feature mismatch for goog. Got 20 columns vs base 20
+goog cols: ['high', 'volume', 'open', 'close', 'low', 'adjclose', 'rsi', '12-Day EMA', '26-Day EMA', 'MACD', 'SAR', 'Upper Band', 'Middle Band', 'Lower Band', 'Slow k', 'Slow d', 'NextDayClose', 'PrevDayClose', 'NextDayTrend', 'PrevDayTrend']
+WARNING: Feature mismatch for nflx. Got 20 columns vs base 20
+nflx cols: ['high', 'low', 'close', 'volume', 'open', 'adjclose', 'rsi', '12-Day EMA', '26-Day EMA', 'MACD', 'SAR', 'Upper Band', 'Middle Band', 'Lower Band', 'Slow k', 'Slow d', 'NextDayClose', 'PrevDayClose', 'NextDayTrend', 'PrevDayTrend']
+WARNING: Feature mismatch for amzn. Got 20 columns vs base 20
+amzn cols: ['low', 'high', 'open', 'volume', 'close', 'adjclose', 'rsi', '12-Day EMA', '26-Day EMA', 'MACD', 'SAR', 'Upper Band', 'Middle Band', 'Lower Band', 'Slow k', 'Slow d', 'NextDayClose', 'PrevDayClose', 'NextDayTrend', 'PrevDayTrend']
+WARNING: Feature mismatch for ebay. Got 20 columns vs base 20
+ebay cols: ['open', 'low', 'volume', 'close', 'high', 'adjclose', 'rsi', '12-Day EMA', '26-Day EMA', 'MACD', 'SAR', 'Upper Band', 'Middle Band', 'Lower Band', 'Slow k', 'Slow d', 'NextDayClose', 'PrevDayClose', 'NextDayTrend', 'PrevDayTrend']
+WARNING: Feature mismatch for sbux. Got 20 columns vs base 20
+sbux cols: ['low', 'volume', 'open', 'high', 'close', 'adjclose', 'rsi', '12-Day EMA', '26-Day EMA', 'MACD', 'SAR', 'Upper Band', 'Middle Band', 'Lower Band', 'Slow k', 'Slow d', 'NextDayClose', 'PrevDayClose', 'NextDayTrend', 'PrevDayTrend']
+WARNING: Feature mismatch for jpm. Got 20 columns vs base 20
+jpm cols: ['low', 'high', 'volume', 'close', 'open', 'adjclose', 'rsi', '12-Day EMA', '26-Day EMA', 'MACD', 'SAR', 'Upper Band', 'Middle Band', 'Lower Band', 'Slow k', 'Slow d', 'NextDayClose', 'PrevDayClose', 'NextDayTrend', 'PrevDayTrend']
+WARNING: Feature mismatch for ndaq. Got 20 columns vs base 20
+ndaq cols: ['low', 'high', 'volume', 'close', 'open', 'adjclose', 'rsi', '12-Day EMA', '26-Day EMA', 'MACD', 'SAR', 'Upper Band', 'Middle Band', 'Lower Band', 'Slow k', 'Slow d', 'NextDayClose', 'PrevDayClose', 'NextDayTrend', 'PrevDayTrend']
+WARNING: Feature mismatch for schw. Got 20 columns vs base 20
+schw cols: ['low', 'open', 'close', 'volume', 'high', 'adjclose', 'rsi', '12-Day EMA', '26-Day EMA', 'MACD', 'SAR', 'Upper Band', 'Middle Band', 'Lower Band', 'Slow k', 'Slow d', 'NextDayClose', 'PrevDayClose', 'NextDayTrend', 'PrevDayTrend']
+WARNING: Feature mismatch for bio. Got 20 columns vs base 20
+bio cols: ['low', 'close', 'high', 'volume', 'open', 'adjclose', 'rsi', '12-Day EMA', '26-Day EMA', 'MACD', 'SAR', 'Upper Band', 'Middle Band', 'Lower Band', 'Slow k', 'Slow d', 'NextDayClose', 'PrevDayClose', 'NextDayTrend', 'PrevDayTrend']
+WARNING: Feature mismatch for jnj. Got 20 columns vs base 20
+jnj cols: ['open', 'low', 'volume', 'close', 'high', 'adjclose', 'rsi', '12-Day EMA', '26-Day EMA', 'MACD', 'SAR', 'Upper Band', 'Middle Band', 'Lower Band', 'Slow k', 'Slow d', 'NextDayClose', 'PrevDayClose', 'NextDayTrend', 'PrevDayTrend']
+WARNING: Feature mismatch for cvs. Got 20 columns vs base 20
+cvs cols: ['low', 'close', 'open', 'volume', 'high', 'adjclose', 'rsi', '12-Day EMA', '26-Day EMA', 'MACD', 'SAR', 'Upper Band', 'Middle Band', 'Lower Band', 'Slow k', 'Slow d', 'NextDayClose', 'PrevDayClose', 'NextDayTrend', 'PrevDayTrend']
+WARNING: Feature mismatch for nvda. Got 20 columns vs base 20
+nvda cols: ['close', 'volume', 'high', 'open', 'low', 'adjclose', 'rsi', '12-Day EMA', '26-Day EMA', 'MACD', 'SAR', 'Upper Band', 'Middle Band', 'Lower Band', 'Slow k', 'Slow d', 'NextDayClose', 'PrevDayClose', 'NextDayTrend', 'PrevDayTrend']
+WARNING: Feature mismatch for amt. Got 20 columns vs base 20
+amt cols: ['high', 'close', 'open', 'volume', 'low', 'adjclose', 'rsi', '12-Day EMA', '26-Day EMA', 'MACD', 'SAR', 'Upper Band', 'Middle Band', 'Lower Band', 'Slow k', 'Slow d', 'NextDayClose', 'PrevDayClose', 'NextDayTrend', 'PrevDayTrend']
+22
+Index(['date', 'symbol', 'low', 'volume', 'close', 'high', 'open', 'adjclose',
+       'rsi', '12-Day EMA', '26-Day EMA', 'MACD', 'SAR', 'Upper Band',
+       'Middle Band', 'Lower Band', 'Slow k', 'Slow d', 'NextDayClose',
+       'PrevDayClose', 'NextDayTrend', 'PrevDayTrend'],
+      dtype='object')
+22
+Index(['date', 'symbol', 'high', 'volume', 'open', 'close', 'low', 'adjclose',
+       'rsi', '12-Day EMA', '26-Day EMA', 'MACD', 'SAR', 'Upper Band',
+       'Middle Band', 'Lower Band', 'Slow k', 'Slow d', 'NextDayClose',
+       'PrevDayClose', 'NextDayTrend', 'PrevDayTrend'],
+      dtype='object')
+22
+Index(['date', 'symbol', 'high', 'low', 'close', 'volume', 'open', 'adjclose',
+       'rsi', '12-Day EMA', '26-Day EMA', 'MACD', 'SAR', 'Upper Band',
+       'Middle Band', 'Lower Band', 'Slow k', 'Slow d', 'NextDayClose',
+       'PrevDayClose', 'NextDayTrend', 'PrevDayTrend'],
+      dtype='object')
+22
+Index(['date', 'symbol', 'low', 'high', 'open', 'volume', 'close', 'adjclose',
+       'rsi', '12-Day EMA', '26-Day EMA', 'MACD', 'SAR', 'Upper Band',
+       'Middle Band', 'Lower Band', 'Slow k', 'Slow d', 'NextDayClose',
+       'PrevDayClose', 'NextDayTrend', 'PrevDayTrend'],
+      dtype='object')
+22
+Index(['date', 'symbol', 'open', 'low', 'volume', 'close', 'high', 'adjclose',
+       'rsi', '12-Day EMA', '26-Day EMA', 'MACD', 'SAR', 'Upper Band',
+       'Middle Band', 'Lower Band', 'Slow k', 'Slow d', 'NextDayClose',
+       'PrevDayClose', 'NextDayTrend', 'PrevDayTrend'],
+      dtype='object')
+22
+Index(['date', 'symbol', 'low', 'volume', 'open', 'high', 'close', 'adjclose',
+       'rsi', '12-Day EMA', '26-Day EMA', 'MACD', 'SAR', 'Upper Band',
+       'Middle Band', 'Lower Band', 'Slow k', 'Slow d', 'NextDayClose',
+       'PrevDayClose', 'NextDayTrend', 'PrevDayTrend'],
+      dtype='object')
+22
+Index(['date', 'symbol', 'low', 'high', 'volume', 'close', 'open', 'adjclose',
+       'rsi', '12-Day EMA', '26-Day EMA', 'MACD', 'SAR', 'Upper Band',
+       'Middle Band', 'Lower Band', 'Slow k', 'Slow d', 'NextDayClose',
+       'PrevDayClose', 'NextDayTrend', 'PrevDayTrend'],
+      dtype='object')
+22
+Index(['date', 'symbol', 'low', 'high', 'volume', 'close', 'open', 'adjclose',
+       'rsi', '12-Day EMA', '26-Day EMA', 'MACD', 'SAR', 'Upper Band',
+       'Middle Band', 'Lower Band', 'Slow k', 'Slow d', 'NextDayClose',
+       'PrevDayClose', 'NextDayTrend', 'PrevDayTrend'],
+      dtype='object')
+22
+Index(['date', 'symbol', 'low', 'open', 'close', 'volume', 'high', 'adjclose',
+       'rsi', '12-Day EMA', '26-Day EMA', 'MACD', 'SAR', 'Upper Band',
+       'Middle Band', 'Lower Band', 'Slow k', 'Slow d', 'NextDayClose',
+       'PrevDayClose', 'NextDayTrend', 'PrevDayTrend'],
+      dtype='object')
+22
+Index(['date', 'symbol', 'low', 'close', 'high', 'volume', 'open', 'adjclose',
+       'rsi', '12-Day EMA', '26-Day EMA', 'MACD', 'SAR', 'Upper Band',
+       'Middle Band', 'Lower Band', 'Slow k', 'Slow d', 'NextDayClose',
+       'PrevDayClose', 'NextDayTrend', 'PrevDayTrend'],
+      dtype='object')
+22
+Index(['date', 'symbol', 'open', 'low', 'volume', 'close', 'high', 'adjclose',
+       'rsi', '12-Day EMA', '26-Day EMA', 'MACD', 'SAR', 'Upper Band',
+       'Middle Band', 'Lower Band', 'Slow k', 'Slow d', 'NextDayClose',
+       'PrevDayClose', 'NextDayTrend', 'PrevDayTrend'],
+      dtype='object')
+22
+Index(['date', 'symbol', 'low', 'close', 'open', 'volume', 'high', 'adjclose',
+       'rsi', '12-Day EMA', '26-Day EMA', 'MACD', 'SAR', 'Upper Band',
+       'Middle Band', 'Lower Band', 'Slow k', 'Slow d', 'NextDayClose',
+       'PrevDayClose', 'NextDayTrend', 'PrevDayTrend'],
+      dtype='object')
+22
+Index(['date', 'symbol', 'close', 'volume', 'high', 'open', 'low', 'adjclose',
+       'rsi', '12-Day EMA', '26-Day EMA', 'MACD', 'SAR', 'Upper Band',
+       'Middle Band', 'Lower Band', 'Slow k', 'Slow d', 'NextDayClose',
+       'PrevDayClose', 'NextDayTrend', 'PrevDayTrend'],
+      dtype='object')
+22
+Index(['date', 'symbol', 'high', 'close', 'open', 'volume', 'low', 'adjclose',
+       'rsi', '12-Day EMA', '26-Day EMA', 'MACD', 'SAR', 'Upper Band',
+       'Middle Band', 'Lower Band', 'Slow k', 'Slow d', 'NextDayClose',
+       'PrevDayClose', 'NextDayTrend', 'PrevDayTrend'],
+      dtype='object')
+2021-07-05 00:00:00
+2021-12-24 00:00:00
+2021-11-25
+close 3187
+close 3187
+close 3187
+close 3202
+close 3202
+close 3202
+close 3216
+close 3216
+close 3216
+close 3221
+close 3221
+close 3221
+close 3149
+close 3149
+3154
+en date        symbol
+2010-06-29  atvi      0
+2010-06-30  atvi      1
+2010-07-01  atvi      1
+2010-07-02  atvi      0
+2010-07-06  atvi      1
+                     ..
+2023-02-17  atvi      0
+2023-02-21  atvi      1
+2023-02-22  atvi      0
+2023-02-23  atvi      0
+2023-02-24  atvi      0
+Name: label, Length: 3187, dtype: int32
+DEBUG: allLabels shape=(3154,), unique=[1 0]
+3154
+en date        symbol
+2010-06-29  atvi      0
+2010-06-30  atvi      1
+2010-07-01  atvi      1
+2010-07-02  atvi      0
+2010-07-06  atvi      1
+                     ..
+2023-02-17  atvi      0
+2023-02-21  atvi      1
+2023-02-22  atvi      0
+2023-02-23  atvi      0
+2023-02-24  atvi      0
+Name: label, Length: 3187, dtype: int32
+DEBUG: allLabels shape=(3154,), unique=[1 0]
+3154
+3154
+en date        symbol
+2010-06-29  goog      0
+2010-06-30  goog      0
+2010-07-01  goog      0
+2010-07-02  goog      0
+2010-07-06  goog      1
+                     ..
+2023-02-17  goog      0
+2023-02-21  goog      0
+2023-02-22  goog      0
+2023-02-23  goog      0
+2023-02-24  goog      0
+Name: label, Length: 3187, dtype: int32
+DEBUG: allLabels shape=(3154,), unique=[1 0]
+3154
+en date        symbol
+2010-06-29  goog      0
+2010-06-30  goog      0
+2010-07-01  goog      0
+2010-07-02  goog      0
+2010-07-06  goog      1
+                     ..
+2023-02-17  goog      0
+2023-02-21  goog      0
+2023-02-22  goog      0
+2023-02-23  goog      0
+2023-02-24  goog      0
+Name: label, Length: 3187, dtype: int32
+DEBUG: allLabels shape=(3154,), unique=[1 0]
+3154
+3154
+en date        symbol
+2010-06-29  nflx      0
+2010-06-30  nflx      1
+2010-07-01  nflx      0
+2010-07-02  nflx      1
+2010-07-06  nflx      1
+                     ..
+2023-02-17  nflx      0
+2023-02-21  nflx      0
+2023-02-22  nflx      0
+2023-02-23  nflx      0
+2023-02-24  nflx      0
+Name: label, Length: 3187, dtype: int32
+DEBUG: allLabels shape=(3154,), unique=[0 1]
+3154
+en date        symbol
+2010-06-29  nflx      0
+2010-06-30  nflx      1
+2010-07-01  nflx      0
+2010-07-02  nflx      1
+2010-07-06  nflx      1
+                     ..
+2023-02-17  nflx      0
+2023-02-21  nflx      0
+2023-02-22  nflx      0
+2023-02-23  nflx      0
+2023-02-24  nflx      0
+Name: label, Length: 3187, dtype: int32
+DEBUG: allLabels shape=(3154,), unique=[0 1]
+3154
+3169
+en date        symbol
+2010-06-29  amzn      1
+2010-06-30  amzn      1
+2010-07-01  amzn      0
+2010-07-02  amzn      1
+2010-07-06  amzn      1
+                     ..
+2023-03-13  amzn      1
+2023-03-14  amzn      1
+2023-03-15  amzn      1
+2023-03-16  amzn      0
+2023-03-17  amzn      0
+Name: label, Length: 3202, dtype: int32
+DEBUG: allLabels shape=(3169,), unique=[1 0]
+3169
+en date        symbol
+2010-06-29  amzn      1
+2010-06-30  amzn      1
+2010-07-01  amzn      0
+2010-07-02  amzn      1
+2010-07-06  amzn      1
+                     ..
+2023-03-13  amzn      1
+2023-03-14  amzn      1
+2023-03-15  amzn      1
+2023-03-16  amzn      0
+2023-03-17  amzn      0
+Name: label, Length: 3202, dtype: int32
+DEBUG: allLabels shape=(3169,), unique=[1 0]
+3169
+3169
+en date        symbol
+2010-06-29  ebay      0
+2010-06-30  ebay      1
+2010-07-01  ebay      0
+2010-07-02  ebay      1
+2010-07-06  ebay      1
+                     ..
+2023-03-13  ebay      1
+2023-03-14  ebay      0
+2023-03-15  ebay      1
+2023-03-16  ebay      1
+2023-03-17  ebay      0
+Name: label, Length: 3202, dtype: int32
+DEBUG: allLabels shape=(3169,), unique=[1 0]
+3169
+en date        symbol
+2010-06-29  ebay      0
+2010-06-30  ebay      1
+2010-07-01  ebay      0
+2010-07-02  ebay      1
+2010-07-06  ebay      1
+                     ..
+2023-03-13  ebay      1
+2023-03-14  ebay      0
+2023-03-15  ebay      1
+2023-03-16  ebay      1
+2023-03-17  ebay      0
+Name: label, Length: 3202, dtype: int32
+DEBUG: allLabels shape=(3169,), unique=[1 0]
+3169
+3169
+en date        symbol
+2010-06-29  sbux      0
+2010-06-30  sbux      1
+2010-07-01  sbux      0
+2010-07-02  sbux      0
+2010-07-06  sbux      1
+                     ..
+2023-03-13  sbux      1
+2023-03-14  sbux      0
+2023-03-15  sbux      1
+2023-03-16  sbux      0
+2023-03-17  sbux      0
+Name: label, Length: 3202, dtype: int32
+DEBUG: allLabels shape=(3169,), unique=[1 0]
+3169
+en date        symbol
+2010-06-29  sbux      0
+2010-06-30  sbux      1
+2010-07-01  sbux      0
+2010-07-02  sbux      0
+2010-07-06  sbux      1
+                     ..
+2023-03-13  sbux      1
+2023-03-14  sbux      0
+2023-03-15  sbux      1
+2023-03-16  sbux      0
+2023-03-17  sbux      0
+Name: label, Length: 3202, dtype: int32
+DEBUG: allLabels shape=(3169,), unique=[1 0]
+3169
+3183
+en date        symbol
+2010-06-29  jpm       0
+2010-06-30  jpm       0
+2010-07-01  jpm       0
+2010-07-02  jpm       1
+2010-07-06  jpm       1
+                     ..
+2023-03-31  jpm       0
+2023-04-03  jpm       0
+2023-04-04  jpm       0
+2023-04-05  jpm       0
+2023-04-06  jpm       0
+Name: label, Length: 3216, dtype: int32
+DEBUG: allLabels shape=(3183,), unique=[0 1]
+3183
+en date        symbol
+2010-06-29  jpm       0
+2010-06-30  jpm       0
+2010-07-01  jpm       0
+2010-07-02  jpm       1
+2010-07-06  jpm       1
+                     ..
+2023-03-31  jpm       0
+2023-04-03  jpm       0
+2023-04-04  jpm       0
+2023-04-05  jpm       0
+2023-04-06  jpm       0
+Name: label, Length: 3216, dtype: int32
+DEBUG: allLabels shape=(3183,), unique=[0 1]
+3183
+3183
+en date        symbol
+2010-06-29  ndaq      0
+2010-06-30  ndaq      0
+2010-07-01  ndaq      0
+2010-07-02  ndaq      1
+2010-07-06  ndaq      1
+                     ..
+2023-03-31  ndaq      0
+2023-04-03  ndaq      1
+2023-04-04  ndaq      0
+2023-04-05  ndaq      1
+2023-04-06  ndaq      0
+Name: label, Length: 3216, dtype: int32
+DEBUG: allLabels shape=(3183,), unique=[0 1]
+3183
+en date        symbol
+2010-06-29  ndaq      0
+2010-06-30  ndaq      0
+2010-07-01  ndaq      0
+2010-07-02  ndaq      1
+2010-07-06  ndaq      1
+                     ..
+2023-03-31  ndaq      0
+2023-04-03  ndaq      1
+2023-04-04  ndaq      0
+2023-04-05  ndaq      1
+2023-04-06  ndaq      0
+Name: label, Length: 3216, dtype: int32
+DEBUG: allLabels shape=(3183,), unique=[0 1]
+3183
+3183
+en date        symbol
+2010-06-29  schw      0
+2010-06-30  schw      0
+2010-07-01  schw      0
+2010-07-02  schw      1
+2010-07-06  schw      1
+                     ..
+2023-03-31  schw      0
+2023-04-03  schw      0
+2023-04-04  schw      0
+2023-04-05  schw      1
+2023-04-06  schw      0
+Name: label, Length: 3216, dtype: int32
+DEBUG: allLabels shape=(3183,), unique=[1 0]
+3183
+en date        symbol
+2010-06-29  schw      0
+2010-06-30  schw      0
+2010-07-01  schw      0
+2010-07-02  schw      1
+2010-07-06  schw      1
+                     ..
+2023-03-31  schw      0
+2023-04-03  schw      0
+2023-04-04  schw      0
+2023-04-05  schw      1
+2023-04-06  schw      0
+Name: label, Length: 3216, dtype: int32
+DEBUG: allLabels shape=(3183,), unique=[1 0]
+3183
+3188
+en date        symbol
+2010-06-29  bio       0
+2010-06-30  bio       0
+2010-07-01  bio       1
+2010-07-02  bio       1
+2010-07-06  bio       1
+                     ..
+2023-04-10  bio       1
+2023-04-11  bio       1
+2023-04-12  bio       1
+2023-04-13  bio       0
+2023-04-14  bio       0
+Name: label, Length: 3221, dtype: int32
+DEBUG: allLabels shape=(3188,), unique=[1 0]
+3188
+en date        symbol
+2010-06-29  bio       0
+2010-06-30  bio       0
+2010-07-01  bio       1
+2010-07-02  bio       1
+2010-07-06  bio       1
+                     ..
+2023-04-10  bio       1
+2023-04-11  bio       1
+2023-04-12  bio       1
+2023-04-13  bio       0
+2023-04-14  bio       0
+Name: label, Length: 3221, dtype: int32
+DEBUG: allLabels shape=(3188,), unique=[1 0]
+3188
+3188
+en date        symbol
+2010-06-29  jnj       0
+2010-06-30  jnj       1
+2010-07-01  jnj       1
+2010-07-02  jnj       0
+2010-07-06  jnj       1
+                     ..
+2023-04-10  jnj       0
+2023-04-11  jnj       0
+2023-04-12  jnj       1
+2023-04-13  jnj       0
+2023-04-14  jnj       0
+Name: label, Length: 3221, dtype: int32
+DEBUG: allLabels shape=(3188,), unique=[1 0]
+3188
+en date        symbol
+2010-06-29  jnj       0
+2010-06-30  jnj       1
+2010-07-01  jnj       1
+2010-07-02  jnj       0
+2010-07-06  jnj       1
+                     ..
+2023-04-10  jnj       0
+2023-04-11  jnj       0
+2023-04-12  jnj       1
+2023-04-13  jnj       0
+2023-04-14  jnj       0
+Name: label, Length: 3221, dtype: int32
+DEBUG: allLabels shape=(3188,), unique=[1 0]
+3188
+3188
+en date        symbol
+2010-06-29  cvs       0
+2010-06-30  cvs       0
+2010-07-01  cvs       0
+2010-07-02  cvs       0
+2010-07-06  cvs       1
+                     ..
+2023-04-10  cvs       1
+2023-04-11  cvs       0
+2023-04-12  cvs       1
+2023-04-13  cvs       0
+2023-04-14  cvs       0
+Name: label, Length: 3221, dtype: int32
+DEBUG: allLabels shape=(3188,), unique=[1 0]
+3188
+en date        symbol
+2010-06-29  cvs       0
+2010-06-30  cvs       0
+2010-07-01  cvs       0
+2010-07-02  cvs       0
+2010-07-06  cvs       1
+                     ..
+2023-04-10  cvs       1
+2023-04-11  cvs       0
+2023-04-12  cvs       1
+2023-04-13  cvs       0
+2023-04-14  cvs       0
+Name: label, Length: 3221, dtype: int32
+DEBUG: allLabels shape=(3188,), unique=[1 0]
+3188
+3116
+en date        symbol
+2010-06-29  nvda      0
+2010-06-30  nvda      1
+2010-07-01  nvda      0
+2010-07-02  nvda      0
+2010-07-06  nvda      1
+                     ..
+2022-12-22  nvda      0
+2022-12-23  nvda      0
+2022-12-27  nvda      0
+2022-12-28  nvda      1
+2022-12-29  nvda      0
+Name: label, Length: 3149, dtype: int32
+DEBUG: allLabels shape=(3116,), unique=[1 0]
+3116
+en date        symbol
+2010-06-29  nvda      0
+2010-06-30  nvda      1
+2010-07-01  nvda      0
+2010-07-02  nvda      0
+2010-07-06  nvda      1
+                     ..
+2022-12-22  nvda      0
+2022-12-23  nvda      0
+2022-12-27  nvda      0
+2022-12-28  nvda      1
+2022-12-29  nvda      0
+Name: label, Length: 3149, dtype: int32
+DEBUG: allLabels shape=(3116,), unique=[1 0]
+3116
+3116
+en date        symbol
+2010-06-29  amt       0
+2010-06-30  amt       0
+2010-07-01  amt       0
+2010-07-02  amt       1
+2010-07-06  amt       1
+                     ..
+2022-12-22  amt       1
+2022-12-23  amt       0
+2022-12-27  amt       0
+2022-12-28  amt       1
+2022-12-29  amt       0
+Name: label, Length: 3149, dtype: int32
+DEBUG: allLabels shape=(3116,), unique=[1 0]
+3116
+en date        symbol
+2010-06-29  amt       0
+2010-06-30  amt       0
+2010-07-01  amt       0
+2010-07-02  amt       1
+2010-07-06  amt       1
+                     ..
+2022-12-22  amt       1
+2022-12-23  amt       0
+2022-12-27  amt       0
+2022-12-28  amt       1
+2022-12-29  amt       0
+Name: label, Length: 3149, dtype: int32
+DEBUG: allLabels shape=(3116,), unique=[1 0]
+3116
+
+================================================================================
+PHASE 1: INITIAL PRE-TRAINING
+================================================================================
+Trend: UPTREND
+Phase 1 training: 2010-06-29 ~ 2021-03-30
+Phase 2 testing:  2021-07-01 ~ 2021-12-31
+Phase 1 BULK training, joint model for ['atvi', 'goog', 'nflx', 'amzn', 'ebay', 'sbux', 'jpm', 'ndaq', 'schw', 'bio', 'jnj', 'cvs', 'nvda', 'amt']
+train 2021-03-30
+train 2021-03-30
+testData[current_ticker]:            date symbol       low  ...    Slow k    Slow d  PrevDayClose
+0    2010-08-16   atvi -1.081279  ... -1.202530 -1.480315     -1.084151
+1    2010-08-17   atvi -1.078904  ... -0.747555 -1.218166     -1.083760
+2    2010-08-18   atvi -1.078904  ... -0.288400 -0.811982     -1.082588
+3    2010-08-19   atvi -1.076925  ...  0.171597 -0.313592     -1.079070
+4    2010-08-20   atvi -1.075737  ...  0.528083  0.149076     -1.078680
+...         ...    ...       ...  ...       ...       ...           ...
+3149 2023-02-17   atvi  1.532277  ...  1.352696  1.602514      1.520202
+3150 2023-02-21   atvi  1.499425  ...  0.804255  1.317015      1.522547
+3151 2023-02-22   atvi  1.539006  ...  0.473134  0.953827      1.500270
+3152 2023-02-23   atvi  1.524757  ...  0.115312  0.505034      1.504960
+3153 2023-02-24   atvi  1.518028  ...  0.074829  0.240474      1.503006
+
+[3154 rows x 19 columns]
+upperBound:            date symbol       low  ...    Slow k    Slow d  PrevDayClose
+0    2010-08-16   atvi -1.081279  ... -1.202530 -1.480315     -1.084151
+1    2010-08-17   atvi -1.078904  ... -0.747555 -1.218166     -1.083760
+2    2010-08-18   atvi -1.078904  ... -0.288400 -0.811982     -1.082588
+3    2010-08-19   atvi -1.076925  ...  0.171597 -0.313592     -1.079070
+4    2010-08-20   atvi -1.075737  ...  0.528083  0.149076     -1.078680
+...         ...    ...       ...  ...       ...       ...           ...
+2669 2021-03-24   atvi  2.040502  ... -0.245446 -0.681775      2.062254
+2670 2021-03-25   atvi  2.016357  ... -0.209417 -0.332375      2.028254
+2671 2021-03-26   atvi  2.084041  ...  0.282096 -0.062755      2.041541
+2672 2021-03-29   atvi  2.133914  ...  0.911786  0.356968      2.102117
+2673 2021-03-30   atvi  2.084833  ...  1.061954  0.818089      2.165428
+
+[2674 rows x 19 columns]
+startingDay: False
+sliceFrom: 0
+train_cutoff_date: 2021-06-30
+upperBound (after cutoff): 2673
+<class 'str'>
+-1.0348068472792826
+1
+3154
+0
+0
+train id 1
+sssss
+2673
+Final X_train shape: (2554, 60, 17)
+Final y_train shape: (2554,)
+X_train_full shape: (2613, 17)
+train 2021-03-30
+train 2021-03-30
+testData[current_ticker]:            date symbol      high  ...    Slow k    Slow d  PrevDayClose
+0    2010-08-16   goog -1.151898  ... -1.203835 -1.219759     -1.152863
+1    2010-08-17   goog -1.147029  ... -0.983495 -1.316648     -1.153638
+2    2010-08-18   goog -1.150890  ... -1.045982 -1.171429     -1.148610
+3    2010-08-19   goog -1.159318  ... -1.273179 -1.196539     -1.157146
+4    2010-08-20   goog -1.170327  ... -1.984584 -1.559047     -1.171606
+...         ...    ...       ...  ...       ...       ...           ...
+3149 2023-02-17   goog  2.229812  ... -0.206673 -0.624911      2.272767
+3150 2023-02-21   goog  2.135302  ... -0.928118 -0.562529      2.224044
+3151 2023-02-22   goog  2.092600  ... -1.538519 -0.968644      2.120047
+3152 2023-02-23   goog  2.083290  ... -1.848105 -1.563029      2.109811
+3153 2023-02-24   goog  2.002338  ... -1.766054 -1.866457      2.079922
+
+[3154 rows x 19 columns]
+upperBound:            date symbol      high  ...    Slow k    Slow d  PrevDayClose
+0    2010-08-16   goog -1.151898  ... -1.203835 -1.219759     -1.152863
+1    2010-08-17   goog -1.147029  ... -0.983495 -1.316648     -1.153638
+2    2010-08-18   goog -1.150890  ... -1.045982 -1.171429     -1.148610
+3    2010-08-19   goog -1.159318  ... -1.273179 -1.196539     -1.157146
+4    2010-08-20   goog -1.170327  ... -1.984584 -1.559047     -1.171606
+...         ...    ...       ...  ...       ...       ...           ...
+2669 2021-03-24   goog  2.560115  ... -0.856077 -1.298832      2.553969
+2670 2021-03-25   goog  2.520975  ... -0.461790 -0.888088      2.537796
+2671 2021-03-26   goog  2.505028  ... -0.481774 -0.652277      2.536363
+2672 2021-03-29   goog  2.520085  ... -0.196378 -0.413391      2.518327
+2673 2021-03-30   goog  2.545078  ...  0.020731 -0.238664      2.560090
+
+[2674 rows x 19 columns]
+startingDay: False
+sliceFrom: 0
+train_cutoff_date: 2021-06-30
+upperBound (after cutoff): 2673
+<class 'str'>
+-1.0578355058546713
+1
+3154
+0
+0
+train id 1
+sssss
+2673
+Final X_train shape: (2554, 60, 17)
+Final y_train shape: (2554,)
+X_train_full shape: (2613, 17)
+train 2021-03-30
+train 2021-03-30
+testData[current_ticker]:            date symbol      high  ...    Slow k    Slow d  PrevDayClose
+0    2010-08-16   nflx -0.914732  ...  1.628958  1.722852     -0.917561
+1    2010-08-17   nflx -0.912143  ...  1.128490  1.554519     -0.913213
+2    2010-08-18   nflx -0.921421  ...  0.064550  1.017902     -0.916939
+3    2010-08-19   nflx -0.921749  ... -0.870563  0.116468     -0.923312
+4    2010-08-20   nflx -0.920895  ... -1.171326 -0.712943     -0.921085
+...         ...    ...       ...  ...       ...       ...           ...
+3149 2023-02-17   nflx  1.074757  ... -0.593892 -0.308429      1.118538
+3150 2023-02-21   nflx  1.045335  ... -1.312585 -0.771209      1.101663
+3151 2023-02-22   nflx  1.031922  ... -1.661674 -1.286658      1.037478
+3152 2023-02-23   nflx  0.967700  ... -1.742638 -1.700944      1.021401
+3153 2023-02-24   nflx  0.908614  ... -1.686019 -1.835620      0.952491
+
+[3154 rows x 19 columns]
+upperBound:            date symbol      high  ...    Slow k    Slow d  PrevDayClose
+0    2010-08-16   nflx -0.914732  ...  1.628958  1.722852     -0.917561
+1    2010-08-17   nflx -0.912143  ...  1.128490  1.554519     -0.913213
+2    2010-08-18   nflx -0.921421  ...  0.064550  1.017902     -0.916939
+3    2010-08-19   nflx -0.921749  ... -0.870563  0.116468     -0.923312
+4    2010-08-20   nflx -0.920895  ... -1.171326 -0.712943     -0.921085
+...         ...    ...       ...  ...       ...       ...           ...
+2669 2021-03-24   nflx  2.194985  ...  0.433970 -0.026462      2.249937
+2670 2021-03-25   nflx  2.098985  ... -0.294927  0.144335      2.162311
+2671 2021-03-26   nflx  2.039717  ... -1.041100 -0.325150      2.052166
+2672 2021-03-29   nflx  2.095782  ... -1.161207 -0.900439      2.084013
+2673 2021-03-30   nflx  2.074093  ... -0.741761 -1.061587      2.120217
+
+[2674 rows x 19 columns]
+startingDay: False
+sliceFrom: 0
+train_cutoff_date: 2021-06-30
+upperBound (after cutoff): 2673
+<class 'str'>
+-1.0072430485172614
+1
+3154
+0
+0
+train id 1
+sssss
+2673
+Final X_train shape: (2554, 60, 17)
+Final y_train shape: (2554,)
+X_train_full shape: (2613, 17)
+train 2021-03-30
+train 2021-03-30
+testData[current_ticker]:            date symbol       low  ...    Slow k    Slow d  PrevDayClose
+0    2010-08-16   amzn -0.932185  ... -0.834306 -0.790282     -0.931736
+1    2010-08-17   amzn -0.928139  ... -0.335220 -0.867859     -0.930263
+2    2010-08-18   amzn -0.926553  ...  0.569113 -0.218185     -0.927285
+3    2010-08-19   amzn -0.928106  ...  0.767253  0.361576     -0.926441
+4    2010-08-20   amzn -0.928969  ...  0.457090  0.648391     -0.928662
+...         ...    ...       ...  ...       ...       ...           ...
+3164 2023-03-13   amzn  0.836552  ... -1.443209 -1.316842      0.872096
+3165 2023-03-14   amzn  0.935597  ... -0.343485 -1.150483      0.908388
+3166 2023-03-15   amzn  0.943365  ...  0.822334 -0.349934      0.960691
+3167 2023-03-16   amzn  0.998174  ...  1.350241  0.661290      0.988871
+3168 2023-03-17   amzn  1.037986  ...  1.314359  1.261427      1.070848
+
+[3169 rows x 19 columns]
+upperBound:            date symbol       low  ...    Slow k    Slow d  PrevDayClose
+0    2010-08-16   amzn -0.932185  ... -0.834306 -0.790282     -0.931736
+1    2010-08-17   amzn -0.928139  ... -0.335220 -0.867859     -0.930263
+2    2010-08-18   amzn -0.926553  ...  0.569113 -0.218185     -0.927285
+3    2010-08-19   amzn -0.928106  ...  0.767253  0.361576     -0.926441
+4    2010-08-20   amzn -0.928969  ...  0.457090  0.648391     -0.928662
+...         ...    ...       ...  ...       ...       ...           ...
+2669 2021-03-24   amzn  2.263692  ...  0.078911 -0.311890      2.284176
+2670 2021-03-25   amzn  2.211893  ... -0.489088 -0.146522      2.230347
+2671 2021-03-26   amzn  2.167506  ... -1.065624 -0.535074      2.186786
+2672 2021-03-29   amzn  2.202517  ... -1.061999 -0.948082      2.192945
+2673 2021-03-30   amzn  2.208505  ... -0.818236 -1.067233      2.218242
+
+[2674 rows x 19 columns]
+startingDay: False
+sliceFrom: 0
+train_cutoff_date: 2021-06-30
+upperBound (after cutoff): 2673
+<class 'str'>
+-1.059214358063888
+1
+3169
+0
+0
+train id 1
+sssss
+2673
+Final X_train shape: (2554, 60, 17)
+Final y_train shape: (2554,)
+X_train_full shape: (2613, 17)
+train 2021-03-30
+train 2021-03-30
+testData[current_ticker]:            date symbol      open  ...    Slow k    Slow d  PrevDayClose
+0    2010-08-16   ebay -1.591922  ... -0.391099 -0.576322     -1.592585
+1    2010-08-17   ebay -1.571024  ...  0.192762 -0.393646     -1.574021
+2    2010-08-18   ebay -1.560911  ...  1.178045  0.353893     -1.563895
+3    2010-08-19   ebay -1.555181  ...  1.571498  1.062046     -1.550732
+4    2010-08-20   ebay -1.541698  ...  1.677535  1.597788     -1.537568
+...         ...    ...       ...  ...       ...       ...           ...
+3164 2023-03-13   ebay  1.018035  ... -2.043589 -1.885947      1.053223
+3165 2023-03-14   ebay  1.030850  ... -1.856753 -1.975968      0.977035
+3166 2023-03-15   ebay  0.927534  ... -1.746492 -2.037124      0.982649
+3167 2023-03-16   ebay  0.910715  ... -1.108873 -1.699856      0.954580
+3168 2023-03-17   ebay  0.980393  ...  0.034262 -1.017532      1.005906
+
+[3169 rows x 19 columns]
+upperBound:            date symbol      open  ...    Slow k    Slow d  PrevDayClose
+0    2010-08-16   ebay -1.591922  ... -0.391099 -0.576322     -1.592585
+1    2010-08-17   ebay -1.571024  ...  0.192762 -0.393646     -1.574021
+2    2010-08-18   ebay -1.560911  ...  1.178045  0.353893     -1.563895
+3    2010-08-19   ebay -1.555181  ...  1.571498  1.062046     -1.550732
+4    2010-08-20   ebay -1.541698  ...  1.677535  1.597788     -1.537568
+...         ...    ...       ...  ...       ...       ...           ...
+2669 2021-03-24   ebay  2.538935  ...  0.159322  1.024263      2.518430
+2670 2021-03-25   ebay  2.308277  ... -0.650935  0.324300      2.304303
+2671 2021-03-26   ebay  2.341915  ... -0.489426 -0.353592      2.340391
+2672 2021-03-29   ebay  2.560559  ...  0.424607 -0.257871      2.560133
+2673 2021-03-30   ebay  2.452438  ...  1.139926  0.388315      2.481539
+
+[2674 rows x 19 columns]
+startingDay: False
+sliceFrom: 0
+train_cutoff_date: 2021-06-30
+upperBound (after cutoff): 2673
+<class 'str'>
+0.969242306181517
+1
+3169
+0
+0
+train id 1
+sssss
+2673
+Final X_train shape: (2554, 60, 17)
+Final y_train shape: (2554,)
+X_train_full shape: (2613, 17)
+train 2021-03-30
+train 2021-03-30
+testData[current_ticker]:            date symbol       low  ...    Slow k    Slow d  PrevDayClose
+0    2010-08-16   sbux -1.576047  ... -1.958159 -1.649424     -1.575368
+1    2010-08-17   sbux -1.572620  ... -1.481206 -1.876840     -1.578767
+2    2010-08-18   sbux -1.573225  ... -0.514890 -1.428401     -1.569171
+3    2010-08-19   sbux -1.572217  ... -0.175941 -0.784714     -1.565173
+4    2010-08-20   sbux -1.574233  ... -0.382379 -0.387849     -1.574369
+...         ...    ...       ...  ...       ...       ...           ...
+3164 2023-03-13   sbux  1.912685  ... -2.002502 -1.747299      1.918587
+3165 2023-03-14   sbux  1.916717  ... -1.761503 -1.977597      1.906592
+3166 2023-03-15   sbux  1.868741  ... -1.319079 -1.836102      1.921786
+3167 2023-03-16   sbux  1.939294  ... -0.371206 -1.246924      1.916988
+3168 2023-03-17   sbux  1.898978  ... -0.159102 -0.668182      1.960570
+
+[3169 rows x 19 columns]
+upperBound:            date symbol       low  ...    Slow k    Slow d  PrevDayClose
+0    2010-08-16   sbux -1.576047  ... -1.958159 -1.649424     -1.575368
+1    2010-08-17   sbux -1.572620  ... -1.481206 -1.876840     -1.578767
+2    2010-08-18   sbux -1.573225  ... -0.514890 -1.428401     -1.569171
+3    2010-08-19   sbux -1.572217  ... -0.175941 -0.784714     -1.565173
+4    2010-08-20   sbux -1.574233  ... -0.382379 -0.387849     -1.574369
+...         ...    ...       ...  ...       ...       ...           ...
+2669 2021-03-24   sbux  2.177561  ... -1.773860 -1.811542      2.193274
+2670 2021-03-25   sbux  2.142082  ... -1.204363 -1.680908      2.142095
+2671 2021-03-26   sbux  2.267868  ... -0.005837 -1.077994      2.237255
+2672 2021-03-29   sbux  2.244081  ...  1.098275 -0.040661      2.339213
+2673 2021-03-30   sbux  2.312215  ...  1.485096  0.930695      2.308426
+
+[2674 rows x 19 columns]
+startingDay: False
+sliceFrom: 0
+train_cutoff_date: 2021-06-30
+upperBound (after cutoff): 2673
+<class 'str'>
+0.9613942199502999
+1
+3169
+0
+0
+train id 1
+sssss
+2673
+Final X_train shape: (2554, 60, 17)
+Final y_train shape: (2554,)
+X_train_full shape: (2613, 17)
+train 2021-03-30
+train 2021-03-30
+testData[current_ticker]:            date symbol       low  ...    Slow k    Slow d  PrevDayClose
+0    2010-08-16    jpm -1.171634  ... -1.620854 -1.968198     -1.177457
+1    2010-08-17    jpm -1.167926  ... -1.609443 -1.837453     -1.171628
+2    2010-08-18    jpm -1.168235  ... -0.793633 -1.451037     -1.178070
+3    2010-08-19    jpm -1.180287  ... -0.966271 -1.215001     -1.165493
+4    2010-08-20    jpm -1.186159  ... -0.868862 -0.947955     -1.190648
+...         ...    ...       ...  ...       ...       ...           ...
+3178 2023-03-31    jpm  1.658196  ...  1.342786  1.149181      1.621795
+3179 2023-04-03    jpm  1.675502  ...  1.092983  1.251768      1.669650
+3180 2023-04-04    jpm  1.613695  ...  0.363554  1.009355      1.665049
+3181 2023-04-05    jpm  1.584337  ... -0.660318  0.287057      1.611671
+3182 2023-04-06    jpm  1.596698  ... -1.277943 -0.567873      1.586823
+
+[3183 rows x 19 columns]
+upperBound:            date symbol       low  ...    Slow k    Slow d  PrevDayClose
+0    2010-08-16    jpm -1.171634  ... -1.620854 -1.968198     -1.177457
+1    2010-08-17    jpm -1.167926  ... -1.609443 -1.837453     -1.171628
+2    2010-08-18    jpm -1.168235  ... -0.793633 -1.451037     -1.178070
+3    2010-08-19    jpm -1.180287  ... -0.966271 -1.215001     -1.165493
+4    2010-08-20    jpm -1.186159  ... -0.868862 -0.947955     -1.190648
+...         ...    ...       ...  ...       ...       ...           ...
+2669 2021-03-24    jpm  2.307478  ... -1.926121 -1.585838      2.257110
+2670 2021-03-25    jpm  2.291099  ... -1.278415 -1.730970      2.292695
+2671 2021-03-26    jpm  2.390608  ... -0.061531 -1.177759      2.351901
+2672 2021-03-29    jpm  2.343944  ...  0.533686 -0.290779      2.429820
+2673 2021-03-30    jpm  2.431710  ...  0.900847  0.495039      2.355889
+
+[2674 rows x 19 columns]
+startingDay: False
+sliceFrom: 0
+train_cutoff_date: 2021-06-30
+upperBound (after cutoff): 2673
+<class 'str'>
+0.9876385854299009
+1
+3183
+0
+0
+train id 1
+sssss
+2673
+Final X_train shape: (2554, 60, 17)
+Final y_train shape: (2554,)
+X_train_full shape: (2613, 17)
+train 2021-03-30
+train 2021-03-30
+testData[current_ticker]:            date symbol       low  ...    Slow k    Slow d  PrevDayClose
+0    2010-08-16   ndaq -1.191150  ... -0.238657 -0.596654     -1.193313
+1    2010-08-17   ndaq -1.181470  ...  0.103354 -0.375714     -1.187553
+2    2010-08-18   ndaq -1.186725  ...  0.500383  0.130812     -1.188101
+3    2010-08-19   ndaq -1.194192  ... -0.274580  0.117857     -1.187553
+4    2010-08-20   ndaq -1.203595  ... -0.980357 -0.272976     -1.199897
+...         ...    ...       ...  ...       ...       ...           ...
+3178 2023-03-31   ndaq  2.744561  ...  1.219045  0.682223      2.706203
+3179 2023-04-03   ndaq  2.744561  ...  1.090010  1.004633      2.758873
+3180 2023-04-04   ndaq  2.761985  ...  1.251213  1.283135      2.736653
+3181 2023-04-05   ndaq  2.766962  ...  0.707914  1.098799      2.761342
+3182 2023-04-06   ndaq  2.772770  ...  0.709655  0.961626      2.749820
+
+[3183 rows x 19 columns]
+upperBound:            date symbol       low  ...    Slow k    Slow d  PrevDayClose
+0    2010-08-16   ndaq -1.191150  ... -0.238657 -0.596654     -1.193313
+1    2010-08-17   ndaq -1.181470  ...  0.103354 -0.375714     -1.187553
+2    2010-08-18   ndaq -1.186725  ...  0.500383  0.130812     -1.188101
+3    2010-08-19   ndaq -1.194192  ... -0.274580  0.117857     -1.187553
+4    2010-08-20   ndaq -1.203595  ... -0.980357 -0.272976     -1.199897
+...         ...    ...       ...  ...       ...       ...           ...
+2669 2021-03-24   ndaq  2.321149  ...  0.890604  0.830114      2.307884
+2670 2021-03-25   ndaq  2.286303  ...  0.521612  0.821579      2.301301
+2671 2021-03-26   ndaq  2.308704  ...  0.781543  0.790312      2.280452
+2672 2021-03-29   ndaq  2.386694  ...  0.996642  0.828554      2.394296
+2673 2021-03-30   ndaq  2.331105  ...  0.712828  0.897515      2.397588
+
+[2674 rows x 19 columns]
+startingDay: False
+sliceFrom: 0
+train_cutoff_date: 2021-06-30
+upperBound (after cutoff): 2673
+<class 'str'>
+-1.0569684748438304
+1
+3183
+0
+0
+train id 1
+sssss
+2673
+Final X_train shape: (2554, 60, 17)
+Final y_train shape: (2554,)
+X_train_full shape: (2613, 17)
+train 2021-03-30
+train 2021-03-30
+testData[current_ticker]:            date symbol       low  ...    Slow k    Slow d  PrevDayClose
+0    2010-08-16   schw -1.220266  ... -1.537987 -1.462768     -1.211655
+1    2010-08-17   schw -1.223050  ... -1.566365 -1.692047     -1.230255
+2    2010-08-18   schw -1.216091  ... -1.345042 -1.608994     -1.218544
+3    2010-08-19   schw -1.233488  ... -1.413425 -1.563953     -1.223366
+4    2010-08-20   schw -1.240446  ... -1.317984 -1.474139     -1.247477
+...         ...    ...       ...  ...       ...       ...           ...
+3178 2023-03-31   schw  1.324478  ... -0.320094 -0.321326      1.402679
+3179 2023-04-03   schw  1.378755  ... -1.030900 -0.615004      1.396479
+3180 2023-04-04   schw  1.263939  ... -1.439764 -1.009239      1.340679
+3181 2023-04-05   schw  1.157473  ... -1.801596 -1.544943      1.232523
+3182 2023-04-06   schw  1.172086  ... -1.790180 -1.819496      1.154679
+
+[3183 rows x 19 columns]
+upperBound:            date symbol       low  ...    Slow k    Slow d  PrevDayClose
+0    2010-08-16   schw -1.220266  ... -1.537987 -1.462768     -1.211655
+1    2010-08-17   schw -1.223050  ... -1.566365 -1.692047     -1.230255
+2    2010-08-18   schw -1.216091  ... -1.345042 -1.608994     -1.218544
+3    2010-08-19   schw -1.233488  ... -1.413425 -1.563953     -1.223366
+4    2010-08-20   schw -1.240446  ... -1.317984 -1.474139     -1.247477
+...         ...    ...       ...  ...       ...       ...           ...
+2669 2021-03-24   schw  2.247183  ... -1.905677 -1.700385      2.152879
+2670 2021-03-25   schw  2.181077  ... -1.135601 -1.681241      2.205235
+2671 2021-03-26   schw  2.311202  ...  0.024580 -1.090937      2.274812
+2672 2021-03-29   schw  2.217957  ...  0.246277 -0.312800      2.314768
+2673 2021-03-30   schw  2.244400  ...  0.216834  0.176234      2.204546
+
+[2674 rows x 19 columns]
+startingDay: False
+sliceFrom: 0
+train_cutoff_date: 2021-06-30
+upperBound (after cutoff): 2673
+<class 'str'>
+0.982124907609939
+1
+3183
+0
+0
+train id 1
+sssss
+2673
+Final X_train shape: (2554, 60, 17)
+Final y_train shape: (2554,)
+X_train_full shape: (2613, 17)
+train 2021-03-30
+train 2021-03-30
+testData[current_ticker]:            date symbol       low  ...    Slow k    Slow d  PrevDayClose
+0    2010-08-16    bio -0.913823  ... -1.881294 -2.222154     -0.912275
+1    2010-08-17    bio -0.903842  ... -1.351452 -1.955679     -0.908405
+2    2010-08-18    bio -0.905910  ... -0.783756 -1.450363     -0.902284
+3    2010-08-19    bio -0.912825  ... -0.705317 -1.025700     -0.908827
+4    2010-08-20    bio -0.919098  ... -0.675932 -0.781761     -0.912345
+...         ...    ...       ...  ...       ...       ...           ...
+3183 2023-04-10    bio  1.762272  ... -0.580625 -1.307092      1.771022
+3184 2023-04-11    bio  1.841188  ...  0.196143 -0.630302      1.797125
+3185 2023-04-12    bio  1.877973  ...  0.682665  0.107732      1.811619
+3186 2023-04-13    bio  1.886171  ...  1.142826  0.730094      1.845531
+3187 2023-04-14    bio  1.900500  ...  0.908038  0.987169      1.908008
+
+[3188 rows x 19 columns]
+upperBound:            date symbol       low  ...    Slow k    Slow d  PrevDayClose
+0    2010-08-16    bio -0.913823  ... -1.881294 -2.222154     -0.912275
+1    2010-08-17    bio -0.903842  ... -1.351452 -1.955679     -0.908405
+2    2010-08-18    bio -0.905910  ... -0.783756 -1.450363     -0.902284
+3    2010-08-19    bio -0.912825  ... -0.705317 -1.025700     -0.908827
+4    2010-08-20    bio -0.919098  ... -0.675932 -0.781761     -0.912345
+...         ...    ...       ...  ...       ...       ...           ...
+2669 2021-03-24    bio  2.445143  ... -0.400223 -0.022269      2.508088
+2670 2021-03-25    bio  2.388540  ... -1.043178 -0.472394      2.426333
+2671 2021-03-26    bio  2.474942  ... -0.694930 -0.772129      2.424081
+2672 2021-03-29    bio  2.502744  ...  0.059612 -0.606076      2.561490
+2673 2021-03-30    bio  2.501675  ...  0.399724 -0.085023      2.501334
+
+[2674 rows x 19 columns]
+startingDay: False
+sliceFrom: 0
+train_cutoff_date: 2021-06-30
+upperBound (after cutoff): 2673
+<class 'str'>
+-1.0370084849885004
+1
+3188
+0
+0
+train id 1
+sssss
+2673
+Final X_train shape: (2554, 60, 17)
+Final y_train shape: (2554,)
+X_train_full shape: (2613, 17)
+train 2021-03-30
+train 2021-03-30
+testData[current_ticker]:            date symbol      open  ...    Slow k    Slow d  PrevDayClose
+0    2010-08-16    jnj -1.605934  ... -1.576419 -1.649430     -1.602021
+1    2010-08-17    jnj -1.575605  ... -0.680067 -1.434466     -1.606542
+2    2010-08-18    jnj -1.558505  ...  0.327259 -0.691422     -1.567466
+3    2010-08-19    jnj -1.567862  ...  0.726985  0.133870     -1.563268
+4    2010-08-20    jnj -1.583026  ...  0.288668  0.480960     -1.583613
+...         ...    ...       ...  ...       ...       ...           ...
+3183 2023-04-10    jnj  1.834814  ...  1.292312  1.587277      1.853403
+3184 2023-04-11    jnj  1.828038  ...  0.928217  1.329477      1.826600
+3185 2023-04-12    jnj  1.812551  ...  0.142676  0.846523      1.824985
+3186 2023-04-13    jnj  1.820294  ...  0.073356  0.409780      1.813682
+3187 2023-04-14    jnj  1.878049  ...  0.241251  0.163646      1.884406
+
+[3188 rows x 19 columns]
+upperBound:            date symbol      open  ...    Slow k    Slow d  PrevDayClose
+0    2010-08-16    jnj -1.605934  ... -1.576419 -1.649430     -1.602021
+1    2010-08-17    jnj -1.575605  ... -0.680067 -1.434466     -1.606542
+2    2010-08-18    jnj -1.558505  ...  0.327259 -0.691422     -1.567466
+3    2010-08-19    jnj -1.567862  ...  0.726985  0.133870     -1.563268
+4    2010-08-20    jnj -1.583026  ...  0.288668  0.480960     -1.583613
+...         ...    ...       ...  ...       ...       ...           ...
+2669 2021-03-24    jnj  1.688653  ...  0.687800  0.352888      1.698394
+2670 2021-03-25    jnj  1.764153  ...  0.974400  0.653468      1.748772
+2671 2021-03-26    jnj  1.752860  ...  1.433695  1.109040      1.750710
+2672 2021-03-29    jnj  1.809002  ...  1.441337  1.379026      1.846299
+2673 2021-03-30    jnj  1.847397  ...  1.220561  1.467224      1.882145
+
+[2674 rows x 19 columns]
+startingDay: False
+sliceFrom: 0
+train_cutoff_date: 2021-06-30
+upperBound (after cutoff): 2673
+<class 'str'>
+-1.027385079756337
+1
+3188
+0
+0
+train id 1
+sssss
+2673
+Final X_train shape: (2554, 60, 17)
+Final y_train shape: (2554,)
+X_train_full shape: (2613, 17)
+train 2021-03-30
+train 2021-03-30
+testData[current_ticker]:            date symbol       low  ...    Slow k    Slow d  PrevDayClose
+0    2010-08-16    cvs -1.862952  ... -1.018303 -1.307079     -1.864820
+1    2010-08-17    cvs -1.847880  ... -0.808480 -1.113177     -1.864820
+2    2010-08-18    cvs -1.853228  ... -0.022255 -0.664486     -1.856130
+3    2010-08-19    cvs -1.858090  ... -0.141846 -0.349660     -1.847923
+4    2010-08-20    cvs -1.884832  ... -0.778079 -0.338740     -1.873510
+...         ...    ...       ...  ...       ...       ...           ...
+3183 2023-04-10    cvs  0.440225  ...  0.677623  1.292094      0.493065
+3184 2023-04-11    cvs  0.456756  ... -0.303759  0.639566      0.420648
+3185 2023-04-12    cvs  0.392577  ... -1.286860 -0.328257      0.432718
+3186 2023-04-13    cvs  0.374587  ... -1.417139 -1.080701      0.366577
+3187 2023-04-14    cvs  0.370697  ... -1.564569 -1.533587      0.390716
+
+[3188 rows x 19 columns]
+upperBound:            date symbol       low  ...    Slow k    Slow d  PrevDayClose
+0    2010-08-16    cvs -1.862952  ... -1.018303 -1.307079     -1.864820
+1    2010-08-17    cvs -1.847880  ... -0.808480 -1.113177     -1.864820
+2    2010-08-18    cvs -1.853228  ... -0.022255 -0.664486     -1.856130
+3    2010-08-19    cvs -1.858090  ... -0.141846 -0.349660     -1.847923
+4    2010-08-20    cvs -1.884832  ... -0.778079 -0.338740     -1.873510
+...         ...    ...       ...  ...       ...       ...           ...
+2669 2021-03-24    cvs  0.242338  ... -1.005620 -1.042240      0.220778
+2670 2021-03-25    cvs  0.271024  ... -0.452726 -1.024590      0.284022
+2671 2021-03-26    cvs  0.360001  ...  0.806420 -0.234480      0.325541
+2672 2021-03-29    cvs  0.427584  ...  1.420435  0.636965      0.416786
+2673 2021-03-30    cvs  0.438281  ...  1.477769  1.330404      0.433201
+
+[2674 rows x 19 columns]
+startingDay: False
+sliceFrom: 0
+train_cutoff_date: 2021-06-30
+upperBound (after cutoff): 2673
+<class 'str'>
+-1.035076150172512
+1
+3188
+0
+0
+train id 1
+sssss
+2673
+Final X_train shape: (2554, 60, 17)
+Final y_train shape: (2554,)
+X_train_full shape: (2613, 17)
+train 2021-03-30
+train 2021-03-30
+testData[current_ticker]:            date symbol     close  ...    Slow k    Slow d  PrevDayClose
+0    2010-08-16   nvda -0.728430  ... -0.082133 -0.755753     -0.727603
+1    2010-08-17   nvda -0.727684  ...  0.446638 -0.149908     -0.729099
+2    2010-08-18   nvda -0.727374  ...  0.495435  0.309415     -0.728351
+3    2010-08-19   nvda -0.723893  ...  1.005288  0.700143     -0.728039
+4    2010-08-20   nvda -0.723334  ...  1.114723  0.940196     -0.724548
+...         ...    ...       ...  ...       ...       ...           ...
+3111 2022-12-22   nvda  3.028119  ... -1.207498 -1.636204      3.328468
+3112 2022-12-23   nvda  2.995054  ... -1.092038 -1.339535      3.038717
+3113 2022-12-27   nvda  2.725313  ... -1.635279 -1.413416      3.005553
+3114 2022-12-28   nvda  2.704181  ... -1.838932 -1.640300      2.735003
+3115 2022-12-29   nvda  2.845142  ... -1.665180 -1.846239      2.713808
+
+[3116 rows x 19 columns]
+upperBound:            date symbol     close  ...    Slow k    Slow d  PrevDayClose
+0    2010-08-16   nvda -0.728430  ... -0.082133 -0.755753     -0.727603
+1    2010-08-17   nvda -0.727684  ...  0.446638 -0.149908     -0.729099
+2    2010-08-18   nvda -0.727374  ...  0.495435  0.309415     -0.728351
+3    2010-08-19   nvda -0.723893  ...  1.005288  0.700143     -0.728039
+4    2010-08-20   nvda -0.723334  ...  1.114723  0.940196     -0.724548
+...         ...    ...       ...  ...       ...       ...           ...
+2669 2021-03-24   nvda  2.357868  ... -0.594029 -0.621684      2.473118
+2670 2021-03-25   nvda  2.331081  ... -1.119237 -0.725518      2.366456
+2671 2021-03-26   nvda  2.406658  ... -1.170985 -1.035931      2.339588
+2672 2021-03-29   nvda  2.433756  ... -0.400032 -0.966225      2.415392
+2673 2021-03-30   nvda  2.414738  ...  0.175309 -0.501074      2.442572
+
+[2674 rows x 19 columns]
+startingDay: False
+sliceFrom: 0
+train_cutoff_date: 2021-06-30
+upperBound (after cutoff): 2673
+<class 'str'>
+-1.0491586260181853
+1
+3116
+0
+0
+train id 1
+sssss
+2673
+Final X_train shape: (2554, 60, 17)
+Final y_train shape: (2554,)
+X_train_full shape: (2613, 17)
+train 2021-03-30
+train 2021-03-30
+testData[current_ticker]:            date symbol      high  ...    Slow k    Slow d  PrevDayClose
+0    2010-08-16    amt -1.223004  ...  0.029275 -0.616835     -1.224631
+1    2010-08-17    amt -1.201099  ...  0.656307 -0.053015     -1.220194
+2    2010-08-18    amt -1.187486  ...  1.225895  0.691714     -1.198487
+3    2010-08-19    amt -1.192962  ...  1.317610  1.157928     -1.188821
+4    2010-08-20    amt -1.196405  ...  0.962156  1.268607     -1.197219
+...         ...    ...       ...  ...       ...       ...           ...
+3111 2022-12-22    amt  1.359341  ... -0.925372 -1.432545      1.387259
+3112 2022-12-23    amt  1.382654  ...  0.059996 -0.852418      1.387259
+3113 2022-12-27    amt  1.368416  ...  0.545564 -0.115730      1.416572
+3114 2022-12-28    amt  1.408628  ...  0.486728  0.395272      1.392012
+3115 2022-12-29    amt  1.446962  ...  0.438671  0.532304      1.379336
+
+[3116 rows x 19 columns]
+upperBound:            date symbol      high  ...    Slow k    Slow d  PrevDayClose
+0    2010-08-16    amt -1.223004  ...  0.029275 -0.616835     -1.224631
+1    2010-08-17    amt -1.201099  ...  0.656307 -0.053015     -1.220194
+2    2010-08-18    amt -1.187486  ...  1.225895  0.691714     -1.198487
+3    2010-08-19    amt -1.192962  ...  1.317610  1.157928     -1.188821
+4    2010-08-20    amt -1.196405  ...  0.962156  1.268607     -1.197219
+...         ...    ...       ...  ...       ...       ...           ...
+2669 2021-03-24    amt  1.643486  ...  0.880165  1.011677      1.692275
+2670 2021-03-25    amt  1.631125  ...  0.597976  0.878651      1.647117
+2671 2021-03-26    amt  1.796981  ...  0.745247  0.804586      1.650602
+2672 2021-03-29    amt  1.855657  ...  1.150827  0.902532      1.834405
+2673 2021-03-30    amt  1.822016  ...  1.303021  1.157669      1.882098
+
+[2674 rows x 19 columns]C:\Users\joy09\miniconda3\envs\2d-cnn\Lib\site-packages\keras\src\layers\convolutional\base_conv.py:113: UserWarning: Do not pass an `input_shape`/`input_dim` argument to a layer. When using Sequential models, prefer using an `Input(shape)` object as the first layer in the model instead.
+  super().__init__(activity_regularizer=activity_regularizer, **kwargs)
+
+startingDay: False
+sliceFrom: 0
+train_cutoff_date: 2021-06-30
+upperBound (after cutoff): 2673
+<class 'str'>
+-1.0464908252052931
+1
+3116
+0
+0
+train id 1
+sssss
+2673
+Final X_train shape: (2554, 60, 17)
+Final y_train shape: (2554,)
+X_train_full shape: (2613, 17)
+  Data shape: X=(2554, 60, 17, 14), y=(2554, 14)
+X_train 60
+X_train 2 17
+y_train 2111
+60
+0 (None, 60, 17, 64)
+1 (None, 15, 4, 256)
+2 (None, 15360)
+3 (after reshape for LSTM) (None, 15, 64)
+4 (after LSTM) (None, 32)
+Model: "sequential"
+┌─────────────────────────────────┬────────────────────────┬───────────────┐
+│ Layer (type)                    │ Output Shape           │       Param # │
+├─────────────────────────────────┼────────────────────────┼───────────────┤
+│ conv2d (Conv2D)                 │ (None, 60, 17, 64)     │         8,128 │
+├─────────────────────────────────┼────────────────────────┼───────────────┤
+│ batch_normalization             │ (None, 60, 17, 64)     │           256 │
+│ (BatchNormalization)            │                        │               │
+├─────────────────────────────────┼────────────────────────┼───────────────┤
+│ max_pooling2d (MaxPooling2D)    │ (None, 30, 8, 64)      │             0 │
+├─────────────────────────────────┼────────────────────────┼───────────────┤
+│ dropout (Dropout)               │ (None, 30, 8, 64)      │             0 │
+├─────────────────────────────────┼────────────────────────┼───────────────┤
+│ conv2d_1 (Conv2D)               │ (None, 30, 8, 128)     │        73,856 │
+├─────────────────────────────────┼────────────────────────┼───────────────┤
+│ batch_normalization_1           │ (None, 30, 8, 128)     │           512 │
+│ (BatchNormalization)            │                        │               │
+├─────────────────────────────────┼────────────────────────┼───────────────┤
+│ max_pooling2d_1 (MaxPooling2D)  │ (None, 15, 4, 128)     │             0 │
+├─────────────────────────────────┼────────────────────────┼───────────────┤
+│ dropout_1 (Dropout)             │ (None, 15, 4, 128)     │             0 │
+├─────────────────────────────────┼────────────────────────┼───────────────┤
+│ conv2d_2 (Conv2D)               │ (None, 15, 4, 256)     │       295,168 │
+├─────────────────────────────────┼────────────────────────┼───────────────┤
+│ flatten (Flatten)               │ (None, 15360)          │             0 │
+├─────────────────────────────────┼────────────────────────┼───────────────┤
+│ reshape (Reshape)               │ (None, 15, 1024)       │             0 │
+├─────────────────────────────────┼────────────────────────┼───────────────┤
+│ layer_normalization             │ (None, 15, 1024)       │         2,048 │
+│ (LayerNormalization)            │                        │               │
+├─────────────────────────────────┼────────────────────────┼───────────────┤
+│ dense (Dense)                   │ (None, 15, 64)         │        65,600 │
+├─────────────────────────────────┼────────────────────────┼───────────────┤
+│ lstm (LSTM)                     │ (None, 32)             │        12,416 │
+├─────────────────────────────────┼────────────────────────┼───────────────┤
+│ dense_1 (Dense)                 │ (None, 256)            │         8,448 │
+├─────────────────────────────────┼────────────────────────┼───────────────┤
+│ dropout_2 (Dropout)             │ (None, 256)            │             0 │
+├─────────────────────────────────┼────────────────────────┼───────────────┤
+│ dense_2 (Dense)                 │ (None, 14)             │         3,598 │
+└─────────────────────────────────┴────────────────────────┴───────────────┘
+ Total params: 470,030 (1.79 MB)
+ Trainable params: 469,646 (1.79 MB)
+ Non-trainable params: 384 (1.50 KB)
+None
+shape 60
+x shape 2 17
+shape y (2111, 14)
+X_train shape before fit: (2111, 60, 17, 14)
+y_train shape before fit: (2111, 14)
+DEBUG: y_train min=0, max=1, mean=0.5187791838668201
+Epoch 1/25
+
+[1m1/4[0m [32m━━━━━[0m[37m━━━━━━━━━━━━━━━[0m [1m36s[0m 12s/step - loss: 0.7305 - mse: 0.2518
+[1m2/4[0m [32m━━━━━━━━━━[0m[37m━━━━━━━━━━[0m [1m1s[0m 819ms/step - loss: 0.7315 - mse: 0.2520
+[1m3/4[0m [32m━━━━━━━━━━━━━━━[0m[37m━━━━━[0m [1m0s[0m 808ms/step - loss: 0.7322 - mse: 0.2520
+[1m4/4[0m [32m━━━━━━━━━━━━━━━━━━━━[0m[37m[0m [1m0s[0m 707ms/step - loss: 0.7327 - mse: 0.2519
+[1m4/4[0m [32m━━━━━━━━━━━━━━━━━━━━[0m[37m[0m [1m16s[0m 1s/step - loss: 0.7342 - mse: 0.2517 - val_loss: 0.7392 - val_mse: 0.2496 - learning_rate: 0.0100
+Epoch 2/25
+
+[1m1/4[0m [32m━━━━━[0m[37m━━━━━━━━━━━━━━━[0m [1m2s[0m 674ms/step - loss: 0.7453 - mse: 0.2526
+[1m2/4[0m [32m━━━━━━━━━━[0m[37m━━━━━━━━━━[0m [1m1s[0m 673ms/step - loss: 0.7450 - mse: 0.2521
+[1m3/4[0m [32m━━━━━━━━━━━━━━━[0m[37m━━━━━[0m [1m0s[0m 739ms/step - loss: 0.7448 - mse: 0.2518
+[1m4/4[0m [32m━━━━━━━━━━━━━━━━━━━━[0m[37m[0m [1m0s[0m 649ms/step - loss: 0.7448 - mse: 0.2515
+[1m4/4[0m [32m━━━━━━━━━━━━━━━━━━━━[0m[37m[0m [1m3s[0m 787ms/step - loss: 0.7446 - mse: 0.2508 - val_loss: 0.7447 - val_mse: 0.2492 - learning_rate: 0.0100
+Epoch 3/25
+
+[1m1/4[0m [32m━━━━━[0m[37m━━━━━━━━━━━━━━━[0m [1m1s[0m 636ms/step - loss: 0.7470 - mse: 0.2504
+[1m2/4[0m [32m━━━━━━━━━━[0m[37m━━━━━━━━━━[0m [1m1s[0m 843ms/step - loss: 0.7468 - mse: 0.2503
+[1m3/4[0m [32m━━━━━━━━━━━━━━━[0m[37m━━━━━[0m [1m0s[0m 836ms/step - loss: 0.7466 - mse: 0.2503
+[1m4/4[0m [32m━━━━━━━━━━━━━━━━━━━━[0m[37m[0m [1m0s[0m 720ms/step - loss: 0.7464 - mse: 0.2502
+[1m4/4[0m [32m━━━━━━━━━━━━━━━━━━━━[0m[37m[0m [1m3s[0m 843ms/step - loss: 0.7458 - mse: 0.2501 - val_loss: 0.7417 - val_mse: 0.2497 - learning_rate: 0.0100
+Epoch 4/25
+
+[1m1/4[0m [32m━━━━━[0m[37m━━━━━━━━━━━━━━━[0m [1m1s[0m 619ms/step - loss: 0.7421 - mse: 0.2499
+[1m2/4[0m [32m━━━━━━━━━━[0m[37m━━━━━━━━━━[0m [1m1s[0m 801ms/step - loss: 0.7418 - mse: 0.2500
+[1m3/4[0m [32m━━━━━━━━━━━━━━━[0m[37m━━━━━[0m [1m0s[0m 805ms/step - loss: 0.7414 - mse: 0.2500
+[1m4/4[0m [32m━━━━━━━━━━━━━━━━━━━━[0m[37m[0m [1m0s[0m 723ms/step - loss: 0.7410 - mse: 0.2500
+[1m4/4[0m [32m━━━━━━━━━━━━━━━━━━━━[0m[37m[0m [1m3s[0m 825ms/step - loss: 0.7398 - mse: 0.2501 - val_loss: 0.7320 - val_mse: 0.2493 - learning_rate: 0.0100
+Epoch 5/25
+
+[1m1/4[0m [32m━━━━━[0m[37m━━━━━━━━━━━━━━━[0m [1m2s[0m 678ms/step - loss: 0.7332 - mse: 0.2499
+[1m2/4[0m [32m━━━━━━━━━━[0m[37m━━━━━━━━━━[0m [1m1s[0m 837ms/step - loss: 0.7324 - mse: 0.2498
+[1m3/4[0m [32m━━━━━━━━━━━━━━━[0m[37m━━━━━[0m [1m0s[0m 829ms/step - loss: 0.7317 - mse: 0.2498
+[1m4/4[0m [32m━━━━━━━━━━━━━━━━━━━━[0m[37m[0m [1m0s[0m 717ms/step - loss: 0.7311 - mse: 0.2497
+[1m4/4[0m [32m━━━━━━━━━━━━━━━━━━━━[0m[37m[0m [1m3s[0m 810ms/step - loss: 0.7294 - mse: 0.2496 - val_loss: 0.7216 - val_mse: 0.2491 - learning_rate: 0.0100
+Epoch 6/25
+
+[1m1/4[0m [32m━━━━━[0m[37m━━━━━━━━━━━━━━━[0m [1m2s[0m 718ms/step - loss: 0.7243 - mse: 0.2504
+[1m2/4[0m [32m━━━━━━━━━━[0m[37m━━━━━━━━━━[0m [1m1s[0m 809ms/step - loss: 0.7232 - mse: 0.2502
+[1m3/4[0m [32m━━━━━━━━━━━━━━━[0m[37m━━━━━[0m [1m0s[0m 837ms/step - loss: 0.7224 - mse: 0.2500
+[1m4/4[0m [32m━━━━━━━━━━━━━━━━━━━━[0m[37m[0m [1m0s[0m 755ms/step - loss: 0.7218 - mse: 0.2500
+[1m4/4[0m [32m━━━━━━━━━━━━━━━━━━━━[0m[37m[0m [1m3s[0m 892ms/step - loss: 0.7200 - mse: 0.2497 - val_loss: 0.7128 - val_mse: 0.2490 - learning_rate: 0.0100
+Epoch 7/25
+
+[1m1/4[0m [32m━━━━━[0m[37m━━━━━━━━━━━━━━━[0m [1m2s[0m 874ms/step - loss: 0.7158 - mse: 0.2505
+[1m2/4[0m [32m━━━━━━━━━━[0m[37m━━━━━━━━━━[0m [1m1s[0m 821ms/step - loss: 0.7147 - mse: 0.2502
+[1m3/4[0m [32m━━━━━━━━━━━━━━━[0m[37m━━━━━[0m [1m0s[0m 812ms/step - loss: 0.7140 - mse: 0.2500
+[1m4/4[0m [32m━━━━━━━━━━━━━━━━━━━━[0m[37m[0m [1m0s[0m 687ms/step - loss: 0.7135 - mse: 0.2499
+[1m4/4[0m [32m━━━━━━━━━━━━━━━━━━━━[0m[37m[0m [1m3s[0m 769ms/step - loss: 0.7119 - mse: 0.2497 - val_loss: 0.7062 - val_mse: 0.2490 - learning_rate: 0.0100
+Epoch 8/25
+
+[1m1/4[0m [32m━━━━━[0m[37m━━━━━━━━━━━━━━━[0m [1m2s[0m 739ms/step - loss: 0.7091 - mse: 0.2505
+[1m2/4[0m [32m━━━━━━━━━━[0m[37m━━━━━━━━━━[0m [1m2s[0m 1s/step - loss: 0.7082 - mse: 0.2501   
+[1m3/4[0m [32m━━━━━━━━━━━━━━━[0m[37m━━━━━[0m [1m1s[0m 1s/step - loss: 0.7076 - mse: 0.2500
+[1m4/4[0m [32m━━━━━━━━━━━━━━━━━━━━[0m[37m[0m [1m0s[0m 895ms/step - loss: 0.7072 - mse: 0.2500
+[1m4/4[0m [32m━━━━━━━━━━━━━━━━━━━━[0m[37m[0m [1m4s[0m 974ms/step - loss: 0.7060 - mse: 0.2497 - val_loss: 0.7016 - val_mse: 0.2491 - learning_rate: 0.0100
+Epoch 9/25
+
+[1m1/4[0m [32m━━━━━[0m[37m━━━━━━━━━━━━━━━[0m [1m3s[0m 1s/step - loss: 0.7040 - mse: 0.2502
+[1m2/4[0m [32m━━━━━━━━━━[0m[37m━━━━━━━━━━[0m [1m1s[0m 897ms/step - loss: 0.7033 - mse: 0.2500
+[1m3/4[0m [32m━━━━━━━━━━━━━━━[0m[37m━━━━━[0m [1m0s[0m 926ms/step - loss: 0.7029 - mse: 0.2499
+[1m4/4[0m [32m━━━━━━━━━━━━━━━━━━━━[0m[37m[0m [1m0s[0m 804ms/step - loss: 0.7026 - mse: 0.2499
+[1m4/4[0m [32m━━━━━━━━━━━━━━━━━━━━[0m[37m[0m [1m4s[0m 961ms/step - loss: 0.7017 - mse: 0.2497 - val_loss: 0.6986 - val_mse: 0.2492 - learning_rate: 0.0100
+Epoch 10/25
+
+[1m1/4[0m [32m━━━━━[0m[37m━━━━━━━━━━━━━━━[0m [1m4s[0m 1s/step - loss: 0.7005 - mse: 0.2501
+[1m2/4[0m [32m━━━━━━━━━━[0m[37m━━━━━━━━━━[0m [1m2s[0m 1s/step - loss: 0.7000 - mse: 0.2499
+[1m3/4[0m [32m━━━━━━━━━━━━━━━[0m[37m━━━━━[0m [1m0s[0m 987ms/step - loss: 0.6997 - mse: 0.2499
+[1m4/4[0m [32m━━━━━━━━━━━━━━━━━━━━[0m[37m[0m [1m0s[0m 773ms/step - loss: 0.6995 - mse: 0.2498
+[1m4/4[0m [32m━━━━━━━━━━━━━━━━━━━━[0m[37m[0m [1m4s[0m 894ms/step - loss: 0.6988 - mse: 0.2496 - val_loss: 0.6964 - val_mse: 0.2491 - learning_rate: 0.0100
+Epoch 11/25
+
+[1m1/4[0m [32m━━━━━[0m[37m━━━━━━━━━━━━━━━[0m [1m3s[0m 1s/step - loss: 0.6987 - mse: 0.2503
+[1m2/4[0m [32m━━━━━━━━━━[0m[37m━━━━━━━━━━[0m [1m1s[0m 940ms/step - loss: 0.6981 - mse: 0.2501
+[1m3/4[0m [32m━━━━━━━━━━━━━━━[0m[37m━━━━━[0m [1m1s[0m 1s/step - loss: 0.6979 - mse: 0.2500   
+[1m4/4[0m [32m━━━━━━━━━━━━━━━━━━━━[0m[37m[0m [1m0s[0m 1s/step - loss: 0.6977 - mse: 0.2499
+[1m4/4[0m [32m━━━━━━━━━━━━━━━━━━━━[0m[37m[0m [1m5s[0m 1s/step - loss: 0.6971 - mse: 0.2497 - val_loss: 0.6943 - val_mse: 0.2488 - learning_rate: 0.0100
+Epoch 12/25
+
+[1m1/4[0m [32m━━━━━[0m[37m━━━━━━━━━━━━━━━[0m [1m4s[0m 2s/step - loss: 0.6970 - mse: 0.2502
+[1m2/4[0m [32m━━━━━━━━━━[0m[37m━━━━━━━━━━[0m [1m2s[0m 1s/step - loss: 0.6965 - mse: 0.2500
+[1m3/4[0m [32m━━━━━━━━━━━━━━━[0m[37m━━━━━[0m [1m1s[0m 1s/step - loss: 0.6963 - mse: 0.2499
+[1m4/4[0m [32m━━━━━━━━━━━━━━━━━━━━[0m[37m[0m [1m0s[0m 926ms/step - loss: 0.6961 - mse: 0.2498
+[1m4/4[0m [32m━━━━━━━━━━━━━━━━━━━━[0m[37m[0m [1m5s[0m 1s/step - loss: 0.6957 - mse: 0.2497 - val_loss: 0.6940 - val_mse: 0.2491 - learning_rate: 0.0100
+Epoch 13/25
+
+[1m1/4[0m [32m━━━━━[0m[37m━━━━━━━━━━━━━━━[0m [1m3s[0m 1s/step - loss: 0.6959 - mse: 0.2501
+[1m2/4[0m [32m━━━━━━━━━━[0m[37m━━━━━━━━━━[0m [1m2s[0m 1s/step - loss: 0.6955 - mse: 0.2499
+[1m3/4[0m [32m━━━━━━━━━━━━━━━[0m[37m━━━━━[0m [1m1s[0m 1s/step - loss: 0.6954 - mse: 0.2498
+[1m4/4[0m [32m━━━━━━━━━━━━━━━━━━━━[0m[37m[0m [1m0s[0m 927ms/step - loss: 0.6953 - mse: 0.2498
+[1m4/4[0m [32m━━━━━━━━━━━━━━━━━━━━[0m[37m[0m [1m4s[0m 1s/step - loss: 0.6949 - mse: 0.2497 - val_loss: 0.6934 - val_mse: 0.2491 - learning_rate: 0.0090
+Epoch 14/25
+
+[1m1/4[0m [32m━━━━━[0m[37m━━━━━━━━━━━━━━━[0m [1m2s[0m 850ms/step - loss: 0.6956 - mse: 0.2502
+[1m2/4[0m [32m━━━━━━━━━━[0m[37m━━━━━━━━━━[0m [1m0s[0m 474ms/step - loss: 0.6952 - mse: 0.2500
+[1m3/4[0m [32m━━━━━━━━━━━━━━━[0m[37m━━━━━[0m [1m0s[0m 574ms/step - loss: 0.6951 - mse: 0.2499
+[1m4/4[0m [32m━━━━━━━━━━━━━━━━━━━━[0m[37m[0m [1m0s[0m 531ms/step - loss: 0.6950 - mse: 0.2499
+[1m4/4[0m [32m━━━━━━━━━━━━━━━━━━━━[0m[37m[0m [1m3s[0m 708ms/step - loss: 0.6947 - mse: 0.2498 - val_loss: 0.6930 - val_mse: 0.2491 - learning_rate: 0.0082
+Epoch 15/25
+
+[1m1/4[0m [32m━━━━━[0m[37m━━━━━━━━━━━━━━━[0m [1m2s[0m 865ms/step - loss: 0.6955 - mse: 0.2503
+[1m2/4[0m [32m━━━━━━━━━━[0m[37m━━━━━━━━━━[0m [1m1s[0m 677ms/step - loss: 0.6950 - mse: 0.2501
+[1m3/4[0m [32m━━━━━━━━━━━━━━━[0m[37m━━━━━[0m [1m0s[0m 676ms/step - loss: 0.6948 - mse: 0.2500
+[1m4/4[0m [32m━━━━━━━━━━━━━━━━━━━━[0m[37m[0m [1m0s[0m 591ms/step - loss: 0.6947 - mse: 0.2499
+[1m4/4[0m [32m━━━━━━━━━━━━━━━━━━━━[0m[37m[0m [1m3s[0m 713ms/step - loss: 0.6942 - mse: 0.2497 - val_loss: 0.6927 - val_mse: 0.2491 - learning_rate: 0.0074
+Epoch 16/25
+
+[1m1/4[0m [32m━━━━━[0m[37m━━━━━━━━━━━━━━━[0m [1m2s[0m 929ms/step - loss: 0.6952 - mse: 0.2504
+[1m2/4[0m [32m━━━━━━━━━━[0m[37m━━━━━━━━━━[0m [1m1s[0m 693ms/step - loss: 0.6947 - mse: 0.2501
+[1m3/4[0m [32m━━━━━━━━━━━━━━━[0m[37m━━━━━[0m [1m0s[0m 690ms/step - loss: 0.6945 - mse: 0.2500
+[1m4/4[0m [32m━━━━━━━━━━━━━━━━━━━━[0m[37m[0m [1m0s[0m 578ms/step - loss: 0.6943 - mse: 0.2500
+[1m4/4[0m [32m━━━━━━━━━━━━━━━━━━━━[0m[37m[0m [1m3s[0m 760ms/step - loss: 0.6938 - mse: 0.2497 - val_loss: 0.6924 - val_mse: 0.2491 - learning_rate: 0.0067
+Epoch 17/25
+
+[1m1/4[0m [32m━━━━━[0m[37m━━━━━━━━━━━━━━━[0m [1m2s[0m 823ms/step - loss: 0.6946 - mse: 0.2502
+[1m2/4[0m [32m━━━━━━━━━━[0m[37m━━━━━━━━━━[0m [1m1s[0m 734ms/step - loss: 0.6942 - mse: 0.2500
+[1m3/4[0m [32m━━━━━━━━━━━━━━━[0m[37m━━━━━[0m [1m0s[0m 754ms/step - loss: 0.6941 - mse: 0.2500
+[1m4/4[0m [32m━━━━━━━━━━━━━━━━━━━━[0m[37m[0m [1m0s[0m 636ms/step - loss: 0.6940 - mse: 0.2499
+[1m4/4[0m [32m━━━━━━━━━━━━━━━━━━━━[0m[37m[0m [1m3s[0m 756ms/step - loss: 0.6936 - mse: 0.2497 - val_loss: 0.6922 - val_mse: 0.2491 - learning_rate: 0.0061
+Epoch 18/25
+
+[1m1/4[0m [32m━━━━━[0m[37m━━━━━━━━━━━━━━━[0m [1m2s[0m 949ms/step - loss: 0.6944 - mse: 0.2502
+[1m2/4[0m [32m━━━━━━━━━━[0m[37m━━━━━━━━━━[0m [1m1s[0m 627ms/step - loss: 0.6940 - mse: 0.2500
+[1m3/4[0m [32m━━━━━━━━━━━━━━━[0m[37m━━━━━[0m [1m0s[0m 649ms/step - loss: 0.6938 - mse: 0.2499
+[1m4/4[0m [32m━━━━━━━━━━━━━━━━━━━━[0m[37m[0m [1m0s[0m 616ms/step - loss: 0.6937 - mse: 0.2499
+[1m4/4[0m [32m━━━━━━━━━━━━━━━━━━━━[0m[37m[0m [1m3s[0m 753ms/step - loss: 0.6932 - mse: 0.2497 - val_loss: 0.6921 - val_mse: 0.2491 - learning_rate: 0.0055
+Epoch 19/25
+
+[1m1/4[0m [32m━━━━━[0m[37m━━━━━━━━━━━━━━━[0m [1m2s[0m 823ms/step - loss: 0.6943 - mse: 0.2503
+[1m2/4[0m [32m━━━━━━━━━━[0m[37m━━━━━━━━━━[0m [1m1s[0m 801ms/step - loss: 0.6939 - mse: 0.2500
+[1m3/4[0m [32m━━━━━━━━━━━━━━━[0m[37m━━━━━[0m [1m0s[0m 771ms/step - loss: 0.6937 - mse: 0.2500
+[1m4/4[0m [32m━━━━━━━━━━━━━━━━━━━━[0m[37m[0m [1m0s[0m 600ms/step - loss: 0.6936 - mse: 0.2499
+[1m4/4[0m [32m━━━━━━━━━━━━━━━━━━━━[0m[37m[0m [1m3s[0m 653ms/step - loss: 0.6931 - mse: 0.2497 - val_loss: 0.6919 - val_mse: 0.2491 - learning_rate: 0.0050
+Epoch 20/25
+
+[1m1/4[0m [32m━━━━━[0m[37m━━━━━━━━━━━━━━━[0m [1m2s[0m 793ms/step - loss: 0.6939 - mse: 0.2501
+[1m2/4[0m [32m━━━━━━━━━━[0m[37m━━━━━━━━━━[0m [1m1s[0m 529ms/step - loss: 0.6935 - mse: 0.2499
+[1m3/4[0m [32m━━━━━━━━━━━━━━━[0m[37m━━━━━[0m [1m0s[0m 568ms/step - loss: 0.6934 - mse: 0.2499
+[1m4/4[0m [32m━━━━━━━━━━━━━━━━━━━━[0m[37m[0m [1m0s[0m 500ms/step - loss: 0.6933 - mse: 0.2498
+[1m4/4[0m [32m━━━━━━━━━━━━━━━━━━━━[0m[37m[0m [1m3s[0m 590ms/step - loss: 0.6930 - mse: 0.2496 - val_loss: 0.6918 - val_mse: 0.2491 - learning_rate: 0.0045
+Epoch 21/25
+
+[1m1/4[0m [32m━━━━━[0m[37m━━━━━━━━━━━━━━━[0m [1m1s[0m 609ms/step - loss: 0.6938 - mse: 0.2501
+[1m2/4[0m [32m━━━━━━━━━━[0m[37m━━━━━━━━━━[0m [1m1s[0m 673ms/step - loss: 0.6935 - mse: 0.2499
+[1m3/4[0m [32m━━━━━━━━━━━━━━━[0m[37m━━━━━[0m [1m0s[0m 592ms/step - loss: 0.6933 - mse: 0.2499
+[1m4/4[0m [32m━━━━━━━━━━━━━━━━━━━━[0m[37m[0m [1m0s[0m 480ms/step - loss: 0.6932 - mse: 0.2498
+[1m4/4[0m [32m━━━━━━━━━━━━━━━━━━━━[0m[37m[0m [1m2s[0m 589ms/step - loss: 0.6929 - mse: 0.2496 - val_loss: 0.6917 - val_mse: 0.2491 - learning_rate: 0.0041
+Epoch 22/25
+
+[1m1/4[0m [32m━━━━━[0m[37m━━━━━━━━━━━━━━━[0m [1m1s[0m 636ms/step - loss: 0.6942 - mse: 0.2503
+[1m2/4[0m [32m━━━━━━━━━━[0m[37m━━━━━━━━━━[0m [1m1s[0m 562ms/step - loss: 0.6937 - mse: 0.2501
+[1m3/4[0m [32m━━━━━━━━━━━━━━━[0m[37m━━━━━[0m [1m0s[0m 634ms/step - loss: 0.6935 - mse: 0.2500
+[1m4/4[0m [32m━━━━━━━━━━━━━━━━━━━━[0m[37m[0m [1m0s[0m 518ms/step - loss: 0.6934 - mse: 0.2499
+[1m4/4[0m [32m━━━━━━━━━━━━━━━━━━━━[0m[37m[0m [1m2s[0m 563ms/step - loss: 0.6930 - mse: 0.2497 - val_loss: 0.6916 - val_mse: 0.2491 - learning_rate: 0.0037
+Epoch 23/25
+
+[1m1/4[0m [32m━━━━━[0m[37m━━━━━━━━━━━━━━━[0m [1m2s[0m 830ms/step - loss: 0.6940 - mse: 0.2503
+[1m2/4[0m [32m━━━━━━━━━━[0m[37m━━━━━━━━━━[0m [1m1s[0m 526ms/step - loss: 0.6937 - mse: 0.2501
+[1m3/4[0m [32m━━━━━━━━━━━━━━━[0m[37m━━━━━[0m [1m0s[0m 546ms/step - loss: 0.6935 - mse: 0.2500
+[1m4/4[0m [32m━━━━━━━━━━━━━━━━━━━━[0m[37m[0m [1m0s[0m 490ms/step - loss: 0.6934 - mse: 0.2499
+[1m4/4[0m [32m━━━━━━━━━━━━━━━━━━━━[0m[37m[0m [1m3s[0m 581ms/step - loss: 0.6930 - mse: 0.2497 - val_loss: 0.6916 - val_mse: 0.2491 - learning_rate: 0.0033
+Epoch 24/25
+
+[1m1/4[0m [32m━━━━━[0m[37m━━━━━━━━━━━━━━━[0m [1m1s[0m 539ms/step - loss: 0.6940 - mse: 0.2502
+[1m2/4[0m [32m━━━━━━━━━━[0m[37m━━━━━━━━━━[0m [1m1s[0m 656ms/step - loss: 0.6935 - mse: 0.2500
+[1m3/4[0m [32m━━━━━━━━━━━━━━━[0m[37m━━━━━[0m [1m0s[0m 632ms/step - loss: 0.6933 - mse: 0.2499
+[1m4/4[0m [32m━━━━━━━━━━━━━━━━━━━━[0m[37m[0m [1m0s[0m 500ms/step - loss: 0.6932 - mse: 0.2499
+[1m4/4[0m [32m━━━━━━━━━━━━━━━━━━━━[0m[37m[0m [1m2s[0m 581ms/step - loss: 0.6929 - mse: 0.2497 - val_loss: 0.6916 - val_mse: 0.2491 - learning_rate: 0.0030
+Epoch 25/25
+
+[1m1/4[0m [32m━━━━━[0m[37m━━━━━━━━━━━━━━━[0m [1m2s[0m 790ms/step - loss: 0.6940 - mse: 0.2503
+[1m2/4[0m [32m━━━━━━━━━━[0m[37m━━━━━━━━━━[0m [1m0s[0m 462ms/step - loss: 0.6935 - mse: 0.2500
+[1m3/4[0m [32m━━━━━━━━━━━━━━━[0m[37m━━━━━[0m [1m0s[0m 531ms/step - loss: 0.6933 - mse: 0.2499
+[1m4/4[0m [32m━━━━━━━━━━━━━━━━━━━━[0m[37m[0m [1m0s[0m 484ms/step - loss: 0.6932 - mse: 0.2499
+[1m4/4[0m [32m━━━━━━━━━━━━━━━━━━━━[0m[37m[0m [1m2s[0m 563ms/step - loss: 0.6928 - mse: 0.2497 - val_loss: 0.6916 - val_mse: 0.2491 - learning_rate: 0.0027
+Restoring model weights from the end of the best epoch: 22.
+Tuning (phase1) result: {'atvi': {'DA': 0.5535248041775457, 'BA': 0.5, 'AUC': 0.5, 'BCE': 0.6887365649464527, 'pred_up': 1.0}, 'goog': {'DA': 0.5691906005221932, 'BA': 0.5, 'AUC': 0.5, 'BCE': 0.687116298651607, 'pred_up': 1.0}, 'nflx': {'DA': 0.5143603133159269, 'BA': 0.5, 'AUC': 0.5, 'BCE': 0.6930567674569965, 'pred_up': 1.0}, 'amzn': {'DA': 0.5378590078328982, 'BA': 0.5, 'AUC': 0.5, 'BCE': 0.6904580364708117, 'pred_up': 1.0}, 'ebay': {'DA': 0.5248041775456919, 'BA': 0.5, 'AUC': 0.5, 'BCE': 0.6921600755372764, 'pred_up': 1.0}, 'sbux': {'DA': 0.5195822454308094, 'BA': 0.5, 'AUC': 0.5, 'BCE': 0.6924333543232037, 'pred_up': 1.0}, 'jpm': {'DA': 0.5169712793733682, 'BA': 0.5, 'AUC': 0.5, 'BCE': 0.6926778098297718, 'pred_up': 1.0}, 'ndaq': {'DA': 0.5326370757180157, 'BA': 0.5, 'AUC': 0.5, 'BCE': 0.6910872128150058, 'pred_up': 1.0}, 'schw': {'DA': 0.49869451697127937, 'BA': 0.5, 'AUC': 0.5, 'BCE': 0.6932748731643666, 'pred_up': 1.0}, 'bio': {'DA': 0.5718015665796344, 'BA': 0.5, 'AUC': 0.5, 'BCE': 0.6902156071802579, 'pred_up': 1.0}, 'jnj': {'DA': 0.5169712793733682, 'BA': 0.5, 'AUC': 0.5, 'BCE': 0.6926290307610503, 'pred_up': 1.0}, 'cvs': {'DA': 0.5065274151436031, 'BA': 0.5, 'AUC': 0.5, 'BCE': 0.6936875094288941, 'pred_up': 1.0}, 'nvda': {'DA': 0.5718015665796344, 'BA': 0.5, 'AUC': 0.5, 'BCE': 0.6877287148974633, 'pred_up': 1.0}, 'amt': {'DA': 0.5143603133159269, 'BA': 0.5, 'AUC': 0.5, 'BCE': 0.6929456984232232, 'pred_up': 1.0}}

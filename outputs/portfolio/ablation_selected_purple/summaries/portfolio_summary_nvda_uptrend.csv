@@ -1,0 +1,8 @@
+model,conf_mode,force_buy,max_stocks,gains_usd,gains_perc,trade_count,sharpe,max_drawdown,DA,BA,MCC,ROC_AUC,Brier
+uptrend_stackModelTrain_nvda,none,True,1,1205.3225,12.0532,29,3.3562,2.0665,0.5512,0.5533,0.127,0.5305,0.3027
+uptrend_stackModelTrain_nvda,none,False,1,1205.3225,12.0532,29,3.3562,2.0665,0.5512,0.5533,0.127,0.5305,0.3027
+uptrend_stackModelTrain_nvda,none,True,5,3365.1924,33.6519,23,4.2342,1.5168,0.5512,0.5533,0.127,0.5305,0.3027
+uptrend_stackModelTrain_nvda,none,False,5,3365.1924,33.6519,23,4.2342,1.5168,0.5512,0.5533,0.127,0.5305,0.3027
+uptrend_stackModelTrain_nvda,none,True,10,2524.6349,25.2463,18,3.3376,2.9753,0.5512,0.5533,0.127,0.5305,0.3027
+uptrend_stackModelTrain_nvda,none,False,10,2524.6349,25.2463,18,3.3376,2.9753,0.5512,0.5533,0.127,0.5305,0.3027
+buy_and_hold (uptrend_stackModelTrain_nvda dates),NA,NA,NA,4432.1997,44.322,1,1.7412,18.319,,,,,

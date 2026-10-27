@@ -1,0 +1,24 @@
+== adbe downtrend  (180 test days, snapshots at days [0, 30, 60, 90, 120, 150, 179])
+numpy LSTM re-run vs Keras LSTM output, max abs diff: 1.08e-07
+saved per-day p(up) vs final-snapshot p(up) on last day: 0.339611 vs 0.339611
+top-5 features by saliency share (final): Slow k 11.6%, volume 10.7%, high 7.1%, Slow d 6.5%, MACD 6.5%
+saliency share of the last 5 days of the window: 52.7% (uniform would be 12.5%)
+LSTM units whose output barely varies across test days (std < 0.01): 0 / 64
+LSTM units saturated on the shown day (|h| > 0.9 at last step): 4 / 64
+mean gates on the shown day: forget 0.58, input 0.51, output 0.34
+p(up) range over test days: 0.002 .. 0.995, std 0.279
+weight change vs Phase 1 at last snapshot: Conv2D 1 78.9%, Conv2D 2 158.3%, Conv2D 3 198.1%, LayerNormalization 1 6.7%, Dense 1 103.9%, LSTM 1 70.4%, Dense 2 80.1%, Dense 3 70.2%
+saliency share by source ticker (final): ibm 55.6%, adbe 44.4%
+
+== ibm downtrend  (180 test days, snapshots at days [0, 30, 60, 90, 120, 150, 179])
+numpy LSTM re-run vs Keras LSTM output, max abs diff: 1.08e-07
+saved per-day p(up) vs final-snapshot p(up) on last day: 0.034331 vs 0.034331
+top-5 features by saliency share (final): volume 10.9%, Slow k 10.1%, close 7.3%, high 7.2%, low 7.2%
+saliency share of the last 5 days of the window: 41.4% (uniform would be 12.5%)
+LSTM units whose output barely varies across test days (std < 0.01): 0 / 64
+LSTM units saturated on the shown day (|h| > 0.9 at last step): 4 / 64
+mean gates on the shown day: forget 0.58, input 0.51, output 0.34
+p(up) range over test days: 0.004 .. 0.997, std 0.278
+weight change vs Phase 1 at last snapshot: Conv2D 1 78.9%, Conv2D 2 158.3%, Conv2D 3 198.1%, LayerNormalization 1 6.7%, Dense 1 103.9%, LSTM 1 70.4%, Dense 2 80.1%, Dense 3 70.2%
+saliency share by source ticker (final): ibm 56.3%, adbe 43.7%
+

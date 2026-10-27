@@ -1,0 +1,589 @@
+Random seed: 3
+atvi: 3187 rows (2010-06-29 00:00:00 to 2023-02-24 00:00:00)
+goog: 3187 rows (2010-06-29 00:00:00 to 2023-02-24 00:00:00)
+nflx: 3187 rows (2010-06-29 00:00:00 to 2023-02-24 00:00:00)
+amzn: 3202 rows (2010-06-29 00:00:00 to 2023-03-17 00:00:00)
+ebay: 3202 rows (2010-06-29 00:00:00 to 2023-03-17 00:00:00)
+sbux: 3202 rows (2010-06-29 00:00:00 to 2023-03-17 00:00:00)
+jpm: 3216 rows (2010-06-29 00:00:00 to 2023-04-06 00:00:00)
+ndaq: 3216 rows (2010-06-29 00:00:00 to 2023-04-06 00:00:00)
+schw: 3216 rows (2010-06-29 00:00:00 to 2023-04-06 00:00:00)
+bio: 3221 rows (2010-06-29 00:00:00 to 2023-04-14 00:00:00)
+jnj: 3221 rows (2010-06-29 00:00:00 to 2023-04-14 00:00:00)
+cvs: 3221 rows (2010-06-29 00:00:00 to 2023-04-14 00:00:00)
+nvda: 3149 rows (2010-06-29 00:00:00 to 2022-12-29 00:00:00)
+amt: 3149 rows (2010-06-29 00:00:00 to 2022-12-29 00:00:00)
+Base feature columns (20): ['low', 'volume', 'close', 'high', 'open', 'adjclose', 'rsi', '12-Day EMA', '26-Day EMA', 'MACD', 'SAR', 'Upper Band', 'Middle Band', 'Lower Band', 'Slow k', 'Slow d', 'NextDayClose', 'PrevDayClose', 'NextDayTrend', 'PrevDayTrend']
+WARNING: Feature mismatch for goog. Got 20 columns vs base 20
+goog cols: ['high', 'volume', 'open', 'close', 'low', 'adjclose', 'rsi', '12-Day EMA', '26-Day EMA', 'MACD', 'SAR', 'Upper Band', 'Middle Band', 'Lower Band', 'Slow k', 'Slow d', 'NextDayClose', 'PrevDayClose', 'NextDayTrend', 'PrevDayTrend']
+WARNING: Feature mismatch for nflx. Got 20 columns vs base 20
+nflx cols: ['high', 'low', 'close', 'volume', 'open', 'adjclose', 'rsi', '12-Day EMA', '26-Day EMA', 'MACD', 'SAR', 'Upper Band', 'Middle Band', 'Lower Band', 'Slow k', 'Slow d', 'NextDayClose', 'PrevDayClose', 'NextDayTrend', 'PrevDayTrend']
+WARNING: Feature mismatch for amzn. Got 20 columns vs base 20
+amzn cols: ['low', 'high', 'open', 'volume', 'close', 'adjclose', 'rsi', '12-Day EMA', '26-Day EMA', 'MACD', 'SAR', 'Upper Band', 'Middle Band', 'Lower Band', 'Slow k', 'Slow d', 'NextDayClose', 'PrevDayClose', 'NextDayTrend', 'PrevDayTrend']
+WARNING: Feature mismatch for ebay. Got 20 columns vs base 20
+ebay cols: ['open', 'low', 'volume', 'close', 'high', 'adjclose', 'rsi', '12-Day EMA', '26-Day EMA', 'MACD', 'SAR', 'Upper Band', 'Middle Band', 'Lower Band', 'Slow k', 'Slow d', 'NextDayClose', 'PrevDayClose', 'NextDayTrend', 'PrevDayTrend']
+WARNING: Feature mismatch for sbux. Got 20 columns vs base 20
+sbux cols: ['low', 'volume', 'open', 'high', 'close', 'adjclose', 'rsi', '12-Day EMA', '26-Day EMA', 'MACD', 'SAR', 'Upper Band', 'Middle Band', 'Lower Band', 'Slow k', 'Slow d', 'NextDayClose', 'PrevDayClose', 'NextDayTrend', 'PrevDayTrend']
+WARNING: Feature mismatch for jpm. Got 20 columns vs base 20
+jpm cols: ['low', 'high', 'volume', 'close', 'open', 'adjclose', 'rsi', '12-Day EMA', '26-Day EMA', 'MACD', 'SAR', 'Upper Band', 'Middle Band', 'Lower Band', 'Slow k', 'Slow d', 'NextDayClose', 'PrevDayClose', 'NextDayTrend', 'PrevDayTrend']
+WARNING: Feature mismatch for ndaq. Got 20 columns vs base 20
+ndaq cols: ['low', 'high', 'volume', 'close', 'open', 'adjclose', 'rsi', '12-Day EMA', '26-Day EMA', 'MACD', 'SAR', 'Upper Band', 'Middle Band', 'Lower Band', 'Slow k', 'Slow d', 'NextDayClose', 'PrevDayClose', 'NextDayTrend', 'PrevDayTrend']
+WARNING: Feature mismatch for schw. Got 20 columns vs base 20
+schw cols: ['low', 'open', 'close', 'volume', 'high', 'adjclose', 'rsi', '12-Day EMA', '26-Day EMA', 'MACD', 'SAR', 'Upper Band', 'Middle Band', 'Lower Band', 'Slow k', 'Slow d', 'NextDayClose', 'PrevDayClose', 'NextDayTrend', 'PrevDayTrend']
+WARNING: Feature mismatch for bio. Got 20 columns vs base 20
+bio cols: ['low', 'close', 'high', 'volume', 'open', 'adjclose', 'rsi', '12-Day EMA', '26-Day EMA', 'MACD', 'SAR', 'Upper Band', 'Middle Band', 'Lower Band', 'Slow k', 'Slow d', 'NextDayClose', 'PrevDayClose', 'NextDayTrend', 'PrevDayTrend']
+WARNING: Feature mismatch for jnj. Got 20 columns vs base 20
+jnj cols: ['open', 'low', 'volume', 'close', 'high', 'adjclose', 'rsi', '12-Day EMA', '26-Day EMA', 'MACD', 'SAR', 'Upper Band', 'Middle Band', 'Lower Band', 'Slow k', 'Slow d', 'NextDayClose', 'PrevDayClose', 'NextDayTrend', 'PrevDayTrend']
+WARNING: Feature mismatch for cvs. Got 20 columns vs base 20
+cvs cols: ['low', 'close', 'open', 'volume', 'high', 'adjclose', 'rsi', '12-Day EMA', '26-Day EMA', 'MACD', 'SAR', 'Upper Band', 'Middle Band', 'Lower Band', 'Slow k', 'Slow d', 'NextDayClose', 'PrevDayClose', 'NextDayTrend', 'PrevDayTrend']
+WARNING: Feature mismatch for nvda. Got 20 columns vs base 20
+nvda cols: ['close', 'volume', 'high', 'open', 'low', 'adjclose', 'rsi', '12-Day EMA', '26-Day EMA', 'MACD', 'SAR', 'Upper Band', 'Middle Band', 'Lower Band', 'Slow k', 'Slow d', 'NextDayClose', 'PrevDayClose', 'NextDayTrend', 'PrevDayTrend']
+WARNING: Feature mismatch for amt. Got 20 columns vs base 20
+amt cols: ['high', 'close', 'open', 'volume', 'low', 'adjclose', 'rsi', '12-Day EMA', '26-Day EMA', 'MACD', 'SAR', 'Upper Band', 'Middle Band', 'Lower Band', 'Slow k', 'Slow d', 'NextDayClose', 'PrevDayClose', 'NextDayTrend', 'PrevDayTrend']
+22
+Index(['date', 'symbol', 'low', 'volume', 'close', 'high', 'open', 'adjclose',
+       'rsi', '12-Day EMA', '26-Day EMA', 'MACD', 'SAR', 'Upper Band',
+       'Middle Band', 'Lower Band', 'Slow k', 'Slow d', 'NextDayClose',
+       'PrevDayClose', 'NextDayTrend', 'PrevDayTrend'],
+      dtype='object')
+22
+Index(['date', 'symbol', 'high', 'volume', 'open', 'close', 'low', 'adjclose',
+       'rsi', '12-Day EMA', '26-Day EMA', 'MACD', 'SAR', 'Upper Band',
+       'Middle Band', 'Lower Band', 'Slow k', 'Slow d', 'NextDayClose',
+       'PrevDayClose', 'NextDayTrend', 'PrevDayTrend'],
+      dtype='object')
+22
+Index(['date', 'symbol', 'high', 'low', 'close', 'volume', 'open', 'adjclose',
+       'rsi', '12-Day EMA', '26-Day EMA', 'MACD', 'SAR', 'Upper Band',
+       'Middle Band', 'Lower Band', 'Slow k', 'Slow d', 'NextDayClose',
+       'PrevDayClose', 'NextDayTrend', 'PrevDayTrend'],
+      dtype='object')
+22
+Index(['date', 'symbol', 'low', 'high', 'open', 'volume', 'close', 'adjclose',
+       'rsi', '12-Day EMA', '26-Day EMA', 'MACD', 'SAR', 'Upper Band',
+       'Middle Band', 'Lower Band', 'Slow k', 'Slow d', 'NextDayClose',
+       'PrevDayClose', 'NextDayTrend', 'PrevDayTrend'],
+      dtype='object')
+22
+Index(['date', 'symbol', 'open', 'low', 'volume', 'close', 'high', 'adjclose',
+       'rsi', '12-Day EMA', '26-Day EMA', 'MACD', 'SAR', 'Upper Band',
+       'Middle Band', 'Lower Band', 'Slow k', 'Slow d', 'NextDayClose',
+       'PrevDayClose', 'NextDayTrend', 'PrevDayTrend'],
+      dtype='object')
+22
+Index(['date', 'symbol', 'low', 'volume', 'open', 'high', 'close', 'adjclose',
+       'rsi', '12-Day EMA', '26-Day EMA', 'MACD', 'SAR', 'Upper Band',
+       'Middle Band', 'Lower Band', 'Slow k', 'Slow d', 'NextDayClose',
+       'PrevDayClose', 'NextDayTrend', 'PrevDayTrend'],
+      dtype='object')
+22
+Index(['date', 'symbol', 'low', 'high', 'volume', 'close', 'open', 'adjclose',
+       'rsi', '12-Day EMA', '26-Day EMA', 'MACD', 'SAR', 'Upper Band',
+       'Middle Band', 'Lower Band', 'Slow k', 'Slow d', 'NextDayClose',
+       'PrevDayClose', 'NextDayTrend', 'PrevDayTrend'],
+      dtype='object')
+22
+Index(['date', 'symbol', 'low', 'high', 'volume', 'close', 'open', 'adjclose',
+       'rsi', '12-Day EMA', '26-Day EMA', 'MACD', 'SAR', 'Upper Band',
+       'Middle Band', 'Lower Band', 'Slow k', 'Slow d', 'NextDayClose',
+       'PrevDayClose', 'NextDayTrend', 'PrevDayTrend'],
+      dtype='object')
+22
+Index(['date', 'symbol', 'low', 'open', 'close', 'volume', 'high', 'adjclose',
+       'rsi', '12-Day EMA', '26-Day EMA', 'MACD', 'SAR', 'Upper Band',
+       'Middle Band', 'Lower Band', 'Slow k', 'Slow d', 'NextDayClose',
+       'PrevDayClose', 'NextDayTrend', 'PrevDayTrend'],
+      dtype='object')
+22
+Index(['date', 'symbol', 'low', 'close', 'high', 'volume', 'open', 'adjclose',
+       'rsi', '12-Day EMA', '26-Day EMA', 'MACD', 'SAR', 'Upper Band',
+       'Middle Band', 'Lower Band', 'Slow k', 'Slow d', 'NextDayClose',
+       'PrevDayClose', 'NextDayTrend', 'PrevDayTrend'],
+      dtype='object')
+22
+Index(['date', 'symbol', 'open', 'low', 'volume', 'close', 'high', 'adjclose',
+       'rsi', '12-Day EMA', '26-Day EMA', 'MACD', 'SAR', 'Upper Band',
+       'Middle Band', 'Lower Band', 'Slow k', 'Slow d', 'NextDayClose',
+       'PrevDayClose', 'NextDayTrend', 'PrevDayTrend'],
+      dtype='object')
+22
+Index(['date', 'symbol', 'low', 'close', 'open', 'volume', 'high', 'adjclose',
+       'rsi', '12-Day EMA', '26-Day EMA', 'MACD', 'SAR', 'Upper Band',
+       'Middle Band', 'Lower Band', 'Slow k', 'Slow d', 'NextDayClose',
+       'PrevDayClose', 'NextDayTrend', 'PrevDayTrend'],
+      dtype='object')
+22
+Index(['date', 'symbol', 'close', 'volume', 'high', 'open', 'low', 'adjclose',
+       'rsi', '12-Day EMA', '26-Day EMA', 'MACD', 'SAR', 'Upper Band',
+       'Middle Band', 'Lower Band', 'Slow k', 'Slow d', 'NextDayClose',
+       'PrevDayClose', 'NextDayTrend', 'PrevDayTrend'],
+      dtype='object')
+22
+Index(['date', 'symbol', 'high', 'close', 'open', 'volume', 'low', 'adjclose',
+       'rsi', '12-Day EMA', '26-Day EMA', 'MACD', 'SAR', 'Upper Band',
+       'Middle Band', 'Lower Band', 'Slow k', 'Slow d', 'NextDayClose',
+       'PrevDayClose', 'NextDayTrend', 'PrevDayTrend'],
+      dtype='object')
+2021-07-05 00:00:00
+2021-12-24 00:00:00
+2021-11-25
+close 3187
+close 3187
+close 3187
+close 3202
+close 3202
+close 3202
+close 3216
+close 3216
+close 3216
+close 3221
+close 3221
+close 3221
+close 3149
+close 3149
+3154
+en date        symbol
+2010-06-29  atvi      0
+2010-06-30  atvi      1
+2010-07-01  atvi      1
+2010-07-02  atvi      0
+2010-07-06  atvi      1
+                     ..
+2023-02-17  atvi      0
+2023-02-21  atvi      1
+2023-02-22  atvi      0
+2023-02-23  atvi      0
+2023-02-24  atvi      0
+Name: label, Length: 3187, dtype: int32
+DEBUG: allLabels shape=(3154,), unique=[1 0]
+3154
+en date        symbol
+2010-06-29  atvi      0
+2010-06-30  atvi      1
+2010-07-01  atvi      1
+2010-07-02  atvi      0
+2010-07-06  atvi      1
+                     ..
+2023-02-17  atvi      0
+2023-02-21  atvi      1
+2023-02-22  atvi      0
+2023-02-23  atvi      0
+2023-02-24  atvi      0
+Name: label, Length: 3187, dtype: int32
+DEBUG: allLabels shape=(3154,), unique=[1 0]
+3154
+3154
+en date        symbol
+2010-06-29  goog      0
+2010-06-30  goog      0
+2010-07-01  goog      0
+2010-07-02  goog      0
+2010-07-06  goog      1
+                     ..
+2023-02-17  goog      0
+2023-02-21  goog      0
+2023-02-22  goog      0
+2023-02-23  goog      0
+2023-02-24  goog      0
+Name: label, Length: 3187, dtype: int32
+DEBUG: allLabels shape=(3154,), unique=[1 0]
+3154
+en date        symbol
+2010-06-29  goog      0
+2010-06-30  goog      0
+2010-07-01  goog      0
+2010-07-02  goog      0
+2010-07-06  goog      1
+                     ..
+2023-02-17  goog      0
+2023-02-21  goog      0
+2023-02-22  goog      0
+2023-02-23  goog      0
+2023-02-24  goog      0
+Name: label, Length: 3187, dtype: int32
+DEBUG: allLabels shape=(3154,), unique=[1 0]
+3154
+3154
+en date        symbol
+2010-06-29  nflx      0
+2010-06-30  nflx      1
+2010-07-01  nflx      0
+2010-07-02  nflx      1
+2010-07-06  nflx      1
+                     ..
+2023-02-17  nflx      0
+2023-02-21  nflx      0
+2023-02-22  nflx      0
+2023-02-23  nflx      0
+2023-02-24  nflx      0
+Name: label, Length: 3187, dtype: int32
+DEBUG: allLabels shape=(3154,), unique=[0 1]
+3154
+en date        symbol
+2010-06-29  nflx      0
+2010-06-30  nflx      1
+2010-07-01  nflx      0
+2010-07-02  nflx      1
+2010-07-06  nflx      1
+                     ..
+2023-02-17  nflx      0
+2023-02-21  nflx      0
+2023-02-22  nflx      0
+2023-02-23  nflx      0
+2023-02-24  nflx      0
+Name: label, Length: 3187, dtype: int32
+DEBUG: allLabels shape=(3154,), unique=[0 1]
+3154
+3169
+en date        symbol
+2010-06-29  amzn      1
+2010-06-30  amzn      1
+2010-07-01  amzn      0
+2010-07-02  amzn      1
+2010-07-06  amzn      1
+                     ..
+2023-03-13  amzn      1
+2023-03-14  amzn      1
+2023-03-15  amzn      1
+2023-03-16  amzn      0
+2023-03-17  amzn      0
+Name: label, Length: 3202, dtype: int32
+DEBUG: allLabels shape=(3169,), unique=[1 0]
+3169
+en date        symbol
+2010-06-29  amzn      1
+2010-06-30  amzn      1
+2010-07-01  amzn      0
+2010-07-02  amzn      1
+2010-07-06  amzn      1
+                     ..
+2023-03-13  amzn      1
+2023-03-14  amzn      1
+2023-03-15  amzn      1
+2023-03-16  amzn      0
+2023-03-17  amzn      0
+Name: label, Length: 3202, dtype: int32
+DEBUG: allLabels shape=(3169,), unique=[1 0]
+3169
+3169
+en date        symbol
+2010-06-29  ebay      0
+2010-06-30  ebay      1
+2010-07-01  ebay      0
+2010-07-02  ebay      1
+2010-07-06  ebay      1
+                     ..
+2023-03-13  ebay      1
+2023-03-14  ebay      0
+2023-03-15  ebay      1
+2023-03-16  ebay      1
+2023-03-17  ebay      0
+Name: label, Length: 3202, dtype: int32
+DEBUG: allLabels shape=(3169,), unique=[1 0]
+3169
+en date        symbol
+2010-06-29  ebay      0
+2010-06-30  ebay      1
+2010-07-01  ebay      0
+2010-07-02  ebay      1
+2010-07-06  ebay      1
+                     ..
+2023-03-13  ebay      1
+2023-03-14  ebay      0
+2023-03-15  ebay      1
+2023-03-16  ebay      1
+2023-03-17  ebay      0
+Name: label, Length: 3202, dtype: int32
+DEBUG: allLabels shape=(3169,), unique=[1 0]
+3169
+3169
+en date        symbol
+2010-06-29  sbux      0
+2010-06-30  sbux      1
+2010-07-01  sbux      0
+2010-07-02  sbux      0
+2010-07-06  sbux      1
+                     ..
+2023-03-13  sbux      1
+2023-03-14  sbux      0
+2023-03-15  sbux      1
+2023-03-16  sbux      0
+2023-03-17  sbux      0
+Name: label, Length: 3202, dtype: int32
+DEBUG: allLabels shape=(3169,), unique=[1 0]
+3169
+en date        symbol
+2010-06-29  sbux      0
+2010-06-30  sbux      1
+2010-07-01  sbux      0
+2010-07-02  sbux      0
+2010-07-06  sbux      1
+                     ..
+2023-03-13  sbux      1
+2023-03-14  sbux      0
+2023-03-15  sbux      1
+2023-03-16  sbux      0
+2023-03-17  sbux      0
+Name: label, Length: 3202, dtype: int32
+DEBUG: allLabels shape=(3169,), unique=[1 0]
+3169
+3183
+en date        symbol
+2010-06-29  jpm       0
+2010-06-30  jpm       0
+2010-07-01  jpm       0
+2010-07-02  jpm       1
+2010-07-06  jpm       1
+                     ..
+2023-03-31  jpm       0
+2023-04-03  jpm       0
+2023-04-04  jpm       0
+2023-04-05  jpm       0
+2023-04-06  jpm       0
+Name: label, Length: 3216, dtype: int32
+DEBUG: allLabels shape=(3183,), unique=[0 1]
+3183
+en date        symbol
+2010-06-29  jpm       0
+2010-06-30  jpm       0
+2010-07-01  jpm       0
+2010-07-02  jpm       1
+2010-07-06  jpm       1
+                     ..
+2023-03-31  jpm       0
+2023-04-03  jpm       0
+2023-04-04  jpm       0
+2023-04-05  jpm       0
+2023-04-06  jpm       0
+Name: label, Length: 3216, dtype: int32
+DEBUG: allLabels shape=(3183,), unique=[0 1]
+3183
+3183
+en date        symbol
+2010-06-29  ndaq      0
+2010-06-30  ndaq      0
+2010-07-01  ndaq      0
+2010-07-02  ndaq      1
+2010-07-06  ndaq      1
+                     ..
+2023-03-31  ndaq      0
+2023-04-03  ndaq      1
+2023-04-04  ndaq      0
+2023-04-05  ndaq      1
+2023-04-06  ndaq      0
+Name: label, Length: 3216, dtype: int32
+DEBUG: allLabels shape=(3183,), unique=[0 1]
+3183
+en date        symbol
+2010-06-29  ndaq      0
+2010-06-30  ndaq      0
+2010-07-01  ndaq      0
+2010-07-02  ndaq      1
+2010-07-06  ndaq      1
+                     ..
+2023-03-31  ndaq      0
+2023-04-03  ndaq      1
+2023-04-04  ndaq      0
+2023-04-05  ndaq      1
+2023-04-06  ndaq      0
+Name: label, Length: 3216, dtype: int32
+DEBUG: allLabels shape=(3183,), unique=[0 1]
+3183
+3183
+en date        symbol
+2010-06-29  schw      0
+2010-06-30  schw      0
+2010-07-01  schw      0
+2010-07-02  schw      1
+2010-07-06  schw      1
+                     ..
+2023-03-31  schw      0
+2023-04-03  schw      0
+2023-04-04  schw      0
+2023-04-05  schw      1
+2023-04-06  schw      0
+Name: label, Length: 3216, dtype: int32
+DEBUG: allLabels shape=(3183,), unique=[1 0]
+3183
+en date        symbol
+2010-06-29  schw      0
+2010-06-30  schw      0
+2010-07-01  schw      0
+2010-07-02  schw      1
+2010-07-06  schw      1
+                     ..
+2023-03-31  schw      0
+2023-04-03  schw      0
+2023-04-04  schw      0
+2023-04-05  schw      1
+2023-04-06  schw      0
+Name: label, Length: 3216, dtype: int32
+DEBUG: allLabels shape=(3183,), unique=[1 0]
+3183
+3188
+en date        symbol
+2010-06-29  bio       0
+2010-06-30  bio       0
+2010-07-01  bio       1
+2010-07-02  bio       1
+2010-07-06  bio       1
+                     ..
+2023-04-10  bio       1
+2023-04-11  bio       1
+2023-04-12  bio       1
+2023-04-13  bio       0
+2023-04-14  bio       0
+Name: label, Length: 3221, dtype: int32
+DEBUG: allLabels shape=(3188,), unique=[1 0]
+3188
+en date        symbol
+2010-06-29  bio       0
+2010-06-30  bio       0
+2010-07-01  bio       1
+2010-07-02  bio       1
+2010-07-06  bio       1
+                     ..
+2023-04-10  bio       1
+2023-04-11  bio       1
+2023-04-12  bio       1
+2023-04-13  bio       0
+2023-04-14  bio       0
+Name: label, Length: 3221, dtype: int32
+DEBUG: allLabels shape=(3188,), unique=[1 0]
+3188
+3188
+en date        symbol
+2010-06-29  jnj       0
+2010-06-30  jnj       1
+2010-07-01  jnj       1
+2010-07-02  jnj       0
+2010-07-06  jnj       1
+                     ..
+2023-04-10  jnj       0
+2023-04-11  jnj       0
+2023-04-12  jnj       1
+2023-04-13  jnj       0
+2023-04-14  jnj       0
+Name: label, Length: 3221, dtype: int32
+DEBUG: allLabels shape=(3188,), unique=[1 0]
+3188
+en date        symbol
+2010-06-29  jnj       0
+2010-06-30  jnj       1
+2010-07-01  jnj       1
+2010-07-02  jnj       0
+2010-07-06  jnj       1
+                     ..
+2023-04-10  jnj       0
+2023-04-11  jnj       0
+2023-04-12  jnj       1
+2023-04-13  jnj       0
+2023-04-14  jnj       0
+Name: label, Length: 3221, dtype: int32
+DEBUG: allLabels shape=(3188,), unique=[1 0]
+3188
+3188
+en date        symbol
+2010-06-29  cvs       0
+2010-06-30  cvs       0
+2010-07-01  cvs       0
+2010-07-02  cvs       0
+2010-07-06  cvs       1
+                     ..
+2023-04-10  cvs       1
+2023-04-11  cvs       0
+2023-04-12  cvs       1
+2023-04-13  cvs       0
+2023-04-14  cvs       0
+Name: label, Length: 3221, dtype: int32
+DEBUG: allLabels shape=(3188,), unique=[1 0]
+3188
+en date        symbol
+2010-06-29  cvs       0
+2010-06-30  cvs       0
+2010-07-01  cvs       0
+2010-07-02  cvs       0
+2010-07-06  cvs       1
+                     ..
+2023-04-10  cvs       1
+2023-04-11  cvs       0
+2023-04-12  cvs       1
+2023-04-13  cvs       0
+2023-04-14  cvs       0
+Name: label, Length: 3221, dtype: int32
+DEBUG: allLabels shape=(3188,), unique=[1 0]
+3188
+3116
+en date        symbol
+2010-06-29  nvda      0
+2010-06-30  nvda      1
+2010-07-01  nvda      0
+2010-07-02  nvda      0
+2010-07-06  nvda      1
+                     ..
+2022-12-22  nvda      0
+2022-12-23  nvda      0
+2022-12-27  nvda      0
+2022-12-28  nvda      1
+2022-12-29  nvda      0
+Name: label, Length: 3149, dtype: int32
+DEBUG: allLabels shape=(3116,), unique=[1 0]
+3116
+en date        symbol
+2010-06-29  nvda      0
+2010-06-30  nvda      1
+2010-07-01  nvda      0
+2010-07-02  nvda      0
+2010-07-06  nvda      1
+                     ..
+2022-12-22  nvda      0
+2022-12-23  nvda      0
+2022-12-27  nvda      0
+2022-12-28  nvda      1
+2022-12-29  nvda      0
+Name: label, Length: 3149, dtype: int32
+DEBUG: allLabels shape=(3116,), unique=[1 0]
+3116
+3116
+en date        symbol
+2010-06-29  amt       0
+2010-06-30  amt       0
+2010-07-01  amt       0
+2010-07-02  amt       1
+2010-07-06  amt       1
+                     ..
+2022-12-22  amt       1
+2022-12-23  amt       0
+2022-12-27  amt       0
+2022-12-28  amt       1
+2022-12-29  amt       0
+Name: label, Length: 3149, dtype: int32
+DEBUG: allLabels shape=(3116,), unique=[1 0]
+3116
+en date        symbol
+2010-06-29  amt       0
+2010-06-30  amt       0
+2010-07-01  amt       0
+2010-07-02  amt       1
+2010-07-06  amt       1
+                     ..
+2022-12-22  amt       1
+2022-12-23  amt       0
+2022-12-27  amt       0
+2022-12-28  amt       1
+2022-12-29  amt       0
+Name: label, Length: 3149, dtype: int32
+DEBUG: allLabels shape=(3116,), unique=[1 0]
+3116
+
+================================================================================
+PHASE 1: INITIAL PRE-TRAINING
+================================================================================
+Trend: UPTREND
+Phase 1 training: 2010-06-29 ~ 2021-03-30
+Phase 2 testing:  2021-07-01 ~ 2021-12-31
+Traceback (most recent call last):
+  File "C:\Users\joy09\2D-CNN\2dcnn_multi_stock\multi_stock_d2-3-2_newtickers.py", line 1340, in <module>
+    # purge: drop the samples whose input windows overlap the validation block
+^^^^^
+NameError: name '_JOINT' is not defined

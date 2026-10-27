@@ -1,0 +1,8 @@
+model,conf_mode,force_buy,max_stocks,gains_usd,gains_perc,trade_count,sharpe,max_drawdown,DA,BA,MCC,ROC_AUC,Brier
+downtrend_stackModelTrain_ebay,none,True,1,-496.7099,-4.9671,121,-1.1545,5.9158,0.45,0.4675,-0.0693,0.485,0.2965
+downtrend_stackModelTrain_ebay,none,False,1,-496.7099,-4.9671,121,-1.1545,5.9158,0.45,0.4675,-0.0693,0.485,0.2965
+downtrend_stackModelTrain_ebay,none,True,5,-1943.9598,-19.4396,90,-1.0675,20.8006,0.45,0.4675,-0.0693,0.485,0.2965
+downtrend_stackModelTrain_ebay,none,False,5,-1943.9598,-19.4396,90,-1.0675,20.8006,0.45,0.4675,-0.0693,0.485,0.2965
+downtrend_stackModelTrain_ebay,none,True,10,-2516.1598,-25.1616,70,-1.2866,27.6483,0.45,0.4675,-0.0693,0.485,0.2965
+downtrend_stackModelTrain_ebay,none,False,10,-2516.1598,-25.1616,70,-1.2866,27.6483,0.45,0.4675,-0.0693,0.485,0.2965
+buy_and_hold (downtrend_stackModelTrain_ebay dates),NA,NA,NA,-4015.2396,-40.1524,1,-1.597,40.1524,,,,,

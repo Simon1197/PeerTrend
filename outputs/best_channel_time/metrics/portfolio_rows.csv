@@ -1,0 +1,541 @@
+group,model,conf_mode,force_buy,max_stocks,gains_usd,gains_perc,trade_count,sharpe,max_drawdown,seed,ticker
+g1_adbe_ibm,channel-time,none,True,1.0,-1015.9201,-10.1592,84,-0.682,15.9587,1,adbe
+g1_adbe_ibm,channel-time,fixed,False,1.0,-621.4301,-6.2143,66,-0.4619,11.21,1,adbe
+g1_adbe_ibm,channel-time,prequential,False,1.0,-214.0201,-2.1402,56,-0.1488,8.7197,1,adbe
+g1_adbe_ibm,channel-time,none,True,5.0,-3473.8002,-34.738,59,-2.0447,36.2551,1,adbe
+g1_adbe_ibm,channel-time,fixed,False,5.0,-1691.03,-16.9103,55,-1.447,17.2507,1,adbe
+g1_adbe_ibm,channel-time,prequential,False,5.0,-1515.2,-15.152,43,-1.1074,15.4997,1,adbe
+g1_adbe_ibm,channel-time,none,True,10.0,-3222.0001,-32.22,47,-1.9241,35.4513,1,adbe
+g1_adbe_ibm,channel-time,fixed,False,10.0,-1830.5702,-18.3057,48,-1.2912,19.5089,1,adbe
+g1_adbe_ibm,channel-time,prequential,False,10.0,-2768.0501,-27.6805,43,-1.8094,28.3582,1,adbe
+g1_adbe_ibm,buy_and_hold (channel-time dates),,,,-4608.0205,-46.0802,1,-1.7707,46.0836,1,adbe
+g1_adbe_ibm,channel-time,none,True,1.0,320.71,3.2071,71,0.8174,2.459,1,ibm
+g1_adbe_ibm,channel-time,fixed,False,1.0,297.97,2.9797,65,0.8027,2.2675,1,ibm
+g1_adbe_ibm,channel-time,prequential,False,1.0,149.89,1.4989,52,0.6848,1.0923,1,ibm
+g1_adbe_ibm,channel-time,none,True,5.0,766.9999,7.67,52,0.8704,4.569,1,ibm
+g1_adbe_ibm,channel-time,fixed,False,5.0,139.3998,1.394,65,0.6475,1.7062,1,ibm
+g1_adbe_ibm,channel-time,prequential,False,5.0,309.4998,3.095,71,0.8111,2.6114,1,ibm
+g1_adbe_ibm,channel-time,none,True,10.0,787.7496,7.8775,39,0.8779,5.4274,1,ibm
+g1_adbe_ibm,channel-time,fixed,False,10.0,276.3997,2.764,65,0.6905,3.2563,1,ibm
+g1_adbe_ibm,channel-time,prequential,False,10.0,552.4897,5.5249,66,0.9325,4.4648,1,ibm
+g1_adbe_ibm,buy_and_hold (channel-time dates),,,,-672.3305,-6.7233,1,-0.2777,13.1541,1,ibm
+g2_pld_vici,channel-time,none,True,1.0,-830.0001,-8.3,106,-1.1446,14.1957,1,pld
+g2_pld_vici,channel-time,fixed,False,1.0,-651.5201,-6.5152,91,-1.0108,12.5167,1,pld
+g2_pld_vici,channel-time,prequential,False,1.0,-445.9301,-4.4593,73,-0.9473,8.9371,1,pld
+g2_pld_vici,channel-time,none,True,5.0,-501.1002,-5.011,71,-0.2988,17.9693,1,pld
+g2_pld_vici,channel-time,fixed,False,5.0,244.0498,2.4405,91,0.4332,5.5575,1,pld
+g2_pld_vici,channel-time,prequential,False,5.0,-407.9102,-4.0791,88,-0.4552,12.1428,1,pld
+g2_pld_vici,channel-time,none,True,10.0,-469.84,-4.6984,59,-0.2264,16.7512,1,pld
+g2_pld_vici,channel-time,fixed,False,10.0,-91.3405,-0.9134,83,-0.0321,10.0666,1,pld
+g2_pld_vici,channel-time,prequential,False,10.0,-560.4806,-5.6048,70,-0.4147,15.9322,1,pld
+g2_pld_vici,buy_and_hold (channel-time dates),,,,-3163.2001,-31.632,1,-1.4839,37.0555,1,pld
+g2_pld_vici,channel-time,none,True,1.0,112.1299,1.1213,104,0.7838,1.8004,1,vici
+g2_pld_vici,channel-time,fixed,False,1.0,93.425,0.9342,82,0.7931,1.554,1,vici
+g2_pld_vici,channel-time,prequential,False,1.0,82.3249,0.8232,86,0.7103,1.4552,1,vici
+g2_pld_vici,channel-time,none,True,5.0,560.6497,5.6065,104,0.8246,8.4866,1,vici
+g2_pld_vici,channel-time,fixed,False,5.0,167.925,1.6792,82,0.7064,3.5692,1,vici
+g2_pld_vici,channel-time,prequential,False,5.0,159.225,1.5922,87,0.7281,3.2805,1,vici
+g2_pld_vici,channel-time,none,True,10.0,1080.5095,10.8051,102,0.8791,14.8472,1,vici
+g2_pld_vici,channel-time,fixed,False,10.0,308.5599,3.0856,82,0.6843,6.7752,1,vici
+g2_pld_vici,channel-time,prequential,False,10.0,430.7149,4.3071,86,0.8514,7.4017,1,vici
+g2_pld_vici,buy_and_hold (channel-time dates),,,,949.5196,9.4952,1,0.5951,15.1323,1,vici
+g3_14tickers,channel-time,none,True,1.0,-172.56,-1.7256,116,-0.6368,3.3852,1,atvi
+g3_14tickers,channel-time,fixed,False,1.0,-198.01,-1.9801,95,-0.7915,3.1364,1,atvi
+g3_14tickers,channel-time,prequential,False,1.0,-205.06,-2.0506,91,-0.8761,2.8595,1,atvi
+g3_14tickers,channel-time,none,True,5.0,-471.0201,-4.7102,80,-0.675,8.286,1,atvi
+g3_14tickers,channel-time,fixed,False,5.0,-18.08,-0.1808,95,-0.1138,1.93,1,atvi
+g3_14tickers,channel-time,prequential,False,5.0,-120.01,-1.2001,100,-0.47,3.6157,1,atvi
+g3_14tickers,channel-time,none,True,10.0,-341.2202,-3.4122,68,-0.4257,9.0663,1,atvi
+g3_14tickers,channel-time,fixed,False,10.0,-51.9299,-0.5193,95,-0.1594,3.8816,1,atvi
+g3_14tickers,channel-time,prequential,False,10.0,-240.4301,-2.4043,90,-0.9356,4.2904,1,atvi
+g3_14tickers,buy_and_hold (channel-time dates),,,,1078.9806,10.7898,1,0.5098,14.6854,1,atvi
+g3_14tickers,channel-time,none,True,1.0,-1698.7602,-16.9876,119,-1.0712,18.2934,1,goog
+g3_14tickers,channel-time,fixed,False,1.0,-1628.3997,-16.284,105,-1.0263,17.8632,1,goog
+g3_14tickers,channel-time,prequential,False,1.0,-1449.6227,-14.4962,100,-1.0051,15.8749,1,goog
+g3_14tickers,channel-time,none,True,5.0,-2351.4043,-23.514,54,-1.2207,27.2932,1,goog
+g3_14tickers,channel-time,fixed,False,5.0,-1700.2474,-17.0025,63,-0.9019,24.7583,1,goog
+g3_14tickers,channel-time,prequential,False,5.0,-1420.4051,-14.2041,60,-0.778,22.645,1,goog
+g3_14tickers,channel-time,none,True,10.0,-2704.5985,-27.046,45,-1.3668,27.7383,1,goog
+g3_14tickers,channel-time,fixed,False,10.0,-1593.6754,-15.9368,46,-0.8244,26.4397,1,goog
+g3_14tickers,channel-time,prequential,False,10.0,-1646.8798,-16.4688,47,-0.8871,26.2389,1,goog
+g3_14tickers,buy_and_hold (channel-time dates),,,,-2945.1146,-29.4511,1,-1.1458,32.355,1,goog
+g3_14tickers,channel-time,none,True,1.0,-3872.28,-38.7228,57,-0.9993,57.2434,1,nflx
+g3_14tickers,channel-time,fixed,False,1.0,-3749.1401,-37.4914,46,-0.9634,57.0672,1,nflx
+g3_14tickers,channel-time,prequential,False,1.0,-3810.0901,-38.1009,46,-1.004,57.3107,1,nflx
+g3_14tickers,channel-time,none,True,5.0,-5935.2296,-59.3523,32,-1.8616,68.6455,1,nflx
+g3_14tickers,channel-time,fixed,False,5.0,-3997.6902,-39.9769,55,-1.1043,57.3905,1,nflx
+g3_14tickers,channel-time,prequential,False,5.0,-4470.9101,-44.7091,40,-1.4179,57.437,1,nflx
+g3_14tickers,channel-time,none,True,10.0,-6166.7092,-61.6671,25,-1.909,70.4095,1,nflx
+g3_14tickers,channel-time,fixed,False,10.0,-4505.9501,-45.0595,45,-1.3682,57.1608,1,nflx
+g3_14tickers,channel-time,prequential,False,10.0,-4557.2301,-45.5723,34,-1.4964,56.4695,1,nflx
+g3_14tickers,buy_and_hold (channel-time dates),,,,-5715.8396,-57.1584,1,-1.6236,69.752,1,nflx
+g3_14tickers,channel-time,none,True,1.0,-838.4697,-8.3847,98,-0.2185,25.1858,1,amzn
+g3_14tickers,channel-time,fixed,False,1.0,-725.4661,-7.2547,92,-0.1781,23.6735,1,amzn
+g3_14tickers,channel-time,prequential,False,1.0,-897.3266,-8.9733,93,-0.2544,24.9223,1,amzn
+g3_14tickers,channel-time,none,True,5.0,-1932.9501,-19.3295,39,-0.5827,39.3832,1,amzn
+g3_14tickers,channel-time,fixed,False,5.0,-2236.9301,-22.3693,61,-0.8186,36.3541,1,amzn
+g3_14tickers,channel-time,prequential,False,5.0,-1960.2651,-19.6027,64,-0.7101,35.2565,1,amzn
+g3_14tickers,channel-time,none,True,10.0,-2388.4126,-23.8841,33,-0.8089,39.3229,1,amzn
+g3_14tickers,channel-time,fixed,False,10.0,-2417.0671,-24.1707,48,-0.9338,39.2084,1,amzn
+g3_14tickers,channel-time,prequential,False,10.0,-2356.0927,-23.5609,49,-0.9165,39.0272,1,amzn
+g3_14tickers,buy_and_hold (channel-time dates),,,,-2780.9843,-27.8098,1,-0.6806,39.259,1,amzn
+g3_14tickers,channel-time,none,True,1.0,-845.4399,-8.4544,123,-1.354,9.0142,1,ebay
+g3_14tickers,channel-time,fixed,False,1.0,-831.5899,-8.3159,104,-1.4002,8.7989,1,ebay
+g3_14tickers,channel-time,prequential,False,1.0,-572.75,-5.7275,80,-1.4456,5.7955,1,ebay
+g3_14tickers,channel-time,none,True,5.0,-2784.4199,-27.8442,72,-1.4013,29.9978,1,ebay
+g3_14tickers,channel-time,fixed,False,5.0,-1265.2499,-12.6525,104,-1.4188,13.5251,1,ebay
+g3_14tickers,channel-time,prequential,False,5.0,-631.76,-6.3176,80,-1.467,6.5573,1,ebay
+g3_14tickers,channel-time,none,True,10.0,-2906.3198,-29.0632,57,-1.4218,33.1749,1,ebay
+g3_14tickers,channel-time,fixed,False,10.0,-2199.1399,-21.9914,95,-1.3006,23.3722,1,ebay
+g3_14tickers,channel-time,prequential,False,10.0,-1352.55,-13.5255,80,-1.3978,14.1625,1,ebay
+g3_14tickers,buy_and_hold (channel-time dates),,,,-4015.2396,-40.1524,1,-1.597,40.1524,1,ebay
+g3_14tickers,channel-time,none,True,1.0,892.0401,8.9204,126,1.1507,4.5613,1,sbux
+g3_14tickers,channel-time,fixed,False,1.0,848.8801,8.4888,108,1.099,5.0537,1,sbux
+g3_14tickers,channel-time,prequential,False,1.0,689.2801,6.8928,95,1.0825,4.2366,1,sbux
+g3_14tickers,channel-time,none,True,5.0,790.72,7.9072,63,0.538,19.7621,1,sbux
+g3_14tickers,channel-time,fixed,False,5.0,1519.6801,15.1968,93,1.1838,8.8567,1,sbux
+g3_14tickers,channel-time,prequential,False,5.0,1183.5901,11.8359,90,1.1409,7.8928,1,sbux
+g3_14tickers,channel-time,none,True,10.0,542.6699,5.4267,51,0.3994,19.8992,1,sbux
+g3_14tickers,channel-time,fixed,False,10.0,1152.4501,11.5245,66,0.7588,16.766,1,sbux
+g3_14tickers,channel-time,prequential,False,10.0,1724.6301,17.2463,83,1.201,9.5576,1,sbux
+g3_14tickers,buy_and_hold (channel-time dates),,,,-2176.8501,-21.7685,1,-0.8255,40.5875,1,sbux
+g3_14tickers,channel-time,none,True,1.0,-363.11,-3.6311,101,-0.3584,10.9636,1,jpm
+g3_14tickers,channel-time,fixed,False,1.0,-316.63,-3.1663,89,-0.3215,10.4082,1,jpm
+g3_14tickers,channel-time,prequential,False,1.0,-400.54,-4.0054,71,-0.5068,9.9105,1,jpm
+g3_14tickers,channel-time,none,True,5.0,-847.2499,-8.4725,55,-0.5251,18.3851,1,jpm
+g3_14tickers,channel-time,fixed,False,5.0,-691.09,-6.9109,66,-0.5485,18.5301,1,jpm
+g3_14tickers,channel-time,prequential,False,5.0,-716.3901,-7.1639,62,-0.5912,18.1649,1,jpm
+g3_14tickers,channel-time,none,True,10.0,-1244.8798,-12.4488,40,-0.7594,17.9428,1,jpm
+g3_14tickers,channel-time,fixed,False,10.0,-841.91,-8.4191,45,-0.6063,18.6238,1,jpm
+g3_14tickers,channel-time,prequential,False,10.0,-871.2601,-8.7126,45,-0.6305,18.3684,1,jpm
+g3_14tickers,buy_and_hold (channel-time dates),,,,-2866.1998,-28.662,1,-1.4986,35.6304,1,jpm
+g3_14tickers,channel-time,none,True,1.0,345.8333,3.4583,126,0.7379,4.582,1,ndaq
+g3_14tickers,channel-time,fixed,False,1.0,345.6233,3.4562,110,0.782,3.9881,1,ndaq
+g3_14tickers,channel-time,prequential,False,1.0,272.5866,2.7259,104,0.6668,3.9941,1,ndaq
+g3_14tickers,channel-time,none,True,5.0,205.6332,2.0563,70,0.243,21.6025,1,ndaq
+g3_14tickers,channel-time,fixed,False,5.0,791.6798,7.9168,110,0.9667,6.7281,1,ndaq
+g3_14tickers,channel-time,prequential,False,5.0,511.7032,5.117,108,0.6788,7.3347,1,ndaq
+g3_14tickers,channel-time,none,True,10.0,143.3698,1.4337,54,0.2008,23.3515,1,ndaq
+g3_14tickers,channel-time,fixed,False,10.0,907.8698,9.0787,94,0.803,12.3015,1,ndaq
+g3_14tickers,channel-time,prequential,False,10.0,572.0798,5.7208,98,0.5507,14.0721,1,ndaq
+g3_14tickers,buy_and_hold (channel-time dates),,,,-1042.0065,-10.4201,1,-0.4569,29.4076,1,ndaq
+g3_14tickers,channel-time,none,True,1.0,535.1801,5.3518,118,0.8017,5.3483,1,schw
+g3_14tickers,channel-time,fixed,False,1.0,490.1901,4.9019,112,0.7164,5.9129,1,schw
+g3_14tickers,channel-time,prequential,False,1.0,338.73,3.3873,103,0.5208,7.107,1,schw
+g3_14tickers,channel-time,none,True,5.0,690.5001,6.905,58,0.5038,18.3937,1,schw
+g3_14tickers,channel-time,fixed,False,5.0,752.7601,7.5276,105,0.672,9.9113,1,schw
+g3_14tickers,channel-time,prequential,False,5.0,797.57,7.9757,95,0.6724,10.6295,1,schw
+g3_14tickers,channel-time,none,True,10.0,467.58,4.6758,42,0.3767,23.353,1,schw
+g3_14tickers,channel-time,fixed,False,10.0,123.6,1.236,72,0.1897,15.8926,1,schw
+g3_14tickers,channel-time,prequential,False,10.0,73.33,0.7333,69,0.1597,17.2947,1,schw
+g3_14tickers,buy_and_hold (channel-time dates),,,,-1444.3798,-14.4438,1,-0.401,36.7801,1,schw
+g3_14tickers,channel-time,none,True,1.0,-2450.0201,-24.5002,48,-1.103,24.7991,1,bio
+g3_14tickers,channel-time,fixed,False,1.0,-2328.2403,-23.2824,28,-1.0361,25.299,1,bio
+g3_14tickers,channel-time,prequential,False,1.0,-2187.8301,-21.8783,31,-0.9882,23.8797,1,bio
+g3_14tickers,channel-time,none,True,5.0,-3339.8799,-33.3988,32,-1.659,33.3988,1,bio
+g3_14tickers,channel-time,fixed,False,5.0,-2010.8606,-20.1086,35,-0.9117,20.4549,1,bio
+g3_14tickers,channel-time,prequential,False,5.0,-1103.6702,-11.0367,36,-0.4786,20.7025,1,bio
+g3_14tickers,channel-time,none,True,10.0,-3248.7399,-32.4874,29,-1.5533,32.4874,1,bio
+g3_14tickers,channel-time,fixed,False,10.0,-2163.7301,-21.6373,28,-0.9744,23.1122,1,bio
+g3_14tickers,channel-time,prequential,False,10.0,-1726.39,-17.2639,23,-0.7566,22.2851,1,bio
+g3_14tickers,buy_and_hold (channel-time dates),,,,-3832.14,-38.3214,1,-1.7059,38.3214,1,bio
+g3_14tickers,channel-time,none,True,1.0,-227.1298,-2.2713,113,-0.3492,8.1761,1,jnj
+g3_14tickers,channel-time,fixed,False,1.0,-234.4198,-2.3442,90,-0.4546,6.9017,1,jnj
+g3_14tickers,channel-time,prequential,False,1.0,-545.3298,-5.4533,75,-0.653,10.8868,1,jnj
+g3_14tickers,channel-time,none,True,5.0,58.0499,0.5805,60,0.1278,9.8036,1,jnj
+g3_14tickers,channel-time,fixed,False,5.0,-164.3999,-1.644,82,-0.2692,7.2079,1,jnj
+g3_14tickers,channel-time,prequential,False,5.0,-580.2699,-5.8027,75,-0.8283,10.3898,1,jnj
+g3_14tickers,channel-time,none,True,10.0,146.6398,1.4664,48,0.2221,10.9624,1,jnj
+g3_14tickers,channel-time,fixed,False,10.0,-10.07,-0.1007,64,0.0327,8.3603,1,jnj
+g3_14tickers,channel-time,prequential,False,10.0,-637.66,-6.3766,73,-0.8196,12.54,1,jnj
+g3_14tickers,buy_and_hold (channel-time dates),,,,-350.3196,-3.5032,1,-0.2135,12.6627,1,jnj
+g3_14tickers,channel-time,none,True,1.0,141.0801,1.4108,100,0.6301,2.2798,1,cvs
+g3_14tickers,channel-time,fixed,False,1.0,152.6601,1.5266,83,0.7213,2.1977,1,cvs
+g3_14tickers,channel-time,prequential,False,1.0,91.7001,0.917,66,0.5589,1.569,1,cvs
+g3_14tickers,channel-time,none,True,5.0,618.0504,6.1805,75,0.7521,7.7063,1,cvs
+g3_14tickers,channel-time,fixed,False,5.0,439.1203,4.3912,83,1.1922,3.4871,1,cvs
+g3_14tickers,channel-time,prequential,False,5.0,397.8103,3.9781,76,1.1731,3.1158,1,cvs
+g3_14tickers,channel-time,none,True,10.0,664.1604,6.6416,56,0.7061,7.6506,1,cvs
+g3_14tickers,channel-time,fixed,False,10.0,795.5603,7.9556,73,1.2403,6.2108,1,cvs
+g3_14tickers,channel-time,prequential,False,10.0,719.8304,7.1983,78,1.1514,6.0472,1,cvs
+g3_14tickers,buy_and_hold (channel-time dates),,,,-238.4495,-2.3845,1,-0.033,17.9753,1,cvs
+g3_14tickers,channel-time,none,True,1.0,-4226.0698,-42.2607,72,-1.4432,48.3777,1,nvda
+g3_14tickers,channel-time,fixed,False,1.0,-4195.3598,-41.9536,61,-1.4238,48.5723,1,nvda
+g3_14tickers,channel-time,prequential,False,1.0,-3731.8698,-37.3187,65,-1.2949,42.9375,1,nvda
+g3_14tickers,channel-time,none,True,5.0,-4831.0999,-48.311,40,-1.5222,54.5751,1,nvda
+g3_14tickers,channel-time,fixed,False,5.0,-4441.7096,-44.4171,65,-1.492,54.5413,1,nvda
+g3_14tickers,channel-time,prequential,False,5.0,-3810.7095,-38.1071,61,-1.3598,46.0807,1,nvda
+g3_14tickers,channel-time,none,True,10.0,-4997.6301,-49.9763,33,-1.6512,52.4751,1,nvda
+g3_14tickers,channel-time,fixed,False,10.0,-4016.4894,-40.1649,52,-1.25,53.7795,1,nvda
+g3_14tickers,channel-time,prequential,False,10.0,-4045.5494,-40.4555,44,-1.3126,53.3914,1,nvda
+g3_14tickers,buy_and_hold (channel-time dates),,,,-5631.1195,-56.3112,1,-1.4615,57.8655,1,nvda
+g3_14tickers,channel-time,none,True,1.0,-295.6099,-2.9561,72,-0.0504,15.3989,1,amt
+g3_14tickers,channel-time,fixed,False,1.0,-276.1199,-2.7612,66,-0.0385,15.3654,1,amt
+g3_14tickers,channel-time,prequential,False,1.0,-354.32,-3.5432,57,-0.081,15.9094,1,amt
+g3_14tickers,channel-time,none,True,5.0,-795.8298,-7.9583,40,-0.3249,16.5689,1,amt
+g3_14tickers,channel-time,fixed,False,5.0,320.4701,3.2047,78,0.3063,14.1413,1,amt
+g3_14tickers,channel-time,prequential,False,5.0,114.5701,1.1457,78,0.1836,14.2438,1,amt
+g3_14tickers,channel-time,none,True,10.0,-805.5197,-8.0552,31,-0.336,16.7602,1,amt
+g3_14tickers,channel-time,fixed,False,10.0,100.4003,1.004,63,0.1766,14.261,1,amt
+g3_14tickers,channel-time,prequential,False,10.0,340.7601,3.4076,60,0.3211,14.2611,1,amt
+g3_14tickers,buy_and_hold (channel-time dates),,,,-1605.48,-16.0548,1,-0.6865,22.2292,1,amt
+g1_adbe_ibm,channel-time,none,True,1.0,-3597.73,-35.9773,85,-1.5051,37.2839,2,adbe
+g1_adbe_ibm,channel-time,fixed,False,1.0,-3397.0402,-33.9704,66,-1.4461,34.5109,2,adbe
+g1_adbe_ibm,channel-time,prequential,False,1.0,-2697.6401,-26.9764,73,-1.2445,27.573,2,adbe
+g1_adbe_ibm,channel-time,none,True,5.0,-4110.5902,-41.1059,61,-2.071,41.1085,2,adbe
+g1_adbe_ibm,channel-time,fixed,False,5.0,-3297.9103,-32.9791,78,-1.8974,33.5272,2,adbe
+g1_adbe_ibm,channel-time,prequential,False,5.0,-2608.88,-26.0888,71,-1.5824,26.6928,2,adbe
+g1_adbe_ibm,channel-time,none,True,10.0,-3491.1805,-34.9118,47,-1.7145,35.0005,2,adbe
+g1_adbe_ibm,channel-time,fixed,False,10.0,-2586.4007,-25.864,69,-1.4314,26.4693,2,adbe
+g1_adbe_ibm,channel-time,prequential,False,10.0,-2717.35,-27.1735,65,-1.5948,27.7681,2,adbe
+g1_adbe_ibm,buy_and_hold (channel-time dates),,,,-4608.0205,-46.0802,1,-1.7707,46.0836,2,adbe
+g1_adbe_ibm,channel-time,none,True,1.0,118.38,1.1838,82,0.8114,0.7434,2,ibm
+g1_adbe_ibm,channel-time,fixed,False,1.0,114.91,1.1491,68,0.8234,0.8061,2,ibm
+g1_adbe_ibm,channel-time,prequential,False,1.0,106.79,1.0679,67,0.8072,0.8187,2,ibm
+g1_adbe_ibm,channel-time,none,True,5.0,591.8998,5.919,82,0.8418,3.6949,2,ibm
+g1_adbe_ibm,channel-time,fixed,False,5.0,31.7901,0.3179,68,0.2427,1.5305,2,ibm
+g1_adbe_ibm,channel-time,prequential,False,5.0,46.8001,0.468,76,0.2621,1.7491,2,ibm
+g1_adbe_ibm,channel-time,none,True,10.0,257.8796,2.5788,69,0.362,6.5442,2,ibm
+g1_adbe_ibm,channel-time,fixed,False,10.0,61.9501,0.6195,68,0.2698,2.8979,2,ibm
+g1_adbe_ibm,channel-time,prequential,False,10.0,75.9202,0.7592,76,0.2442,3.4475,2,ibm
+g1_adbe_ibm,buy_and_hold (channel-time dates),,,,-672.3305,-6.7233,1,-0.2777,13.1541,2,ibm
+g2_pld_vici,channel-time,none,True,1.0,-2132.4201,-21.3242,117,-1.4783,29.4054,2,pld
+g2_pld_vici,channel-time,fixed,False,1.0,-2115.6401,-21.1564,109,-1.463,29.1483,2,pld
+g2_pld_vici,channel-time,prequential,False,1.0,-2117.2901,-21.1729,101,-1.5234,29.1075,2,pld
+g2_pld_vici,channel-time,none,True,5.0,-1108.7301,-11.0873,65,-0.7267,20.5566,2,pld
+g2_pld_vici,channel-time,fixed,False,5.0,268.03,2.6803,89,0.3373,10.9309,2,pld
+g2_pld_vici,channel-time,prequential,False,5.0,-215.8801,-2.1588,82,-0.1465,14.8455,2,pld
+g2_pld_vici,channel-time,none,True,10.0,-703.1697,-7.0317,53,-0.3777,16.1001,2,pld
+g2_pld_vici,channel-time,fixed,False,10.0,593.1298,5.9313,76,0.5818,10.5433,2,pld
+g2_pld_vici,channel-time,prequential,False,10.0,-131.7604,-1.3176,68,-0.0328,12.5985,2,pld
+g2_pld_vici,buy_and_hold (channel-time dates),,,,-3163.2001,-31.632,1,-1.4839,37.0555,2,pld
+g2_pld_vici,channel-time,none,True,1.0,181.65,1.8165,99,1.0221,2.1188,2,vici
+g2_pld_vici,channel-time,fixed,False,1.0,163.29,1.6329,81,1.0452,1.8729,2,vici
+g2_pld_vici,channel-time,prequential,False,1.0,181.4399,1.8144,84,0.984,2.1539,2,vici
+g2_pld_vici,channel-time,none,True,5.0,908.2498,9.0825,99,1.0727,9.7975,2,vici
+g2_pld_vici,channel-time,fixed,False,5.0,322.47,3.2247,81,0.9659,4.2241,2,vici
+g2_pld_vici,channel-time,prequential,False,5.0,378.2,3.782,82,0.9761,4.9666,2,vici
+g2_pld_vici,channel-time,none,True,10.0,1567.1597,15.6716,91,1.1326,14.5309,2,vici
+g2_pld_vici,channel-time,fixed,False,10.0,653.18,6.5318,81,0.9891,8.1684,2,vici
+g2_pld_vici,channel-time,prequential,False,10.0,769.42,7.6942,83,1.0011,9.6835,2,vici
+g2_pld_vici,buy_and_hold (channel-time dates),,,,949.5196,9.4952,1,0.5951,15.1323,2,vici
+g3_14tickers,channel-time,none,True,1.0,-175.48,-1.7548,105,-0.7158,2.8855,2,atvi
+g3_14tickers,channel-time,fixed,False,1.0,-170.15,-1.7015,86,-0.7078,2.7859,2,atvi
+g3_14tickers,channel-time,prequential,False,1.0,-146.05,-1.4605,70,-0.9915,1.9478,2,atvi
+g3_14tickers,channel-time,none,True,5.0,-454.0001,-4.54,76,-0.739,8.9468,2,atvi
+g3_14tickers,channel-time,fixed,False,5.0,-97.41,-0.9741,86,-0.8028,2.067,2,atvi
+g3_14tickers,channel-time,prequential,False,5.0,-190.56,-1.9056,72,-1.9904,2.0606,2,atvi
+g3_14tickers,channel-time,none,True,10.0,-531.2202,-5.3122,59,-0.875,9.1909,2,atvi
+g3_14tickers,channel-time,fixed,False,10.0,-168.76,-1.6876,86,-0.8187,3.6472,2,atvi
+g3_14tickers,channel-time,prequential,False,10.0,-320.7,-3.207,71,-2.0594,3.4112,2,atvi
+g3_14tickers,buy_and_hold (channel-time dates),,,,1078.9806,10.7898,1,0.5098,14.6854,2,atvi
+g3_14tickers,channel-time,none,True,1.0,-1966.1537,-19.6615,104,-1.1231,21.9489,2,goog
+g3_14tickers,channel-time,fixed,False,1.0,-1875.7699,-18.7577,94,-1.1025,21.1014,2,goog
+g3_14tickers,channel-time,prequential,False,1.0,-1820.3189,-18.2032,95,-1.1316,20.3614,2,goog
+g3_14tickers,channel-time,none,True,5.0,-2899.649,-28.9965,41,-1.4184,31.6468,2,goog
+g3_14tickers,channel-time,fixed,False,5.0,-2249.1429,-22.4914,64,-1.1859,28.1506,2,goog
+g3_14tickers,channel-time,prequential,False,5.0,-2083.0074,-20.8301,64,-1.1118,26.5131,2,goog
+g3_14tickers,channel-time,none,True,10.0,-3343.8027,-33.438,30,-1.7062,33.6972,2,goog
+g3_14tickers,channel-time,fixed,False,10.0,-2487.3919,-24.8739,46,-1.3002,29.6717,2,goog
+g3_14tickers,channel-time,prequential,False,10.0,-2295.6286,-22.9563,50,-1.2099,28.3709,2,goog
+g3_14tickers,buy_and_hold (channel-time dates),,,,-2945.1146,-29.4511,1,-1.1458,32.355,2,goog
+g3_14tickers,channel-time,none,True,1.0,-3708.55,-37.0855,54,-0.9347,56.7799,2,nflx
+g3_14tickers,channel-time,fixed,False,1.0,-3721.7201,-37.2172,45,-0.9087,57.5359,2,nflx
+g3_14tickers,channel-time,prequential,False,1.0,-3750.69,-37.5069,43,-0.9475,57.3215,2,nflx
+g3_14tickers,channel-time,none,True,5.0,-4203.9601,-42.0396,24,-1.0825,59.006,2,nflx
+g3_14tickers,channel-time,fixed,False,5.0,-3456.29,-34.5629,44,-0.9166,53.1412,2,nflx
+g3_14tickers,channel-time,prequential,False,5.0,-4600.8501,-46.0085,31,-1.4138,57.2132,2,nflx
+g3_14tickers,channel-time,none,True,10.0,-4126.8102,-41.2681,21,-1.0401,58.996,2,nflx
+g3_14tickers,channel-time,fixed,False,10.0,-2962.3301,-29.6233,36,-0.7278,51.1204,2,nflx
+g3_14tickers,channel-time,prequential,False,10.0,-4319.0001,-43.19,29,-1.463,51.7412,2,nflx
+g3_14tickers,buy_and_hold (channel-time dates),,,,-5715.8396,-57.1584,1,-1.6236,69.752,2,nflx
+g3_14tickers,channel-time,none,True,1.0,-1337.5381,-13.3754,86,-0.375,30.9118,2,amzn
+g3_14tickers,channel-time,fixed,False,1.0,-1302.8241,-13.0282,83,-0.3764,30.1401,2,amzn
+g3_14tickers,channel-time,prequential,False,1.0,-1063.3481,-10.6335,83,-0.3054,27.5535,2,amzn
+g3_14tickers,channel-time,none,True,5.0,-2232.8096,-22.3281,30,-0.6302,39.1989,2,amzn
+g3_14tickers,channel-time,fixed,False,5.0,-2070.7886,-20.7079,62,-0.6868,38.9187,2,amzn
+g3_14tickers,channel-time,prequential,False,5.0,-2057.1331,-20.5713,64,-0.6923,38.3933,2,amzn
+g3_14tickers,channel-time,none,True,10.0,-2629.2767,-26.2928,24,-0.8015,39.0848,2,amzn
+g3_14tickers,channel-time,fixed,False,10.0,-2084.522,-20.8452,48,-0.6834,38.9796,2,amzn
+g3_14tickers,channel-time,prequential,False,10.0,-2227.4475,-22.2745,45,-0.7507,39.1887,2,amzn
+g3_14tickers,buy_and_hold (channel-time dates),,,,-2780.9843,-27.8098,1,-0.6806,39.259,2,amzn
+g3_14tickers,channel-time,none,True,1.0,-788.9499,-7.8895,126,-1.2406,8.7308,2,ebay
+g3_14tickers,channel-time,fixed,False,1.0,-792.7499,-7.9275,107,-1.2142,8.8589,2,ebay
+g3_14tickers,channel-time,prequential,False,1.0,-387.35,-3.8735,76,-1.1649,4.2472,2,ebay
+g3_14tickers,channel-time,none,True,5.0,-2672.4699,-26.7247,76,-1.3448,29.9532,2,ebay
+g3_14tickers,channel-time,fixed,False,5.0,-935.1099,-9.3511,107,-0.9963,10.4114,2,ebay
+g3_14tickers,channel-time,prequential,False,5.0,-488.13,-4.8813,84,-1.0108,6.1551,2,ebay
+g3_14tickers,channel-time,none,True,10.0,-2738.1399,-27.3814,56,-1.3249,31.4328,2,ebay
+g3_14tickers,channel-time,fixed,False,10.0,-1476.1598,-14.7616,96,-0.9216,16.2435,2,ebay
+g3_14tickers,channel-time,prequential,False,10.0,-1057.6799,-10.5768,90,-0.8509,14.2991,2,ebay
+g3_14tickers,buy_and_hold (channel-time dates),,,,-4015.2396,-40.1524,1,-1.597,40.1524,2,ebay
+g3_14tickers,channel-time,none,True,1.0,721.0601,7.2106,122,0.9253,6.2757,2,sbux
+g3_14tickers,channel-time,fixed,False,1.0,666.4001,6.664,103,0.9215,6.0777,2,sbux
+g3_14tickers,channel-time,prequential,False,1.0,442.1,4.421,87,0.8347,4.5735,2,sbux
+g3_14tickers,channel-time,none,True,5.0,96.8602,0.9686,61,0.1935,22.3284,2,sbux
+g3_14tickers,channel-time,fixed,False,5.0,1041.0601,10.4106,100,1.091,8.3984,2,sbux
+g3_14tickers,channel-time,prequential,False,5.0,490.74,4.9074,89,0.935,4.0395,2,sbux
+g3_14tickers,channel-time,none,True,10.0,-249.5496,-2.4955,50,0.0361,23.3114,2,sbux
+g3_14tickers,channel-time,fixed,False,10.0,1104.2401,11.0424,79,0.8009,16.2246,2,sbux
+g3_14tickers,channel-time,prequential,False,10.0,1012.8701,10.1287,85,1.2018,6.6271,2,sbux
+g3_14tickers,buy_and_hold (channel-time dates),,,,-2176.8501,-21.7685,1,-0.8255,40.5875,2,sbux
+g3_14tickers,channel-time,none,True,1.0,-440.46,-4.4046,103,-0.4426,11.0784,2,jpm
+g3_14tickers,channel-time,fixed,False,1.0,-413.79,-4.1379,83,-0.4454,10.6071,2,jpm
+g3_14tickers,channel-time,prequential,False,1.0,-440.3501,-4.4035,70,-0.6039,9.0807,2,jpm
+g3_14tickers,channel-time,none,True,5.0,-960.8302,-9.6083,59,-0.6445,18.4616,2,jpm
+g3_14tickers,channel-time,fixed,False,5.0,-272.7202,-2.7272,83,-0.2011,13.4212,2,jpm
+g3_14tickers,channel-time,prequential,False,5.0,-362.9902,-3.6299,70,-0.4207,9.4485,2,jpm
+g3_14tickers,channel-time,none,True,10.0,-735.9602,-7.3596,49,-0.4583,13.7177,2,jpm
+g3_14tickers,channel-time,fixed,False,10.0,-193.8603,-1.9386,64,-0.0756,11.8567,2,jpm
+g3_14tickers,channel-time,prequential,False,10.0,-104.8103,-1.0481,59,-0.0497,13.6275,2,jpm
+g3_14tickers,buy_and_hold (channel-time dates),,,,-2866.1998,-28.662,1,-1.4986,35.6304,2,jpm
+g3_14tickers,channel-time,none,True,1.0,279.0499,2.7905,125,0.5608,6.5714,2,ndaq
+g3_14tickers,channel-time,fixed,False,1.0,264.1699,2.6417,105,0.5726,5.889,2,ndaq
+g3_14tickers,channel-time,prequential,False,1.0,118.0299,1.1803,96,0.3038,5.8674,2,ndaq
+g3_14tickers,channel-time,none,True,5.0,162.6366,1.6264,77,0.2134,23.1219,2,ndaq
+g3_14tickers,channel-time,fixed,False,5.0,271.4899,2.7149,105,0.4936,8.7068,2,ndaq
+g3_14tickers,channel-time,prequential,False,5.0,-278.96,-2.7896,96,-0.5682,9.6497,2,ndaq
+g3_14tickers,channel-time,none,True,10.0,-84.4234,-0.8442,61,0.0615,22.9819,2,ndaq
+g3_14tickers,channel-time,fixed,False,10.0,522.3932,5.2239,105,0.5482,15.6396,2,ndaq
+g3_14tickers,channel-time,prequential,False,10.0,-724.3366,-7.2434,83,-0.9176,17.6571,2,ndaq
+g3_14tickers,buy_and_hold (channel-time dates),,,,-1042.0065,-10.4201,1,-0.4569,29.4076,2,ndaq
+g3_14tickers,channel-time,none,True,1.0,212.62,2.1262,107,0.4296,5.8358,2,schw
+g3_14tickers,channel-time,fixed,False,1.0,155.11,1.5511,89,0.3128,6.4891,2,schw
+g3_14tickers,channel-time,prequential,False,1.0,-78.21,-0.7821,60,-0.2806,4.1587,2,schw
+g3_14tickers,channel-time,none,True,5.0,-87.1502,-0.8715,81,0.0788,24.1563,2,schw
+g3_14tickers,channel-time,fixed,False,5.0,-44.3501,-0.4435,89,-0.1208,5.1712,2,schw
+g3_14tickers,channel-time,prequential,False,5.0,-105.7901,-1.0579,81,-0.2641,5.5422,2,schw
+g3_14tickers,channel-time,none,True,10.0,466.7897,4.6679,68,0.385,23.0335,2,schw
+g3_14tickers,channel-time,fixed,False,10.0,-83.4801,-0.8348,89,-0.0954,10.0521,2,schw
+g3_14tickers,channel-time,prequential,False,10.0,-261.9802,-2.6198,82,-0.2962,11.3263,2,schw
+g3_14tickers,buy_and_hold (channel-time dates),,,,-1444.3798,-14.4438,1,-0.401,36.7801,2,schw
+g3_14tickers,channel-time,none,True,1.0,-2856.1702,-28.5617,43,-1.2282,29.6516,2,bio
+g3_14tickers,channel-time,fixed,False,1.0,-2788.3801,-27.8838,24,-1.2152,29.7943,2,bio
+g3_14tickers,channel-time,prequential,False,1.0,-2667.92,-26.6792,29,-1.1891,28.6216,2,bio
+g3_14tickers,channel-time,none,True,5.0,-2960.7409,-29.6074,29,-1.2858,29.6518,2,bio
+g3_14tickers,channel-time,fixed,False,5.0,-2043.4402,-20.4344,38,-0.8522,26.1676,2,bio
+g3_14tickers,channel-time,prequential,False,5.0,-1903.5101,-19.0351,41,-0.834,26.1831,2,bio
+g3_14tickers,channel-time,none,True,10.0,-3441.641,-34.4164,23,-1.6485,34.4164,2,bio
+g3_14tickers,channel-time,fixed,False,10.0,-1788.7104,-17.8871,38,-0.7145,26.8832,2,bio
+g3_14tickers,channel-time,prequential,False,10.0,-3005.5205,-30.0552,23,-1.4342,31.8955,2,bio
+g3_14tickers,buy_and_hold (channel-time dates),,,,-3832.14,-38.3214,1,-1.7059,38.3214,2,bio
+g3_14tickers,channel-time,none,True,1.0,-375.6798,-3.7568,94,-0.7515,6.8573,2,jnj
+g3_14tickers,channel-time,fixed,False,1.0,-329.4098,-3.2941,81,-0.6846,6.5086,2,jnj
+g3_14tickers,channel-time,prequential,False,1.0,-439.9698,-4.3997,76,-0.841,7.3423,2,jnj
+g3_14tickers,channel-time,none,True,5.0,-362.6798,-3.6268,48,-0.4213,10.9842,2,jnj
+g3_14tickers,channel-time,fixed,False,5.0,-443.2998,-4.433,45,-0.6068,10.3063,2,jnj
+g3_14tickers,channel-time,prequential,False,5.0,-522.9399,-5.2294,39,-0.6893,10.8812,2,jnj
+g3_14tickers,channel-time,none,True,10.0,-283.2798,-2.8328,39,-0.2882,10.6052,2,jnj
+g3_14tickers,channel-time,fixed,False,10.0,-277.6698,-2.7767,33,-0.3165,10.7842,2,jnj
+g3_14tickers,channel-time,prequential,False,10.0,-422.2699,-4.2227,31,-0.4891,11.345,2,jnj
+g3_14tickers,buy_and_hold (channel-time dates),,,,-350.3196,-3.5032,1,-0.2135,12.6627,2,jnj
+g3_14tickers,channel-time,none,True,1.0,225.4102,2.2541,94,0.7966,3.2933,2,cvs
+g3_14tickers,channel-time,fixed,False,1.0,199.7501,1.9975,75,0.7647,2.9513,2,cvs
+g3_14tickers,channel-time,prequential,False,1.0,119.1601,1.1916,61,0.6563,2.0595,2,cvs
+g3_14tickers,channel-time,none,True,5.0,837.9104,8.3791,62,0.9956,7.5827,2,cvs
+g3_14tickers,channel-time,fixed,False,5.0,523.6703,5.2367,75,1.0415,5.379,2,cvs
+g3_14tickers,channel-time,prequential,False,5.0,324.8702,3.2487,71,0.7813,4.6681,2,cvs
+g3_14tickers,channel-time,none,True,10.0,777.1905,7.7719,52,0.8549,7.4092,2,cvs
+g3_14tickers,channel-time,fixed,False,10.0,987.2903,9.8729,58,1.2695,7.5885,2,cvs
+g3_14tickers,channel-time,prequential,False,10.0,826.9902,8.2699,62,1.1183,7.5744,2,cvs
+g3_14tickers,buy_and_hold (channel-time dates),,,,-238.4495,-2.3845,1,-0.033,17.9753,2,cvs
+g3_14tickers,channel-time,none,True,1.0,-4621.5598,-46.2156,61,-1.4996,54.4521,2,nvda
+g3_14tickers,channel-time,fixed,False,1.0,-4578.4198,-45.7842,54,-1.4737,54.16,2,nvda
+g3_14tickers,channel-time,prequential,False,1.0,-4365.6698,-43.6567,54,-1.3958,52.2968,2,nvda
+g3_14tickers,channel-time,none,True,5.0,-4872.5197,-48.7252,26,-1.3905,55.1728,2,nvda
+g3_14tickers,channel-time,fixed,False,5.0,-3024.1896,-30.2419,50,-0.8371,48.9859,2,nvda
+g3_14tickers,channel-time,prequential,False,5.0,-2720.8097,-27.2081,43,-0.7252,48.9711,2,nvda
+g3_14tickers,channel-time,none,True,10.0,-5153.1301,-51.5313,18,-1.5009,56.5668,2,nvda
+g3_14tickers,channel-time,fixed,False,10.0,-3747.4197,-37.4742,39,-1.0659,49.1396,2,nvda
+g3_14tickers,channel-time,prequential,False,10.0,-2919.1997,-29.192,34,-0.774,48.0445,2,nvda
+g3_14tickers,buy_and_hold (channel-time dates),,,,-5631.1195,-56.3112,1,-1.4615,57.8655,2,nvda
+g3_14tickers,channel-time,none,True,1.0,-363.2801,-3.6328,87,-0.2064,14.2394,2,amt
+g3_14tickers,channel-time,fixed,False,1.0,-351.46,-3.5146,71,-0.1983,14.2123,2,amt
+g3_14tickers,channel-time,prequential,False,1.0,-432.87,-4.3287,60,-0.2964,14.0198,2,amt
+g3_14tickers,channel-time,none,True,5.0,-90.8802,-0.9088,45,0.04,14.2021,2,amt
+g3_14tickers,channel-time,fixed,False,5.0,-270.4999,-2.705,66,-0.1332,14.0057,2,amt
+g3_14tickers,channel-time,prequential,False,5.0,-255.3499,-2.5535,62,-0.1155,13.6495,2,amt
+g3_14tickers,channel-time,none,True,10.0,-876.1206,-8.7612,35,-0.5097,14.2684,2,amt
+g3_14tickers,channel-time,fixed,False,10.0,-265.5197,-2.6552,56,-0.1161,13.7658,2,amt
+g3_14tickers,channel-time,prequential,False,10.0,-399.3601,-3.9936,43,-0.2126,14.1424,2,amt
+g3_14tickers,buy_and_hold (channel-time dates),,,,-1605.48,-16.0548,1,-0.6865,22.2292,2,amt
+g1_adbe_ibm,channel-time,none,True,1.0,-3956.6001,-39.566,61,-1.5484,40.5046,3,adbe
+g1_adbe_ibm,channel-time,fixed,False,1.0,-3842.81,-38.4281,48,-1.4568,39.6364,3,adbe
+g1_adbe_ibm,channel-time,prequential,False,1.0,-3860.79,-38.6079,54,-1.615,39.8125,3,adbe
+g1_adbe_ibm,channel-time,none,True,5.0,-3521.2006,-35.212,48,-1.3749,36.5396,3,adbe
+g1_adbe_ibm,channel-time,fixed,False,5.0,-3290.1299,-32.9013,70,-1.3469,34.2179,3,adbe
+g1_adbe_ibm,channel-time,prequential,False,5.0,-3074.3401,-30.7434,75,-1.8502,32.1024,3,adbe
+g1_adbe_ibm,channel-time,none,True,10.0,-3450.8308,-34.5083,41,-1.4499,34.5127,3,adbe
+g1_adbe_ibm,channel-time,fixed,False,10.0,-3455.1396,-34.5514,62,-1.5725,36.4771,3,adbe
+g1_adbe_ibm,channel-time,prequential,False,10.0,-3739.7699,-37.3977,57,-2.2146,39.2397,3,adbe
+g1_adbe_ibm,buy_and_hold (channel-time dates),,,,-4608.0205,-46.0802,1,-1.7707,46.0836,3,adbe
+g1_adbe_ibm,channel-time,none,True,1.0,-238.59,-2.3859,118,-0.2357,9.9016,3,ibm
+g1_adbe_ibm,channel-time,fixed,False,1.0,-277.46,-2.7746,105,-0.2821,10.0964,3,ibm
+g1_adbe_ibm,channel-time,prequential,False,1.0,-299.91,-2.9991,110,-0.2638,11.0893,3,ibm
+g1_adbe_ibm,channel-time,none,True,5.0,433.6797,4.3368,73,0.3933,13.378,3,ibm
+g1_adbe_ibm,channel-time,fixed,False,5.0,-547.3201,-5.4732,92,-0.4901,13.7807,3,ibm
+g1_adbe_ibm,channel-time,prequential,False,5.0,-694.6802,-6.9468,82,-0.641,13.973,3,ibm
+g1_adbe_ibm,channel-time,none,True,10.0,507.9995,5.08,60,0.4436,13.7913,3,ibm
+g1_adbe_ibm,channel-time,fixed,False,10.0,-266.3702,-2.6637,84,-0.1748,14.8598,3,ibm
+g1_adbe_ibm,channel-time,prequential,False,10.0,-555.2402,-5.5524,73,-0.4883,15.0115,3,ibm
+g1_adbe_ibm,buy_and_hold (channel-time dates),,,,-672.3305,-6.7233,1,-0.2777,13.1541,3,ibm
+g2_pld_vici,channel-time,none,True,1.0,-1648.0701,-16.4807,112,-0.9681,30.0957,3,pld
+g2_pld_vici,channel-time,fixed,False,1.0,-1768.0501,-17.6805,105,-1.0286,30.9746,3,pld
+g2_pld_vici,channel-time,prequential,False,1.0,-1585.34,-15.8534,89,-1.0082,30.0307,3,pld
+g2_pld_vici,channel-time,none,True,5.0,622.0597,6.2206,57,0.509,14.3362,3,pld
+g2_pld_vici,channel-time,fixed,False,5.0,550.3099,5.5031,71,0.6041,9.7596,3,pld
+g2_pld_vici,channel-time,prequential,False,5.0,524.97,5.2497,56,0.5926,9.5897,3,pld
+g2_pld_vici,channel-time,none,True,10.0,-166.5504,-1.6655,42,-0.0021,13.197,3,pld
+g2_pld_vici,channel-time,fixed,False,10.0,377.9997,3.78,59,0.4104,11.6813,3,pld
+g2_pld_vici,channel-time,prequential,False,10.0,544.0098,5.4401,44,0.5934,11.6813,3,pld
+g2_pld_vici,buy_and_hold (channel-time dates),,,,-3163.2001,-31.632,1,-1.4839,37.0555,3,pld
+g2_pld_vici,channel-time,none,True,1.0,255.57,2.5557,88,1.1794,2.6771,3,vici
+g2_pld_vici,channel-time,fixed,False,1.0,240.39,2.4039,78,1.1958,2.5314,3,vici
+g2_pld_vici,channel-time,prequential,False,1.0,219.65,2.1965,71,1.2164,2.2912,3,vici
+g2_pld_vici,channel-time,none,True,5.0,1277.8498,12.7785,88,1.2305,12.1223,3,vici
+g2_pld_vici,channel-time,fixed,False,5.0,132.905,1.329,78,0.6429,3.1771,3,vici
+g2_pld_vici,channel-time,prequential,False,5.0,167.5949,1.6759,71,0.7579,3.2738,3,vici
+g2_pld_vici,channel-time,none,True,10.0,1964.0998,19.641,69,1.3363,15.0609,3,vici
+g2_pld_vici,channel-time,fixed,False,10.0,221.6049,2.216,78,0.6478,5.3431,3,vici
+g2_pld_vici,channel-time,prequential,False,10.0,333.0349,3.3303,70,0.7764,6.4078,3,vici
+g2_pld_vici,buy_and_hold (channel-time dates),,,,949.5196,9.4952,1,0.5951,15.1323,3,vici
+g3_14tickers,channel-time,none,True,1.0,-168.75,-1.6875,102,-0.8002,2.6885,3,atvi
+g3_14tickers,channel-time,fixed,False,1.0,-156.99,-1.5699,83,-0.6696,2.7296,3,atvi
+g3_14tickers,channel-time,prequential,False,1.0,-110.92,-1.1092,63,-0.7634,2.0694,3,atvi
+g3_14tickers,channel-time,none,True,5.0,-546.1401,-5.4614,74,-1.1071,7.2518,3,atvi
+g3_14tickers,channel-time,fixed,False,5.0,-91.74,-0.9174,83,-0.9976,1.1028,3,atvi
+g3_14tickers,channel-time,prequential,False,5.0,-139.52,-1.3952,79,-1.6022,1.5797,3,atvi
+g3_14tickers,channel-time,none,True,10.0,-734.9701,-7.3497,62,-1.5109,7.9727,3,atvi
+g3_14tickers,channel-time,fixed,False,10.0,-167.13,-1.6713,83,-1.101,1.8769,3,atvi
+g3_14tickers,channel-time,prequential,False,10.0,-317.03,-3.1703,74,-1.67,3.3911,3,atvi
+g3_14tickers,buy_and_hold (channel-time dates),,,,1078.9806,10.7898,1,0.5098,14.6854,3,atvi
+g3_14tickers,channel-time,none,True,1.0,-1587.2662,-15.8727,120,-0.9906,17.7655,3,goog
+g3_14tickers,channel-time,fixed,False,1.0,-1505.67,-15.0567,106,-0.9505,17.3442,3,goog
+g3_14tickers,channel-time,prequential,False,1.0,-1511.3534,-15.1135,98,-0.9802,17.3914,3,goog
+g3_14tickers,channel-time,none,True,5.0,-2201.3824,-22.0138,56,-1.0185,23.6785,3,goog
+g3_14tickers,channel-time,fixed,False,5.0,-1160.3154,-11.6032,75,-0.6084,18.9348,3,goog
+g3_14tickers,channel-time,prequential,False,5.0,-1594.1923,-15.9419,69,-0.8434,23.8449,3,goog
+g3_14tickers,channel-time,none,True,10.0,-2213.1382,-22.1314,48,-1.0082,23.0985,3,goog
+g3_14tickers,channel-time,fixed,False,10.0,-605.1704,-6.0517,61,-0.2287,19.6264,3,goog
+g3_14tickers,channel-time,prequential,False,10.0,-732.9329,-7.3293,70,-0.3149,19.6264,3,goog
+g3_14tickers,buy_and_hold (channel-time dates),,,,-2945.1146,-29.4511,1,-1.1458,32.355,3,goog
+g3_14tickers,channel-time,none,True,1.0,-3262.72,-32.6272,61,-0.8031,53.8774,3,nflx
+g3_14tickers,channel-time,fixed,False,1.0,-2895.11,-28.9511,54,-0.6721,51.8563,3,nflx
+g3_14tickers,channel-time,prequential,False,1.0,-3868.8001,-38.688,49,-0.9977,57.3782,3,nflx
+g3_14tickers,channel-time,none,True,5.0,-5086.2102,-50.8621,36,-1.3135,64.2909,3,nflx
+g3_14tickers,channel-time,fixed,False,5.0,-1216.6601,-12.1666,63,-0.2381,37.1518,3,nflx
+g3_14tickers,channel-time,prequential,False,5.0,-3996.4102,-39.9641,52,-1.3748,50.7421,3,nflx
+g3_14tickers,channel-time,none,True,10.0,-5505.3201,-55.0532,26,-1.5338,65.7366,3,nflx
+g3_14tickers,channel-time,fixed,False,10.0,-3014.7104,-30.1471,51,-0.8469,48.1542,3,nflx
+g3_14tickers,channel-time,prequential,False,10.0,-3862.2803,-38.6228,43,-1.294,50.7666,3,nflx
+g3_14tickers,buy_and_hold (channel-time dates),,,,-5715.8396,-57.1584,1,-1.6236,69.752,3,nflx
+g3_14tickers,channel-time,none,True,1.0,-415.1072,-4.1511,113,-0.0385,22.7606,3,amzn
+g3_14tickers,channel-time,fixed,False,1.0,-209.9571,-2.0996,103,0.0436,20.3682,3,amzn
+g3_14tickers,channel-time,prequential,False,1.0,-404.3281,-4.0433,97,-0.0619,20.5216,3,amzn
+g3_14tickers,channel-time,none,True,5.0,-1424.6751,-14.2468,51,-0.3215,36.8379,3,amzn
+g3_14tickers,channel-time,fixed,False,5.0,670.708,6.7071,84,0.4461,20.2062,3,amzn
+g3_14tickers,channel-time,prequential,False,5.0,766.729,7.6673,88,0.4928,18.9262,3,amzn
+g3_14tickers,channel-time,none,True,10.0,-1080.3746,-10.8037,45,-0.1724,35.832,3,amzn
+g3_14tickers,channel-time,fixed,False,10.0,277.9957,2.78,63,0.2851,30.5574,3,amzn
+g3_14tickers,channel-time,prequential,False,10.0,128.9178,1.2892,62,0.2262,31.6133,3,amzn
+g3_14tickers,buy_and_hold (channel-time dates),,,,-2780.9843,-27.8098,1,-0.6806,39.259,3,amzn
+g3_14tickers,channel-time,none,True,1.0,-771.1999,-7.712,128,-1.1725,8.7019,3,ebay
+g3_14tickers,channel-time,fixed,False,1.0,-662.7299,-6.6273,103,-1.1417,7.6766,3,ebay
+g3_14tickers,channel-time,prequential,False,1.0,-461.67,-4.6167,76,-1.1477,5.2473,3,ebay
+g3_14tickers,channel-time,none,True,5.0,-2689.5398,-26.8954,82,-1.2699,30.6546,3,ebay
+g3_14tickers,channel-time,fixed,False,5.0,-255.25,-2.5525,103,-0.4875,4.7773,3,ebay
+g3_14tickers,channel-time,prequential,False,5.0,-44.6,-0.446,78,-0.1777,2.6573,3,ebay
+g3_14tickers,channel-time,none,True,10.0,-2814.1297,-28.1413,64,-1.2509,30.1384,3,ebay
+g3_14tickers,channel-time,fixed,False,10.0,-403.26,-4.0326,103,-0.3978,7.9569,3,ebay
+g3_14tickers,channel-time,prequential,False,10.0,-296.3,-2.963,70,-0.4641,7.4753,3,ebay
+g3_14tickers,buy_and_hold (channel-time dates),,,,-4015.2396,-40.1524,1,-1.597,40.1524,3,ebay
+g3_14tickers,channel-time,none,True,1.0,899.2301,8.9923,128,1.0578,6.2485,3,sbux
+g3_14tickers,channel-time,fixed,False,1.0,916.8701,9.1687,117,1.0852,6.1357,3,sbux
+g3_14tickers,channel-time,prequential,False,1.0,703.41,7.0341,98,1.0785,4.8684,3,sbux
+g3_14tickers,channel-time,none,True,5.0,441.1601,4.4116,61,0.3555,21.9999,3,sbux
+g3_14tickers,channel-time,fixed,False,5.0,1842.6301,18.4263,111,1.5159,6.2074,3,sbux
+g3_14tickers,channel-time,prequential,False,5.0,1512.16,15.1216,108,1.5083,5.1223,3,sbux
+g3_14tickers,channel-time,none,True,10.0,339.54,3.3954,50,0.3065,21.6687,3,sbux
+g3_14tickers,channel-time,fixed,False,10.0,2014.73,20.1473,91,1.278,11.3398,3,sbux
+g3_14tickers,channel-time,prequential,False,10.0,1960.12,19.6012,85,1.3145,10.4428,3,sbux
+g3_14tickers,buy_and_hold (channel-time dates),,,,-2176.8501,-21.7685,1,-0.8255,40.5875,3,sbux
+g3_14tickers,channel-time,none,True,1.0,-280.35,-2.8035,92,-0.4761,6.8764,3,jpm
+g3_14tickers,channel-time,fixed,False,1.0,-302.16,-3.0216,80,-0.4214,8.0916,3,jpm
+g3_14tickers,channel-time,prequential,False,1.0,-230.57,-2.3057,53,-0.6953,4.467,3,jpm
+g3_14tickers,channel-time,none,True,5.0,-556.7502,-5.5675,71,-0.356,14.342,3,jpm
+g3_14tickers,channel-time,fixed,False,5.0,-39.0401,-0.3904,80,-0.0186,6.4232,3,jpm
+g3_14tickers,channel-time,prequential,False,5.0,-234.7001,-2.347,60,-0.2903,8.426,3,jpm
+g3_14tickers,channel-time,none,True,10.0,-642.1202,-6.4212,47,-0.4007,11.6579,3,jpm
+g3_14tickers,channel-time,fixed,False,10.0,114.6698,1.1467,73,0.1883,9.3345,3,jpm
+g3_14tickers,channel-time,prequential,False,10.0,-510.8201,-5.1082,52,-0.4243,11.1618,3,jpm
+g3_14tickers,buy_and_hold (channel-time dates),,,,-2866.1998,-28.662,1,-1.4986,35.6304,3,jpm
+g3_14tickers,channel-time,none,True,1.0,520.4533,5.2045,111,1.3277,3.0931,3,ndaq
+g3_14tickers,channel-time,fixed,False,1.0,495.33,4.9533,96,1.2198,3.1493,3,ndaq
+g3_14tickers,channel-time,prequential,False,1.0,395.8633,3.9586,84,1.0537,3.3512,3,ndaq
+g3_14tickers,channel-time,none,True,5.0,1306.2366,13.0624,81,1.0855,12.4001,3,ndaq
+g3_14tickers,channel-time,fixed,False,5.0,1061.3833,10.6138,96,1.5635,4.6002,3,ndaq
+g3_14tickers,channel-time,prequential,False,5.0,901.3333,9.0133,89,1.4257,4.6463,3,ndaq
+g3_14tickers,channel-time,none,True,10.0,738.7868,7.3879,62,0.6254,19.1897,3,ndaq
+g3_14tickers,channel-time,fixed,False,10.0,1374.6933,13.7469,81,1.3055,9.2064,3,ndaq
+g3_14tickers,channel-time,prequential,False,10.0,1448.1333,14.4813,75,1.3015,9.3446,3,ndaq
+g3_14tickers,buy_and_hold (channel-time dates),,,,-1042.0065,-10.4201,1,-0.4569,29.4076,3,ndaq
+g3_14tickers,channel-time,none,True,1.0,232.69,2.3269,101,0.6711,3.8822,3,schw
+g3_14tickers,channel-time,fixed,False,1.0,170.56,1.7056,78,0.632,3.1318,3,schw
+g3_14tickers,channel-time,prequential,False,1.0,59.58,0.5958,72,0.2759,3.0929,3,schw
+g3_14tickers,channel-time,none,True,5.0,626.55,6.2655,81,0.5045,18.3851,3,schw
+g3_14tickers,channel-time,fixed,False,5.0,-97.59,-0.9759,78,-0.358,3.9482,3,schw
+g3_14tickers,channel-time,prequential,False,5.0,-119.74,-1.1974,87,-0.3661,4.7855,3,schw
+g3_14tickers,channel-time,none,True,10.0,469.94,4.6994,68,0.3839,22.7843,3,schw
+g3_14tickers,channel-time,fixed,False,10.0,-296.18,-2.9618,78,-0.5399,7.6997,3,schw
+g3_14tickers,channel-time,prequential,False,10.0,-413.2601,-4.1326,84,-0.64,9.7498,3,schw
+g3_14tickers,buy_and_hold (channel-time dates),,,,-1444.3798,-14.4438,1,-0.401,36.7801,3,schw
+g3_14tickers,channel-time,none,True,1.0,-2246.6402,-22.4664,60,-1.0546,23.8541,3,bio
+g3_14tickers,channel-time,fixed,False,1.0,-2239.2703,-22.3927,44,-1.0496,23.0392,3,bio
+g3_14tickers,channel-time,prequential,False,1.0,-2352.7602,-23.5276,52,-1.1977,25.3357,3,bio
+g3_14tickers,channel-time,none,True,5.0,-1222.7403,-12.2274,37,-0.4345,25.1733,3,bio
+g3_14tickers,channel-time,fixed,False,5.0,-1225.4106,-12.2541,50,-0.5722,18.8761,3,bio
+g3_14tickers,channel-time,prequential,False,5.0,-1391.8003,-13.918,57,-0.7846,18.7817,3,bio
+g3_14tickers,channel-time,none,True,10.0,-1238.4203,-12.3842,28,-0.4292,26.9235,3,bio
+g3_14tickers,channel-time,fixed,False,10.0,-1282.7302,-12.8273,40,-0.5774,21.0945,3,bio
+g3_14tickers,channel-time,prequential,False,10.0,-1692.9506,-16.9295,41,-0.8537,21.3408,3,bio
+g3_14tickers,buy_and_hold (channel-time dates),,,,-3832.14,-38.3214,1,-1.7059,38.3214,3,bio
+g3_14tickers,channel-time,none,True,1.0,-522.2798,-5.2228,97,-0.4949,11.9531,3,jnj
+g3_14tickers,channel-time,fixed,False,1.0,-589.1298,-5.8913,80,-0.5896,11.4416,3,jnj
+g3_14tickers,channel-time,prequential,False,1.0,-690.6698,-6.9067,67,-0.7253,11.3945,3,jnj
+g3_14tickers,channel-time,none,True,5.0,-491.9898,-4.9199,54,-0.4202,12.8822,3,jnj
+g3_14tickers,channel-time,fixed,False,5.0,-595.7599,-5.9576,96,-0.6921,10.4103,3,jnj
+g3_14tickers,channel-time,prequential,False,5.0,-746.2699,-7.4627,56,-0.808,11.3496,3,jnj
+g3_14tickers,channel-time,none,True,10.0,-708.3297,-7.0833,47,-0.683,13.0479,3,jnj
+g3_14tickers,channel-time,fixed,False,10.0,-433.9099,-4.3391,82,-0.5199,9.3265,3,jnj
+g3_14tickers,channel-time,prequential,False,10.0,-674.2798,-6.7428,46,-0.693,12.1594,3,jnj
+g3_14tickers,buy_and_hold (channel-time dates),,,,-350.3196,-3.5032,1,-0.2135,12.6627,3,jnj
+g3_14tickers,channel-time,none,True,1.0,13.4501,0.1345,101,0.073,2.6558,3,cvs
+g3_14tickers,channel-time,fixed,False,1.0,85.3601,0.8536,67,0.4073,1.793,3,cvs
+g3_14tickers,channel-time,prequential,False,1.0,-22.1199,-0.2212,58,-0.1349,1.9046,3,cvs
+g3_14tickers,channel-time,none,True,5.0,-206.8397,-2.0684,89,-0.1272,13.1436,3,cvs
+g3_14tickers,channel-time,fixed,False,5.0,-170.6499,-1.7065,67,-0.9797,2.6312,3,cvs
+g3_14tickers,channel-time,prequential,False,5.0,-232.9199,-2.3292,53,-1.188,2.9584,3,cvs
+g3_14tickers,channel-time,none,True,10.0,-571.9496,-5.7195,77,-0.4673,15.5942,3,cvs
+g3_14tickers,channel-time,fixed,False,10.0,-330.0698,-3.3007,67,-0.9329,5.1821,3,cvs
+g3_14tickers,channel-time,prequential,False,10.0,-494.8298,-4.9483,52,-1.1436,6.2694,3,cvs
+g3_14tickers,buy_and_hold (channel-time dates),,,,-238.4495,-2.3845,1,-0.033,17.9753,3,cvs
+g3_14tickers,channel-time,none,True,1.0,-4003.4298,-40.0343,76,-1.2713,48.8461,3,nvda
+g3_14tickers,channel-time,fixed,False,1.0,-3834.4298,-38.3443,66,-1.2159,47.5698,3,nvda
+g3_14tickers,channel-time,prequential,False,1.0,-3906.8197,-39.0682,64,-1.2461,48.1649,3,nvda
+g3_14tickers,channel-time,none,True,5.0,-3581.7799,-35.8178,44,-0.8693,45.2854,3,nvda
+g3_14tickers,channel-time,fixed,False,5.0,-2236.2897,-22.3629,67,-0.5617,39.6881,3,nvda
+g3_14tickers,channel-time,prequential,False,5.0,-1652.7496,-16.5275,69,-0.3725,37.9901,3,nvda
+g3_14tickers,channel-time,none,True,10.0,-3246.68,-32.4668,37,-0.7303,42.0354,3,nvda
+g3_14tickers,channel-time,fixed,False,10.0,-1591.7096,-15.9171,51,-0.3021,36.3579,3,nvda
+g3_14tickers,channel-time,prequential,False,10.0,-687.9093,-6.8791,52,-0.0107,34.7311,3,nvda
+g3_14tickers,buy_and_hold (channel-time dates),,,,-5631.1195,-56.3112,1,-1.4615,57.8655,3,nvda
+g3_14tickers,channel-time,none,True,1.0,-269.5399,-2.6954,75,-0.0328,16.1958,3,amt
+g3_14tickers,channel-time,fixed,False,1.0,-165.14,-1.6514,61,0.0276,16.1315,3,amt
+g3_14tickers,channel-time,prequential,False,1.0,-156.9599,-1.5696,57,0.0327,16.1196,3,amt
+g3_14tickers,channel-time,none,True,5.0,-751.5297,-7.5153,44,-0.2951,16.3459,3,amt
+g3_14tickers,channel-time,fixed,False,5.0,263.6203,2.6362,77,0.2736,16.3977,3,amt
+g3_14tickers,channel-time,prequential,False,5.0,309.7205,3.0972,71,0.3003,16.3418,3,amt
+g3_14tickers,channel-time,none,True,10.0,-1225.0896,-12.2509,36,-0.596,18.5186,3,amt
+g3_14tickers,channel-time,fixed,False,10.0,-284.7296,-2.8473,62,-0.0604,16.1694,3,amt
+g3_14tickers,channel-time,prequential,False,10.0,-107.3396,-1.0734,45,0.0522,16.2183,3,amt
+g3_14tickers,buy_and_hold (channel-time dates),,,,-1605.48,-16.0548,1,-0.6865,22.2292,3,amt

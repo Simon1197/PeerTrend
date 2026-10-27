@@ -1,0 +1,9176 @@
+Random seed: 1
+atvi: 3187 rows (2010-06-29 00:00:00 to 2023-02-24 00:00:00)
+goog: 3187 rows (2010-06-29 00:00:00 to 2023-02-24 00:00:00)
+nflx: 3187 rows (2010-06-29 00:00:00 to 2023-02-24 00:00:00)
+amzn: 3202 rows (2010-06-29 00:00:00 to 2023-03-17 00:00:00)
+ebay: 3202 rows (2010-06-29 00:00:00 to 2023-03-17 00:00:00)
+sbux: 3202 rows (2010-06-29 00:00:00 to 2023-03-17 00:00:00)
+jpm: 3216 rows (2010-06-29 00:00:00 to 2023-04-06 00:00:00)
+ndaq: 3216 rows (2010-06-29 00:00:00 to 2023-04-06 00:00:00)
+schw: 3216 rows (2010-06-29 00:00:00 to 2023-04-06 00:00:00)
+bio: 3221 rows (2010-06-29 00:00:00 to 2023-04-14 00:00:00)
+jnj: 3221 rows (2010-06-29 00:00:00 to 2023-04-14 00:00:00)
+cvs: 3221 rows (2010-06-29 00:00:00 to 2023-04-14 00:00:00)
+nvda: 3149 rows (2010-06-29 00:00:00 to 2022-12-29 00:00:00)
+amt: 3149 rows (2010-06-29 00:00:00 to 2022-12-29 00:00:00)
+Base feature columns (20): ['low', 'volume', 'close', 'high', 'open', 'adjclose', 'rsi', '12-Day EMA', '26-Day EMA', 'MACD', 'SAR', 'Upper Band', 'Middle Band', 'Lower Band', 'Slow k', 'Slow d', 'NextDayClose', 'PrevDayClose', 'NextDayTrend', 'PrevDayTrend']
+WARNING: Feature mismatch for goog. Got 20 columns vs base 20
+goog cols: ['high', 'volume', 'open', 'close', 'low', 'adjclose', 'rsi', '12-Day EMA', '26-Day EMA', 'MACD', 'SAR', 'Upper Band', 'Middle Band', 'Lower Band', 'Slow k', 'Slow d', 'NextDayClose', 'PrevDayClose', 'NextDayTrend', 'PrevDayTrend']
+WARNING: Feature mismatch for nflx. Got 20 columns vs base 20
+nflx cols: ['high', 'low', 'close', 'volume', 'open', 'adjclose', 'rsi', '12-Day EMA', '26-Day EMA', 'MACD', 'SAR', 'Upper Band', 'Middle Band', 'Lower Band', 'Slow k', 'Slow d', 'NextDayClose', 'PrevDayClose', 'NextDayTrend', 'PrevDayTrend']
+WARNING: Feature mismatch for amzn. Got 20 columns vs base 20
+amzn cols: ['low', 'high', 'open', 'volume', 'close', 'adjclose', 'rsi', '12-Day EMA', '26-Day EMA', 'MACD', 'SAR', 'Upper Band', 'Middle Band', 'Lower Band', 'Slow k', 'Slow d', 'NextDayClose', 'PrevDayClose', 'NextDayTrend', 'PrevDayTrend']
+WARNING: Feature mismatch for ebay. Got 20 columns vs base 20
+ebay cols: ['open', 'low', 'volume', 'close', 'high', 'adjclose', 'rsi', '12-Day EMA', '26-Day EMA', 'MACD', 'SAR', 'Upper Band', 'Middle Band', 'Lower Band', 'Slow k', 'Slow d', 'NextDayClose', 'PrevDayClose', 'NextDayTrend', 'PrevDayTrend']
+WARNING: Feature mismatch for sbux. Got 20 columns vs base 20
+sbux cols: ['low', 'volume', 'open', 'high', 'close', 'adjclose', 'rsi', '12-Day EMA', '26-Day EMA', 'MACD', 'SAR', 'Upper Band', 'Middle Band', 'Lower Band', 'Slow k', 'Slow d', 'NextDayClose', 'PrevDayClose', 'NextDayTrend', 'PrevDayTrend']
+WARNING: Feature mismatch for jpm. Got 20 columns vs base 20
+jpm cols: ['low', 'high', 'volume', 'close', 'open', 'adjclose', 'rsi', '12-Day EMA', '26-Day EMA', 'MACD', 'SAR', 'Upper Band', 'Middle Band', 'Lower Band', 'Slow k', 'Slow d', 'NextDayClose', 'PrevDayClose', 'NextDayTrend', 'PrevDayTrend']
+WARNING: Feature mismatch for ndaq. Got 20 columns vs base 20
+ndaq cols: ['low', 'high', 'volume', 'close', 'open', 'adjclose', 'rsi', '12-Day EMA', '26-Day EMA', 'MACD', 'SAR', 'Upper Band', 'Middle Band', 'Lower Band', 'Slow k', 'Slow d', 'NextDayClose', 'PrevDayClose', 'NextDayTrend', 'PrevDayTrend']
+WARNING: Feature mismatch for schw. Got 20 columns vs base 20
+schw cols: ['low', 'open', 'close', 'volume', 'high', 'adjclose', 'rsi', '12-Day EMA', '26-Day EMA', 'MACD', 'SAR', 'Upper Band', 'Middle Band', 'Lower Band', 'Slow k', 'Slow d', 'NextDayClose', 'PrevDayClose', 'NextDayTrend', 'PrevDayTrend']
+WARNING: Feature mismatch for bio. Got 20 columns vs base 20
+bio cols: ['low', 'close', 'high', 'volume', 'open', 'adjclose', 'rsi', '12-Day EMA', '26-Day EMA', 'MACD', 'SAR', 'Upper Band', 'Middle Band', 'Lower Band', 'Slow k', 'Slow d', 'NextDayClose', 'PrevDayClose', 'NextDayTrend', 'PrevDayTrend']
+WARNING: Feature mismatch for jnj. Got 20 columns vs base 20
+jnj cols: ['open', 'low', 'volume', 'close', 'high', 'adjclose', 'rsi', '12-Day EMA', '26-Day EMA', 'MACD', 'SAR', 'Upper Band', 'Middle Band', 'Lower Band', 'Slow k', 'Slow d', 'NextDayClose', 'PrevDayClose', 'NextDayTrend', 'PrevDayTrend']
+WARNING: Feature mismatch for cvs. Got 20 columns vs base 20
+cvs cols: ['low', 'close', 'open', 'volume', 'high', 'adjclose', 'rsi', '12-Day EMA', '26-Day EMA', 'MACD', 'SAR', 'Upper Band', 'Middle Band', 'Lower Band', 'Slow k', 'Slow d', 'NextDayClose', 'PrevDayClose', 'NextDayTrend', 'PrevDayTrend']
+WARNING: Feature mismatch for nvda. Got 20 columns vs base 20
+nvda cols: ['close', 'volume', 'high', 'open', 'low', 'adjclose', 'rsi', '12-Day EMA', '26-Day EMA', 'MACD', 'SAR', 'Upper Band', 'Middle Band', 'Lower Band', 'Slow k', 'Slow d', 'NextDayClose', 'PrevDayClose', 'NextDayTrend', 'PrevDayTrend']
+WARNING: Feature mismatch for amt. Got 20 columns vs base 20
+amt cols: ['high', 'close', 'open', 'volume', 'low', 'adjclose', 'rsi', '12-Day EMA', '26-Day EMA', 'MACD', 'SAR', 'Upper Band', 'Middle Band', 'Lower Band', 'Slow k', 'Slow d', 'NextDayClose', 'PrevDayClose', 'NextDayTrend', 'PrevDayTrend']
+22
+Index(['date', 'symbol', 'low', 'volume', 'close', 'high', 'open', 'adjclose',
+       'rsi', '12-Day EMA', '26-Day EMA', 'MACD', 'SAR', 'Upper Band',
+       'Middle Band', 'Lower Band', 'Slow k', 'Slow d', 'NextDayClose',
+       'PrevDayClose', 'NextDayTrend', 'PrevDayTrend'],
+      dtype='object')
+22
+Index(['date', 'symbol', 'high', 'volume', 'open', 'close', 'low', 'adjclose',
+       'rsi', '12-Day EMA', '26-Day EMA', 'MACD', 'SAR', 'Upper Band',
+       'Middle Band', 'Lower Band', 'Slow k', 'Slow d', 'NextDayClose',
+       'PrevDayClose', 'NextDayTrend', 'PrevDayTrend'],
+      dtype='object')
+22
+Index(['date', 'symbol', 'high', 'low', 'close', 'volume', 'open', 'adjclose',
+       'rsi', '12-Day EMA', '26-Day EMA', 'MACD', 'SAR', 'Upper Band',
+       'Middle Band', 'Lower Band', 'Slow k', 'Slow d', 'NextDayClose',
+       'PrevDayClose', 'NextDayTrend', 'PrevDayTrend'],
+      dtype='object')
+22
+Index(['date', 'symbol', 'low', 'high', 'open', 'volume', 'close', 'adjclose',
+       'rsi', '12-Day EMA', '26-Day EMA', 'MACD', 'SAR', 'Upper Band',
+       'Middle Band', 'Lower Band', 'Slow k', 'Slow d', 'NextDayClose',
+       'PrevDayClose', 'NextDayTrend', 'PrevDayTrend'],
+      dtype='object')
+22
+Index(['date', 'symbol', 'open', 'low', 'volume', 'close', 'high', 'adjclose',
+       'rsi', '12-Day EMA', '26-Day EMA', 'MACD', 'SAR', 'Upper Band',
+       'Middle Band', 'Lower Band', 'Slow k', 'Slow d', 'NextDayClose',
+       'PrevDayClose', 'NextDayTrend', 'PrevDayTrend'],
+      dtype='object')
+22
+Index(['date', 'symbol', 'low', 'volume', 'open', 'high', 'close', 'adjclose',
+       'rsi', '12-Day EMA', '26-Day EMA', 'MACD', 'SAR', 'Upper Band',
+       'Middle Band', 'Lower Band', 'Slow k', 'Slow d', 'NextDayClose',
+       'PrevDayClose', 'NextDayTrend', 'PrevDayTrend'],
+      dtype='object')
+22
+Index(['date', 'symbol', 'low', 'high', 'volume', 'close', 'open', 'adjclose',
+       'rsi', '12-Day EMA', '26-Day EMA', 'MACD', 'SAR', 'Upper Band',
+       'Middle Band', 'Lower Band', 'Slow k', 'Slow d', 'NextDayClose',
+       'PrevDayClose', 'NextDayTrend', 'PrevDayTrend'],
+      dtype='object')
+22
+Index(['date', 'symbol', 'low', 'high', 'volume', 'close', 'open', 'adjclose',
+       'rsi', '12-Day EMA', '26-Day EMA', 'MACD', 'SAR', 'Upper Band',
+       'Middle Band', 'Lower Band', 'Slow k', 'Slow d', 'NextDayClose',
+       'PrevDayClose', 'NextDayTrend', 'PrevDayTrend'],
+      dtype='object')
+22
+Index(['date', 'symbol', 'low', 'open', 'close', 'volume', 'high', 'adjclose',
+       'rsi', '12-Day EMA', '26-Day EMA', 'MACD', 'SAR', 'Upper Band',
+       'Middle Band', 'Lower Band', 'Slow k', 'Slow d', 'NextDayClose',
+       'PrevDayClose', 'NextDayTrend', 'PrevDayTrend'],
+      dtype='object')
+22
+Index(['date', 'symbol', 'low', 'close', 'high', 'volume', 'open', 'adjclose',
+       'rsi', '12-Day EMA', '26-Day EMA', 'MACD', 'SAR', 'Upper Band',
+       'Middle Band', 'Lower Band', 'Slow k', 'Slow d', 'NextDayClose',
+       'PrevDayClose', 'NextDayTrend', 'PrevDayTrend'],
+      dtype='object')
+22
+Index(['date', 'symbol', 'open', 'low', 'volume', 'close', 'high', 'adjclose',
+       'rsi', '12-Day EMA', '26-Day EMA', 'MACD', 'SAR', 'Upper Band',
+       'Middle Band', 'Lower Band', 'Slow k', 'Slow d', 'NextDayClose',
+       'PrevDayClose', 'NextDayTrend', 'PrevDayTrend'],
+      dtype='object')
+22
+Index(['date', 'symbol', 'low', 'close', 'open', 'volume', 'high', 'adjclose',
+       'rsi', '12-Day EMA', '26-Day EMA', 'MACD', 'SAR', 'Upper Band',
+       'Middle Band', 'Lower Band', 'Slow k', 'Slow d', 'NextDayClose',
+       'PrevDayClose', 'NextDayTrend', 'PrevDayTrend'],
+      dtype='object')
+22
+Index(['date', 'symbol', 'close', 'volume', 'high', 'open', 'low', 'adjclose',
+       'rsi', '12-Day EMA', '26-Day EMA', 'MACD', 'SAR', 'Upper Band',
+       'Middle Band', 'Lower Band', 'Slow k', 'Slow d', 'NextDayClose',
+       'PrevDayClose', 'NextDayTrend', 'PrevDayTrend'],
+      dtype='object')
+22
+Index(['date', 'symbol', 'high', 'close', 'open', 'volume', 'low', 'adjclose',
+       'rsi', '12-Day EMA', '26-Day EMA', 'MACD', 'SAR', 'Upper Band',
+       'Middle Band', 'Lower Band', 'Slow k', 'Slow d', 'NextDayClose',
+       'PrevDayClose', 'NextDayTrend', 'PrevDayTrend'],
+      dtype='object')
+2022-01-17 00:00:00
+2022-07-04 00:00:00
+2022-06-20
+close 3187
+close 3187
+close 3187
+close 3202
+close 3202
+close 3202
+close 3216
+close 3216
+close 3216
+close 3221
+close 3221
+close 3221
+close 3149
+close 3149
+3154
+en date        symbol
+2010-06-29  atvi      0
+2010-06-30  atvi      1
+2010-07-01  atvi      1
+2010-07-02  atvi      0
+2010-07-06  atvi      1
+                     ..
+2023-02-17  atvi      0
+2023-02-21  atvi      1
+2023-02-22  atvi      0
+2023-02-23  atvi      0
+2023-02-24  atvi      0
+Name: label, Length: 3187, dtype: int32
+DEBUG: allLabels shape=(3154,), unique=[1 0]
+3154
+en date        symbol
+2010-06-29  atvi      0
+2010-06-30  atvi      1
+2010-07-01  atvi      1
+2010-07-02  atvi      0
+2010-07-06  atvi      1
+                     ..
+2023-02-17  atvi      0
+2023-02-21  atvi      1
+2023-02-22  atvi      0
+2023-02-23  atvi      0
+2023-02-24  atvi      0
+Name: label, Length: 3187, dtype: int32
+DEBUG: allLabels shape=(3154,), unique=[1 0]
+3154
+3154
+en date        symbol
+2010-06-29  goog      0
+2010-06-30  goog      0
+2010-07-01  goog      0
+2010-07-02  goog      0
+2010-07-06  goog      1
+                     ..
+2023-02-17  goog      0
+2023-02-21  goog      0
+2023-02-22  goog      0
+2023-02-23  goog      0
+2023-02-24  goog      0
+Name: label, Length: 3187, dtype: int32
+DEBUG: allLabels shape=(3154,), unique=[1 0]
+3154
+en date        symbol
+2010-06-29  goog      0
+2010-06-30  goog      0
+2010-07-01  goog      0
+2010-07-02  goog      0
+2010-07-06  goog      1
+                     ..
+2023-02-17  goog      0
+2023-02-21  goog      0
+2023-02-22  goog      0
+2023-02-23  goog      0
+2023-02-24  goog      0
+Name: label, Length: 3187, dtype: int32
+DEBUG: allLabels shape=(3154,), unique=[1 0]
+3154
+3154
+en date        symbol
+2010-06-29  nflx      0
+2010-06-30  nflx      1
+2010-07-01  nflx      0
+2010-07-02  nflx      1
+2010-07-06  nflx      1
+                     ..
+2023-02-17  nflx      0
+2023-02-21  nflx      0
+2023-02-22  nflx      0
+2023-02-23  nflx      0
+2023-02-24  nflx      0
+Name: label, Length: 3187, dtype: int32
+DEBUG: allLabels shape=(3154,), unique=[0 1]
+3154
+en date        symbol
+2010-06-29  nflx      0
+2010-06-30  nflx      1
+2010-07-01  nflx      0
+2010-07-02  nflx      1
+2010-07-06  nflx      1
+                     ..
+2023-02-17  nflx      0
+2023-02-21  nflx      0
+2023-02-22  nflx      0
+2023-02-23  nflx      0
+2023-02-24  nflx      0
+Name: label, Length: 3187, dtype: int32
+DEBUG: allLabels shape=(3154,), unique=[0 1]
+3154
+3169
+en date        symbol
+2010-06-29  amzn      1
+2010-06-30  amzn      1
+2010-07-01  amzn      0
+2010-07-02  amzn      1
+2010-07-06  amzn      1
+                     ..
+2023-03-13  amzn      1
+2023-03-14  amzn      1
+2023-03-15  amzn      1
+2023-03-16  amzn      0
+2023-03-17  amzn      0
+Name: label, Length: 3202, dtype: int32
+DEBUG: allLabels shape=(3169,), unique=[1 0]
+3169
+en date        symbol
+2010-06-29  amzn      1
+2010-06-30  amzn      1
+2010-07-01  amzn      0
+2010-07-02  amzn      1
+2010-07-06  amzn      1
+                     ..
+2023-03-13  amzn      1
+2023-03-14  amzn      1
+2023-03-15  amzn      1
+2023-03-16  amzn      0
+2023-03-17  amzn      0
+Name: label, Length: 3202, dtype: int32
+DEBUG: allLabels shape=(3169,), unique=[1 0]
+3169
+3169
+en date        symbol
+2010-06-29  ebay      0
+2010-06-30  ebay      1
+2010-07-01  ebay      0
+2010-07-02  ebay      1
+2010-07-06  ebay      1
+                     ..
+2023-03-13  ebay      1
+2023-03-14  ebay      0
+2023-03-15  ebay      1
+2023-03-16  ebay      1
+2023-03-17  ebay      0
+Name: label, Length: 3202, dtype: int32
+DEBUG: allLabels shape=(3169,), unique=[1 0]
+3169
+en date        symbol
+2010-06-29  ebay      0
+2010-06-30  ebay      1
+2010-07-01  ebay      0
+2010-07-02  ebay      1
+2010-07-06  ebay      1
+                     ..
+2023-03-13  ebay      1
+2023-03-14  ebay      0
+2023-03-15  ebay      1
+2023-03-16  ebay      1
+2023-03-17  ebay      0
+Name: label, Length: 3202, dtype: int32
+DEBUG: allLabels shape=(3169,), unique=[1 0]
+3169
+3169
+en date        symbol
+2010-06-29  sbux      0
+2010-06-30  sbux      1
+2010-07-01  sbux      0
+2010-07-02  sbux      0
+2010-07-06  sbux      1
+                     ..
+2023-03-13  sbux      1
+2023-03-14  sbux      0
+2023-03-15  sbux      1
+2023-03-16  sbux      0
+2023-03-17  sbux      0
+Name: label, Length: 3202, dtype: int32
+DEBUG: allLabels shape=(3169,), unique=[1 0]
+3169
+en date        symbol
+2010-06-29  sbux      0
+2010-06-30  sbux      1
+2010-07-01  sbux      0
+2010-07-02  sbux      0
+2010-07-06  sbux      1
+                     ..
+2023-03-13  sbux      1
+2023-03-14  sbux      0
+2023-03-15  sbux      1
+2023-03-16  sbux      0
+2023-03-17  sbux      0
+Name: label, Length: 3202, dtype: int32
+DEBUG: allLabels shape=(3169,), unique=[1 0]
+3169
+3183
+en date        symbol
+2010-06-29  jpm       0
+2010-06-30  jpm       0
+2010-07-01  jpm       0
+2010-07-02  jpm       1
+2010-07-06  jpm       1
+                     ..
+2023-03-31  jpm       0
+2023-04-03  jpm       0
+2023-04-04  jpm       0
+2023-04-05  jpm       0
+2023-04-06  jpm       0
+Name: label, Length: 3216, dtype: int32
+DEBUG: allLabels shape=(3183,), unique=[0 1]
+3183
+en date        symbol
+2010-06-29  jpm       0
+2010-06-30  jpm       0
+2010-07-01  jpm       0
+2010-07-02  jpm       1
+2010-07-06  jpm       1
+                     ..
+2023-03-31  jpm       0
+2023-04-03  jpm       0
+2023-04-04  jpm       0
+2023-04-05  jpm       0
+2023-04-06  jpm       0
+Name: label, Length: 3216, dtype: int32
+DEBUG: allLabels shape=(3183,), unique=[0 1]
+3183
+3183
+en date        symbol
+2010-06-29  ndaq      0
+2010-06-30  ndaq      0
+2010-07-01  ndaq      0
+2010-07-02  ndaq      1
+2010-07-06  ndaq      1
+                     ..
+2023-03-31  ndaq      0
+2023-04-03  ndaq      1
+2023-04-04  ndaq      0
+2023-04-05  ndaq      1
+2023-04-06  ndaq      0
+Name: label, Length: 3216, dtype: int32
+DEBUG: allLabels shape=(3183,), unique=[0 1]
+3183
+en date        symbol
+2010-06-29  ndaq      0
+2010-06-30  ndaq      0
+2010-07-01  ndaq      0
+2010-07-02  ndaq      1
+2010-07-06  ndaq      1
+                     ..
+2023-03-31  ndaq      0
+2023-04-03  ndaq      1
+2023-04-04  ndaq      0
+2023-04-05  ndaq      1
+2023-04-06  ndaq      0
+Name: label, Length: 3216, dtype: int32
+DEBUG: allLabels shape=(3183,), unique=[0 1]
+3183
+3183
+en date        symbol
+2010-06-29  schw      0
+2010-06-30  schw      0
+2010-07-01  schw      0
+2010-07-02  schw      1
+2010-07-06  schw      1
+                     ..
+2023-03-31  schw      0
+2023-04-03  schw      0
+2023-04-04  schw      0
+2023-04-05  schw      1
+2023-04-06  schw      0
+Name: label, Length: 3216, dtype: int32
+DEBUG: allLabels shape=(3183,), unique=[1 0]
+3183
+en date        symbol
+2010-06-29  schw      0
+2010-06-30  schw      0
+2010-07-01  schw      0
+2010-07-02  schw      1
+2010-07-06  schw      1
+                     ..
+2023-03-31  schw      0
+2023-04-03  schw      0
+2023-04-04  schw      0
+2023-04-05  schw      1
+2023-04-06  schw      0
+Name: label, Length: 3216, dtype: int32
+DEBUG: allLabels shape=(3183,), unique=[1 0]
+3183
+3188
+en date        symbol
+2010-06-29  bio       0
+2010-06-30  bio       0
+2010-07-01  bio       1
+2010-07-02  bio       1
+2010-07-06  bio       1
+                     ..
+2023-04-10  bio       1
+2023-04-11  bio       1
+2023-04-12  bio       1
+2023-04-13  bio       0
+2023-04-14  bio       0
+Name: label, Length: 3221, dtype: int32
+DEBUG: allLabels shape=(3188,), unique=[1 0]
+3188
+en date        symbol
+2010-06-29  bio       0
+2010-06-30  bio       0
+2010-07-01  bio       1
+2010-07-02  bio       1
+2010-07-06  bio       1
+                     ..
+2023-04-10  bio       1
+2023-04-11  bio       1
+2023-04-12  bio       1
+2023-04-13  bio       0
+2023-04-14  bio       0
+Name: label, Length: 3221, dtype: int32
+DEBUG: allLabels shape=(3188,), unique=[1 0]
+3188
+3188
+en date        symbol
+2010-06-29  jnj       0
+2010-06-30  jnj       1
+2010-07-01  jnj       1
+2010-07-02  jnj       0
+2010-07-06  jnj       1
+                     ..
+2023-04-10  jnj       0
+2023-04-11  jnj       0
+2023-04-12  jnj       1
+2023-04-13  jnj       0
+2023-04-14  jnj       0
+Name: label, Length: 3221, dtype: int32
+DEBUG: allLabels shape=(3188,), unique=[1 0]
+3188
+en date        symbol
+2010-06-29  jnj       0
+2010-06-30  jnj       1
+2010-07-01  jnj       1
+2010-07-02  jnj       0
+2010-07-06  jnj       1
+                     ..
+2023-04-10  jnj       0
+2023-04-11  jnj       0
+2023-04-12  jnj       1
+2023-04-13  jnj       0
+2023-04-14  jnj       0
+Name: label, Length: 3221, dtype: int32
+DEBUG: allLabels shape=(3188,), unique=[1 0]
+3188
+3188
+en date        symbol
+2010-06-29  cvs       0
+2010-06-30  cvs       0
+2010-07-01  cvs       0
+2010-07-02  cvs       0
+2010-07-06  cvs       1
+                     ..
+2023-04-10  cvs       1
+2023-04-11  cvs       0
+2023-04-12  cvs       1
+2023-04-13  cvs       0
+2023-04-14  cvs       0
+Name: label, Length: 3221, dtype: int32
+DEBUG: allLabels shape=(3188,), unique=[1 0]
+3188
+en date        symbol
+2010-06-29  cvs       0
+2010-06-30  cvs       0
+2010-07-01  cvs       0
+2010-07-02  cvs       0
+2010-07-06  cvs       1
+                     ..
+2023-04-10  cvs       1
+2023-04-11  cvs       0
+2023-04-12  cvs       1
+2023-04-13  cvs       0
+2023-04-14  cvs       0
+Name: label, Length: 3221, dtype: int32
+DEBUG: allLabels shape=(3188,), unique=[1 0]
+3188
+3116
+en date        symbol
+2010-06-29  nvda      0
+2010-06-30  nvda      1
+2010-07-01  nvda      0
+2010-07-02  nvda      0
+2010-07-06  nvda      1
+                     ..
+2022-12-22  nvda      0
+2022-12-23  nvda      0
+2022-12-27  nvda      0
+2022-12-28  nvda      1
+2022-12-29  nvda      0
+Name: label, Length: 3149, dtype: int32
+DEBUG: allLabels shape=(3116,), unique=[1 0]
+3116
+en date        symbol
+2010-06-29  nvda      0
+2010-06-30  nvda      1
+2010-07-01  nvda      0
+2010-07-02  nvda      0
+2010-07-06  nvda      1
+                     ..
+2022-12-22  nvda      0
+2022-12-23  nvda      0
+2022-12-27  nvda      0
+2022-12-28  nvda      1
+2022-12-29  nvda      0
+Name: label, Length: 3149, dtype: int32
+DEBUG: allLabels shape=(3116,), unique=[1 0]
+3116
+3116
+en date        symbol
+2010-06-29  amt       0
+2010-06-30  amt       0
+2010-07-01  amt       0
+2010-07-02  amt       1
+2010-07-06  amt       1
+                     ..
+2022-12-22  amt       1
+2022-12-23  amt       0
+2022-12-27  amt       0
+2022-12-28  amt       1
+2022-12-29  amt       0
+Name: label, Length: 3149, dtype: int32
+DEBUG: allLabels shape=(3116,), unique=[1 0]
+3116
+en date        symbol
+2010-06-29  amt       0
+2010-06-30  amt       0
+2010-07-01  amt       0
+2010-07-02  amt       1
+2010-07-06  amt       1
+                     ..
+2022-12-22  amt       1
+2022-12-23  amt       0
+2022-12-27  amt       0
+2022-12-28  amt       1
+2022-12-29  amt       0
+Name: label, Length: 3149, dtype: int32
+DEBUG: allLabels shape=(3116,), unique=[1 0]
+3116
+
+================================================================================
+PHASE 1: INITIAL PRE-TRAINING
+================================================================================
+Trend: DOWNTREND
+Phase 1 training: 2010-06-29 ~ 2021-09-30
+Phase 2 testing:  2022-01-01 ~ 2022-09-20
+Phase 1 BULK training, joint model for ['atvi', 'goog', 'nflx', 'amzn', 'ebay', 'sbux', 'jpm', 'ndaq', 'schw', 'bio', 'jnj', 'cvs', 'nvda', 'amt']
+train 2021-09-30
+train 2021-09-30
+testData[current_ticker]:            date symbol       low  ...    Slow k    Slow d  PrevDayClose
+0    2010-08-16   atvi -1.116409  ... -1.181640 -1.454330     -1.119141
+1    2010-08-17   atvi -1.114095  ... -0.728645 -1.193780     -1.118760
+2    2010-08-18   atvi -1.114095  ... -0.271490 -0.790073     -1.117618
+3    2010-08-19   atvi -1.112167  ...  0.186505 -0.294724     -1.114192
+4    2010-08-20   atvi -1.111010  ...  0.541439  0.165122     -1.113812
+...         ...    ...       ...  ...       ...       ...           ...
+3149 2023-02-17   atvi  1.430014  ...  1.362462  1.609695      1.417524
+3150 2023-02-21   atvi  1.398005  ...  0.816409  1.325937      1.419808
+3151 2023-02-22   atvi  1.436570  ...  0.486729  0.964965      1.398111
+3152 2023-02-23   atvi  1.422687  ...  0.130465  0.518909      1.402679
+3153 2023-02-24   atvi  1.416131  ...  0.090158  0.255963      1.400775
+
+[3154 rows x 19 columns]
+upperBound:            date symbol       low  ...    Slow k    Slow d  PrevDayClose
+0    2010-08-16   atvi -1.116409  ... -1.181640 -1.454330     -1.119141
+1    2010-08-17   atvi -1.114095  ... -0.728645 -1.193780     -1.118760
+2    2010-08-18   atvi -1.114095  ... -0.271490 -0.790073     -1.117618
+3    2010-08-19   atvi -1.112167  ...  0.186505 -0.294724     -1.114192
+4    2010-08-20   atvi -1.111010  ...  0.541439  0.165122     -1.113812
+...         ...    ...       ...  ...       ...       ...           ...
+2797 2021-09-24   atvi  1.325118  ... -1.088082 -1.662915      1.309419
+2798 2021-09-27   atvi  1.308921  ... -0.296865 -1.119822      1.331877
+2799 2021-09-28   atvi  1.346329  ...  0.457987 -0.335756      1.325026
+2800 2021-09-29   atvi  1.417288  ...  0.854957  0.367740      1.372607
+2801 2021-09-30   atvi  1.436570  ...  0.933998  0.813385      1.412575
+
+[2802 rows x 19 columns]
+startingDay: False
+sliceFrom: 0
+train_cutoff_date: 2021-12-31
+upperBound (after cutoff): 2801
+<class 'str'>
+0.9663639186667573
+1
+3154
+0
+0
+train id 1
+sssss
+2801
+Final X_train shape: (2722, 40, 17)
+Final y_train shape: (2722,)
+X_train_full shape: (2761, 17)
+train 2021-09-30
+train 2021-09-30
+testData[current_ticker]:            date symbol      high  ...    Slow k    Slow d  PrevDayClose
+0    2010-08-16   goog -1.031099  ... -1.212642 -1.230552     -1.030927
+1    2010-08-17   goog -1.027334  ... -0.991732 -1.327802     -1.031525
+2    2010-08-18   goog -1.030319  ... -1.054380 -1.182040     -1.027643
+3    2010-08-19   goog -1.036835  ... -1.282166 -1.207244     -1.034234
+4    2010-08-20   goog -1.045347  ... -1.995411 -1.571108     -1.045400
+...         ...    ...       ...  ...       ...       ...           ...
+3149 2023-02-17   goog  1.583637  ... -0.212901 -0.633479      1.614226
+3150 2023-02-21   goog  1.510561  ... -0.936212 -0.570864      1.576603
+3151 2023-02-22   goog  1.477544  ... -1.548192 -0.978498      1.496300
+3152 2023-02-23   goog  1.470346  ... -1.858578 -1.575105      1.488397
+3153 2023-02-24   goog  1.407754  ... -1.776316 -1.879668      1.465317
+
+[3154 rows x 19 columns]
+upperBound:            date symbol      high  ...    Slow k    Slow d  PrevDayClose
+0    2010-08-16   goog -1.031099  ... -1.212642 -1.230552     -1.030927
+1    2010-08-17   goog -1.027334  ... -0.991732 -1.327802     -1.031525
+2    2010-08-18   goog -1.030319  ... -1.054380 -1.182040     -1.027643
+3    2010-08-19   goog -1.036835  ... -1.282166 -1.207244     -1.034234
+4    2010-08-20   goog -1.045347  ... -1.995411 -1.571108     -1.045400
+...         ...    ...       ...  ...       ...       ...           ...
+2797 2021-09-24   goog  3.059345  ...  0.530126 -0.249202      3.070003
+2798 2021-09-27   goog  3.046717  ...  0.756465  0.348535      3.095501
+2799 2021-09-28   goog  2.956162  ... -0.026728  0.456093      3.059712
+2800 2021-09-29   goog  2.887061  ... -1.238656 -0.185143      2.891613
+2801 2021-09-30   goog  2.830462  ... -2.056366 -1.204878      2.839037
+
+[2802 rows x 19 columns]
+startingDay: False
+sliceFrom: 0
+train_cutoff_date: 2021-12-31
+upperBound (after cutoff): 2801
+<class 'str'>
+-1.0578355058546713
+1
+3154
+0
+0
+train id 1
+sssss
+2801
+Final X_train shape: (2722, 40, 17)
+Final y_train shape: (2722,)
+X_train_full shape: (2761, 17)
+train 2021-09-30
+train 2021-09-30
+testData[current_ticker]:            date symbol      high  ...    Slow k    Slow d  PrevDayClose
+0    2010-08-16   nflx -0.922256  ...  1.626745  1.719236     -0.924366
+1    2010-08-17   nflx -0.919937  ...  1.125929  1.550835     -0.920475
+2    2010-08-18   nflx -0.928248  ...  0.061250  1.014001     -0.923809
+3    2010-08-19   nflx -0.928542  ... -0.874513  0.112203     -0.929512
+4    2010-08-20   nflx -0.927776  ... -1.175486 -0.717543     -0.927520
+...         ...    ...       ...  ...       ...       ...           ...
+3149 2023-02-17   nflx  0.859874  ... -0.597650 -0.312866      0.897762
+3150 2023-02-21   nflx  0.833518  ... -1.316842 -0.775833      0.882661
+3151 2023-02-22   nflx  0.821503  ... -1.666175 -1.291490      0.825221
+3152 2023-02-23   nflx  0.763975  ... -1.747195 -1.705944      0.810833
+3153 2023-02-24   nflx  0.711047  ... -1.690536 -1.840674      0.749165
+
+[3154 rows x 19 columns]
+upperBound:            date symbol      high  ...    Slow k    Slow d  PrevDayClose
+0    2010-08-16   nflx -0.922256  ...  1.626745  1.719236     -0.924366
+1    2010-08-17   nflx -0.919937  ...  1.125929  1.550835     -0.920475
+2    2010-08-18   nflx -0.928248  ...  0.061250  1.014001     -0.923809
+3    2010-08-19   nflx -0.928542  ... -0.874513  0.112203     -0.929512
+4    2010-08-20   nflx -0.927776  ... -1.175486 -0.717543     -0.927520
+...         ...    ...       ...  ...       ...       ...           ...
+2797 2021-09-24   nflx  2.180262  ...  1.040385  0.349500      2.229698
+2798 2021-09-27   nflx  2.183509  ...  0.984969  0.835212      2.224920
+2799 2021-09-28   nflx  2.215764  ...  0.320266  0.845159      2.226293
+2800 2021-09-29   nflx  2.271723  ...  0.178612  0.534457      2.178024
+2801 2021-09-30   nflx  2.321079  ...  0.201468  0.251976      2.261548
+
+[2802 rows x 19 columns]
+startingDay: False
+sliceFrom: 0
+train_cutoff_date: 2021-12-31
+upperBound (after cutoff): 2801
+<class 'str'>
+0.9928090359839924
+1
+3154
+0
+0
+train id 1
+sssss
+2801
+Final X_train shape: (2722, 40, 17)
+Final y_train shape: (2722,)
+X_train_full shape: (2761, 17)
+train 2021-09-30
+train 2021-09-30
+testData[current_ticker]:            date symbol       low  ...    Slow k    Slow d  PrevDayClose
+0    2010-08-16   amzn -0.939230  ... -0.818812 -0.775154     -0.938893
+1    2010-08-17   amzn -0.935602  ... -0.321554 -0.852546     -0.937572
+2    2010-08-18   amzn -0.934179  ...  0.579467 -0.204415     -0.934900
+3    2010-08-19   amzn -0.935573  ...  0.776881  0.373970     -0.934144
+4    2010-08-20   amzn -0.936347  ...  0.467855  0.660104     -0.936135
+...         ...    ...       ...  ...       ...       ...           ...
+3164 2023-03-13   amzn  0.647094  ... -1.425486 -1.300464      0.679064
+3165 2023-03-14   amzn  0.735924  ... -0.329788 -1.134500      0.711617
+3166 2023-03-15   amzn  0.742891  ...  0.831760 -0.335850      0.758530
+3167 2023-03-16   amzn  0.792047  ...  1.357735  0.672973      0.783806
+3168 2023-03-17   amzn  0.827754  ...  1.321984  1.271685      0.857336
+
+[3169 rows x 19 columns]
+upperBound:            date symbol       low  ...    Slow k    Slow d  PrevDayClose
+0    2010-08-16   amzn -0.939230  ... -0.818812 -0.775154     -0.938893
+1    2010-08-17   amzn -0.935602  ... -0.321554 -0.852546     -0.937572
+2    2010-08-18   amzn -0.934179  ...  0.579467 -0.204415     -0.934900
+3    2010-08-19   amzn -0.935573  ...  0.776881  0.373970     -0.934144
+4    2010-08-20   amzn -0.936347  ...  0.467855  0.660104     -0.936135
+...         ...    ...       ...  ...       ...       ...           ...
+2797 2021-09-24   amzn  2.225328  ...  0.328294 -0.541370      2.212280
+2798 2021-09-27   amzn  2.173279  ...  0.820002  0.161381      2.221395
+2799 2021-09-28   amzn  2.125370  ...  0.297219  0.522843      2.202514
+2800 2021-09-29   amzn  2.132889  ... -0.893572  0.079957      2.116499
+2801 2021-09-30   amzn  2.109781  ... -1.811556 -0.873894      2.102291
+
+[2802 rows x 19 columns]
+startingDay: False
+sliceFrom: 0
+train_cutoff_date: 2021-12-31
+upperBound (after cutoff): 2801
+<class 'str'>
+-1.059214358063888
+1
+3169
+0
+0
+train id 1
+sssss
+2801
+Final X_train shape: (2722, 40, 17)
+Final y_train shape: (2722,)
+X_train_full shape: (2761, 17)
+train 2021-09-30
+train 2021-09-30
+testData[current_ticker]:            date symbol      open  ...    Slow k    Slow d  PrevDayClose
+0    2010-08-16   ebay -1.446340  ... -0.377543 -0.560532     -1.446160
+1    2010-08-17   ebay -1.428995  ...  0.202731 -0.379127     -1.430763
+2    2010-08-18   ebay -1.420602  ...  1.181960  0.363208     -1.422365
+3    2010-08-19   ebay -1.415846  ...  1.572997  1.066432     -1.411447
+4    2010-08-20   ebay -1.404655  ...  1.678382  1.598445     -1.400529
+...         ...    ...       ...  ...       ...       ...           ...
+3164 2023-03-13   ebay  0.719858  ... -2.019881 -1.861041      0.748266
+3165 2023-03-14   ebay  0.730494  ... -1.834192 -1.950436      0.685076
+3166 2023-03-15   ebay  0.644745  ... -1.724608 -2.011166      0.689732
+3167 2023-03-16   ebay  0.630785  ... -1.090907 -1.676245      0.666452
+3168 2023-03-17   ebay  0.688616  ...  0.045204 -0.998671      0.709022
+
+[3169 rows x 19 columns]
+upperBound:            date symbol      open  ...    Slow k    Slow d  PrevDayClose
+0    2010-08-16   ebay -1.446340  ... -0.377543 -0.560532     -1.446160
+1    2010-08-17   ebay -1.428995  ...  0.202731 -0.379127     -1.430763
+2    2010-08-18   ebay -1.420602  ...  1.181960  0.363208     -1.422365
+3    2010-08-19   ebay -1.415846  ...  1.572997  1.066432     -1.411447
+4    2010-08-20   ebay -1.404655  ...  1.678382  1.598445     -1.400529
+...         ...    ...       ...  ...       ...       ...           ...
+2797 2021-09-24   ebay  2.801104  ...  0.300422 -0.040787      2.841510
+2798 2021-09-27   ebay  2.787810  ...  0.463486  0.237366      2.806922
+2799 2021-09-28   ebay  2.794457  ... -0.205557  0.201404      2.852152
+2800 2021-09-29   ebay  2.707378  ... -0.970466 -0.256786      2.691850
+2801 2021-09-30   ebay  2.624287  ... -1.886911 -1.104170      2.606045
+
+[2802 rows x 19 columns]
+startingDay: False
+sliceFrom: 0
+train_cutoff_date: 2021-12-31
+upperBound (after cutoff): 2801
+<class 'str'>
+-1.0317337508095967
+1
+3169
+0
+0
+train id 1
+sssss
+2801
+Final X_train shape: (2722, 40, 17)
+Final y_train shape: (2722,)
+X_train_full shape: (2761, 17)
+train 2021-09-30
+train 2021-09-30
+testData[current_ticker]:            date symbol       low  ...    Slow k    Slow d  PrevDayClose
+0    2010-08-16   sbux -1.522872  ... -1.950661 -1.642597     -1.522344
+1    2010-08-17   sbux -1.519780  ... -1.474486 -1.869784     -1.525410
+2    2010-08-18   sbux -1.520326  ... -0.509746 -1.421798     -1.516753
+3    2010-08-19   sbux -1.519417  ... -0.171349 -0.778763     -1.513146
+4    2010-08-20   sbux -1.521235  ... -0.377450 -0.382300     -1.521442
+...         ...    ...       ...  ...       ...       ...           ...
+3164 2023-03-13   sbux  1.624293  ... -1.994932 -1.740373      1.629707
+3165 2023-03-14   sbux  1.627930  ... -1.754326 -1.970438      1.618886
+3166 2023-03-15   sbux  1.584651  ... -1.312623 -1.829086      1.632593
+3167 2023-03-16   sbux  1.648296  ... -0.366296 -1.240505      1.628264
+3168 2023-03-17   sbux  1.611927  ... -0.154538 -0.662349      1.667582
+
+[3169 rows x 19 columns]
+upperBound:            date symbol       low  ...    Slow k    Slow d  PrevDayClose
+0    2010-08-16   sbux -1.522872  ... -1.950661 -1.642597     -1.522344
+1    2010-08-17   sbux -1.519780  ... -1.474486 -1.869784     -1.525410
+2    2010-08-18   sbux -1.520326  ... -0.509746 -1.421798     -1.516753
+3    2010-08-19   sbux -1.519417  ... -0.171349 -0.778763     -1.513146
+4    2010-08-20   sbux -1.521235  ... -0.377450 -0.382300     -1.521442
+...         ...    ...       ...  ...       ...       ...           ...
+2797 2021-09-24   sbux  2.184007  ...  0.741381 -0.077592      2.162113
+2798 2021-09-27   sbux  2.153094  ...  0.836886  0.566523      2.161031
+2799 2021-09-28   sbux  2.086539  ... -0.077149  0.542750      2.145520
+2800 2021-09-29   sbux  2.104359  ... -0.814653 -0.019593      2.074461
+2801 2021-09-30   sbux  2.058535  ... -1.655620 -0.920373      2.091053
+
+[2802 rows x 19 columns]
+startingDay: False
+sliceFrom: 0
+train_cutoff_date: 2021-12-31
+upperBound (after cutoff): 2801
+<class 'str'>
+-1.0401560351087773
+1
+3169
+0
+0
+train id 1
+sssss
+2801
+Final X_train shape: (2722, 40, 17)
+Final y_train shape: (2722,)
+X_train_full shape: (2761, 17)
+train 2021-09-30
+train 2021-09-30
+testData[current_ticker]:            date symbol       low  ...    Slow k    Slow d  PrevDayClose
+0    2010-08-16    jpm -1.154281  ... -1.613622 -1.961394     -1.159565
+1    2010-08-17    jpm -1.150953  ... -1.602200 -1.830489     -1.154334
+2    2010-08-18    jpm -1.151230  ... -0.785577 -1.443597     -1.160115
+3    2010-08-19    jpm -1.162046  ... -0.958387 -1.207271     -1.148828
+4    2010-08-20    jpm -1.167315  ... -0.860881 -0.939896     -1.171403
+...         ...    ...       ...  ...       ...       ...           ...
+3178 2023-03-31    jpm  1.385218  ...  1.352969  1.159819      1.352600
+3179 2023-04-03    jpm  1.400748  ...  1.102917  1.262532      1.395548
+3180 2023-04-04    jpm  1.345282  ...  0.372762  1.019821      1.391419
+3181 2023-04-05    jpm  1.318936  ... -0.652129  0.296635      1.343515
+3182 2023-04-06    jpm  1.330029  ... -1.270369 -0.559347      1.321215
+
+[3183 rows x 19 columns]
+upperBound:            date symbol       low  ...    Slow k    Slow d  PrevDayClose
+0    2010-08-16    jpm -1.154281  ... -1.613622 -1.961394     -1.159565
+1    2010-08-17    jpm -1.150953  ... -1.602200 -1.830489     -1.154334
+2    2010-08-18    jpm -1.151230  ... -0.785577 -1.443597     -1.160115
+3    2010-08-19    jpm -1.162046  ... -0.958387 -1.207271     -1.148828
+4    2010-08-20    jpm -1.167315  ... -0.860881 -0.939896     -1.171403
+...         ...    ...       ...  ...       ...       ...           ...
+2797 2021-09-24    jpm  2.271838  ...  1.083852  0.123850      2.245417
+2798 2021-09-27    jpm  2.376945  ...  1.687339  1.041718      2.296623
+2799 2021-09-28    jpm  2.406064  ...  1.445776  1.520552      2.405094
+2800 2021-09-29    jpm  2.388870  ...  1.114677  1.531669      2.380317
+2801 2021-09-30    jpm  2.326471  ...  0.262629  1.017814      2.376738
+
+[2802 rows x 19 columns]
+startingDay: False
+sliceFrom: 0
+train_cutoff_date: 2021-12-31
+upperBound (after cutoff): 2801
+<class 'str'>
+-1.012516131662392
+1
+3183
+0
+0
+train id 1
+sssss
+2801
+Final X_train shape: (2722, 40, 17)
+Final y_train shape: (2722,)
+X_train_full shape: (2761, 17)
+train 2021-09-30
+train 2021-09-30
+testData[current_ticker]:            date symbol       low  ...    Slow k    Slow d  PrevDayClose
+0    2010-08-16   ndaq -1.096482  ... -0.244791 -0.604468     -1.098466
+1    2010-08-17   ndaq -1.088633  ...  0.099009 -0.382236     -1.093793
+2    2010-08-18   ndaq -1.092894  ...  0.498114  0.127254     -1.094238
+3    2010-08-19   ndaq -1.098948  ... -0.280901  0.114223     -1.093793
+4    2010-08-20   ndaq -1.106573  ... -0.990368 -0.278897     -1.103806
+...         ...    ...       ...  ...       ...       ...           ...
+3178 2023-03-31   ndaq  2.094776  ...  1.220534  0.681892      2.064372
+3179 2023-04-03   ndaq  2.094776  ...  1.090824  1.006188      2.107092
+3180 2023-04-04   ndaq  2.108904  ...  1.252870  1.286320      2.089070
+3181 2023-04-05   ndaq  2.112940  ...  0.706731  1.100905      2.109095
+3182 2023-04-06   ndaq  2.117649  ...  0.708480  0.962930      2.099750
+
+[3183 rows x 19 columns]
+upperBound:            date symbol       low  ...    Slow k    Slow d  PrevDayClose
+0    2010-08-16   ndaq -1.096482  ... -0.244791 -0.604468     -1.098466
+1    2010-08-17   ndaq -1.088633  ...  0.099009 -0.382236     -1.093793
+2    2010-08-18   ndaq -1.092894  ...  0.498114  0.127254     -1.094238
+3    2010-08-19   ndaq -1.098948  ... -0.280901  0.114223     -1.093793
+4    2010-08-20   ndaq -1.106573  ... -0.990368 -0.278897     -1.103806
+...         ...    ...       ...  ...       ...       ...           ...
+2797 2021-09-24   ndaq  2.819094  ...  1.199517  0.476849      2.809525
+2798 2021-09-27   ndaq  2.822009  ...  1.223683  1.034647      2.836225
+2799 2021-09-28   ndaq  2.706746  ...  0.348178  1.000207      2.813975
+2800 2021-09-29   ndaq  2.741280  ... -0.138197  0.517471      2.706730
+2801 2021-09-30   ndaq  2.786129  ... -0.556738 -0.125023      2.774147
+
+[2802 rows x 19 columns]
+startingDay: False
+sliceFrom: 0
+train_cutoff_date: 2021-12-31
+upperBound (after cutoff): 2801
+<class 'str'>
+-1.0569684748438304
+1
+3183
+0
+0
+train id 1
+sssss
+2801
+Final X_train shape: (2722, 40, 17)
+Final y_train shape: (2722,)
+X_train_full shape: (2761, 17)
+train 2021-09-30
+train 2021-09-30
+testData[current_ticker]:            date symbol       low  ...    Slow k    Slow d  PrevDayClose
+0    2010-08-16   schw -1.165821  ... -1.542196 -1.468627     -1.158339
+1    2010-08-17   schw -1.168218  ... -1.570652 -1.698791     -1.174353
+2    2010-08-18   schw -1.162226  ... -1.348717 -1.615418     -1.164271
+3    2010-08-19   schw -1.177206  ... -1.417289 -1.570202     -1.168422
+4    2010-08-20   schw -1.183198  ... -1.321584 -1.480042     -1.189181
+...         ...    ...       ...  ...       ...       ...           ...
+3178 2023-03-31   schw  1.025470  ... -0.320934 -0.322778      1.092496
+3179 2023-04-03   schw  1.072208  ... -1.033706 -0.617590      1.087158
+3180 2023-04-04   schw  0.973339  ... -1.443701 -1.013347      1.039117
+3181 2023-04-05   schw  0.881661  ... -1.806533 -1.551120      0.945999
+3182 2023-04-06   schw  0.894244  ... -1.795086 -1.826732      0.878978
+
+[3183 rows x 19 columns]
+upperBound:            date symbol       low  ...    Slow k    Slow d  PrevDayClose
+0    2010-08-16   schw -1.165821  ... -1.542196 -1.468627     -1.158339
+1    2010-08-17   schw -1.168218  ... -1.570652 -1.698791     -1.174353
+2    2010-08-18   schw -1.162226  ... -1.348717 -1.615418     -1.164271
+3    2010-08-19   schw -1.177206  ... -1.417289 -1.570202     -1.168422
+4    2010-08-20   schw -1.183198  ... -1.321584 -1.480042     -1.189181
+...         ...    ...       ...  ...       ...       ...           ...
+2797 2021-09-24   schw  2.414427  ...  1.319372  0.402067      2.387246
+2798 2021-09-27   schw  2.534268  ...  1.729431  1.231124      2.463756
+2799 2021-09-28   schw  2.504307  ...  1.480656  1.639247      2.569922
+2800 2021-09-29   schw  2.461764  ...  1.031338  1.534982      2.498749
+2801 2021-09-30   schw  2.344319  ... -0.256716  0.816015      2.451301
+
+[2802 rows x 19 columns]
+startingDay: False
+sliceFrom: 0
+train_cutoff_date: 2021-12-31
+upperBound (after cutoff): 2801
+<class 'str'>
+-1.0182004266988414
+1
+3183
+0
+0
+train id 1
+sssss
+2801
+Final X_train shape: (2722, 40, 17)
+Final y_train shape: (2722,)
+X_train_full shape: (2761, 17)
+train 2021-09-30
+train 2021-09-30
+testData[current_ticker]:            date symbol       low  ...    Slow k    Slow d  PrevDayClose
+0    2010-08-16    bio -0.865591  ... -1.887725 -2.227039     -0.864749
+1    2010-08-17    bio -0.857591  ... -1.358340 -1.961075     -0.861644
+2    2010-08-18    bio -0.859248  ... -0.791134 -1.456727     -0.856734
+3    2010-08-19    bio -0.864791  ... -0.712763 -1.032879     -0.861983
+4    2010-08-20    bio -0.869819  ... -0.683404 -0.789407     -0.864805
+...         ...    ...       ...  ...       ...       ...           ...
+3183 2023-04-10    bio  1.279415  ... -0.588179 -1.313731      1.287706
+3184 2023-04-11    bio  1.342670  ...  0.187919 -0.638238      1.308645
+3185 2023-04-12    bio  1.372155  ...  0.674020  0.098381      1.320271
+3186 2023-04-13    bio  1.378726  ...  1.133784  0.719550      1.347474
+3187 2023-04-14    bio  1.390211  ...  0.899199  0.976133      1.397592
+
+[3188 rows x 19 columns]
+upperBound:            date symbol       low  ...    Slow k    Slow d  PrevDayClose
+0    2010-08-16    bio -0.865591  ... -1.887725 -2.227039     -0.864749
+1    2010-08-17    bio -0.857591  ... -1.358340 -1.961075     -0.861644
+2    2010-08-18    bio -0.859248  ... -0.791134 -1.456727     -0.856734
+3    2010-08-19    bio -0.864791  ... -0.712763 -1.032879     -0.861983
+4    2010-08-20    bio -0.869819  ... -0.683404 -0.789407     -0.864805
+...         ...    ...       ...  ...       ...       ...           ...
+2797 2021-09-24    bio  3.172317  ...  0.965908  0.136440      3.156387
+2798 2021-09-27    bio  2.977867  ...  0.464760  0.564231      3.188106
+2799 2021-09-28    bio  2.885299  ... -0.429598  0.360745      2.982330
+2800 2021-09-29    bio  2.922326  ... -1.550876 -0.547143      2.906308
+2801 2021-09-30    bio  2.909926  ... -1.717141 -1.334227      2.885087
+
+[2802 rows x 19 columns]
+startingDay: False
+sliceFrom: 0
+train_cutoff_date: 2021-12-31
+upperBound (after cutoff): 2801
+<class 'str'>
+-1.0370084849885004
+1
+3188
+0
+0
+train id 1
+sssss
+2801
+Final X_train shape: (2722, 40, 17)
+Final y_train shape: (2722,)
+X_train_full shape: (2761, 17)
+train 2021-09-30
+train 2021-09-30
+testData[current_ticker]:            date symbol      open  ...    Slow k    Slow d  PrevDayClose
+0    2010-08-16    jnj -1.603139  ... -1.566589 -1.638182     -1.599270
+1    2010-08-17    jnj -1.574377  ... -0.674523 -1.424331     -1.603557
+2    2010-08-18    jnj -1.558160  ...  0.327986 -0.685132     -1.566506
+3    2010-08-19    jnj -1.567033  ...  0.725801  0.135889     -1.562526
+4    2010-08-20    jnj -1.581414  ...  0.289579  0.481183     -1.581816
+...         ...    ...       ...  ...       ...       ...           ...
+3183 2023-04-10    jnj  1.659839  ...  1.288424  1.581776      1.677085
+3184 2023-04-11    jnj  1.653413  ...  0.926070  1.325310      1.651671
+3185 2023-04-12    jnj  1.638726  ...  0.144286  0.844855      1.650140
+3186 2023-04-13    jnj  1.646069  ...  0.075297  0.410372      1.639422
+3187 2023-04-14    jnj  1.700840  ...  0.242390  0.165512      1.706480
+
+[3188 rows x 19 columns]
+upperBound:            date symbol      open  ...    Slow k    Slow d  PrevDayClose
+0    2010-08-16    jnj -1.603139  ... -1.566589 -1.638182     -1.599270
+1    2010-08-17    jnj -1.574377  ... -0.674523 -1.424331     -1.603557
+2    2010-08-18    jnj -1.558160  ...  0.327986 -0.685132     -1.566506
+3    2010-08-19    jnj -1.567033  ...  0.725801  0.135889     -1.562526
+4    2010-08-20    jnj -1.581414  ...  0.289579  0.481183     -1.581816
+...         ...    ...       ...  ...       ...       ...           ...
+2797 2021-09-24    jnj  1.663511  ...  0.050156 -0.125899      1.668205
+2798 2021-09-27    jnj  1.640562  ... -0.356737 -0.103464      1.652895
+2799 2021-09-28    jnj  1.613024  ... -0.960743 -0.453838      1.616457
+2800 2021-09-29    jnj  1.609964  ... -0.976997 -0.821714      1.605434
+2801 2021-09-30    jnj  1.660145  ... -1.084009 -1.082187      1.642484
+
+[2802 rows x 19 columns]
+startingDay: False
+sliceFrom: 0
+train_cutoff_date: 2021-12-31
+upperBound (after cutoff): 2801
+<class 'str'>
+-1.027385079756337
+1
+3188
+0
+0
+train id 1
+sssss
+2801
+Final X_train shape: (2722, 40, 17)
+Final y_train shape: (2722,)
+X_train_full shape: (2761, 17)
+train 2021-09-30
+train 2021-09-30
+testData[current_ticker]:            date symbol       low  ...    Slow k    Slow d  PrevDayClose
+0    2010-08-16    cvs -1.905238  ... -1.024810 -1.313516     -1.907403
+1    2010-08-17    cvs -1.890180  ... -0.815015 -1.119649     -1.907403
+2    2010-08-18    cvs -1.895523  ... -0.028895 -0.671039     -1.898719
+3    2010-08-19    cvs -1.900381  ... -0.148470 -0.356271     -1.890518
+4    2010-08-20    cvs -1.927097  ... -0.784619 -0.345353     -1.916087
+...         ...    ...       ...  ...       ...       ...           ...
+3183 2023-04-10    cvs  0.395788  ...  0.670889  1.285185      0.448811
+3184 2023-04-11    cvs  0.412304  ... -0.310362  0.632775      0.376445
+3185 2023-04-12    cvs  0.348184  ... -1.293331 -0.334872      0.388506
+3186 2023-04-13    cvs  0.330211  ... -1.423593 -1.087179      0.322412
+3187 2023-04-14    cvs  0.326325  ... -1.571004 -1.539983      0.346534
+
+[3188 rows x 19 columns]
+upperBound:            date symbol       low  ...    Slow k    Slow d  PrevDayClose
+0    2010-08-16    cvs -1.905238  ... -1.024810 -1.313516     -1.907403
+1    2010-08-17    cvs -1.890180  ... -0.815015 -1.119649     -1.907403
+2    2010-08-18    cvs -1.895523  ... -0.028895 -0.671039     -1.898719
+3    2010-08-19    cvs -1.900381  ... -0.148470 -0.356271     -1.890518
+4    2010-08-20    cvs -1.927097  ... -0.784619 -0.345353     -1.916087
+...         ...    ...       ...  ...       ...       ...           ...
+2797 2021-09-24    cvs  0.819853  ... -0.486384 -1.020381      0.801953
+2798 2021-09-27    cvs  0.820339  ...  0.336450 -0.428460      0.794717
+2799 2021-09-28    cvs  0.855799  ...  0.510011  0.129512      0.844407
+2800 2021-09-29    cvs  0.865515  ...  0.912825  0.632087      0.840548
+2801 2021-09-30    cvs  0.833940  ...  0.107971  0.550021      0.895063
+
+[2802 rows x 19 columns]
+startingDay: False
+sliceFrom: 0
+train_cutoff_date: 2021-12-31
+upperBound (after cutoff): 2801
+<class 'str'>
+-1.035076150172512
+1
+3188
+0
+0
+train id 1
+sssss
+2801
+Final X_train shape: (2722, 40, 17)
+Final y_train shape: (2722,)
+X_train_full shape: (2761, 17)
+train 2021-09-30
+train 2021-09-30
+testData[current_ticker]:            date symbol     close  ...    Slow k    Slow d  PrevDayClose
+0    2010-08-16   nvda -0.652232  ... -0.085411 -0.762378     -0.651693
+1    2010-08-17   nvda -0.651724  ...  0.444864 -0.154570     -0.652711
+2    2010-08-18   nvda -0.651513  ...  0.493800  0.306242     -0.652202
+3    2010-08-19   nvda -0.649145  ...  1.005103  0.698235     -0.651990
+4    2010-08-20   nvda -0.648764  ...  1.114848  0.939066     -0.649615
+...         ...    ...       ...  ...       ...       ...           ...
+3111 2022-12-22   nvda  1.903368  ... -1.213976 -1.645682      2.107696
+3112 2022-12-23   nvda  1.880874  ... -1.098187 -1.348051      1.910575
+3113 2022-12-27   nvda  1.697368  ... -1.642973 -1.422171      1.888013
+3114 2022-12-28   nvda  1.682992  ... -1.847205 -1.649790      1.703955
+3115 2022-12-29   nvda  1.778888  ... -1.672959 -1.856397      1.689536
+
+[3116 rows x 19 columns]
+upperBound:            date symbol     close  ...    Slow k    Slow d  PrevDayClose
+0    2010-08-16   nvda -0.652232  ... -0.085411 -0.762378     -0.651693
+1    2010-08-17   nvda -0.651724  ...  0.444864 -0.154570     -0.652711
+2    2010-08-18   nvda -0.651513  ...  0.493800  0.306242     -0.652202
+3    2010-08-19   nvda -0.649145  ...  1.005103  0.698235     -0.651990
+4    2010-08-20   nvda -0.648764  ...  1.114848  0.939066     -0.649615
+...         ...    ...       ...  ...       ...       ...           ...
+2797 2021-09-24   nvda  3.043644  ...  1.072531  0.430786      3.122306
+2798 2021-09-27   nvda  2.972440  ...  0.650368  0.809358      3.054281
+2799 2021-09-28   nvda  2.809906  ... -0.586367  0.408069      2.982863
+2800 2021-09-29   nvda  2.779124  ... -1.544974 -0.532814      2.819840
+2801 2021-09-30   nvda  2.812781  ... -1.936965 -1.462851      2.788965
+
+[2802 rows x 19 columns]
+startingDay: False
+sliceFrom: 0
+train_cutoff_date: 2021-12-31
+upperBound (after cutoff): 2801
+<class 'str'>
+0.9531447153947027
+1
+3116
+0
+0
+train id 1
+sssss
+2801
+Final X_train shape: (2722, 40, 17)
+Final y_train shape: (2722,)
+X_train_full shape: (2761, 17)
+train 2021-09-30
+train 2021-09-30
+testData[current_ticker]:            date symbol      high  ...    Slow k    Slow d  PrevDayClose
+0    2010-08-16    amt -1.209322  ...  0.029054 -0.614020     -1.210144
+1    2010-08-17    amt -1.189429  ...  0.653796 -0.052765     -1.206118
+2    2010-08-18    amt -1.177066  ...  1.221303  0.688576     -1.186422
+3    2010-08-19    amt -1.182040  ...  1.312683  1.152669     -1.177652
+4    2010-08-20    amt -1.185166  ...  0.958527  1.262844     -1.185272
+...         ...    ...       ...  ...       ...       ...           ...
+3111 2022-12-22    amt  1.135793  ... -0.922105 -1.426019      1.159705
+3112 2022-12-23    amt  1.156965  ...  0.059663 -0.848531      1.159705
+3113 2022-12-27    amt  1.144034  ...  0.543457 -0.115194      1.186302
+3114 2022-12-28    amt  1.180553  ...  0.484836  0.393482      1.164018
+3115 2022-12-29    amt  1.215366  ...  0.436955  0.529891      1.152517
+
+[3116 rows x 19 columns]
+upperBound:            date symbol      high  ...    Slow k    Slow d  PrevDayClose
+0    2010-08-16    amt -1.209322  ...  0.029054 -0.614020     -1.210144
+1    2010-08-17    amt -1.189429  ...  0.653796 -0.052765     -1.206118
+2    2010-08-18    amt -1.177066  ...  1.221303  0.688576     -1.186422
+3    2010-08-19    amt -1.182040  ...  1.312683  1.152669     -1.177652
+4    2010-08-20    amt -1.185166  ...  0.958527  1.262844     -1.185272
+...         ...    ...       ...  ...       ...       ...           ...
+2797 2021-09-24    amt  2.234604  ... -1.080304 -0.771997      2.272459
+2798 2021-09-27    amt  2.141106  ... -1.813273 -1.268646      2.188787
+2799 2021-09-28    amt  2.001002  ... -2.001621 -1.769714      2.072624
+2800 2021-09-29    amt  1.992476  ... -1.920890 -2.073626      1.995708
+2801 2021-09-30    amt  2.006401  ... -1.939749 -2.119353      2.013823
+
+[2802 rows x 19 columns]C:\Users\joy09\miniconda3\envs\2d-cnn\Lib\site-packages\keras\src\layers\convolutional\base_conv.py:113: UserWarning: Do not pass an `input_shape`/`input_dim` argument to a layer. When using Sequential models, prefer using an `Input(shape)` object as the first layer in the model instead.
+  super().__init__(activity_regularizer=activity_regularizer, **kwargs)
+
+startingDay: False
+sliceFrom: 0
+train_cutoff_date: 2021-12-31
+upperBound (after cutoff): 2801
+<class 'str'>
+-1.0464908252052931
+1
+3116
+0
+0
+train id 1
+sssss
+2801
+Final X_train shape: (2722, 40, 17)
+Final y_train shape: (2722,)
+X_train_full shape: (2761, 17)
+  Data shape: X=(2722, 40, 17, 14), y=(2722, 14)
+X_train 40
+X_train 2 17
+y_train 2722
+40
+0 (None, 40, 17, 64)
+1 (None, 10, 4, 256)
+2 (None, 10240)
+3 (after reshape for LSTM) (None, 10, 64)
+4 (after LSTM) (None, 64)
+Model: "sequential"
+┌─────────────────────────────────┬────────────────────────┬───────────────┐
+│ Layer (type)                    │ Output Shape           │       Param # │
+├─────────────────────────────────┼────────────────────────┼───────────────┤
+│ conv2d (Conv2D)                 │ (None, 40, 17, 64)     │         8,128 │
+├─────────────────────────────────┼────────────────────────┼───────────────┤
+│ batch_normalization             │ (None, 40, 17, 64)     │           256 │
+│ (BatchNormalization)            │                        │               │
+├─────────────────────────────────┼────────────────────────┼───────────────┤
+│ max_pooling2d (MaxPooling2D)    │ (None, 20, 8, 64)      │             0 │
+├─────────────────────────────────┼────────────────────────┼───────────────┤
+│ dropout (Dropout)               │ (None, 20, 8, 64)      │             0 │
+├─────────────────────────────────┼────────────────────────┼───────────────┤
+│ conv2d_1 (Conv2D)               │ (None, 20, 8, 128)     │        73,856 │
+├─────────────────────────────────┼────────────────────────┼───────────────┤
+│ batch_normalization_1           │ (None, 20, 8, 128)     │           512 │
+│ (BatchNormalization)            │                        │               │
+├─────────────────────────────────┼────────────────────────┼───────────────┤
+│ max_pooling2d_1 (MaxPooling2D)  │ (None, 10, 4, 128)     │             0 │
+├─────────────────────────────────┼────────────────────────┼───────────────┤
+│ dropout_1 (Dropout)             │ (None, 10, 4, 128)     │             0 │
+├─────────────────────────────────┼────────────────────────┼───────────────┤
+│ conv2d_2 (Conv2D)               │ (None, 10, 4, 256)     │       295,168 │
+├─────────────────────────────────┼────────────────────────┼───────────────┤
+│ flatten (Flatten)               │ (None, 10240)          │             0 │
+├─────────────────────────────────┼────────────────────────┼───────────────┤
+│ reshape (Reshape)               │ (None, 10, 1024)       │             0 │
+├─────────────────────────────────┼────────────────────────┼───────────────┤
+│ layer_normalization             │ (None, 10, 1024)       │         2,048 │
+│ (LayerNormalization)            │                        │               │
+├─────────────────────────────────┼────────────────────────┼───────────────┤
+│ dense (Dense)                   │ (None, 10, 64)         │        65,600 │
+├─────────────────────────────────┼────────────────────────┼───────────────┤
+│ lstm (LSTM)                     │ (None, 64)             │        33,024 │
+├─────────────────────────────────┼────────────────────────┼───────────────┤
+│ dense_1 (Dense)                 │ (None, 256)            │        16,640 │
+├─────────────────────────────────┼────────────────────────┼───────────────┤
+│ dropout_2 (Dropout)             │ (None, 256)            │             0 │
+├─────────────────────────────────┼────────────────────────┼───────────────┤
+│ dense_2 (Dense)                 │ (None, 14)             │         3,598 │
+└─────────────────────────────────┴────────────────────────┴───────────────┘
+ Total params: 498,830 (1.90 MB)
+ Trainable params: 498,446 (1.90 MB)
+ Non-trainable params: 384 (1.50 KB)
+None
+shape 40
+x shape 2 17
+shape y (2722, 14)
+X_train shape before fit: (2722, 40, 17, 14)
+y_train shape before fit: (2722, 14)
+DEBUG: y_train min=0, max=1, mean=0.5228298519995801
+Epoch 1/25
+
+[1m1/5[0m [32m━━━━[0m[37m━━━━━━━━━━━━━━━━[0m [1m43s[0m 11s/step - loss: 0.7361 - mse: 0.2524
+[1m2/5[0m [32m━━━━━━━━[0m[37m━━━━━━━━━━━━[0m [1m2s[0m 928ms/step - loss: 0.7362 - mse: 0.2524
+[1m3/5[0m [32m━━━━━━━━━━━━[0m[37m━━━━━━━━[0m [1m1s[0m 942ms/step - loss: 0.7360 - mse: 0.2523
+[1m4/5[0m [32m━━━━━━━━━━━━━━━━[0m[37m━━━━[0m [1m0s[0m 839ms/step - loss: 0.7358 - mse: 0.2522
+[1m5/5[0m [32m━━━━━━━━━━━━━━━━━━━━[0m[37m[0m [1m0s[0m 696ms/step - loss: 0.7356 - mse: 0.2521
+[1m5/5[0m [32m━━━━━━━━━━━━━━━━━━━━[0m[37m[0m [1m17s[0m 2s/step - loss: 0.7348 - mse: 0.2518 - val_loss: 0.7308 - val_mse: 0.2499 - learning_rate: 0.0010
+Epoch 2/25
+
+[1m1/5[0m [32m━━━━[0m[37m━━━━━━━━━━━━━━━━[0m [1m6s[0m 2s/step - loss: 0.7347 - mse: 0.2518
+[1m2/5[0m [32m━━━━━━━━[0m[37m━━━━━━━━━━━━[0m [1m2s[0m 898ms/step - loss: 0.7341 - mse: 0.2515
+[1m3/5[0m [32m━━━━━━━━━━━━[0m[37m━━━━━━━━[0m [1m1s[0m 740ms/step - loss: 0.7338 - mse: 0.2514
+[1m4/5[0m [32m━━━━━━━━━━━━━━━━[0m[37m━━━━[0m [1m0s[0m 634ms/step - loss: 0.7335 - mse: 0.2513
+[1m5/5[0m [32m━━━━━━━━━━━━━━━━━━━━[0m[37m[0m [1m0s[0m 609ms/step - loss: 0.7333 - mse: 0.2512
+[1m5/5[0m [32m━━━━━━━━━━━━━━━━━━━━[0m[37m[0m [1m5s[0m 902ms/step - loss: 0.7323 - mse: 0.2507 - val_loss: 0.7292 - val_mse: 0.2494 - learning_rate: 0.0010
+Epoch 3/25
+
+[1m1/5[0m [32m━━━━[0m[37m━━━━━━━━━━━━━━━━[0m [1m6s[0m 2s/step - loss: 0.7319 - mse: 0.2507
+[1m2/5[0m [32m━━━━━━━━[0m[37m━━━━━━━━━━━━[0m [1m2s[0m 807ms/step - loss: 0.7315 - mse: 0.2505
+[1m3/5[0m [32m━━━━━━━━━━━━[0m[37m━━━━━━━━[0m [1m1s[0m 685ms/step - loss: 0.7315 - mse: 0.2506
+[1m4/5[0m [32m━━━━━━━━━━━━━━━━[0m[37m━━━━[0m [1m0s[0m 722ms/step - loss: 0.7313 - mse: 0.2505
+[1m5/5[0m [32m━━━━━━━━━━━━━━━━━━━━[0m[37m[0m [1m0s[0m 663ms/step - loss: 0.7311 - mse: 0.2504
+[1m5/5[0m [32m━━━━━━━━━━━━━━━━━━━━[0m[37m[0m [1m6s[0m 986ms/step - loss: 0.7302 - mse: 0.2500 - val_loss: 0.7276 - val_mse: 0.2490 - learning_rate: 0.0010
+Epoch 4/25
+
+[1m1/5[0m [32m━━━━[0m[37m━━━━━━━━━━━━━━━━[0m [1m5s[0m 1s/step - loss: 0.7309 - mse: 0.2506
+[1m2/5[0m [32m━━━━━━━━[0m[37m━━━━━━━━━━━━[0m [1m1s[0m 530ms/step - loss: 0.7302 - mse: 0.2503
+[1m3/5[0m [32m━━━━━━━━━━━━[0m[37m━━━━━━━━[0m [1m1s[0m 501ms/step - loss: 0.7299 - mse: 0.2501
+[1m4/5[0m [32m━━━━━━━━━━━━━━━━[0m[37m━━━━[0m [1m0s[0m 619ms/step - loss: 0.7296 - mse: 0.2500
+[1m5/5[0m [32m━━━━━━━━━━━━━━━━━━━━[0m[37m[0m [1m0s[0m 602ms/step - loss: 0.7293 - mse: 0.2499
+[1m5/5[0m [32m━━━━━━━━━━━━━━━━━━━━[0m[37m[0m [1m5s[0m 886ms/step - loss: 0.7283 - mse: 0.2495 - val_loss: 0.7268 - val_mse: 0.2490 - learning_rate: 0.0010
+Epoch 5/25
+
+[1m1/5[0m [32m━━━━[0m[37m━━━━━━━━━━━━━━━━[0m [1m5s[0m 1s/step - loss: 0.7289 - mse: 0.2501
+[1m2/5[0m [32m━━━━━━━━[0m[37m━━━━━━━━━━━━[0m [1m1s[0m 465ms/step - loss: 0.7285 - mse: 0.2499
+[1m3/5[0m [32m━━━━━━━━━━━━[0m[37m━━━━━━━━[0m [1m1s[0m 632ms/step - loss: 0.7283 - mse: 0.2498
+[1m4/5[0m [32m━━━━━━━━━━━━━━━━[0m[37m━━━━[0m [1m0s[0m 680ms/step - loss: 0.7282 - mse: 0.2498
+[1m5/5[0m [32m━━━━━━━━━━━━━━━━━━━━[0m[37m[0m [1m0s[0m 639ms/step - loss: 0.7280 - mse: 0.2497
+[1m5/5[0m [32m━━━━━━━━━━━━━━━━━━━━[0m[37m[0m [1m5s[0m 973ms/step - loss: 0.7273 - mse: 0.2495 - val_loss: 0.7261 - val_mse: 0.2492 - learning_rate: 0.0010
+Epoch 6/25
+
+[1m1/5[0m [32m━━━━[0m[37m━━━━━━━━━━━━━━━━[0m [1m3s[0m 893ms/step - loss: 0.7281 - mse: 0.2502
+[1m2/5[0m [32m━━━━━━━━[0m[37m━━━━━━━━━━━━[0m [1m1s[0m 467ms/step - loss: 0.7271 - mse: 0.2497
+[1m3/5[0m [32m━━━━━━━━━━━━[0m[37m━━━━━━━━[0m [1m1s[0m 530ms/step - loss: 0.7267 - mse: 0.2496
+[1m4/5[0m [32m━━━━━━━━━━━━━━━━[0m[37m━━━━[0m [1m0s[0m 707ms/step - loss: 0.7264 - mse: 0.2494
+[1m5/5[0m [32m━━━━━━━━━━━━━━━━━━━━[0m[37m[0m [1m0s[0m 709ms/step - loss: 0.7261 - mse: 0.2493
+[1m5/5[0m [32m━━━━━━━━━━━━━━━━━━━━[0m[37m[0m [1m5s[0m 993ms/step - loss: 0.7251 - mse: 0.2489 - val_loss: 0.7258 - val_mse: 0.2496 - learning_rate: 0.0010
+Epoch 7/25
+
+[1m1/5[0m [32m━━━━[0m[37m━━━━━━━━━━━━━━━━[0m [1m3s[0m 942ms/step - loss: 0.7276 - mse: 0.2505
+[1m2/5[0m [32m━━━━━━━━[0m[37m━━━━━━━━━━━━[0m [1m1s[0m 585ms/step - loss: 0.7265 - mse: 0.2500
+[1m3/5[0m [32m━━━━━━━━━━━━[0m[37m━━━━━━━━[0m [1m1s[0m 629ms/step - loss: 0.7259 - mse: 0.2498
+[1m4/5[0m [32m━━━━━━━━━━━━━━━━[0m[37m━━━━[0m [1m0s[0m 739ms/step - loss: 0.7255 - mse: 0.2496
+[1m5/5[0m [32m━━━━━━━━━━━━━━━━━━━━[0m[37m[0m [1m0s[0m 710ms/step - loss: 0.7251 - mse: 0.2494
+[1m5/5[0m [32m━━━━━━━━━━━━━━━━━━━━[0m[37m[0m [1m5s[0m 976ms/step - loss: 0.7237 - mse: 0.2488 - val_loss: 0.7248 - val_mse: 0.2497 - learning_rate: 0.0010
+Epoch 8/25
+
+[1m1/5[0m [32m━━━━[0m[37m━━━━━━━━━━━━━━━━[0m [1m3s[0m 889ms/step - loss: 0.7254 - mse: 0.2500
+[1m2/5[0m [32m━━━━━━━━[0m[37m━━━━━━━━━━━━[0m [1m1s[0m 343ms/step - loss: 0.7246 - mse: 0.2496
+[1m3/5[0m [32m━━━━━━━━━━━━[0m[37m━━━━━━━━[0m [1m1s[0m 534ms/step - loss: 0.7242 - mse: 0.2495
+[1m4/5[0m [32m━━━━━━━━━━━━━━━━[0m[37m━━━━[0m [1m0s[0m 628ms/step - loss: 0.7239 - mse: 0.2494
+[1m5/5[0m [32m━━━━━━━━━━━━━━━━━━━━[0m[37m[0m [1m0s[0m 563ms/step - loss: 0.7236 - mse: 0.2492
+[1m5/5[0m [32m━━━━━━━━━━━━━━━━━━━━[0m[37m[0m [1m4s[0m 739ms/step - loss: 0.7220 - mse: 0.2485 - val_loss: 0.7240 - val_mse: 0.2499 - learning_rate: 0.0010
+Epoch 9/25
+
+[1m1/5[0m [32m━━━━[0m[37m━━━━━━━━━━━━━━━━[0m [1m2s[0m 743ms/step - loss: 0.7241 - mse: 0.2499
+[1m2/5[0m [32m━━━━━━━━[0m[37m━━━━━━━━━━━━[0m [1m1s[0m 410ms/step - loss: 0.7229 - mse: 0.2494
+[1m3/5[0m [32m━━━━━━━━━━━━[0m[37m━━━━━━━━[0m [1m1s[0m 589ms/step - loss: 0.7225 - mse: 0.2492
+[1m4/5[0m [32m━━━━━━━━━━━━━━━━[0m[37m━━━━[0m [1m0s[0m 634ms/step - loss: 0.7222 - mse: 0.2491
+[1m5/5[0m [32m━━━━━━━━━━━━━━━━━━━━[0m[37m[0m [1m0s[0m 575ms/step - loss: 0.7219 - mse: 0.2489
+[1m5/5[0m [32m━━━━━━━━━━━━━━━━━━━━[0m[37m[0m [1m4s[0m 772ms/step - loss: 0.7204 - mse: 0.2483 - val_loss: 0.7244 - val_mse: 0.2506 - learning_rate: 0.0010
+Epoch 10/25
+
+[1m1/5[0m [32m━━━━[0m[37m━━━━━━━━━━━━━━━━[0m [1m2s[0m 589ms/step - loss: 0.7221 - mse: 0.2495
+[1m2/5[0m [32m━━━━━━━━[0m[37m━━━━━━━━━━━━[0m [1m1s[0m 479ms/step - loss: 0.7210 - mse: 0.2490
+[1m3/5[0m [32m━━━━━━━━━━━━[0m[37m━━━━━━━━[0m [1m0s[0m 489ms/step - loss: 0.7208 - mse: 0.2489
+[1m4/5[0m [32m━━━━━━━━━━━━━━━━[0m[37m━━━━[0m [1m0s[0m 508ms/step - loss: 0.7205 - mse: 0.2488
+[1m5/5[0m [32m━━━━━━━━━━━━━━━━━━━━[0m[37m[0m [1m0s[0m 437ms/step - loss: 0.7202 - mse: 0.2487
+[1m5/5[0m [32m━━━━━━━━━━━━━━━━━━━━[0m[37m[0m [1m3s[0m 524ms/step - loss: 0.7190 - mse: 0.2482 - val_loss: 0.7243 - val_mse: 0.2511 - learning_rate: 0.0010
+Epoch 11/25
+
+[1m1/5[0m [32m━━━━[0m[37m━━━━━━━━━━━━━━━━[0m [1m1s[0m 339ms/step - loss: 0.7212 - mse: 0.2496
+[1m2/5[0m [32m━━━━━━━━[0m[37m━━━━━━━━━━━━[0m [1m1s[0m 529ms/step - loss: 0.7201 - mse: 0.2490
+[1m3/5[0m [32m━━━━━━━━━━━━[0m[37m━━━━━━━━[0m [1m1s[0m 530ms/step - loss: 0.7196 - mse: 0.2488
+[1m4/5[0m [32m━━━━━━━━━━━━━━━━[0m[37m━━━━[0m [1m0s[0m 529ms/step - loss: 0.7192 - mse: 0.2487
+[1m5/5[0m [32m━━━━━━━━━━━━━━━━━━━━[0m[37m[0m [1m0s[0m 461ms/step - loss: 0.7187 - mse: 0.2485
+[1m5/5[0m [32m━━━━━━━━━━━━━━━━━━━━[0m[37m[0m [1m2s[0m 538ms/step - loss: 0.7168 - mse: 0.2476 - val_loss: 0.7243 - val_mse: 0.2516 - learning_rate: 0.0010
+Epoch 12/25
+
+[1m1/5[0m [32m━━━━[0m[37m━━━━━━━━━━━━━━━━[0m [1m1s[0m 335ms/step - loss: 0.7203 - mse: 0.2496
+[1m2/5[0m [32m━━━━━━━━[0m[37m━━━━━━━━━━━━[0m [1m1s[0m 402ms/step - loss: 0.7189 - mse: 0.2490
+[1m3/5[0m [32m━━━━━━━━━━━━[0m[37m━━━━━━━━[0m [1m0s[0m 459ms/step - loss: 0.7182 - mse: 0.2486
+[1m4/5[0m [32m━━━━━━━━━━━━━━━━[0m[37m━━━━[0m [1m0s[0m 490ms/step - loss: 0.7176 - mse: 0.2484
+[1m5/5[0m [32m━━━━━━━━━━━━━━━━━━━━[0m[37m[0m [1m0s[0m 433ms/step - loss: 0.7170 - mse: 0.2481
+[1m5/5[0m [32m━━━━━━━━━━━━━━━━━━━━[0m[37m[0m [1m2s[0m 521ms/step - loss: 0.7146 - mse: 0.2470 - val_loss: 0.7253 - val_mse: 0.2526 - learning_rate: 0.0010
+Epoch 13/25
+
+[1m1/5[0m [32m━━━━[0m[37m━━━━━━━━━━━━━━━━[0m [1m1s[0m 347ms/step - loss: 0.7175 - mse: 0.2487
+[1m2/5[0m [32m━━━━━━━━[0m[37m━━━━━━━━━━━━[0m [1m0s[0m 282ms/step - loss: 0.7154 - mse: 0.2477
+[1m3/5[0m [32m━━━━━━━━━━━━[0m[37m━━━━━━━━[0m [1m0s[0m 286ms/step - loss: 0.7147 - mse: 0.2474
+[1m4/5[0m [32m━━━━━━━━━━━━━━━━[0m[37m━━━━[0m [1m0s[0m 283ms/step - loss: 0.7142 - mse: 0.2472
+[1m5/5[0m [32m━━━━━━━━━━━━━━━━━━━━[0m[37m[0m [1m0s[0m 247ms/step - loss: 0.7137 - mse: 0.2469
+[1m5/5[0m [32m━━━━━━━━━━━━━━━━━━━━[0m[37m[0m [1m1s[0m 270ms/step - loss: 0.7115 - mse: 0.2459 - val_loss: 0.7288 - val_mse: 0.2547 - learning_rate: 9.0484e-04
+Epoch 13: early stopping
+Restoring model weights from the end of the best epoch: 8.
+
+================================================================================
+PHASE 2: TEST PERIOD WITH TRAIN/TEST SPLIT
+================================================================================
+
+Filtering Phase 2 test data: 2022-01-01 ~ 2022-09-20
+atvi 180
+goog 180
+nflx 180
+amzn 180
+ebay 180
+sbux 180
+jpm 180
+ndaq 180
+schw 180
+bio 180
+jnj 180
+cvs 180
+nvda 180
+amt 180
+Cleaning up memory before prepare_data...
+2022-01-03
+atvi
+(1, 1, 40, 17)
+(1, 40)
+goog
+(1, 1, 40, 17)
+(1, 40)
+nflx
+(1, 1, 40, 17)
+(1, 40)
+amzn
+(1, 1, 40, 17)
+(1, 40)
+ebay
+(1, 1, 40, 17)
+(1, 40)
+sbux
+(1, 1, 40, 17)
+(1, 40)
+jpm
+(1, 1, 40, 17)
+(1, 40)
+ndaq
+(1, 1, 40, 17)
+(1, 40)
+schw
+(1, 1, 40, 17)
+(1, 40)
+bio
+(1, 1, 40, 17)
+(1, 40)
+jnj
+(1, 1, 40, 17)
+(1, 40)
+cvs
+(1, 1, 40, 17)
+(1, 40)
+nvda
+(1, 1, 40, 17)
+(1, 40)
+amt
+(1, 1, 40, 17)
+(1, 40)
+2022-01-04
+atvi
+(2, 1, 40, 17)
+(2, 40)
+goog
+(2, 1, 40, 17)
+(2, 40)
+nflx
+(2, 1, 40, 17)
+(2, 40)
+amzn
+(2, 1, 40, 17)
+(2, 40)
+ebay
+(2, 1, 40, 17)
+(2, 40)
+sbux
+(2, 1, 40, 17)
+(2, 40)
+jpm
+(2, 1, 40, 17)
+(2, 40)
+ndaq
+(2, 1, 40, 17)
+(2, 40)
+schw
+(2, 1, 40, 17)
+(2, 40)
+bio
+(2, 1, 40, 17)
+(2, 40)
+jnj
+(2, 1, 40, 17)
+(2, 40)
+cvs
+(2, 1, 40, 17)
+(2, 40)
+nvda
+(2, 1, 40, 17)
+(2, 40)
+amt
+(2, 1, 40, 17)
+(2, 40)
+2022-01-05
+atvi
+(3, 1, 40, 17)
+(3, 40)
+goog
+(3, 1, 40, 17)
+(3, 40)
+nflx
+(3, 1, 40, 17)
+(3, 40)
+amzn
+(3, 1, 40, 17)
+(3, 40)
+ebay
+(3, 1, 40, 17)
+(3, 40)
+sbux
+(3, 1, 40, 17)
+(3, 40)
+jpm
+(3, 1, 40, 17)
+(3, 40)
+ndaq
+(3, 1, 40, 17)
+(3, 40)
+schw
+(3, 1, 40, 17)
+(3, 40)
+bio
+(3, 1, 40, 17)
+(3, 40)
+jnj
+(3, 1, 40, 17)
+(3, 40)
+cvs
+(3, 1, 40, 17)
+(3, 40)
+nvda
+(3, 1, 40, 17)
+(3, 40)
+amt
+(3, 1, 40, 17)
+(3, 40)
+2022-01-06
+atvi
+(4, 1, 40, 17)
+(4, 40)
+goog
+(4, 1, 40, 17)
+(4, 40)
+nflx
+(4, 1, 40, 17)
+(4, 40)
+amzn
+(4, 1, 40, 17)
+(4, 40)
+ebay
+(4, 1, 40, 17)
+(4, 40)
+sbux
+(4, 1, 40, 17)
+(4, 40)
+jpm
+(4, 1, 40, 17)
+(4, 40)
+ndaq
+(4, 1, 40, 17)
+(4, 40)
+schw
+(4, 1, 40, 17)
+(4, 40)
+bio
+(4, 1, 40, 17)
+(4, 40)
+jnj
+(4, 1, 40, 17)
+(4, 40)
+cvs
+(4, 1, 40, 17)
+(4, 40)
+nvda
+(4, 1, 40, 17)
+(4, 40)
+amt
+(4, 1, 40, 17)
+(4, 40)
+2022-01-07
+atvi
+(5, 1, 40, 17)
+(5, 40)
+goog
+(5, 1, 40, 17)
+(5, 40)
+nflx
+(5, 1, 40, 17)
+(5, 40)
+amzn
+(5, 1, 40, 17)
+(5, 40)
+ebay
+(5, 1, 40, 17)
+(5, 40)
+sbux
+(5, 1, 40, 17)
+(5, 40)
+jpm
+(5, 1, 40, 17)
+(5, 40)
+ndaq
+(5, 1, 40, 17)
+(5, 40)
+schw
+(5, 1, 40, 17)
+(5, 40)
+bio
+(5, 1, 40, 17)
+(5, 40)
+jnj
+(5, 1, 40, 17)
+(5, 40)
+cvs
+(5, 1, 40, 17)
+(5, 40)
+nvda
+(5, 1, 40, 17)
+(5, 40)
+amt
+(5, 1, 40, 17)
+(5, 40)
+2022-01-10
+atvi
+(6, 1, 40, 17)
+(6, 40)
+goog
+(6, 1, 40, 17)
+(6, 40)
+nflx
+(6, 1, 40, 17)
+(6, 40)
+amzn
+(6, 1, 40, 17)
+(6, 40)
+ebay
+(6, 1, 40, 17)
+(6, 40)
+sbux
+(6, 1, 40, 17)
+(6, 40)
+jpm
+(6, 1, 40, 17)
+(6, 40)
+ndaq
+(6, 1, 40, 17)
+(6, 40)
+schw
+(6, 1, 40, 17)
+(6, 40)
+bio
+(6, 1, 40, 17)
+(6, 40)
+jnj
+(6, 1, 40, 17)
+(6, 40)
+cvs
+(6, 1, 40, 17)
+(6, 40)
+nvda
+(6, 1, 40, 17)
+(6, 40)
+amt
+(6, 1, 40, 17)
+(6, 40)
+2022-01-11
+atvi
+(7, 1, 40, 17)
+(7, 40)
+goog
+(7, 1, 40, 17)
+(7, 40)
+nflx
+(7, 1, 40, 17)
+(7, 40)
+amzn
+(7, 1, 40, 17)
+(7, 40)
+ebay
+(7, 1, 40, 17)
+(7, 40)
+sbux
+(7, 1, 40, 17)
+(7, 40)
+jpm
+(7, 1, 40, 17)
+(7, 40)
+ndaq
+(7, 1, 40, 17)
+(7, 40)
+schw
+(7, 1, 40, 17)
+(7, 40)
+bio
+(7, 1, 40, 17)
+(7, 40)
+jnj
+(7, 1, 40, 17)
+(7, 40)
+cvs
+(7, 1, 40, 17)
+(7, 40)
+nvda
+(7, 1, 40, 17)
+(7, 40)
+amt
+(7, 1, 40, 17)
+(7, 40)
+2022-01-12
+atvi
+(8, 1, 40, 17)
+(8, 40)
+goog
+(8, 1, 40, 17)
+(8, 40)
+nflx
+(8, 1, 40, 17)
+(8, 40)
+amzn
+(8, 1, 40, 17)
+(8, 40)
+ebay
+(8, 1, 40, 17)
+(8, 40)
+sbux
+(8, 1, 40, 17)
+(8, 40)
+jpm
+(8, 1, 40, 17)
+(8, 40)
+ndaq
+(8, 1, 40, 17)
+(8, 40)
+schw
+(8, 1, 40, 17)
+(8, 40)
+bio
+(8, 1, 40, 17)
+(8, 40)
+jnj
+(8, 1, 40, 17)
+(8, 40)
+cvs
+(8, 1, 40, 17)
+(8, 40)
+nvda
+(8, 1, 40, 17)
+(8, 40)
+amt
+(8, 1, 40, 17)
+(8, 40)
+2022-01-13
+atvi
+(9, 1, 40, 17)
+(9, 40)
+goog
+(9, 1, 40, 17)
+(9, 40)
+nflx
+(9, 1, 40, 17)
+(9, 40)
+amzn
+(9, 1, 40, 17)
+(9, 40)
+ebay
+(9, 1, 40, 17)
+(9, 40)
+sbux
+(9, 1, 40, 17)
+(9, 40)
+jpm
+(9, 1, 40, 17)
+(9, 40)
+ndaq
+(9, 1, 40, 17)
+(9, 40)
+schw
+(9, 1, 40, 17)
+(9, 40)
+bio
+(9, 1, 40, 17)
+(9, 40)
+jnj
+(9, 1, 40, 17)
+(9, 40)
+cvs
+(9, 1, 40, 17)
+(9, 40)
+nvda
+(9, 1, 40, 17)
+(9, 40)
+amt
+(9, 1, 40, 17)
+(9, 40)
+2022-01-14
+atvi
+(10, 1, 40, 17)
+(10, 40)
+goog
+(10, 1, 40, 17)
+(10, 40)
+nflx
+(10, 1, 40, 17)
+(10, 40)
+amzn
+(10, 1, 40, 17)
+(10, 40)
+ebay
+(10, 1, 40, 17)
+(10, 40)
+sbux
+(10, 1, 40, 17)
+(10, 40)
+jpm
+(10, 1, 40, 17)
+(10, 40)
+ndaq
+(10, 1, 40, 17)
+(10, 40)
+schw
+(10, 1, 40, 17)
+(10, 40)
+bio
+(10, 1, 40, 17)
+(10, 40)
+jnj
+(10, 1, 40, 17)
+(10, 40)
+cvs
+(10, 1, 40, 17)
+(10, 40)
+nvda
+(10, 1, 40, 17)
+(10, 40)
+amt
+(10, 1, 40, 17)
+(10, 40)
+2022-01-18
+atvi
+(11, 1, 40, 17)
+(11, 40)
+goog
+(11, 1, 40, 17)
+(11, 40)
+nflx
+(11, 1, 40, 17)
+(11, 40)
+amzn
+(11, 1, 40, 17)
+(11, 40)
+ebay
+(11, 1, 40, 17)
+(11, 40)
+sbux
+(11, 1, 40, 17)
+(11, 40)
+jpm
+(11, 1, 40, 17)
+(11, 40)
+ndaq
+(11, 1, 40, 17)
+(11, 40)
+schw
+(11, 1, 40, 17)
+(11, 40)
+bio
+(11, 1, 40, 17)
+(11, 40)
+jnj
+(11, 1, 40, 17)
+(11, 40)
+cvs
+(11, 1, 40, 17)
+(11, 40)
+nvda
+(11, 1, 40, 17)
+(11, 40)
+amt
+(11, 1, 40, 17)
+(11, 40)
+2022-01-19
+atvi
+(12, 1, 40, 17)
+(12, 40)
+goog
+(12, 1, 40, 17)
+(12, 40)
+nflx
+(12, 1, 40, 17)
+(12, 40)
+amzn
+(12, 1, 40, 17)
+(12, 40)
+ebay
+(12, 1, 40, 17)
+(12, 40)
+sbux
+(12, 1, 40, 17)
+(12, 40)
+jpm
+(12, 1, 40, 17)
+(12, 40)
+ndaq
+(12, 1, 40, 17)
+(12, 40)
+schw
+(12, 1, 40, 17)
+(12, 40)
+bio
+(12, 1, 40, 17)
+(12, 40)
+jnj
+(12, 1, 40, 17)
+(12, 40)
+cvs
+(12, 1, 40, 17)
+(12, 40)
+nvda
+(12, 1, 40, 17)
+(12, 40)
+amt
+(12, 1, 40, 17)
+(12, 40)
+2022-01-20
+atvi
+(13, 1, 40, 17)
+(13, 40)
+goog
+(13, 1, 40, 17)
+(13, 40)
+nflx
+(13, 1, 40, 17)
+(13, 40)
+amzn
+(13, 1, 40, 17)
+(13, 40)
+ebay
+(13, 1, 40, 17)
+(13, 40)
+sbux
+(13, 1, 40, 17)
+(13, 40)
+jpm
+(13, 1, 40, 17)
+(13, 40)
+ndaq
+(13, 1, 40, 17)
+(13, 40)
+schw
+(13, 1, 40, 17)
+(13, 40)
+bio
+(13, 1, 40, 17)
+(13, 40)
+jnj
+(13, 1, 40, 17)
+(13, 40)
+cvs
+(13, 1, 40, 17)
+(13, 40)
+nvda
+(13, 1, 40, 17)
+(13, 40)
+amt
+(13, 1, 40, 17)
+(13, 40)
+2022-01-21
+atvi
+(14, 1, 40, 17)
+(14, 40)
+goog
+(14, 1, 40, 17)
+(14, 40)
+nflx
+(14, 1, 40, 17)
+(14, 40)
+amzn
+(14, 1, 40, 17)
+(14, 40)
+ebay
+(14, 1, 40, 17)
+(14, 40)
+sbux
+(14, 1, 40, 17)
+(14, 40)
+jpm
+(14, 1, 40, 17)
+(14, 40)
+ndaq
+(14, 1, 40, 17)
+(14, 40)
+schw
+(14, 1, 40, 17)
+(14, 40)
+bio
+(14, 1, 40, 17)
+(14, 40)
+jnj
+(14, 1, 40, 17)
+(14, 40)
+cvs
+(14, 1, 40, 17)
+(14, 40)
+nvda
+(14, 1, 40, 17)
+(14, 40)
+amt
+(14, 1, 40, 17)
+(14, 40)
+2022-01-24
+atvi
+(15, 1, 40, 17)
+(15, 40)
+goog
+(15, 1, 40, 17)
+(15, 40)
+nflx
+(15, 1, 40, 17)
+(15, 40)
+amzn
+(15, 1, 40, 17)
+(15, 40)
+ebay
+(15, 1, 40, 17)
+(15, 40)
+sbux
+(15, 1, 40, 17)
+(15, 40)
+jpm
+(15, 1, 40, 17)
+(15, 40)
+ndaq
+(15, 1, 40, 17)
+(15, 40)
+schw
+(15, 1, 40, 17)
+(15, 40)
+bio
+(15, 1, 40, 17)
+(15, 40)
+jnj
+(15, 1, 40, 17)
+(15, 40)
+cvs
+(15, 1, 40, 17)
+(15, 40)
+nvda
+(15, 1, 40, 17)
+(15, 40)
+amt
+(15, 1, 40, 17)
+(15, 40)
+2022-01-25
+atvi
+(16, 1, 40, 17)
+(16, 40)
+goog
+(16, 1, 40, 17)
+(16, 40)
+nflx
+(16, 1, 40, 17)
+(16, 40)
+amzn
+(16, 1, 40, 17)
+(16, 40)
+ebay
+(16, 1, 40, 17)
+(16, 40)
+sbux
+(16, 1, 40, 17)
+(16, 40)
+jpm
+(16, 1, 40, 17)
+(16, 40)
+ndaq
+(16, 1, 40, 17)
+(16, 40)
+schw
+(16, 1, 40, 17)
+(16, 40)
+bio
+(16, 1, 40, 17)
+(16, 40)
+jnj
+(16, 1, 40, 17)
+(16, 40)
+cvs
+(16, 1, 40, 17)
+(16, 40)
+nvda
+(16, 1, 40, 17)
+(16, 40)
+amt
+(16, 1, 40, 17)
+(16, 40)
+2022-01-26
+atvi
+(17, 1, 40, 17)
+(17, 40)
+goog
+(17, 1, 40, 17)
+(17, 40)
+nflx
+(17, 1, 40, 17)
+(17, 40)
+amzn
+(17, 1, 40, 17)
+(17, 40)
+ebay
+(17, 1, 40, 17)
+(17, 40)
+sbux
+(17, 1, 40, 17)
+(17, 40)
+jpm
+(17, 1, 40, 17)
+(17, 40)
+ndaq
+(17, 1, 40, 17)
+(17, 40)
+schw
+(17, 1, 40, 17)
+(17, 40)
+bio
+(17, 1, 40, 17)
+(17, 40)
+jnj
+(17, 1, 40, 17)
+(17, 40)
+cvs
+(17, 1, 40, 17)
+(17, 40)
+nvda
+(17, 1, 40, 17)
+(17, 40)
+amt
+(17, 1, 40, 17)
+(17, 40)
+2022-01-27
+atvi
+(18, 1, 40, 17)
+(18, 40)
+goog
+(18, 1, 40, 17)
+(18, 40)
+nflx
+(18, 1, 40, 17)
+(18, 40)
+amzn
+(18, 1, 40, 17)
+(18, 40)
+ebay
+(18, 1, 40, 17)
+(18, 40)
+sbux
+(18, 1, 40, 17)
+(18, 40)
+jpm
+(18, 1, 40, 17)
+(18, 40)
+ndaq
+(18, 1, 40, 17)
+(18, 40)
+schw
+(18, 1, 40, 17)
+(18, 40)
+bio
+(18, 1, 40, 17)
+(18, 40)
+jnj
+(18, 1, 40, 17)
+(18, 40)
+cvs
+(18, 1, 40, 17)
+(18, 40)
+nvda
+(18, 1, 40, 17)
+(18, 40)
+amt
+(18, 1, 40, 17)
+(18, 40)
+2022-01-28
+atvi
+(19, 1, 40, 17)
+(19, 40)
+goog
+(19, 1, 40, 17)
+(19, 40)
+nflx
+(19, 1, 40, 17)
+(19, 40)
+amzn
+(19, 1, 40, 17)
+(19, 40)
+ebay
+(19, 1, 40, 17)
+(19, 40)
+sbux
+(19, 1, 40, 17)
+(19, 40)
+jpm
+(19, 1, 40, 17)
+(19, 40)
+ndaq
+(19, 1, 40, 17)
+(19, 40)
+schw
+(19, 1, 40, 17)
+(19, 40)
+bio
+(19, 1, 40, 17)
+(19, 40)
+jnj
+(19, 1, 40, 17)
+(19, 40)
+cvs
+(19, 1, 40, 17)
+(19, 40)
+nvda
+(19, 1, 40, 17)
+(19, 40)
+amt
+(19, 1, 40, 17)
+(19, 40)
+2022-01-31
+atvi
+(20, 1, 40, 17)
+(20, 40)
+goog
+(20, 1, 40, 17)
+(20, 40)
+nflx
+(20, 1, 40, 17)
+(20, 40)
+amzn
+(20, 1, 40, 17)
+(20, 40)
+ebay
+(20, 1, 40, 17)
+(20, 40)
+sbux
+(20, 1, 40, 17)
+(20, 40)
+jpm
+(20, 1, 40, 17)
+(20, 40)
+ndaq
+(20, 1, 40, 17)
+(20, 40)
+schw
+(20, 1, 40, 17)
+(20, 40)
+bio
+(20, 1, 40, 17)
+(20, 40)
+jnj
+(20, 1, 40, 17)
+(20, 40)
+cvs
+(20, 1, 40, 17)
+(20, 40)
+nvda
+(20, 1, 40, 17)
+(20, 40)
+amt
+(20, 1, 40, 17)
+(20, 40)
+2022-02-01
+atvi
+(21, 1, 40, 17)
+(21, 40)
+goog
+(21, 1, 40, 17)
+(21, 40)
+nflx
+(21, 1, 40, 17)
+(21, 40)
+amzn
+(21, 1, 40, 17)
+(21, 40)
+ebay
+(21, 1, 40, 17)
+(21, 40)
+sbux
+(21, 1, 40, 17)
+(21, 40)
+jpm
+(21, 1, 40, 17)
+(21, 40)
+ndaq
+(21, 1, 40, 17)
+(21, 40)
+schw
+(21, 1, 40, 17)
+(21, 40)
+bio
+(21, 1, 40, 17)
+(21, 40)
+jnj
+(21, 1, 40, 17)
+(21, 40)
+cvs
+(21, 1, 40, 17)
+(21, 40)
+nvda
+(21, 1, 40, 17)
+(21, 40)
+amt
+(21, 1, 40, 17)
+(21, 40)
+2022-02-02
+atvi
+(22, 1, 40, 17)
+(22, 40)
+goog
+(22, 1, 40, 17)
+(22, 40)
+nflx
+(22, 1, 40, 17)
+(22, 40)
+amzn
+(22, 1, 40, 17)
+(22, 40)
+ebay
+(22, 1, 40, 17)
+(22, 40)
+sbux
+(22, 1, 40, 17)
+(22, 40)
+jpm
+(22, 1, 40, 17)
+(22, 40)
+ndaq
+(22, 1, 40, 17)
+(22, 40)
+schw
+(22, 1, 40, 17)
+(22, 40)
+bio
+(22, 1, 40, 17)
+(22, 40)
+jnj
+(22, 1, 40, 17)
+(22, 40)
+cvs
+(22, 1, 40, 17)
+(22, 40)
+nvda
+(22, 1, 40, 17)
+(22, 40)
+amt
+(22, 1, 40, 17)
+(22, 40)
+2022-02-03
+atvi
+(23, 1, 40, 17)
+(23, 40)
+goog
+(23, 1, 40, 17)
+(23, 40)
+nflx
+(23, 1, 40, 17)
+(23, 40)
+amzn
+(23, 1, 40, 17)
+(23, 40)
+ebay
+(23, 1, 40, 17)
+(23, 40)
+sbux
+(23, 1, 40, 17)
+(23, 40)
+jpm
+(23, 1, 40, 17)
+(23, 40)
+ndaq
+(23, 1, 40, 17)
+(23, 40)
+schw
+(23, 1, 40, 17)
+(23, 40)
+bio
+(23, 1, 40, 17)
+(23, 40)
+jnj
+(23, 1, 40, 17)
+(23, 40)
+cvs
+(23, 1, 40, 17)
+(23, 40)
+nvda
+(23, 1, 40, 17)
+(23, 40)
+amt
+(23, 1, 40, 17)
+(23, 40)
+2022-02-04
+atvi
+(24, 1, 40, 17)
+(24, 40)
+goog
+(24, 1, 40, 17)
+(24, 40)
+nflx
+(24, 1, 40, 17)
+(24, 40)
+amzn
+(24, 1, 40, 17)
+(24, 40)
+ebay
+(24, 1, 40, 17)
+(24, 40)
+sbux
+(24, 1, 40, 17)
+(24, 40)
+jpm
+(24, 1, 40, 17)
+(24, 40)
+ndaq
+(24, 1, 40, 17)
+(24, 40)
+schw
+(24, 1, 40, 17)
+(24, 40)
+bio
+(24, 1, 40, 17)
+(24, 40)
+jnj
+(24, 1, 40, 17)
+(24, 40)
+cvs
+(24, 1, 40, 17)
+(24, 40)
+nvda
+(24, 1, 40, 17)
+(24, 40)
+amt
+(24, 1, 40, 17)
+(24, 40)
+2022-02-07
+atvi
+(25, 1, 40, 17)
+(25, 40)
+goog
+(25, 1, 40, 17)
+(25, 40)
+nflx
+(25, 1, 40, 17)
+(25, 40)
+amzn
+(25, 1, 40, 17)
+(25, 40)
+ebay
+(25, 1, 40, 17)
+(25, 40)
+sbux
+(25, 1, 40, 17)
+(25, 40)
+jpm
+(25, 1, 40, 17)
+(25, 40)
+ndaq
+(25, 1, 40, 17)
+(25, 40)
+schw
+(25, 1, 40, 17)
+(25, 40)
+bio
+(25, 1, 40, 17)
+(25, 40)
+jnj
+(25, 1, 40, 17)
+(25, 40)
+cvs
+(25, 1, 40, 17)
+(25, 40)
+nvda
+(25, 1, 40, 17)
+(25, 40)
+amt
+(25, 1, 40, 17)
+(25, 40)
+2022-02-08
+atvi
+(26, 1, 40, 17)
+(26, 40)
+goog
+(26, 1, 40, 17)
+(26, 40)
+nflx
+(26, 1, 40, 17)
+(26, 40)
+amzn
+(26, 1, 40, 17)
+(26, 40)
+ebay
+(26, 1, 40, 17)
+(26, 40)
+sbux
+(26, 1, 40, 17)
+(26, 40)
+jpm
+(26, 1, 40, 17)
+(26, 40)
+ndaq
+(26, 1, 40, 17)
+(26, 40)
+schw
+(26, 1, 40, 17)
+(26, 40)
+bio
+(26, 1, 40, 17)
+(26, 40)
+jnj
+(26, 1, 40, 17)
+(26, 40)
+cvs
+(26, 1, 40, 17)
+(26, 40)
+nvda
+(26, 1, 40, 17)
+(26, 40)
+amt
+(26, 1, 40, 17)
+(26, 40)
+2022-02-09
+atvi
+(27, 1, 40, 17)
+(27, 40)
+goog
+(27, 1, 40, 17)
+(27, 40)
+nflx
+(27, 1, 40, 17)
+(27, 40)
+amzn
+(27, 1, 40, 17)
+(27, 40)
+ebay
+(27, 1, 40, 17)
+(27, 40)
+sbux
+(27, 1, 40, 17)
+(27, 40)
+jpm
+(27, 1, 40, 17)
+(27, 40)
+ndaq
+(27, 1, 40, 17)
+(27, 40)
+schw
+(27, 1, 40, 17)
+(27, 40)
+bio
+(27, 1, 40, 17)
+(27, 40)
+jnj
+(27, 1, 40, 17)
+(27, 40)
+cvs
+(27, 1, 40, 17)
+(27, 40)
+nvda
+(27, 1, 40, 17)
+(27, 40)
+amt
+(27, 1, 40, 17)
+(27, 40)
+2022-02-10
+atvi
+(28, 1, 40, 17)
+(28, 40)
+goog
+(28, 1, 40, 17)
+(28, 40)
+nflx
+(28, 1, 40, 17)
+(28, 40)
+amzn
+(28, 1, 40, 17)
+(28, 40)
+ebay
+(28, 1, 40, 17)
+(28, 40)
+sbux
+(28, 1, 40, 17)
+(28, 40)
+jpm
+(28, 1, 40, 17)
+(28, 40)
+ndaq
+(28, 1, 40, 17)
+(28, 40)
+schw
+(28, 1, 40, 17)
+(28, 40)
+bio
+(28, 1, 40, 17)
+(28, 40)
+jnj
+(28, 1, 40, 17)
+(28, 40)
+cvs
+(28, 1, 40, 17)
+(28, 40)
+nvda
+(28, 1, 40, 17)
+(28, 40)
+amt
+(28, 1, 40, 17)
+(28, 40)
+2022-02-11
+atvi
+(29, 1, 40, 17)
+(29, 40)
+goog
+(29, 1, 40, 17)
+(29, 40)
+nflx
+(29, 1, 40, 17)
+(29, 40)
+amzn
+(29, 1, 40, 17)
+(29, 40)
+ebay
+(29, 1, 40, 17)
+(29, 40)
+sbux
+(29, 1, 40, 17)
+(29, 40)
+jpm
+(29, 1, 40, 17)
+(29, 40)
+ndaq
+(29, 1, 40, 17)
+(29, 40)
+schw
+(29, 1, 40, 17)
+(29, 40)
+bio
+(29, 1, 40, 17)
+(29, 40)
+jnj
+(29, 1, 40, 17)
+(29, 40)
+cvs
+(29, 1, 40, 17)
+(29, 40)
+nvda
+(29, 1, 40, 17)
+(29, 40)
+amt
+(29, 1, 40, 17)
+(29, 40)
+2022-02-14
+atvi
+(30, 1, 40, 17)
+(30, 40)
+goog
+(30, 1, 40, 17)
+(30, 40)
+nflx
+(30, 1, 40, 17)
+(30, 40)
+amzn
+(30, 1, 40, 17)
+(30, 40)
+ebay
+(30, 1, 40, 17)
+(30, 40)
+sbux
+(30, 1, 40, 17)
+(30, 40)
+jpm
+(30, 1, 40, 17)
+(30, 40)
+ndaq
+(30, 1, 40, 17)
+(30, 40)
+schw
+(30, 1, 40, 17)
+(30, 40)
+bio
+(30, 1, 40, 17)
+(30, 40)
+jnj
+(30, 1, 40, 17)
+(30, 40)
+cvs
+(30, 1, 40, 17)
+(30, 40)
+nvda
+(30, 1, 40, 17)
+(30, 40)
+amt
+(30, 1, 40, 17)
+(30, 40)
+2022-02-15
+atvi
+(31, 1, 40, 17)
+(31, 40)
+goog
+(31, 1, 40, 17)
+(31, 40)
+nflx
+(31, 1, 40, 17)
+(31, 40)
+amzn
+(31, 1, 40, 17)
+(31, 40)
+ebay
+(31, 1, 40, 17)
+(31, 40)
+sbux
+(31, 1, 40, 17)
+(31, 40)
+jpm
+(31, 1, 40, 17)
+(31, 40)
+ndaq
+(31, 1, 40, 17)
+(31, 40)
+schw
+(31, 1, 40, 17)
+(31, 40)
+bio
+(31, 1, 40, 17)
+(31, 40)
+jnj
+(31, 1, 40, 17)
+(31, 40)
+cvs
+(31, 1, 40, 17)
+(31, 40)
+nvda
+(31, 1, 40, 17)
+(31, 40)
+amt
+(31, 1, 40, 17)
+(31, 40)
+2022-02-16
+atvi
+(32, 1, 40, 17)
+(32, 40)
+goog
+(32, 1, 40, 17)
+(32, 40)
+nflx
+(32, 1, 40, 17)
+(32, 40)
+amzn
+(32, 1, 40, 17)
+(32, 40)
+ebay
+(32, 1, 40, 17)
+(32, 40)
+sbux
+(32, 1, 40, 17)
+(32, 40)
+jpm
+(32, 1, 40, 17)
+(32, 40)
+ndaq
+(32, 1, 40, 17)
+(32, 40)
+schw
+(32, 1, 40, 17)
+(32, 40)
+bio
+(32, 1, 40, 17)
+(32, 40)
+jnj
+(32, 1, 40, 17)
+(32, 40)
+cvs
+(32, 1, 40, 17)
+(32, 40)
+nvda
+(32, 1, 40, 17)
+(32, 40)
+amt
+(32, 1, 40, 17)
+(32, 40)
+2022-02-17
+atvi
+(33, 1, 40, 17)
+(33, 40)
+goog
+(33, 1, 40, 17)
+(33, 40)
+nflx
+(33, 1, 40, 17)
+(33, 40)
+amzn
+(33, 1, 40, 17)
+(33, 40)
+ebay
+(33, 1, 40, 17)
+(33, 40)
+sbux
+(33, 1, 40, 17)
+(33, 40)
+jpm
+(33, 1, 40, 17)
+(33, 40)
+ndaq
+(33, 1, 40, 17)
+(33, 40)
+schw
+(33, 1, 40, 17)
+(33, 40)
+bio
+(33, 1, 40, 17)
+(33, 40)
+jnj
+(33, 1, 40, 17)
+(33, 40)
+cvs
+(33, 1, 40, 17)
+(33, 40)
+nvda
+(33, 1, 40, 17)
+(33, 40)
+amt
+(33, 1, 40, 17)
+(33, 40)
+2022-02-18
+atvi
+(34, 1, 40, 17)
+(34, 40)
+goog
+(34, 1, 40, 17)
+(34, 40)
+nflx
+(34, 1, 40, 17)
+(34, 40)
+amzn
+(34, 1, 40, 17)
+(34, 40)
+ebay
+(34, 1, 40, 17)
+(34, 40)
+sbux
+(34, 1, 40, 17)
+(34, 40)
+jpm
+(34, 1, 40, 17)
+(34, 40)
+ndaq
+(34, 1, 40, 17)
+(34, 40)
+schw
+(34, 1, 40, 17)
+(34, 40)
+bio
+(34, 1, 40, 17)
+(34, 40)
+jnj
+(34, 1, 40, 17)
+(34, 40)
+cvs
+(34, 1, 40, 17)
+(34, 40)
+nvda
+(34, 1, 40, 17)
+(34, 40)
+amt
+(34, 1, 40, 17)
+(34, 40)
+2022-02-22
+atvi
+(35, 1, 40, 17)
+(35, 40)
+goog
+(35, 1, 40, 17)
+(35, 40)
+nflx
+(35, 1, 40, 17)
+(35, 40)
+amzn
+(35, 1, 40, 17)
+(35, 40)
+ebay
+(35, 1, 40, 17)
+(35, 40)
+sbux
+(35, 1, 40, 17)
+(35, 40)
+jpm
+(35, 1, 40, 17)
+(35, 40)
+ndaq
+(35, 1, 40, 17)
+(35, 40)
+schw
+(35, 1, 40, 17)
+(35, 40)
+bio
+(35, 1, 40, 17)
+(35, 40)
+jnj
+(35, 1, 40, 17)
+(35, 40)
+cvs
+(35, 1, 40, 17)
+(35, 40)
+nvda
+(35, 1, 40, 17)
+(35, 40)
+amt
+(35, 1, 40, 17)
+(35, 40)
+2022-02-23
+atvi
+(36, 1, 40, 17)
+(36, 40)
+goog
+(36, 1, 40, 17)
+(36, 40)
+nflx
+(36, 1, 40, 17)
+(36, 40)
+amzn
+(36, 1, 40, 17)
+(36, 40)
+ebay
+(36, 1, 40, 17)
+(36, 40)
+sbux
+(36, 1, 40, 17)
+(36, 40)
+jpm
+(36, 1, 40, 17)
+(36, 40)
+ndaq
+(36, 1, 40, 17)
+(36, 40)
+schw
+(36, 1, 40, 17)
+(36, 40)
+bio
+(36, 1, 40, 17)
+(36, 40)
+jnj
+(36, 1, 40, 17)
+(36, 40)
+cvs
+(36, 1, 40, 17)
+(36, 40)
+nvda
+(36, 1, 40, 17)
+(36, 40)
+amt
+(36, 1, 40, 17)
+(36, 40)
+2022-02-24
+atvi
+(37, 1, 40, 17)
+(37, 40)
+goog
+(37, 1, 40, 17)
+(37, 40)
+nflx
+(37, 1, 40, 17)
+(37, 40)
+amzn
+(37, 1, 40, 17)
+(37, 40)
+ebay
+(37, 1, 40, 17)
+(37, 40)
+sbux
+(37, 1, 40, 17)
+(37, 40)
+jpm
+(37, 1, 40, 17)
+(37, 40)
+ndaq
+(37, 1, 40, 17)
+(37, 40)
+schw
+(37, 1, 40, 17)
+(37, 40)
+bio
+(37, 1, 40, 17)
+(37, 40)
+jnj
+(37, 1, 40, 17)
+(37, 40)
+cvs
+(37, 1, 40, 17)
+(37, 40)
+nvda
+(37, 1, 40, 17)
+(37, 40)
+amt
+(37, 1, 40, 17)
+(37, 40)
+2022-02-25
+atvi
+(38, 1, 40, 17)
+(38, 40)
+goog
+(38, 1, 40, 17)
+(38, 40)
+nflx
+(38, 1, 40, 17)
+(38, 40)
+amzn
+(38, 1, 40, 17)
+(38, 40)
+ebay
+(38, 1, 40, 17)
+(38, 40)
+sbux
+(38, 1, 40, 17)
+(38, 40)
+jpm
+(38, 1, 40, 17)
+(38, 40)
+ndaq
+(38, 1, 40, 17)
+(38, 40)
+schw
+(38, 1, 40, 17)
+(38, 40)
+bio
+(38, 1, 40, 17)
+(38, 40)
+jnj
+(38, 1, 40, 17)
+(38, 40)
+cvs
+(38, 1, 40, 17)
+(38, 40)
+nvda
+(38, 1, 40, 17)
+(38, 40)
+amt
+(38, 1, 40, 17)
+(38, 40)
+2022-02-28
+atvi
+(39, 1, 40, 17)
+(39, 40)
+goog
+(39, 1, 40, 17)
+(39, 40)
+nflx
+(39, 1, 40, 17)
+(39, 40)
+amzn
+(39, 1, 40, 17)
+(39, 40)
+ebay
+(39, 1, 40, 17)
+(39, 40)
+sbux
+(39, 1, 40, 17)
+(39, 40)
+jpm
+(39, 1, 40, 17)
+(39, 40)
+ndaq
+(39, 1, 40, 17)
+(39, 40)
+schw
+(39, 1, 40, 17)
+(39, 40)
+bio
+(39, 1, 40, 17)
+(39, 40)
+jnj
+(39, 1, 40, 17)
+(39, 40)
+cvs
+(39, 1, 40, 17)
+(39, 40)
+nvda
+(39, 1, 40, 17)
+(39, 40)
+amt
+(39, 1, 40, 17)
+(39, 40)
+2022-03-01
+atvi
+(40, 1, 40, 17)
+(40, 40)
+goog
+(40, 1, 40, 17)
+(40, 40)
+nflx
+(40, 1, 40, 17)
+(40, 40)
+amzn
+(40, 1, 40, 17)
+(40, 40)
+ebay
+(40, 1, 40, 17)
+(40, 40)
+sbux
+(40, 1, 40, 17)
+(40, 40)
+jpm
+(40, 1, 40, 17)
+(40, 40)
+ndaq
+(40, 1, 40, 17)
+(40, 40)
+schw
+(40, 1, 40, 17)
+(40, 40)
+bio
+(40, 1, 40, 17)
+(40, 40)
+jnj
+(40, 1, 40, 17)
+(40, 40)
+cvs
+(40, 1, 40, 17)
+(40, 40)
+nvda
+(40, 1, 40, 17)
+(40, 40)
+amt
+(40, 1, 40, 17)
+(40, 40)
+2022-03-02
+atvi
+(41, 1, 40, 17)
+(41, 40)
+goog
+(41, 1, 40, 17)
+(41, 40)
+nflx
+(41, 1, 40, 17)
+(41, 40)
+amzn
+(41, 1, 40, 17)
+(41, 40)
+ebay
+(41, 1, 40, 17)
+(41, 40)
+sbux
+(41, 1, 40, 17)
+(41, 40)
+jpm
+(41, 1, 40, 17)
+(41, 40)
+ndaq
+(41, 1, 40, 17)
+(41, 40)
+schw
+(41, 1, 40, 17)
+(41, 40)
+bio
+(41, 1, 40, 17)
+(41, 40)
+jnj
+(41, 1, 40, 17)
+(41, 40)
+cvs
+(41, 1, 40, 17)
+(41, 40)
+nvda
+(41, 1, 40, 17)
+(41, 40)
+amt
+(41, 1, 40, 17)
+(41, 40)
+2022-03-03
+atvi
+(42, 1, 40, 17)
+(42, 40)
+goog
+(42, 1, 40, 17)
+(42, 40)
+nflx
+(42, 1, 40, 17)
+(42, 40)
+amzn
+(42, 1, 40, 17)
+(42, 40)
+ebay
+(42, 1, 40, 17)
+(42, 40)
+sbux
+(42, 1, 40, 17)
+(42, 40)
+jpm
+(42, 1, 40, 17)
+(42, 40)
+ndaq
+(42, 1, 40, 17)
+(42, 40)
+schw
+(42, 1, 40, 17)
+(42, 40)
+bio
+(42, 1, 40, 17)
+(42, 40)
+jnj
+(42, 1, 40, 17)
+(42, 40)
+cvs
+(42, 1, 40, 17)
+(42, 40)
+nvda
+(42, 1, 40, 17)
+(42, 40)
+amt
+(42, 1, 40, 17)
+(42, 40)
+2022-03-04
+atvi
+(43, 1, 40, 17)
+(43, 40)
+goog
+(43, 1, 40, 17)
+(43, 40)
+nflx
+(43, 1, 40, 17)
+(43, 40)
+amzn
+(43, 1, 40, 17)
+(43, 40)
+ebay
+(43, 1, 40, 17)
+(43, 40)
+sbux
+(43, 1, 40, 17)
+(43, 40)
+jpm
+(43, 1, 40, 17)
+(43, 40)
+ndaq
+(43, 1, 40, 17)
+(43, 40)
+schw
+(43, 1, 40, 17)
+(43, 40)
+bio
+(43, 1, 40, 17)
+(43, 40)
+jnj
+(43, 1, 40, 17)
+(43, 40)
+cvs
+(43, 1, 40, 17)
+(43, 40)
+nvda
+(43, 1, 40, 17)
+(43, 40)
+amt
+(43, 1, 40, 17)
+(43, 40)
+2022-03-07
+atvi
+(44, 1, 40, 17)
+(44, 40)
+goog
+(44, 1, 40, 17)
+(44, 40)
+nflx
+(44, 1, 40, 17)
+(44, 40)
+amzn
+(44, 1, 40, 17)
+(44, 40)
+ebay
+(44, 1, 40, 17)
+(44, 40)
+sbux
+(44, 1, 40, 17)
+(44, 40)
+jpm
+(44, 1, 40, 17)
+(44, 40)
+ndaq
+(44, 1, 40, 17)
+(44, 40)
+schw
+(44, 1, 40, 17)
+(44, 40)
+bio
+(44, 1, 40, 17)
+(44, 40)
+jnj
+(44, 1, 40, 17)
+(44, 40)
+cvs
+(44, 1, 40, 17)
+(44, 40)
+nvda
+(44, 1, 40, 17)
+(44, 40)
+amt
+(44, 1, 40, 17)
+(44, 40)
+2022-03-08
+atvi
+(45, 1, 40, 17)
+(45, 40)
+goog
+(45, 1, 40, 17)
+(45, 40)
+nflx
+(45, 1, 40, 17)
+(45, 40)
+amzn
+(45, 1, 40, 17)
+(45, 40)
+ebay
+(45, 1, 40, 17)
+(45, 40)
+sbux
+(45, 1, 40, 17)
+(45, 40)
+jpm
+(45, 1, 40, 17)
+(45, 40)
+ndaq
+(45, 1, 40, 17)
+(45, 40)
+schw
+(45, 1, 40, 17)
+(45, 40)
+bio
+(45, 1, 40, 17)
+(45, 40)
+jnj
+(45, 1, 40, 17)
+(45, 40)
+cvs
+(45, 1, 40, 17)
+(45, 40)
+nvda
+(45, 1, 40, 17)
+(45, 40)
+amt
+(45, 1, 40, 17)
+(45, 40)
+2022-03-09
+atvi
+(46, 1, 40, 17)
+(46, 40)
+goog
+(46, 1, 40, 17)
+(46, 40)
+nflx
+(46, 1, 40, 17)
+(46, 40)
+amzn
+(46, 1, 40, 17)
+(46, 40)
+ebay
+(46, 1, 40, 17)
+(46, 40)
+sbux
+(46, 1, 40, 17)
+(46, 40)
+jpm
+(46, 1, 40, 17)
+(46, 40)
+ndaq
+(46, 1, 40, 17)
+(46, 40)
+schw
+(46, 1, 40, 17)
+(46, 40)
+bio
+(46, 1, 40, 17)
+(46, 40)
+jnj
+(46, 1, 40, 17)
+(46, 40)
+cvs
+(46, 1, 40, 17)
+(46, 40)
+nvda
+(46, 1, 40, 17)
+(46, 40)
+amt
+(46, 1, 40, 17)
+(46, 40)
+2022-03-10
+atvi
+(47, 1, 40, 17)
+(47, 40)
+goog
+(47, 1, 40, 17)
+(47, 40)
+nflx
+(47, 1, 40, 17)
+(47, 40)
+amzn
+(47, 1, 40, 17)
+(47, 40)
+ebay
+(47, 1, 40, 17)
+(47, 40)
+sbux
+(47, 1, 40, 17)
+(47, 40)
+jpm
+(47, 1, 40, 17)
+(47, 40)
+ndaq
+(47, 1, 40, 17)
+(47, 40)
+schw
+(47, 1, 40, 17)
+(47, 40)
+bio
+(47, 1, 40, 17)
+(47, 40)
+jnj
+(47, 1, 40, 17)
+(47, 40)
+cvs
+(47, 1, 40, 17)
+(47, 40)
+nvda
+(47, 1, 40, 17)
+(47, 40)
+amt
+(47, 1, 40, 17)
+(47, 40)
+2022-03-11
+atvi
+(48, 1, 40, 17)
+(48, 40)
+goog
+(48, 1, 40, 17)
+(48, 40)
+nflx
+(48, 1, 40, 17)
+(48, 40)
+amzn
+(48, 1, 40, 17)
+(48, 40)
+ebay
+(48, 1, 40, 17)
+(48, 40)
+sbux
+(48, 1, 40, 17)
+(48, 40)
+jpm
+(48, 1, 40, 17)
+(48, 40)
+ndaq
+(48, 1, 40, 17)
+(48, 40)
+schw
+(48, 1, 40, 17)
+(48, 40)
+bio
+(48, 1, 40, 17)
+(48, 40)
+jnj
+(48, 1, 40, 17)
+(48, 40)
+cvs
+(48, 1, 40, 17)
+(48, 40)
+nvda
+(48, 1, 40, 17)
+(48, 40)
+amt
+(48, 1, 40, 17)
+(48, 40)
+2022-03-14
+atvi
+(49, 1, 40, 17)
+(49, 40)
+goog
+(49, 1, 40, 17)
+(49, 40)
+nflx
+(49, 1, 40, 17)
+(49, 40)
+amzn
+(49, 1, 40, 17)
+(49, 40)
+ebay
+(49, 1, 40, 17)
+(49, 40)
+sbux
+(49, 1, 40, 17)
+(49, 40)
+jpm
+(49, 1, 40, 17)
+(49, 40)
+ndaq
+(49, 1, 40, 17)
+(49, 40)
+schw
+(49, 1, 40, 17)
+(49, 40)
+bio
+(49, 1, 40, 17)
+(49, 40)
+jnj
+(49, 1, 40, 17)
+(49, 40)
+cvs
+(49, 1, 40, 17)
+(49, 40)
+nvda
+(49, 1, 40, 17)
+(49, 40)
+amt
+(49, 1, 40, 17)
+(49, 40)
+2022-03-15
+atvi
+(50, 1, 40, 17)
+(50, 40)
+goog
+(50, 1, 40, 17)
+(50, 40)
+nflx
+(50, 1, 40, 17)
+(50, 40)
+amzn
+(50, 1, 40, 17)
+(50, 40)
+ebay
+(50, 1, 40, 17)
+(50, 40)
+sbux
+(50, 1, 40, 17)
+(50, 40)
+jpm
+(50, 1, 40, 17)
+(50, 40)
+ndaq
+(50, 1, 40, 17)
+(50, 40)
+schw
+(50, 1, 40, 17)
+(50, 40)
+bio
+(50, 1, 40, 17)
+(50, 40)
+jnj
+(50, 1, 40, 17)
+(50, 40)
+cvs
+(50, 1, 40, 17)
+(50, 40)
+nvda
+(50, 1, 40, 17)
+(50, 40)
+amt
+(50, 1, 40, 17)
+(50, 40)
+2022-03-16
+atvi
+(51, 1, 40, 17)
+(51, 40)
+goog
+(51, 1, 40, 17)
+(51, 40)
+nflx
+(51, 1, 40, 17)
+(51, 40)
+amzn
+(51, 1, 40, 17)
+(51, 40)
+ebay
+(51, 1, 40, 17)
+(51, 40)
+sbux
+(51, 1, 40, 17)
+(51, 40)
+jpm
+(51, 1, 40, 17)
+(51, 40)
+ndaq
+(51, 1, 40, 17)
+(51, 40)
+schw
+(51, 1, 40, 17)
+(51, 40)
+bio
+(51, 1, 40, 17)
+(51, 40)
+jnj
+(51, 1, 40, 17)
+(51, 40)
+cvs
+(51, 1, 40, 17)
+(51, 40)
+nvda
+(51, 1, 40, 17)
+(51, 40)
+amt
+(51, 1, 40, 17)
+(51, 40)
+2022-03-17
+atvi
+(52, 1, 40, 17)
+(52, 40)
+goog
+(52, 1, 40, 17)
+(52, 40)
+nflx
+(52, 1, 40, 17)
+(52, 40)
+amzn
+(52, 1, 40, 17)
+(52, 40)
+ebay
+(52, 1, 40, 17)
+(52, 40)
+sbux
+(52, 1, 40, 17)
+(52, 40)
+jpm
+(52, 1, 40, 17)
+(52, 40)
+ndaq
+(52, 1, 40, 17)
+(52, 40)
+schw
+(52, 1, 40, 17)
+(52, 40)
+bio
+(52, 1, 40, 17)
+(52, 40)
+jnj
+(52, 1, 40, 17)
+(52, 40)
+cvs
+(52, 1, 40, 17)
+(52, 40)
+nvda
+(52, 1, 40, 17)
+(52, 40)
+amt
+(52, 1, 40, 17)
+(52, 40)
+2022-03-18
+atvi
+(53, 1, 40, 17)
+(53, 40)
+goog
+(53, 1, 40, 17)
+(53, 40)
+nflx
+(53, 1, 40, 17)
+(53, 40)
+amzn
+(53, 1, 40, 17)
+(53, 40)
+ebay
+(53, 1, 40, 17)
+(53, 40)
+sbux
+(53, 1, 40, 17)
+(53, 40)
+jpm
+(53, 1, 40, 17)
+(53, 40)
+ndaq
+(53, 1, 40, 17)
+(53, 40)
+schw
+(53, 1, 40, 17)
+(53, 40)
+bio
+(53, 1, 40, 17)
+(53, 40)
+jnj
+(53, 1, 40, 17)
+(53, 40)
+cvs
+(53, 1, 40, 17)
+(53, 40)
+nvda
+(53, 1, 40, 17)
+(53, 40)
+amt
+(53, 1, 40, 17)
+(53, 40)
+2022-03-21
+atvi
+(54, 1, 40, 17)
+(54, 40)
+goog
+(54, 1, 40, 17)
+(54, 40)
+nflx
+(54, 1, 40, 17)
+(54, 40)
+amzn
+(54, 1, 40, 17)
+(54, 40)
+ebay
+(54, 1, 40, 17)
+(54, 40)
+sbux
+(54, 1, 40, 17)
+(54, 40)
+jpm
+(54, 1, 40, 17)
+(54, 40)
+ndaq
+(54, 1, 40, 17)
+(54, 40)
+schw
+(54, 1, 40, 17)
+(54, 40)
+bio
+(54, 1, 40, 17)
+(54, 40)
+jnj
+(54, 1, 40, 17)
+(54, 40)
+cvs
+(54, 1, 40, 17)
+(54, 40)
+nvda
+(54, 1, 40, 17)
+(54, 40)
+amt
+(54, 1, 40, 17)
+(54, 40)
+2022-03-22
+atvi
+(55, 1, 40, 17)
+(55, 40)
+goog
+(55, 1, 40, 17)
+(55, 40)
+nflx
+(55, 1, 40, 17)
+(55, 40)
+amzn
+(55, 1, 40, 17)
+(55, 40)
+ebay
+(55, 1, 40, 17)
+(55, 40)
+sbux
+(55, 1, 40, 17)
+(55, 40)
+jpm
+(55, 1, 40, 17)
+(55, 40)
+ndaq
+(55, 1, 40, 17)
+(55, 40)
+schw
+(55, 1, 40, 17)
+(55, 40)
+bio
+(55, 1, 40, 17)
+(55, 40)
+jnj
+(55, 1, 40, 17)
+(55, 40)
+cvs
+(55, 1, 40, 17)
+(55, 40)
+nvda
+(55, 1, 40, 17)
+(55, 40)
+amt
+(55, 1, 40, 17)
+(55, 40)
+2022-03-23
+atvi
+(56, 1, 40, 17)
+(56, 40)
+goog
+(56, 1, 40, 17)
+(56, 40)
+nflx
+(56, 1, 40, 17)
+(56, 40)
+amzn
+(56, 1, 40, 17)
+(56, 40)
+ebay
+(56, 1, 40, 17)
+(56, 40)
+sbux
+(56, 1, 40, 17)
+(56, 40)
+jpm
+(56, 1, 40, 17)
+(56, 40)
+ndaq
+(56, 1, 40, 17)
+(56, 40)
+schw
+(56, 1, 40, 17)
+(56, 40)
+bio
+(56, 1, 40, 17)
+(56, 40)
+jnj
+(56, 1, 40, 17)
+(56, 40)
+cvs
+(56, 1, 40, 17)
+(56, 40)
+nvda
+(56, 1, 40, 17)
+(56, 40)
+amt
+(56, 1, 40, 17)
+(56, 40)
+2022-03-24
+atvi
+(57, 1, 40, 17)
+(57, 40)
+goog
+(57, 1, 40, 17)
+(57, 40)
+nflx
+(57, 1, 40, 17)
+(57, 40)
+amzn
+(57, 1, 40, 17)
+(57, 40)
+ebay
+(57, 1, 40, 17)
+(57, 40)
+sbux
+(57, 1, 40, 17)
+(57, 40)
+jpm
+(57, 1, 40, 17)
+(57, 40)
+ndaq
+(57, 1, 40, 17)
+(57, 40)
+schw
+(57, 1, 40, 17)
+(57, 40)
+bio
+(57, 1, 40, 17)
+(57, 40)
+jnj
+(57, 1, 40, 17)
+(57, 40)
+cvs
+(57, 1, 40, 17)
+(57, 40)
+nvda
+(57, 1, 40, 17)
+(57, 40)
+amt
+(57, 1, 40, 17)
+(57, 40)
+2022-03-25
+atvi
+(58, 1, 40, 17)
+(58, 40)
+goog
+(58, 1, 40, 17)
+(58, 40)
+nflx
+(58, 1, 40, 17)
+(58, 40)
+amzn
+(58, 1, 40, 17)
+(58, 40)
+ebay
+(58, 1, 40, 17)
+(58, 40)
+sbux
+(58, 1, 40, 17)
+(58, 40)
+jpm
+(58, 1, 40, 17)
+(58, 40)
+ndaq
+(58, 1, 40, 17)
+(58, 40)
+schw
+(58, 1, 40, 17)
+(58, 40)
+bio
+(58, 1, 40, 17)
+(58, 40)
+jnj
+(58, 1, 40, 17)
+(58, 40)
+cvs
+(58, 1, 40, 17)
+(58, 40)
+nvda
+(58, 1, 40, 17)
+(58, 40)
+amt
+(58, 1, 40, 17)
+(58, 40)
+2022-03-28
+atvi
+(59, 1, 40, 17)
+(59, 40)
+goog
+(59, 1, 40, 17)
+(59, 40)
+nflx
+(59, 1, 40, 17)
+(59, 40)
+amzn
+(59, 1, 40, 17)
+(59, 40)
+ebay
+(59, 1, 40, 17)
+(59, 40)
+sbux
+(59, 1, 40, 17)
+(59, 40)
+jpm
+(59, 1, 40, 17)
+(59, 40)
+ndaq
+(59, 1, 40, 17)
+(59, 40)
+schw
+(59, 1, 40, 17)
+(59, 40)
+bio
+(59, 1, 40, 17)
+(59, 40)
+jnj
+(59, 1, 40, 17)
+(59, 40)
+cvs
+(59, 1, 40, 17)
+(59, 40)
+nvda
+(59, 1, 40, 17)
+(59, 40)
+amt
+(59, 1, 40, 17)
+(59, 40)
+2022-03-29
+atvi
+(60, 1, 40, 17)
+(60, 40)
+goog
+(60, 1, 40, 17)
+(60, 40)
+nflx
+(60, 1, 40, 17)
+(60, 40)
+amzn
+(60, 1, 40, 17)
+(60, 40)
+ebay
+(60, 1, 40, 17)
+(60, 40)
+sbux
+(60, 1, 40, 17)
+(60, 40)
+jpm
+(60, 1, 40, 17)
+(60, 40)
+ndaq
+(60, 1, 40, 17)
+(60, 40)
+schw
+(60, 1, 40, 17)
+(60, 40)
+bio
+(60, 1, 40, 17)
+(60, 40)
+jnj
+(60, 1, 40, 17)
+(60, 40)
+cvs
+(60, 1, 40, 17)
+(60, 40)
+nvda
+(60, 1, 40, 17)
+(60, 40)
+amt
+(60, 1, 40, 17)
+(60, 40)
+2022-03-30
+atvi
+(61, 1, 40, 17)
+(61, 40)
+goog
+(61, 1, 40, 17)
+(61, 40)
+nflx
+(61, 1, 40, 17)
+(61, 40)
+amzn
+(61, 1, 40, 17)
+(61, 40)
+ebay
+(61, 1, 40, 17)
+(61, 40)
+sbux
+(61, 1, 40, 17)
+(61, 40)
+jpm
+(61, 1, 40, 17)
+(61, 40)
+ndaq
+(61, 1, 40, 17)
+(61, 40)
+schw
+(61, 1, 40, 17)
+(61, 40)
+bio
+(61, 1, 40, 17)
+(61, 40)
+jnj
+(61, 1, 40, 17)
+(61, 40)
+cvs
+(61, 1, 40, 17)
+(61, 40)
+nvda
+(61, 1, 40, 17)
+(61, 40)
+amt
+(61, 1, 40, 17)
+(61, 40)
+2022-03-31
+atvi
+(62, 1, 40, 17)
+(62, 40)
+goog
+(62, 1, 40, 17)
+(62, 40)
+nflx
+(62, 1, 40, 17)
+(62, 40)
+amzn
+(62, 1, 40, 17)
+(62, 40)
+ebay
+(62, 1, 40, 17)
+(62, 40)
+sbux
+(62, 1, 40, 17)
+(62, 40)
+jpm
+(62, 1, 40, 17)
+(62, 40)
+ndaq
+(62, 1, 40, 17)
+(62, 40)
+schw
+(62, 1, 40, 17)
+(62, 40)
+bio
+(62, 1, 40, 17)
+(62, 40)
+jnj
+(62, 1, 40, 17)
+(62, 40)
+cvs
+(62, 1, 40, 17)
+(62, 40)
+nvda
+(62, 1, 40, 17)
+(62, 40)
+amt
+(62, 1, 40, 17)
+(62, 40)
+2022-04-01
+atvi
+(63, 1, 40, 17)
+(63, 40)
+goog
+(63, 1, 40, 17)
+(63, 40)
+nflx
+(63, 1, 40, 17)
+(63, 40)
+amzn
+(63, 1, 40, 17)
+(63, 40)
+ebay
+(63, 1, 40, 17)
+(63, 40)
+sbux
+(63, 1, 40, 17)
+(63, 40)
+jpm
+(63, 1, 40, 17)
+(63, 40)
+ndaq
+(63, 1, 40, 17)
+(63, 40)
+schw
+(63, 1, 40, 17)
+(63, 40)
+bio
+(63, 1, 40, 17)
+(63, 40)
+jnj
+(63, 1, 40, 17)
+(63, 40)
+cvs
+(63, 1, 40, 17)
+(63, 40)
+nvda
+(63, 1, 40, 17)
+(63, 40)
+amt
+(63, 1, 40, 17)
+(63, 40)
+2022-04-04
+atvi
+(64, 1, 40, 17)
+(64, 40)
+goog
+(64, 1, 40, 17)
+(64, 40)
+nflx
+(64, 1, 40, 17)
+(64, 40)
+amzn
+(64, 1, 40, 17)
+(64, 40)
+ebay
+(64, 1, 40, 17)
+(64, 40)
+sbux
+(64, 1, 40, 17)
+(64, 40)
+jpm
+(64, 1, 40, 17)
+(64, 40)
+ndaq
+(64, 1, 40, 17)
+(64, 40)
+schw
+(64, 1, 40, 17)
+(64, 40)
+bio
+(64, 1, 40, 17)
+(64, 40)
+jnj
+(64, 1, 40, 17)
+(64, 40)
+cvs
+(64, 1, 40, 17)
+(64, 40)
+nvda
+(64, 1, 40, 17)
+(64, 40)
+amt
+(64, 1, 40, 17)
+(64, 40)
+2022-04-05
+atvi
+(65, 1, 40, 17)
+(65, 40)
+goog
+(65, 1, 40, 17)
+(65, 40)
+nflx
+(65, 1, 40, 17)
+(65, 40)
+amzn
+(65, 1, 40, 17)
+(65, 40)
+ebay
+(65, 1, 40, 17)
+(65, 40)
+sbux
+(65, 1, 40, 17)
+(65, 40)
+jpm
+(65, 1, 40, 17)
+(65, 40)
+ndaq
+(65, 1, 40, 17)
+(65, 40)
+schw
+(65, 1, 40, 17)
+(65, 40)
+bio
+(65, 1, 40, 17)
+(65, 40)
+jnj
+(65, 1, 40, 17)
+(65, 40)
+cvs
+(65, 1, 40, 17)
+(65, 40)
+nvda
+(65, 1, 40, 17)
+(65, 40)
+amt
+(65, 1, 40, 17)
+(65, 40)
+2022-04-06
+atvi
+(66, 1, 40, 17)
+(66, 40)
+goog
+(66, 1, 40, 17)
+(66, 40)
+nflx
+(66, 1, 40, 17)
+(66, 40)
+amzn
+(66, 1, 40, 17)
+(66, 40)
+ebay
+(66, 1, 40, 17)
+(66, 40)
+sbux
+(66, 1, 40, 17)
+(66, 40)
+jpm
+(66, 1, 40, 17)
+(66, 40)
+ndaq
+(66, 1, 40, 17)
+(66, 40)
+schw
+(66, 1, 40, 17)
+(66, 40)
+bio
+(66, 1, 40, 17)
+(66, 40)
+jnj
+(66, 1, 40, 17)
+(66, 40)
+cvs
+(66, 1, 40, 17)
+(66, 40)
+nvda
+(66, 1, 40, 17)
+(66, 40)
+amt
+(66, 1, 40, 17)
+(66, 40)
+2022-04-07
+atvi
+(67, 1, 40, 17)
+(67, 40)
+goog
+(67, 1, 40, 17)
+(67, 40)
+nflx
+(67, 1, 40, 17)
+(67, 40)
+amzn
+(67, 1, 40, 17)
+(67, 40)
+ebay
+(67, 1, 40, 17)
+(67, 40)
+sbux
+(67, 1, 40, 17)
+(67, 40)
+jpm
+(67, 1, 40, 17)
+(67, 40)
+ndaq
+(67, 1, 40, 17)
+(67, 40)
+schw
+(67, 1, 40, 17)
+(67, 40)
+bio
+(67, 1, 40, 17)
+(67, 40)
+jnj
+(67, 1, 40, 17)
+(67, 40)
+cvs
+(67, 1, 40, 17)
+(67, 40)
+nvda
+(67, 1, 40, 17)
+(67, 40)
+amt
+(67, 1, 40, 17)
+(67, 40)
+2022-04-08
+atvi
+(68, 1, 40, 17)
+(68, 40)
+goog
+(68, 1, 40, 17)
+(68, 40)
+nflx
+(68, 1, 40, 17)
+(68, 40)
+amzn
+(68, 1, 40, 17)
+(68, 40)
+ebay
+(68, 1, 40, 17)
+(68, 40)
+sbux
+(68, 1, 40, 17)
+(68, 40)
+jpm
+(68, 1, 40, 17)
+(68, 40)
+ndaq
+(68, 1, 40, 17)
+(68, 40)
+schw
+(68, 1, 40, 17)
+(68, 40)
+bio
+(68, 1, 40, 17)
+(68, 40)
+jnj
+(68, 1, 40, 17)
+(68, 40)
+cvs
+(68, 1, 40, 17)
+(68, 40)
+nvda
+(68, 1, 40, 17)
+(68, 40)
+amt
+(68, 1, 40, 17)
+(68, 40)
+2022-04-11
+atvi
+(69, 1, 40, 17)
+(69, 40)
+goog
+(69, 1, 40, 17)
+(69, 40)
+nflx
+(69, 1, 40, 17)
+(69, 40)
+amzn
+(69, 1, 40, 17)
+(69, 40)
+ebay
+(69, 1, 40, 17)
+(69, 40)
+sbux
+(69, 1, 40, 17)
+(69, 40)
+jpm
+(69, 1, 40, 17)
+(69, 40)
+ndaq
+(69, 1, 40, 17)
+(69, 40)
+schw
+(69, 1, 40, 17)
+(69, 40)
+bio
+(69, 1, 40, 17)
+(69, 40)
+jnj
+(69, 1, 40, 17)
+(69, 40)
+cvs
+(69, 1, 40, 17)
+(69, 40)
+nvda
+(69, 1, 40, 17)
+(69, 40)
+amt
+(69, 1, 40, 17)
+(69, 40)
+2022-04-12
+atvi
+(70, 1, 40, 17)
+(70, 40)
+goog
+(70, 1, 40, 17)
+(70, 40)
+nflx
+(70, 1, 40, 17)
+(70, 40)
+amzn
+(70, 1, 40, 17)
+(70, 40)
+ebay
+(70, 1, 40, 17)
+(70, 40)
+sbux
+(70, 1, 40, 17)
+(70, 40)
+jpm
+(70, 1, 40, 17)
+(70, 40)
+ndaq
+(70, 1, 40, 17)
+(70, 40)
+schw
+(70, 1, 40, 17)
+(70, 40)
+bio
+(70, 1, 40, 17)
+(70, 40)
+jnj
+(70, 1, 40, 17)
+(70, 40)
+cvs
+(70, 1, 40, 17)
+(70, 40)
+nvda
+(70, 1, 40, 17)
+(70, 40)
+amt
+(70, 1, 40, 17)
+(70, 40)
+2022-04-13
+atvi
+(71, 1, 40, 17)
+(71, 40)
+goog
+(71, 1, 40, 17)
+(71, 40)
+nflx
+(71, 1, 40, 17)
+(71, 40)
+amzn
+(71, 1, 40, 17)
+(71, 40)
+ebay
+(71, 1, 40, 17)
+(71, 40)
+sbux
+(71, 1, 40, 17)
+(71, 40)
+jpm
+(71, 1, 40, 17)
+(71, 40)
+ndaq
+(71, 1, 40, 17)
+(71, 40)
+schw
+(71, 1, 40, 17)
+(71, 40)
+bio
+(71, 1, 40, 17)
+(71, 40)
+jnj
+(71, 1, 40, 17)
+(71, 40)
+cvs
+(71, 1, 40, 17)
+(71, 40)
+nvda
+(71, 1, 40, 17)
+(71, 40)
+amt
+(71, 1, 40, 17)
+(71, 40)
+2022-04-14
+atvi
+(72, 1, 40, 17)
+(72, 40)
+goog
+(72, 1, 40, 17)
+(72, 40)
+nflx
+(72, 1, 40, 17)
+(72, 40)
+amzn
+(72, 1, 40, 17)
+(72, 40)
+ebay
+(72, 1, 40, 17)
+(72, 40)
+sbux
+(72, 1, 40, 17)
+(72, 40)
+jpm
+(72, 1, 40, 17)
+(72, 40)
+ndaq
+(72, 1, 40, 17)
+(72, 40)
+schw
+(72, 1, 40, 17)
+(72, 40)
+bio
+(72, 1, 40, 17)
+(72, 40)
+jnj
+(72, 1, 40, 17)
+(72, 40)
+cvs
+(72, 1, 40, 17)
+(72, 40)
+nvda
+(72, 1, 40, 17)
+(72, 40)
+amt
+(72, 1, 40, 17)
+(72, 40)
+2022-04-18
+atvi
+(73, 1, 40, 17)
+(73, 40)
+goog
+(73, 1, 40, 17)
+(73, 40)
+nflx
+(73, 1, 40, 17)
+(73, 40)
+amzn
+(73, 1, 40, 17)
+(73, 40)
+ebay
+(73, 1, 40, 17)
+(73, 40)
+sbux
+(73, 1, 40, 17)
+(73, 40)
+jpm
+(73, 1, 40, 17)
+(73, 40)
+ndaq
+(73, 1, 40, 17)
+(73, 40)
+schw
+(73, 1, 40, 17)
+(73, 40)
+bio
+(73, 1, 40, 17)
+(73, 40)
+jnj
+(73, 1, 40, 17)
+(73, 40)
+cvs
+(73, 1, 40, 17)
+(73, 40)
+nvda
+(73, 1, 40, 17)
+(73, 40)
+amt
+(73, 1, 40, 17)
+(73, 40)
+2022-04-19
+atvi
+(74, 1, 40, 17)
+(74, 40)
+goog
+(74, 1, 40, 17)
+(74, 40)
+nflx
+(74, 1, 40, 17)
+(74, 40)
+amzn
+(74, 1, 40, 17)
+(74, 40)
+ebay
+(74, 1, 40, 17)
+(74, 40)
+sbux
+(74, 1, 40, 17)
+(74, 40)
+jpm
+(74, 1, 40, 17)
+(74, 40)
+ndaq
+(74, 1, 40, 17)
+(74, 40)
+schw
+(74, 1, 40, 17)
+(74, 40)
+bio
+(74, 1, 40, 17)
+(74, 40)
+jnj
+(74, 1, 40, 17)
+(74, 40)
+cvs
+(74, 1, 40, 17)
+(74, 40)
+nvda
+(74, 1, 40, 17)
+(74, 40)
+amt
+(74, 1, 40, 17)
+(74, 40)
+2022-04-20
+atvi
+(75, 1, 40, 17)
+(75, 40)
+goog
+(75, 1, 40, 17)
+(75, 40)
+nflx
+(75, 1, 40, 17)
+(75, 40)
+amzn
+(75, 1, 40, 17)
+(75, 40)
+ebay
+(75, 1, 40, 17)
+(75, 40)
+sbux
+(75, 1, 40, 17)
+(75, 40)
+jpm
+(75, 1, 40, 17)
+(75, 40)
+ndaq
+(75, 1, 40, 17)
+(75, 40)
+schw
+(75, 1, 40, 17)
+(75, 40)
+bio
+(75, 1, 40, 17)
+(75, 40)
+jnj
+(75, 1, 40, 17)
+(75, 40)
+cvs
+(75, 1, 40, 17)
+(75, 40)
+nvda
+(75, 1, 40, 17)
+(75, 40)
+amt
+(75, 1, 40, 17)
+(75, 40)
+2022-04-21
+atvi
+(76, 1, 40, 17)
+(76, 40)
+goog
+(76, 1, 40, 17)
+(76, 40)
+nflx
+(76, 1, 40, 17)
+(76, 40)
+amzn
+(76, 1, 40, 17)
+(76, 40)
+ebay
+(76, 1, 40, 17)
+(76, 40)
+sbux
+(76, 1, 40, 17)
+(76, 40)
+jpm
+(76, 1, 40, 17)
+(76, 40)
+ndaq
+(76, 1, 40, 17)
+(76, 40)
+schw
+(76, 1, 40, 17)
+(76, 40)
+bio
+(76, 1, 40, 17)
+(76, 40)
+jnj
+(76, 1, 40, 17)
+(76, 40)
+cvs
+(76, 1, 40, 17)
+(76, 40)
+nvda
+(76, 1, 40, 17)
+(76, 40)
+amt
+(76, 1, 40, 17)
+(76, 40)
+2022-04-22
+atvi
+(77, 1, 40, 17)
+(77, 40)
+goog
+(77, 1, 40, 17)
+(77, 40)
+nflx
+(77, 1, 40, 17)
+(77, 40)
+amzn
+(77, 1, 40, 17)
+(77, 40)
+ebay
+(77, 1, 40, 17)
+(77, 40)
+sbux
+(77, 1, 40, 17)
+(77, 40)
+jpm
+(77, 1, 40, 17)
+(77, 40)
+ndaq
+(77, 1, 40, 17)
+(77, 40)
+schw
+(77, 1, 40, 17)
+(77, 40)
+bio
+(77, 1, 40, 17)
+(77, 40)
+jnj
+(77, 1, 40, 17)
+(77, 40)
+cvs
+(77, 1, 40, 17)
+(77, 40)
+nvda
+(77, 1, 40, 17)
+(77, 40)
+amt
+(77, 1, 40, 17)
+(77, 40)
+2022-04-25
+atvi
+(78, 1, 40, 17)
+(78, 40)
+goog
+(78, 1, 40, 17)
+(78, 40)
+nflx
+(78, 1, 40, 17)
+(78, 40)
+amzn
+(78, 1, 40, 17)
+(78, 40)
+ebay
+(78, 1, 40, 17)
+(78, 40)
+sbux
+(78, 1, 40, 17)
+(78, 40)
+jpm
+(78, 1, 40, 17)
+(78, 40)
+ndaq
+(78, 1, 40, 17)
+(78, 40)
+schw
+(78, 1, 40, 17)
+(78, 40)
+bio
+(78, 1, 40, 17)
+(78, 40)
+jnj
+(78, 1, 40, 17)
+(78, 40)
+cvs
+(78, 1, 40, 17)
+(78, 40)
+nvda
+(78, 1, 40, 17)
+(78, 40)
+amt
+(78, 1, 40, 17)
+(78, 40)
+2022-04-26
+atvi
+(79, 1, 40, 17)
+(79, 40)
+goog
+(79, 1, 40, 17)
+(79, 40)
+nflx
+(79, 1, 40, 17)
+(79, 40)
+amzn
+(79, 1, 40, 17)
+(79, 40)
+ebay
+(79, 1, 40, 17)
+(79, 40)
+sbux
+(79, 1, 40, 17)
+(79, 40)
+jpm
+(79, 1, 40, 17)
+(79, 40)
+ndaq
+(79, 1, 40, 17)
+(79, 40)
+schw
+(79, 1, 40, 17)
+(79, 40)
+bio
+(79, 1, 40, 17)
+(79, 40)
+jnj
+(79, 1, 40, 17)
+(79, 40)
+cvs
+(79, 1, 40, 17)
+(79, 40)
+nvda
+(79, 1, 40, 17)
+(79, 40)
+amt
+(79, 1, 40, 17)
+(79, 40)
+2022-04-27
+atvi
+(80, 1, 40, 17)
+(80, 40)
+goog
+(80, 1, 40, 17)
+(80, 40)
+nflx
+(80, 1, 40, 17)
+(80, 40)
+amzn
+(80, 1, 40, 17)
+(80, 40)
+ebay
+(80, 1, 40, 17)
+(80, 40)
+sbux
+(80, 1, 40, 17)
+(80, 40)
+jpm
+(80, 1, 40, 17)
+(80, 40)
+ndaq
+(80, 1, 40, 17)
+(80, 40)
+schw
+(80, 1, 40, 17)
+(80, 40)
+bio
+(80, 1, 40, 17)
+(80, 40)
+jnj
+(80, 1, 40, 17)
+(80, 40)
+cvs
+(80, 1, 40, 17)
+(80, 40)
+nvda
+(80, 1, 40, 17)
+(80, 40)
+amt
+(80, 1, 40, 17)
+(80, 40)
+2022-04-28
+atvi
+(81, 1, 40, 17)
+(81, 40)
+goog
+(81, 1, 40, 17)
+(81, 40)
+nflx
+(81, 1, 40, 17)
+(81, 40)
+amzn
+(81, 1, 40, 17)
+(81, 40)
+ebay
+(81, 1, 40, 17)
+(81, 40)
+sbux
+(81, 1, 40, 17)
+(81, 40)
+jpm
+(81, 1, 40, 17)
+(81, 40)
+ndaq
+(81, 1, 40, 17)
+(81, 40)
+schw
+(81, 1, 40, 17)
+(81, 40)
+bio
+(81, 1, 40, 17)
+(81, 40)
+jnj
+(81, 1, 40, 17)
+(81, 40)
+cvs
+(81, 1, 40, 17)
+(81, 40)
+nvda
+(81, 1, 40, 17)
+(81, 40)
+amt
+(81, 1, 40, 17)
+(81, 40)
+2022-04-29
+atvi
+(82, 1, 40, 17)
+(82, 40)
+goog
+(82, 1, 40, 17)
+(82, 40)
+nflx
+(82, 1, 40, 17)
+(82, 40)
+amzn
+(82, 1, 40, 17)
+(82, 40)
+ebay
+(82, 1, 40, 17)
+(82, 40)
+sbux
+(82, 1, 40, 17)
+(82, 40)
+jpm
+(82, 1, 40, 17)
+(82, 40)
+ndaq
+(82, 1, 40, 17)
+(82, 40)
+schw
+(82, 1, 40, 17)
+(82, 40)
+bio
+(82, 1, 40, 17)
+(82, 40)
+jnj
+(82, 1, 40, 17)
+(82, 40)
+cvs
+(82, 1, 40, 17)
+(82, 40)
+nvda
+(82, 1, 40, 17)
+(82, 40)
+amt
+(82, 1, 40, 17)
+(82, 40)
+2022-05-02
+atvi
+(83, 1, 40, 17)
+(83, 40)
+goog
+(83, 1, 40, 17)
+(83, 40)
+nflx
+(83, 1, 40, 17)
+(83, 40)
+amzn
+(83, 1, 40, 17)
+(83, 40)
+ebay
+(83, 1, 40, 17)
+(83, 40)
+sbux
+(83, 1, 40, 17)
+(83, 40)
+jpm
+(83, 1, 40, 17)
+(83, 40)
+ndaq
+(83, 1, 40, 17)
+(83, 40)
+schw
+(83, 1, 40, 17)
+(83, 40)
+bio
+(83, 1, 40, 17)
+(83, 40)
+jnj
+(83, 1, 40, 17)
+(83, 40)
+cvs
+(83, 1, 40, 17)
+(83, 40)
+nvda
+(83, 1, 40, 17)
+(83, 40)
+amt
+(83, 1, 40, 17)
+(83, 40)
+2022-05-03
+atvi
+(84, 1, 40, 17)
+(84, 40)
+goog
+(84, 1, 40, 17)
+(84, 40)
+nflx
+(84, 1, 40, 17)
+(84, 40)
+amzn
+(84, 1, 40, 17)
+(84, 40)
+ebay
+(84, 1, 40, 17)
+(84, 40)
+sbux
+(84, 1, 40, 17)
+(84, 40)
+jpm
+(84, 1, 40, 17)
+(84, 40)
+ndaq
+(84, 1, 40, 17)
+(84, 40)
+schw
+(84, 1, 40, 17)
+(84, 40)
+bio
+(84, 1, 40, 17)
+(84, 40)
+jnj
+(84, 1, 40, 17)
+(84, 40)
+cvs
+(84, 1, 40, 17)
+(84, 40)
+nvda
+(84, 1, 40, 17)
+(84, 40)
+amt
+(84, 1, 40, 17)
+(84, 40)
+2022-05-04
+atvi
+(85, 1, 40, 17)
+(85, 40)
+goog
+(85, 1, 40, 17)
+(85, 40)
+nflx
+(85, 1, 40, 17)
+(85, 40)
+amzn
+(85, 1, 40, 17)
+(85, 40)
+ebay
+(85, 1, 40, 17)
+(85, 40)
+sbux
+(85, 1, 40, 17)
+(85, 40)
+jpm
+(85, 1, 40, 17)
+(85, 40)
+ndaq
+(85, 1, 40, 17)
+(85, 40)
+schw
+(85, 1, 40, 17)
+(85, 40)
+bio
+(85, 1, 40, 17)
+(85, 40)
+jnj
+(85, 1, 40, 17)
+(85, 40)
+cvs
+(85, 1, 40, 17)
+(85, 40)
+nvda
+(85, 1, 40, 17)
+(85, 40)
+amt
+(85, 1, 40, 17)
+(85, 40)
+2022-05-05
+atvi
+(86, 1, 40, 17)
+(86, 40)
+goog
+(86, 1, 40, 17)
+(86, 40)
+nflx
+(86, 1, 40, 17)
+(86, 40)
+amzn
+(86, 1, 40, 17)
+(86, 40)
+ebay
+(86, 1, 40, 17)
+(86, 40)
+sbux
+(86, 1, 40, 17)
+(86, 40)
+jpm
+(86, 1, 40, 17)
+(86, 40)
+ndaq
+(86, 1, 40, 17)
+(86, 40)
+schw
+(86, 1, 40, 17)
+(86, 40)
+bio
+(86, 1, 40, 17)
+(86, 40)
+jnj
+(86, 1, 40, 17)
+(86, 40)
+cvs
+(86, 1, 40, 17)
+(86, 40)
+nvda
+(86, 1, 40, 17)
+(86, 40)
+amt
+(86, 1, 40, 17)
+(86, 40)
+2022-05-06
+atvi
+(87, 1, 40, 17)
+(87, 40)
+goog
+(87, 1, 40, 17)
+(87, 40)
+nflx
+(87, 1, 40, 17)
+(87, 40)
+amzn
+(87, 1, 40, 17)
+(87, 40)
+ebay
+(87, 1, 40, 17)
+(87, 40)
+sbux
+(87, 1, 40, 17)
+(87, 40)
+jpm
+(87, 1, 40, 17)
+(87, 40)
+ndaq
+(87, 1, 40, 17)
+(87, 40)
+schw
+(87, 1, 40, 17)
+(87, 40)
+bio
+(87, 1, 40, 17)
+(87, 40)
+jnj
+(87, 1, 40, 17)
+(87, 40)
+cvs
+(87, 1, 40, 17)
+(87, 40)
+nvda
+(87, 1, 40, 17)
+(87, 40)
+amt
+(87, 1, 40, 17)
+(87, 40)
+2022-05-09
+atvi
+(88, 1, 40, 17)
+(88, 40)
+goog
+(88, 1, 40, 17)
+(88, 40)
+nflx
+(88, 1, 40, 17)
+(88, 40)
+amzn
+(88, 1, 40, 17)
+(88, 40)
+ebay
+(88, 1, 40, 17)
+(88, 40)
+sbux
+(88, 1, 40, 17)
+(88, 40)
+jpm
+(88, 1, 40, 17)
+(88, 40)
+ndaq
+(88, 1, 40, 17)
+(88, 40)
+schw
+(88, 1, 40, 17)
+(88, 40)
+bio
+(88, 1, 40, 17)
+(88, 40)
+jnj
+(88, 1, 40, 17)
+(88, 40)
+cvs
+(88, 1, 40, 17)
+(88, 40)
+nvda
+(88, 1, 40, 17)
+(88, 40)
+amt
+(88, 1, 40, 17)
+(88, 40)
+2022-05-10
+atvi
+(89, 1, 40, 17)
+(89, 40)
+goog
+(89, 1, 40, 17)
+(89, 40)
+nflx
+(89, 1, 40, 17)
+(89, 40)
+amzn
+(89, 1, 40, 17)
+(89, 40)
+ebay
+(89, 1, 40, 17)
+(89, 40)
+sbux
+(89, 1, 40, 17)
+(89, 40)
+jpm
+(89, 1, 40, 17)
+(89, 40)
+ndaq
+(89, 1, 40, 17)
+(89, 40)
+schw
+(89, 1, 40, 17)
+(89, 40)
+bio
+(89, 1, 40, 17)
+(89, 40)
+jnj
+(89, 1, 40, 17)
+(89, 40)
+cvs
+(89, 1, 40, 17)
+(89, 40)
+nvda
+(89, 1, 40, 17)
+(89, 40)
+amt
+(89, 1, 40, 17)
+(89, 40)
+2022-05-11
+atvi
+(90, 1, 40, 17)
+(90, 40)
+goog
+(90, 1, 40, 17)
+(90, 40)
+nflx
+(90, 1, 40, 17)
+(90, 40)
+amzn
+(90, 1, 40, 17)
+(90, 40)
+ebay
+(90, 1, 40, 17)
+(90, 40)
+sbux
+(90, 1, 40, 17)
+(90, 40)
+jpm
+(90, 1, 40, 17)
+(90, 40)
+ndaq
+(90, 1, 40, 17)
+(90, 40)
+schw
+(90, 1, 40, 17)
+(90, 40)
+bio
+(90, 1, 40, 17)
+(90, 40)
+jnj
+(90, 1, 40, 17)
+(90, 40)
+cvs
+(90, 1, 40, 17)
+(90, 40)
+nvda
+(90, 1, 40, 17)
+(90, 40)
+amt
+(90, 1, 40, 17)
+(90, 40)
+2022-05-12
+atvi
+(91, 1, 40, 17)
+(91, 40)
+goog
+(91, 1, 40, 17)
+(91, 40)
+nflx
+(91, 1, 40, 17)
+(91, 40)
+amzn
+(91, 1, 40, 17)
+(91, 40)
+ebay
+(91, 1, 40, 17)
+(91, 40)
+sbux
+(91, 1, 40, 17)
+(91, 40)
+jpm
+(91, 1, 40, 17)
+(91, 40)
+ndaq
+(91, 1, 40, 17)
+(91, 40)
+schw
+(91, 1, 40, 17)
+(91, 40)
+bio
+(91, 1, 40, 17)
+(91, 40)
+jnj
+(91, 1, 40, 17)
+(91, 40)
+cvs
+(91, 1, 40, 17)
+(91, 40)
+nvda
+(91, 1, 40, 17)
+(91, 40)
+amt
+(91, 1, 40, 17)
+(91, 40)
+2022-05-13
+atvi
+(92, 1, 40, 17)
+(92, 40)
+goog
+(92, 1, 40, 17)
+(92, 40)
+nflx
+(92, 1, 40, 17)
+(92, 40)
+amzn
+(92, 1, 40, 17)
+(92, 40)
+ebay
+(92, 1, 40, 17)
+(92, 40)
+sbux
+(92, 1, 40, 17)
+(92, 40)
+jpm
+(92, 1, 40, 17)
+(92, 40)
+ndaq
+(92, 1, 40, 17)
+(92, 40)
+schw
+(92, 1, 40, 17)
+(92, 40)
+bio
+(92, 1, 40, 17)
+(92, 40)
+jnj
+(92, 1, 40, 17)
+(92, 40)
+cvs
+(92, 1, 40, 17)
+(92, 40)
+nvda
+(92, 1, 40, 17)
+(92, 40)
+amt
+(92, 1, 40, 17)
+(92, 40)
+2022-05-16
+atvi
+(93, 1, 40, 17)
+(93, 40)
+goog
+(93, 1, 40, 17)
+(93, 40)
+nflx
+(93, 1, 40, 17)
+(93, 40)
+amzn
+(93, 1, 40, 17)
+(93, 40)
+ebay
+(93, 1, 40, 17)
+(93, 40)
+sbux
+(93, 1, 40, 17)
+(93, 40)
+jpm
+(93, 1, 40, 17)
+(93, 40)
+ndaq
+(93, 1, 40, 17)
+(93, 40)
+schw
+(93, 1, 40, 17)
+(93, 40)
+bio
+(93, 1, 40, 17)
+(93, 40)
+jnj
+(93, 1, 40, 17)
+(93, 40)
+cvs
+(93, 1, 40, 17)
+(93, 40)
+nvda
+(93, 1, 40, 17)
+(93, 40)
+amt
+(93, 1, 40, 17)
+(93, 40)
+2022-05-17
+atvi
+(94, 1, 40, 17)
+(94, 40)
+goog
+(94, 1, 40, 17)
+(94, 40)
+nflx
+(94, 1, 40, 17)
+(94, 40)
+amzn
+(94, 1, 40, 17)
+(94, 40)
+ebay
+(94, 1, 40, 17)
+(94, 40)
+sbux
+(94, 1, 40, 17)
+(94, 40)
+jpm
+(94, 1, 40, 17)
+(94, 40)
+ndaq
+(94, 1, 40, 17)
+(94, 40)
+schw
+(94, 1, 40, 17)
+(94, 40)
+bio
+(94, 1, 40, 17)
+(94, 40)
+jnj
+(94, 1, 40, 17)
+(94, 40)
+cvs
+(94, 1, 40, 17)
+(94, 40)
+nvda
+(94, 1, 40, 17)
+(94, 40)
+amt
+(94, 1, 40, 17)
+(94, 40)
+2022-05-18
+atvi
+(95, 1, 40, 17)
+(95, 40)
+goog
+(95, 1, 40, 17)
+(95, 40)
+nflx
+(95, 1, 40, 17)
+(95, 40)
+amzn
+(95, 1, 40, 17)
+(95, 40)
+ebay
+(95, 1, 40, 17)
+(95, 40)
+sbux
+(95, 1, 40, 17)
+(95, 40)
+jpm
+(95, 1, 40, 17)
+(95, 40)
+ndaq
+(95, 1, 40, 17)
+(95, 40)
+schw
+(95, 1, 40, 17)
+(95, 40)
+bio
+(95, 1, 40, 17)
+(95, 40)
+jnj
+(95, 1, 40, 17)
+(95, 40)
+cvs
+(95, 1, 40, 17)
+(95, 40)
+nvda
+(95, 1, 40, 17)
+(95, 40)
+amt
+(95, 1, 40, 17)
+(95, 40)
+2022-05-19
+atvi
+(96, 1, 40, 17)
+(96, 40)
+goog
+(96, 1, 40, 17)
+(96, 40)
+nflx
+(96, 1, 40, 17)
+(96, 40)
+amzn
+(96, 1, 40, 17)
+(96, 40)
+ebay
+(96, 1, 40, 17)
+(96, 40)
+sbux
+(96, 1, 40, 17)
+(96, 40)
+jpm
+(96, 1, 40, 17)
+(96, 40)
+ndaq
+(96, 1, 40, 17)
+(96, 40)
+schw
+(96, 1, 40, 17)
+(96, 40)
+bio
+(96, 1, 40, 17)
+(96, 40)
+jnj
+(96, 1, 40, 17)
+(96, 40)
+cvs
+(96, 1, 40, 17)
+(96, 40)
+nvda
+(96, 1, 40, 17)
+(96, 40)
+amt
+(96, 1, 40, 17)
+(96, 40)
+2022-05-20
+atvi
+(97, 1, 40, 17)
+(97, 40)
+goog
+(97, 1, 40, 17)
+(97, 40)
+nflx
+(97, 1, 40, 17)
+(97, 40)
+amzn
+(97, 1, 40, 17)
+(97, 40)
+ebay
+(97, 1, 40, 17)
+(97, 40)
+sbux
+(97, 1, 40, 17)
+(97, 40)
+jpm
+(97, 1, 40, 17)
+(97, 40)
+ndaq
+(97, 1, 40, 17)
+(97, 40)
+schw
+(97, 1, 40, 17)
+(97, 40)
+bio
+(97, 1, 40, 17)
+(97, 40)
+jnj
+(97, 1, 40, 17)
+(97, 40)
+cvs
+(97, 1, 40, 17)
+(97, 40)
+nvda
+(97, 1, 40, 17)
+(97, 40)
+amt
+(97, 1, 40, 17)
+(97, 40)
+2022-05-23
+atvi
+(98, 1, 40, 17)
+(98, 40)
+goog
+(98, 1, 40, 17)
+(98, 40)
+nflx
+(98, 1, 40, 17)
+(98, 40)
+amzn
+(98, 1, 40, 17)
+(98, 40)
+ebay
+(98, 1, 40, 17)
+(98, 40)
+sbux
+(98, 1, 40, 17)
+(98, 40)
+jpm
+(98, 1, 40, 17)
+(98, 40)
+ndaq
+(98, 1, 40, 17)
+(98, 40)
+schw
+(98, 1, 40, 17)
+(98, 40)
+bio
+(98, 1, 40, 17)
+(98, 40)
+jnj
+(98, 1, 40, 17)
+(98, 40)
+cvs
+(98, 1, 40, 17)
+(98, 40)
+nvda
+(98, 1, 40, 17)
+(98, 40)
+amt
+(98, 1, 40, 17)
+(98, 40)
+2022-05-24
+atvi
+(99, 1, 40, 17)
+(99, 40)
+goog
+(99, 1, 40, 17)
+(99, 40)
+nflx
+(99, 1, 40, 17)
+(99, 40)
+amzn
+(99, 1, 40, 17)
+(99, 40)
+ebay
+(99, 1, 40, 17)
+(99, 40)
+sbux
+(99, 1, 40, 17)
+(99, 40)
+jpm
+(99, 1, 40, 17)
+(99, 40)
+ndaq
+(99, 1, 40, 17)
+(99, 40)
+schw
+(99, 1, 40, 17)
+(99, 40)
+bio
+(99, 1, 40, 17)
+(99, 40)
+jnj
+(99, 1, 40, 17)
+(99, 40)
+cvs
+(99, 1, 40, 17)
+(99, 40)
+nvda
+(99, 1, 40, 17)
+(99, 40)
+amt
+(99, 1, 40, 17)
+(99, 40)
+2022-05-25
+atvi
+(100, 1, 40, 17)
+(100, 40)
+goog
+(100, 1, 40, 17)
+(100, 40)
+nflx
+(100, 1, 40, 17)
+(100, 40)
+amzn
+(100, 1, 40, 17)
+(100, 40)
+ebay
+(100, 1, 40, 17)
+(100, 40)
+sbux
+(100, 1, 40, 17)
+(100, 40)
+jpm
+(100, 1, 40, 17)
+(100, 40)
+ndaq
+(100, 1, 40, 17)
+(100, 40)
+schw
+(100, 1, 40, 17)
+(100, 40)
+bio
+(100, 1, 40, 17)
+(100, 40)
+jnj
+(100, 1, 40, 17)
+(100, 40)
+cvs
+(100, 1, 40, 17)
+(100, 40)
+nvda
+(100, 1, 40, 17)
+(100, 40)
+amt
+(100, 1, 40, 17)
+(100, 40)
+2022-05-26
+atvi
+(101, 1, 40, 17)
+(101, 40)
+goog
+(101, 1, 40, 17)
+(101, 40)
+nflx
+(101, 1, 40, 17)
+(101, 40)
+amzn
+(101, 1, 40, 17)
+(101, 40)
+ebay
+(101, 1, 40, 17)
+(101, 40)
+sbux
+(101, 1, 40, 17)
+(101, 40)
+jpm
+(101, 1, 40, 17)
+(101, 40)
+ndaq
+(101, 1, 40, 17)
+(101, 40)
+schw
+(101, 1, 40, 17)
+(101, 40)
+bio
+(101, 1, 40, 17)
+(101, 40)
+jnj
+(101, 1, 40, 17)
+(101, 40)
+cvs
+(101, 1, 40, 17)
+(101, 40)
+nvda
+(101, 1, 40, 17)
+(101, 40)
+amt
+(101, 1, 40, 17)
+(101, 40)
+2022-05-27
+atvi
+(102, 1, 40, 17)
+(102, 40)
+goog
+(102, 1, 40, 17)
+(102, 40)
+nflx
+(102, 1, 40, 17)
+(102, 40)
+amzn
+(102, 1, 40, 17)
+(102, 40)
+ebay
+(102, 1, 40, 17)
+(102, 40)
+sbux
+(102, 1, 40, 17)
+(102, 40)
+jpm
+(102, 1, 40, 17)
+(102, 40)
+ndaq
+(102, 1, 40, 17)
+(102, 40)
+schw
+(102, 1, 40, 17)
+(102, 40)
+bio
+(102, 1, 40, 17)
+(102, 40)
+jnj
+(102, 1, 40, 17)
+(102, 40)
+cvs
+(102, 1, 40, 17)
+(102, 40)
+nvda
+(102, 1, 40, 17)
+(102, 40)
+amt
+(102, 1, 40, 17)
+(102, 40)
+2022-05-31
+atvi
+(103, 1, 40, 17)
+(103, 40)
+goog
+(103, 1, 40, 17)
+(103, 40)
+nflx
+(103, 1, 40, 17)
+(103, 40)
+amzn
+(103, 1, 40, 17)
+(103, 40)
+ebay
+(103, 1, 40, 17)
+(103, 40)
+sbux
+(103, 1, 40, 17)
+(103, 40)
+jpm
+(103, 1, 40, 17)
+(103, 40)
+ndaq
+(103, 1, 40, 17)
+(103, 40)
+schw
+(103, 1, 40, 17)
+(103, 40)
+bio
+(103, 1, 40, 17)
+(103, 40)
+jnj
+(103, 1, 40, 17)
+(103, 40)
+cvs
+(103, 1, 40, 17)
+(103, 40)
+nvda
+(103, 1, 40, 17)
+(103, 40)
+amt
+(103, 1, 40, 17)
+(103, 40)
+2022-06-01
+atvi
+(104, 1, 40, 17)
+(104, 40)
+goog
+(104, 1, 40, 17)
+(104, 40)
+nflx
+(104, 1, 40, 17)
+(104, 40)
+amzn
+(104, 1, 40, 17)
+(104, 40)
+ebay
+(104, 1, 40, 17)
+(104, 40)
+sbux
+(104, 1, 40, 17)
+(104, 40)
+jpm
+(104, 1, 40, 17)
+(104, 40)
+ndaq
+(104, 1, 40, 17)
+(104, 40)
+schw
+(104, 1, 40, 17)
+(104, 40)
+bio
+(104, 1, 40, 17)
+(104, 40)
+jnj
+(104, 1, 40, 17)
+(104, 40)
+cvs
+(104, 1, 40, 17)
+(104, 40)
+nvda
+(104, 1, 40, 17)
+(104, 40)
+amt
+(104, 1, 40, 17)
+(104, 40)
+2022-06-02
+atvi
+(105, 1, 40, 17)
+(105, 40)
+goog
+(105, 1, 40, 17)
+(105, 40)
+nflx
+(105, 1, 40, 17)
+(105, 40)
+amzn
+(105, 1, 40, 17)
+(105, 40)
+ebay
+(105, 1, 40, 17)
+(105, 40)
+sbux
+(105, 1, 40, 17)
+(105, 40)
+jpm
+(105, 1, 40, 17)
+(105, 40)
+ndaq
+(105, 1, 40, 17)
+(105, 40)
+schw
+(105, 1, 40, 17)
+(105, 40)
+bio
+(105, 1, 40, 17)
+(105, 40)
+jnj
+(105, 1, 40, 17)
+(105, 40)
+cvs
+(105, 1, 40, 17)
+(105, 40)
+nvda
+(105, 1, 40, 17)
+(105, 40)
+amt
+(105, 1, 40, 17)
+(105, 40)
+2022-06-03
+atvi
+(106, 1, 40, 17)
+(106, 40)
+goog
+(106, 1, 40, 17)
+(106, 40)
+nflx
+(106, 1, 40, 17)
+(106, 40)
+amzn
+(106, 1, 40, 17)
+(106, 40)
+ebay
+(106, 1, 40, 17)
+(106, 40)
+sbux
+(106, 1, 40, 17)
+(106, 40)
+jpm
+(106, 1, 40, 17)
+(106, 40)
+ndaq
+(106, 1, 40, 17)
+(106, 40)
+schw
+(106, 1, 40, 17)
+(106, 40)
+bio
+(106, 1, 40, 17)
+(106, 40)
+jnj
+(106, 1, 40, 17)
+(106, 40)
+cvs
+(106, 1, 40, 17)
+(106, 40)
+nvda
+(106, 1, 40, 17)
+(106, 40)
+amt
+(106, 1, 40, 17)
+(106, 40)
+2022-06-06
+atvi
+(107, 1, 40, 17)
+(107, 40)
+goog
+(107, 1, 40, 17)
+(107, 40)
+nflx
+(107, 1, 40, 17)
+(107, 40)
+amzn
+(107, 1, 40, 17)
+(107, 40)
+ebay
+(107, 1, 40, 17)
+(107, 40)
+sbux
+(107, 1, 40, 17)
+(107, 40)
+jpm
+(107, 1, 40, 17)
+(107, 40)
+ndaq
+(107, 1, 40, 17)
+(107, 40)
+schw
+(107, 1, 40, 17)
+(107, 40)
+bio
+(107, 1, 40, 17)
+(107, 40)
+jnj
+(107, 1, 40, 17)
+(107, 40)
+cvs
+(107, 1, 40, 17)
+(107, 40)
+nvda
+(107, 1, 40, 17)
+(107, 40)
+amt
+(107, 1, 40, 17)
+(107, 40)
+2022-06-07
+atvi
+(108, 1, 40, 17)
+(108, 40)
+goog
+(108, 1, 40, 17)
+(108, 40)
+nflx
+(108, 1, 40, 17)
+(108, 40)
+amzn
+(108, 1, 40, 17)
+(108, 40)
+ebay
+(108, 1, 40, 17)
+(108, 40)
+sbux
+(108, 1, 40, 17)
+(108, 40)
+jpm
+(108, 1, 40, 17)
+(108, 40)
+ndaq
+(108, 1, 40, 17)
+(108, 40)
+schw
+(108, 1, 40, 17)
+(108, 40)
+bio
+(108, 1, 40, 17)
+(108, 40)
+jnj
+(108, 1, 40, 17)
+(108, 40)
+cvs
+(108, 1, 40, 17)
+(108, 40)
+nvda
+(108, 1, 40, 17)
+(108, 40)
+amt
+(108, 1, 40, 17)
+(108, 40)
+2022-06-08
+atvi
+(109, 1, 40, 17)
+(109, 40)
+goog
+(109, 1, 40, 17)
+(109, 40)
+nflx
+(109, 1, 40, 17)
+(109, 40)
+amzn
+(109, 1, 40, 17)
+(109, 40)
+ebay
+(109, 1, 40, 17)
+(109, 40)
+sbux
+(109, 1, 40, 17)
+(109, 40)
+jpm
+(109, 1, 40, 17)
+(109, 40)
+ndaq
+(109, 1, 40, 17)
+(109, 40)
+schw
+(109, 1, 40, 17)
+(109, 40)
+bio
+(109, 1, 40, 17)
+(109, 40)
+jnj
+(109, 1, 40, 17)
+(109, 40)
+cvs
+(109, 1, 40, 17)
+(109, 40)
+nvda
+(109, 1, 40, 17)
+(109, 40)
+amt
+(109, 1, 40, 17)
+(109, 40)
+2022-06-09
+atvi
+(110, 1, 40, 17)
+(110, 40)
+goog
+(110, 1, 40, 17)
+(110, 40)
+nflx
+(110, 1, 40, 17)
+(110, 40)
+amzn
+(110, 1, 40, 17)
+(110, 40)
+ebay
+(110, 1, 40, 17)
+(110, 40)
+sbux
+(110, 1, 40, 17)
+(110, 40)
+jpm
+(110, 1, 40, 17)
+(110, 40)
+ndaq
+(110, 1, 40, 17)
+(110, 40)
+schw
+(110, 1, 40, 17)
+(110, 40)
+bio
+(110, 1, 40, 17)
+(110, 40)
+jnj
+(110, 1, 40, 17)
+(110, 40)
+cvs
+(110, 1, 40, 17)
+(110, 40)
+nvda
+(110, 1, 40, 17)
+(110, 40)
+amt
+(110, 1, 40, 17)
+(110, 40)
+2022-06-10
+atvi
+(111, 1, 40, 17)
+(111, 40)
+goog
+(111, 1, 40, 17)
+(111, 40)
+nflx
+(111, 1, 40, 17)
+(111, 40)
+amzn
+(111, 1, 40, 17)
+(111, 40)
+ebay
+(111, 1, 40, 17)
+(111, 40)
+sbux
+(111, 1, 40, 17)
+(111, 40)
+jpm
+(111, 1, 40, 17)
+(111, 40)
+ndaq
+(111, 1, 40, 17)
+(111, 40)
+schw
+(111, 1, 40, 17)
+(111, 40)
+bio
+(111, 1, 40, 17)
+(111, 40)
+jnj
+(111, 1, 40, 17)
+(111, 40)
+cvs
+(111, 1, 40, 17)
+(111, 40)
+nvda
+(111, 1, 40, 17)
+(111, 40)
+amt
+(111, 1, 40, 17)
+(111, 40)
+2022-06-13
+atvi
+(112, 1, 40, 17)
+(112, 40)
+goog
+(112, 1, 40, 17)
+(112, 40)
+nflx
+(112, 1, 40, 17)
+(112, 40)
+amzn
+(112, 1, 40, 17)
+(112, 40)
+ebay
+(112, 1, 40, 17)
+(112, 40)
+sbux
+(112, 1, 40, 17)
+(112, 40)
+jpm
+(112, 1, 40, 17)
+(112, 40)
+ndaq
+(112, 1, 40, 17)
+(112, 40)
+schw
+(112, 1, 40, 17)
+(112, 40)
+bio
+(112, 1, 40, 17)
+(112, 40)
+jnj
+(112, 1, 40, 17)
+(112, 40)
+cvs
+(112, 1, 40, 17)
+(112, 40)
+nvda
+(112, 1, 40, 17)
+(112, 40)
+amt
+(112, 1, 40, 17)
+(112, 40)
+2022-06-14
+atvi
+(113, 1, 40, 17)
+(113, 40)
+goog
+(113, 1, 40, 17)
+(113, 40)
+nflx
+(113, 1, 40, 17)
+(113, 40)
+amzn
+(113, 1, 40, 17)
+(113, 40)
+ebay
+(113, 1, 40, 17)
+(113, 40)
+sbux
+(113, 1, 40, 17)
+(113, 40)
+jpm
+(113, 1, 40, 17)
+(113, 40)
+ndaq
+(113, 1, 40, 17)
+(113, 40)
+schw
+(113, 1, 40, 17)
+(113, 40)
+bio
+(113, 1, 40, 17)
+(113, 40)
+jnj
+(113, 1, 40, 17)
+(113, 40)
+cvs
+(113, 1, 40, 17)
+(113, 40)
+nvda
+(113, 1, 40, 17)
+(113, 40)
+amt
+(113, 1, 40, 17)
+(113, 40)
+2022-06-15
+atvi
+(114, 1, 40, 17)
+(114, 40)
+goog
+(114, 1, 40, 17)
+(114, 40)
+nflx
+(114, 1, 40, 17)
+(114, 40)
+amzn
+(114, 1, 40, 17)
+(114, 40)
+ebay
+(114, 1, 40, 17)
+(114, 40)
+sbux
+(114, 1, 40, 17)
+(114, 40)
+jpm
+(114, 1, 40, 17)
+(114, 40)
+ndaq
+(114, 1, 40, 17)
+(114, 40)
+schw
+(114, 1, 40, 17)
+(114, 40)
+bio
+(114, 1, 40, 17)
+(114, 40)
+jnj
+(114, 1, 40, 17)
+(114, 40)
+cvs
+(114, 1, 40, 17)
+(114, 40)
+nvda
+(114, 1, 40, 17)
+(114, 40)
+amt
+(114, 1, 40, 17)
+(114, 40)
+2022-06-16
+atvi
+(115, 1, 40, 17)
+(115, 40)
+goog
+(115, 1, 40, 17)
+(115, 40)
+nflx
+(115, 1, 40, 17)
+(115, 40)
+amzn
+(115, 1, 40, 17)
+(115, 40)
+ebay
+(115, 1, 40, 17)
+(115, 40)
+sbux
+(115, 1, 40, 17)
+(115, 40)
+jpm
+(115, 1, 40, 17)
+(115, 40)
+ndaq
+(115, 1, 40, 17)
+(115, 40)
+schw
+(115, 1, 40, 17)
+(115, 40)
+bio
+(115, 1, 40, 17)
+(115, 40)
+jnj
+(115, 1, 40, 17)
+(115, 40)
+cvs
+(115, 1, 40, 17)
+(115, 40)
+nvda
+(115, 1, 40, 17)
+(115, 40)
+amt
+(115, 1, 40, 17)
+(115, 40)
+2022-06-17
+atvi
+(116, 1, 40, 17)
+(116, 40)
+goog
+(116, 1, 40, 17)
+(116, 40)
+nflx
+(116, 1, 40, 17)
+(116, 40)
+amzn
+(116, 1, 40, 17)
+(116, 40)
+ebay
+(116, 1, 40, 17)
+(116, 40)
+sbux
+(116, 1, 40, 17)
+(116, 40)
+jpm
+(116, 1, 40, 17)
+(116, 40)
+ndaq
+(116, 1, 40, 17)
+(116, 40)
+schw
+(116, 1, 40, 17)
+(116, 40)
+bio
+(116, 1, 40, 17)
+(116, 40)
+jnj
+(116, 1, 40, 17)
+(116, 40)
+cvs
+(116, 1, 40, 17)
+(116, 40)
+nvda
+(116, 1, 40, 17)
+(116, 40)
+amt
+(116, 1, 40, 17)
+(116, 40)
+2022-06-21
+atvi
+(117, 1, 40, 17)
+(117, 40)
+goog
+(117, 1, 40, 17)
+(117, 40)
+nflx
+(117, 1, 40, 17)
+(117, 40)
+amzn
+(117, 1, 40, 17)
+(117, 40)
+ebay
+(117, 1, 40, 17)
+(117, 40)
+sbux
+(117, 1, 40, 17)
+(117, 40)
+jpm
+(117, 1, 40, 17)
+(117, 40)
+ndaq
+(117, 1, 40, 17)
+(117, 40)
+schw
+(117, 1, 40, 17)
+(117, 40)
+bio
+(117, 1, 40, 17)
+(117, 40)
+jnj
+(117, 1, 40, 17)
+(117, 40)
+cvs
+(117, 1, 40, 17)
+(117, 40)
+nvda
+(117, 1, 40, 17)
+(117, 40)
+amt
+(117, 1, 40, 17)
+(117, 40)
+2022-06-22
+atvi
+(118, 1, 40, 17)
+(118, 40)
+goog
+(118, 1, 40, 17)
+(118, 40)
+nflx
+(118, 1, 40, 17)
+(118, 40)
+amzn
+(118, 1, 40, 17)
+(118, 40)
+ebay
+(118, 1, 40, 17)
+(118, 40)
+sbux
+(118, 1, 40, 17)
+(118, 40)
+jpm
+(118, 1, 40, 17)
+(118, 40)
+ndaq
+(118, 1, 40, 17)
+(118, 40)
+schw
+(118, 1, 40, 17)
+(118, 40)
+bio
+(118, 1, 40, 17)
+(118, 40)
+jnj
+(118, 1, 40, 17)
+(118, 40)
+cvs
+(118, 1, 40, 17)
+(118, 40)
+nvda
+(118, 1, 40, 17)
+(118, 40)
+amt
+(118, 1, 40, 17)
+(118, 40)
+2022-06-23
+atvi
+(119, 1, 40, 17)
+(119, 40)
+goog
+(119, 1, 40, 17)
+(119, 40)
+nflx
+(119, 1, 40, 17)
+(119, 40)
+amzn
+(119, 1, 40, 17)
+(119, 40)
+ebay
+(119, 1, 40, 17)
+(119, 40)
+sbux
+(119, 1, 40, 17)
+(119, 40)
+jpm
+(119, 1, 40, 17)
+(119, 40)
+ndaq
+(119, 1, 40, 17)
+(119, 40)
+schw
+(119, 1, 40, 17)
+(119, 40)
+bio
+(119, 1, 40, 17)
+(119, 40)
+jnj
+(119, 1, 40, 17)
+(119, 40)
+cvs
+(119, 1, 40, 17)
+(119, 40)
+nvda
+(119, 1, 40, 17)
+(119, 40)
+amt
+(119, 1, 40, 17)
+(119, 40)
+2022-06-24
+atvi
+(120, 1, 40, 17)
+(120, 40)
+goog
+(120, 1, 40, 17)
+(120, 40)
+nflx
+(120, 1, 40, 17)
+(120, 40)
+amzn
+(120, 1, 40, 17)
+(120, 40)
+ebay
+(120, 1, 40, 17)
+(120, 40)
+sbux
+(120, 1, 40, 17)
+(120, 40)
+jpm
+(120, 1, 40, 17)
+(120, 40)
+ndaq
+(120, 1, 40, 17)
+(120, 40)
+schw
+(120, 1, 40, 17)
+(120, 40)
+bio
+(120, 1, 40, 17)
+(120, 40)
+jnj
+(120, 1, 40, 17)
+(120, 40)
+cvs
+(120, 1, 40, 17)
+(120, 40)
+nvda
+(120, 1, 40, 17)
+(120, 40)
+amt
+(120, 1, 40, 17)
+(120, 40)
+2022-06-27
+atvi
+(121, 1, 40, 17)
+(121, 40)
+goog
+(121, 1, 40, 17)
+(121, 40)
+nflx
+(121, 1, 40, 17)
+(121, 40)
+amzn
+(121, 1, 40, 17)
+(121, 40)
+ebay
+(121, 1, 40, 17)
+(121, 40)
+sbux
+(121, 1, 40, 17)
+(121, 40)
+jpm
+(121, 1, 40, 17)
+(121, 40)
+ndaq
+(121, 1, 40, 17)
+(121, 40)
+schw
+(121, 1, 40, 17)
+(121, 40)
+bio
+(121, 1, 40, 17)
+(121, 40)
+jnj
+(121, 1, 40, 17)
+(121, 40)
+cvs
+(121, 1, 40, 17)
+(121, 40)
+nvda
+(121, 1, 40, 17)
+(121, 40)
+amt
+(121, 1, 40, 17)
+(121, 40)
+2022-06-28
+atvi
+(122, 1, 40, 17)
+(122, 40)
+goog
+(122, 1, 40, 17)
+(122, 40)
+nflx
+(122, 1, 40, 17)
+(122, 40)
+amzn
+(122, 1, 40, 17)
+(122, 40)
+ebay
+(122, 1, 40, 17)
+(122, 40)
+sbux
+(122, 1, 40, 17)
+(122, 40)
+jpm
+(122, 1, 40, 17)
+(122, 40)
+ndaq
+(122, 1, 40, 17)
+(122, 40)
+schw
+(122, 1, 40, 17)
+(122, 40)
+bio
+(122, 1, 40, 17)
+(122, 40)
+jnj
+(122, 1, 40, 17)
+(122, 40)
+cvs
+(122, 1, 40, 17)
+(122, 40)
+nvda
+(122, 1, 40, 17)
+(122, 40)
+amt
+(122, 1, 40, 17)
+(122, 40)
+2022-06-29
+atvi
+(123, 1, 40, 17)
+(123, 40)
+goog
+(123, 1, 40, 17)
+(123, 40)
+nflx
+(123, 1, 40, 17)
+(123, 40)
+amzn
+(123, 1, 40, 17)
+(123, 40)
+ebay
+(123, 1, 40, 17)
+(123, 40)
+sbux
+(123, 1, 40, 17)
+(123, 40)
+jpm
+(123, 1, 40, 17)
+(123, 40)
+ndaq
+(123, 1, 40, 17)
+(123, 40)
+schw
+(123, 1, 40, 17)
+(123, 40)
+bio
+(123, 1, 40, 17)
+(123, 40)
+jnj
+(123, 1, 40, 17)
+(123, 40)
+cvs
+(123, 1, 40, 17)
+(123, 40)
+nvda
+(123, 1, 40, 17)
+(123, 40)
+amt
+(123, 1, 40, 17)
+(123, 40)
+2022-06-30
+atvi
+(124, 1, 40, 17)
+(124, 40)
+goog
+(124, 1, 40, 17)
+(124, 40)
+nflx
+(124, 1, 40, 17)
+(124, 40)
+amzn
+(124, 1, 40, 17)
+(124, 40)
+ebay
+(124, 1, 40, 17)
+(124, 40)
+sbux
+(124, 1, 40, 17)
+(124, 40)
+jpm
+(124, 1, 40, 17)
+(124, 40)
+ndaq
+(124, 1, 40, 17)
+(124, 40)
+schw
+(124, 1, 40, 17)
+(124, 40)
+bio
+(124, 1, 40, 17)
+(124, 40)
+jnj
+(124, 1, 40, 17)
+(124, 40)
+cvs
+(124, 1, 40, 17)
+(124, 40)
+nvda
+(124, 1, 40, 17)
+(124, 40)
+amt
+(124, 1, 40, 17)
+(124, 40)
+2022-07-01
+atvi
+(125, 1, 40, 17)
+(125, 40)
+goog
+(125, 1, 40, 17)
+(125, 40)
+nflx
+(125, 1, 40, 17)
+(125, 40)
+amzn
+(125, 1, 40, 17)
+(125, 40)
+ebay
+(125, 1, 40, 17)
+(125, 40)
+sbux
+(125, 1, 40, 17)
+(125, 40)
+jpm
+(125, 1, 40, 17)
+(125, 40)
+ndaq
+(125, 1, 40, 17)
+(125, 40)
+schw
+(125, 1, 40, 17)
+(125, 40)
+bio
+(125, 1, 40, 17)
+(125, 40)
+jnj
+(125, 1, 40, 17)
+(125, 40)
+cvs
+(125, 1, 40, 17)
+(125, 40)
+nvda
+(125, 1, 40, 17)
+(125, 40)
+amt
+(125, 1, 40, 17)
+(125, 40)
+2022-07-05
+atvi
+(126, 1, 40, 17)
+(126, 40)
+goog
+(126, 1, 40, 17)
+(126, 40)
+nflx
+(126, 1, 40, 17)
+(126, 40)
+amzn
+(126, 1, 40, 17)
+(126, 40)
+ebay
+(126, 1, 40, 17)
+(126, 40)
+sbux
+(126, 1, 40, 17)
+(126, 40)
+jpm
+(126, 1, 40, 17)
+(126, 40)
+ndaq
+(126, 1, 40, 17)
+(126, 40)
+schw
+(126, 1, 40, 17)
+(126, 40)
+bio
+(126, 1, 40, 17)
+(126, 40)
+jnj
+(126, 1, 40, 17)
+(126, 40)
+cvs
+(126, 1, 40, 17)
+(126, 40)
+nvda
+(126, 1, 40, 17)
+(126, 40)
+amt
+(126, 1, 40, 17)
+(126, 40)
+2022-07-06
+atvi
+(127, 1, 40, 17)
+(127, 40)
+goog
+(127, 1, 40, 17)
+(127, 40)
+nflx
+(127, 1, 40, 17)
+(127, 40)
+amzn
+(127, 1, 40, 17)
+(127, 40)
+ebay
+(127, 1, 40, 17)
+(127, 40)
+sbux
+(127, 1, 40, 17)
+(127, 40)
+jpm
+(127, 1, 40, 17)
+(127, 40)
+ndaq
+(127, 1, 40, 17)
+(127, 40)
+schw
+(127, 1, 40, 17)
+(127, 40)
+bio
+(127, 1, 40, 17)
+(127, 40)
+jnj
+(127, 1, 40, 17)
+(127, 40)
+cvs
+(127, 1, 40, 17)
+(127, 40)
+nvda
+(127, 1, 40, 17)
+(127, 40)
+amt
+(127, 1, 40, 17)
+(127, 40)
+2022-07-07
+atvi
+(128, 1, 40, 17)
+(128, 40)
+goog
+(128, 1, 40, 17)
+(128, 40)
+nflx
+(128, 1, 40, 17)
+(128, 40)
+amzn
+(128, 1, 40, 17)
+(128, 40)
+ebay
+(128, 1, 40, 17)
+(128, 40)
+sbux
+(128, 1, 40, 17)
+(128, 40)
+jpm
+(128, 1, 40, 17)
+(128, 40)
+ndaq
+(128, 1, 40, 17)
+(128, 40)
+schw
+(128, 1, 40, 17)
+(128, 40)
+bio
+(128, 1, 40, 17)
+(128, 40)
+jnj
+(128, 1, 40, 17)
+(128, 40)
+cvs
+(128, 1, 40, 17)
+(128, 40)
+nvda
+(128, 1, 40, 17)
+(128, 40)
+amt
+(128, 1, 40, 17)
+(128, 40)
+2022-07-08
+atvi
+(129, 1, 40, 17)
+(129, 40)
+goog
+(129, 1, 40, 17)
+(129, 40)
+nflx
+(129, 1, 40, 17)
+(129, 40)
+amzn
+(129, 1, 40, 17)
+(129, 40)
+ebay
+(129, 1, 40, 17)
+(129, 40)
+sbux
+(129, 1, 40, 17)
+(129, 40)
+jpm
+(129, 1, 40, 17)
+(129, 40)
+ndaq
+(129, 1, 40, 17)
+(129, 40)
+schw
+(129, 1, 40, 17)
+(129, 40)
+bio
+(129, 1, 40, 17)
+(129, 40)
+jnj
+(129, 1, 40, 17)
+(129, 40)
+cvs
+(129, 1, 40, 17)
+(129, 40)
+nvda
+(129, 1, 40, 17)
+(129, 40)
+amt
+(129, 1, 40, 17)
+(129, 40)
+2022-07-11
+atvi
+(130, 1, 40, 17)
+(130, 40)
+goog
+(130, 1, 40, 17)
+(130, 40)
+nflx
+(130, 1, 40, 17)
+(130, 40)
+amzn
+(130, 1, 40, 17)
+(130, 40)
+ebay
+(130, 1, 40, 17)
+(130, 40)
+sbux
+(130, 1, 40, 17)
+(130, 40)
+jpm
+(130, 1, 40, 17)
+(130, 40)
+ndaq
+(130, 1, 40, 17)
+(130, 40)
+schw
+(130, 1, 40, 17)
+(130, 40)
+bio
+(130, 1, 40, 17)
+(130, 40)
+jnj
+(130, 1, 40, 17)
+(130, 40)
+cvs
+(130, 1, 40, 17)
+(130, 40)
+nvda
+(130, 1, 40, 17)
+(130, 40)
+amt
+(130, 1, 40, 17)
+(130, 40)
+2022-07-12
+atvi
+(131, 1, 40, 17)
+(131, 40)
+goog
+(131, 1, 40, 17)
+(131, 40)
+nflx
+(131, 1, 40, 17)
+(131, 40)
+amzn
+(131, 1, 40, 17)
+(131, 40)
+ebay
+(131, 1, 40, 17)
+(131, 40)
+sbux
+(131, 1, 40, 17)
+(131, 40)
+jpm
+(131, 1, 40, 17)
+(131, 40)
+ndaq
+(131, 1, 40, 17)
+(131, 40)
+schw
+(131, 1, 40, 17)
+(131, 40)
+bio
+(131, 1, 40, 17)
+(131, 40)
+jnj
+(131, 1, 40, 17)
+(131, 40)
+cvs
+(131, 1, 40, 17)
+(131, 40)
+nvda
+(131, 1, 40, 17)
+(131, 40)
+amt
+(131, 1, 40, 17)
+(131, 40)
+2022-07-13
+atvi
+(132, 1, 40, 17)
+(132, 40)
+goog
+(132, 1, 40, 17)
+(132, 40)
+nflx
+(132, 1, 40, 17)
+(132, 40)
+amzn
+(132, 1, 40, 17)
+(132, 40)
+ebay
+(132, 1, 40, 17)
+(132, 40)
+sbux
+(132, 1, 40, 17)
+(132, 40)
+jpm
+(132, 1, 40, 17)
+(132, 40)
+ndaq
+(132, 1, 40, 17)
+(132, 40)
+schw
+(132, 1, 40, 17)
+(132, 40)
+bio
+(132, 1, 40, 17)
+(132, 40)
+jnj
+(132, 1, 40, 17)
+(132, 40)
+cvs
+(132, 1, 40, 17)
+(132, 40)
+nvda
+(132, 1, 40, 17)
+(132, 40)
+amt
+(132, 1, 40, 17)
+(132, 40)
+2022-07-14
+atvi
+(133, 1, 40, 17)
+(133, 40)
+goog
+(133, 1, 40, 17)
+(133, 40)
+nflx
+(133, 1, 40, 17)
+(133, 40)
+amzn
+(133, 1, 40, 17)
+(133, 40)
+ebay
+(133, 1, 40, 17)
+(133, 40)
+sbux
+(133, 1, 40, 17)
+(133, 40)
+jpm
+(133, 1, 40, 17)
+(133, 40)
+ndaq
+(133, 1, 40, 17)
+(133, 40)
+schw
+(133, 1, 40, 17)
+(133, 40)
+bio
+(133, 1, 40, 17)
+(133, 40)
+jnj
+(133, 1, 40, 17)
+(133, 40)
+cvs
+(133, 1, 40, 17)
+(133, 40)
+nvda
+(133, 1, 40, 17)
+(133, 40)
+amt
+(133, 1, 40, 17)
+(133, 40)
+2022-07-15
+atvi
+(134, 1, 40, 17)
+(134, 40)
+goog
+(134, 1, 40, 17)
+(134, 40)
+nflx
+(134, 1, 40, 17)
+(134, 40)
+amzn
+(134, 1, 40, 17)
+(134, 40)
+ebay
+(134, 1, 40, 17)
+(134, 40)
+sbux
+(134, 1, 40, 17)
+(134, 40)
+jpm
+(134, 1, 40, 17)
+(134, 40)
+ndaq
+(134, 1, 40, 17)
+(134, 40)
+schw
+(134, 1, 40, 17)
+(134, 40)
+bio
+(134, 1, 40, 17)
+(134, 40)
+jnj
+(134, 1, 40, 17)
+(134, 40)
+cvs
+(134, 1, 40, 17)
+(134, 40)
+nvda
+(134, 1, 40, 17)
+(134, 40)
+amt
+(134, 1, 40, 17)
+(134, 40)
+2022-07-18
+atvi
+(135, 1, 40, 17)
+(135, 40)
+goog
+(135, 1, 40, 17)
+(135, 40)
+nflx
+(135, 1, 40, 17)
+(135, 40)
+amzn
+(135, 1, 40, 17)
+(135, 40)
+ebay
+(135, 1, 40, 17)
+(135, 40)
+sbux
+(135, 1, 40, 17)
+(135, 40)
+jpm
+(135, 1, 40, 17)
+(135, 40)
+ndaq
+(135, 1, 40, 17)
+(135, 40)
+schw
+(135, 1, 40, 17)
+(135, 40)
+bio
+(135, 1, 40, 17)
+(135, 40)
+jnj
+(135, 1, 40, 17)
+(135, 40)
+cvs
+(135, 1, 40, 17)
+(135, 40)
+nvda
+(135, 1, 40, 17)
+(135, 40)
+amt
+(135, 1, 40, 17)
+(135, 40)
+2022-07-19
+atvi
+(136, 1, 40, 17)
+(136, 40)
+goog
+(136, 1, 40, 17)
+(136, 40)
+nflx
+(136, 1, 40, 17)
+(136, 40)
+amzn
+(136, 1, 40, 17)
+(136, 40)
+ebay
+(136, 1, 40, 17)
+(136, 40)
+sbux
+(136, 1, 40, 17)
+(136, 40)
+jpm
+(136, 1, 40, 17)
+(136, 40)
+ndaq
+(136, 1, 40, 17)
+(136, 40)
+schw
+(136, 1, 40, 17)
+(136, 40)
+bio
+(136, 1, 40, 17)
+(136, 40)
+jnj
+(136, 1, 40, 17)
+(136, 40)
+cvs
+(136, 1, 40, 17)
+(136, 40)
+nvda
+(136, 1, 40, 17)
+(136, 40)
+amt
+(136, 1, 40, 17)
+(136, 40)
+2022-07-20
+atvi
+(137, 1, 40, 17)
+(137, 40)
+goog
+(137, 1, 40, 17)
+(137, 40)
+nflx
+(137, 1, 40, 17)
+(137, 40)
+amzn
+(137, 1, 40, 17)
+(137, 40)
+ebay
+(137, 1, 40, 17)
+(137, 40)
+sbux
+(137, 1, 40, 17)
+(137, 40)
+jpm
+(137, 1, 40, 17)
+(137, 40)
+ndaq
+(137, 1, 40, 17)
+(137, 40)
+schw
+(137, 1, 40, 17)
+(137, 40)
+bio
+(137, 1, 40, 17)
+(137, 40)
+jnj
+(137, 1, 40, 17)
+(137, 40)
+cvs
+(137, 1, 40, 17)
+(137, 40)
+nvda
+(137, 1, 40, 17)
+(137, 40)
+amt
+(137, 1, 40, 17)
+(137, 40)
+2022-07-21
+atvi
+(138, 1, 40, 17)
+(138, 40)
+goog
+(138, 1, 40, 17)
+(138, 40)
+nflx
+(138, 1, 40, 17)
+(138, 40)
+amzn
+(138, 1, 40, 17)
+(138, 40)
+ebay
+(138, 1, 40, 17)
+(138, 40)
+sbux
+(138, 1, 40, 17)
+(138, 40)
+jpm
+(138, 1, 40, 17)
+(138, 40)
+ndaq
+(138, 1, 40, 17)
+(138, 40)
+schw
+(138, 1, 40, 17)
+(138, 40)
+bio
+(138, 1, 40, 17)
+(138, 40)
+jnj
+(138, 1, 40, 17)
+(138, 40)
+cvs
+(138, 1, 40, 17)
+(138, 40)
+nvda
+(138, 1, 40, 17)
+(138, 40)
+amt
+(138, 1, 40, 17)
+(138, 40)
+2022-07-22
+atvi
+(139, 1, 40, 17)
+(139, 40)
+goog
+(139, 1, 40, 17)
+(139, 40)
+nflx
+(139, 1, 40, 17)
+(139, 40)
+amzn
+(139, 1, 40, 17)
+(139, 40)
+ebay
+(139, 1, 40, 17)
+(139, 40)
+sbux
+(139, 1, 40, 17)
+(139, 40)
+jpm
+(139, 1, 40, 17)
+(139, 40)
+ndaq
+(139, 1, 40, 17)
+(139, 40)
+schw
+(139, 1, 40, 17)
+(139, 40)
+bio
+(139, 1, 40, 17)
+(139, 40)
+jnj
+(139, 1, 40, 17)
+(139, 40)
+cvs
+(139, 1, 40, 17)
+(139, 40)
+nvda
+(139, 1, 40, 17)
+(139, 40)
+amt
+(139, 1, 40, 17)
+(139, 40)
+2022-07-25
+atvi
+(140, 1, 40, 17)
+(140, 40)
+goog
+(140, 1, 40, 17)
+(140, 40)
+nflx
+(140, 1, 40, 17)
+(140, 40)
+amzn
+(140, 1, 40, 17)
+(140, 40)
+ebay
+(140, 1, 40, 17)
+(140, 40)
+sbux
+(140, 1, 40, 17)
+(140, 40)
+jpm
+(140, 1, 40, 17)
+(140, 40)
+ndaq
+(140, 1, 40, 17)
+(140, 40)
+schw
+(140, 1, 40, 17)
+(140, 40)
+bio
+(140, 1, 40, 17)
+(140, 40)
+jnj
+(140, 1, 40, 17)
+(140, 40)
+cvs
+(140, 1, 40, 17)
+(140, 40)
+nvda
+(140, 1, 40, 17)
+(140, 40)
+amt
+(140, 1, 40, 17)
+(140, 40)
+2022-07-26
+atvi
+(141, 1, 40, 17)
+(141, 40)
+goog
+(141, 1, 40, 17)
+(141, 40)
+nflx
+(141, 1, 40, 17)
+(141, 40)
+amzn
+(141, 1, 40, 17)
+(141, 40)
+ebay
+(141, 1, 40, 17)
+(141, 40)
+sbux
+(141, 1, 40, 17)
+(141, 40)
+jpm
+(141, 1, 40, 17)
+(141, 40)
+ndaq
+(141, 1, 40, 17)
+(141, 40)
+schw
+(141, 1, 40, 17)
+(141, 40)
+bio
+(141, 1, 40, 17)
+(141, 40)
+jnj
+(141, 1, 40, 17)
+(141, 40)
+cvs
+(141, 1, 40, 17)
+(141, 40)
+nvda
+(141, 1, 40, 17)
+(141, 40)
+amt
+(141, 1, 40, 17)
+(141, 40)
+2022-07-27
+atvi
+(142, 1, 40, 17)
+(142, 40)
+goog
+(142, 1, 40, 17)
+(142, 40)
+nflx
+(142, 1, 40, 17)
+(142, 40)
+amzn
+(142, 1, 40, 17)
+(142, 40)
+ebay
+(142, 1, 40, 17)
+(142, 40)
+sbux
+(142, 1, 40, 17)
+(142, 40)
+jpm
+(142, 1, 40, 17)
+(142, 40)
+ndaq
+(142, 1, 40, 17)
+(142, 40)
+schw
+(142, 1, 40, 17)
+(142, 40)
+bio
+(142, 1, 40, 17)
+(142, 40)
+jnj
+(142, 1, 40, 17)
+(142, 40)
+cvs
+(142, 1, 40, 17)
+(142, 40)
+nvda
+(142, 1, 40, 17)
+(142, 40)
+amt
+(142, 1, 40, 17)
+(142, 40)
+2022-07-28
+atvi
+(143, 1, 40, 17)
+(143, 40)
+goog
+(143, 1, 40, 17)
+(143, 40)
+nflx
+(143, 1, 40, 17)
+(143, 40)
+amzn
+(143, 1, 40, 17)
+(143, 40)
+ebay
+(143, 1, 40, 17)
+(143, 40)
+sbux
+(143, 1, 40, 17)
+(143, 40)
+jpm
+(143, 1, 40, 17)
+(143, 40)
+ndaq
+(143, 1, 40, 17)
+(143, 40)
+schw
+(143, 1, 40, 17)
+(143, 40)
+bio
+(143, 1, 40, 17)
+(143, 40)
+jnj
+(143, 1, 40, 17)
+(143, 40)
+cvs
+(143, 1, 40, 17)
+(143, 40)
+nvda
+(143, 1, 40, 17)
+(143, 40)
+amt
+(143, 1, 40, 17)
+(143, 40)
+2022-07-29
+atvi
+(144, 1, 40, 17)
+(144, 40)
+goog
+(144, 1, 40, 17)
+(144, 40)
+nflx
+(144, 1, 40, 17)
+(144, 40)
+amzn
+(144, 1, 40, 17)
+(144, 40)
+ebay
+(144, 1, 40, 17)
+(144, 40)
+sbux
+(144, 1, 40, 17)
+(144, 40)
+jpm
+(144, 1, 40, 17)
+(144, 40)
+ndaq
+(144, 1, 40, 17)
+(144, 40)
+schw
+(144, 1, 40, 17)
+(144, 40)
+bio
+(144, 1, 40, 17)
+(144, 40)
+jnj
+(144, 1, 40, 17)
+(144, 40)
+cvs
+(144, 1, 40, 17)
+(144, 40)
+nvda
+(144, 1, 40, 17)
+(144, 40)
+amt
+(144, 1, 40, 17)
+(144, 40)
+2022-08-01
+atvi
+(145, 1, 40, 17)
+(145, 40)
+goog
+(145, 1, 40, 17)
+(145, 40)
+nflx
+(145, 1, 40, 17)
+(145, 40)
+amzn
+(145, 1, 40, 17)
+(145, 40)
+ebay
+(145, 1, 40, 17)
+(145, 40)
+sbux
+(145, 1, 40, 17)
+(145, 40)
+jpm
+(145, 1, 40, 17)
+(145, 40)
+ndaq
+(145, 1, 40, 17)
+(145, 40)
+schw
+(145, 1, 40, 17)
+(145, 40)
+bio
+(145, 1, 40, 17)
+(145, 40)
+jnj
+(145, 1, 40, 17)
+(145, 40)
+cvs
+(145, 1, 40, 17)
+(145, 40)
+nvda
+(145, 1, 40, 17)
+(145, 40)
+amt
+(145, 1, 40, 17)
+(145, 40)
+2022-08-02
+atvi
+(146, 1, 40, 17)
+(146, 40)
+goog
+(146, 1, 40, 17)
+(146, 40)
+nflx
+(146, 1, 40, 17)
+(146, 40)
+amzn
+(146, 1, 40, 17)
+(146, 40)
+ebay
+(146, 1, 40, 17)
+(146, 40)
+sbux
+(146, 1, 40, 17)
+(146, 40)
+jpm
+(146, 1, 40, 17)
+(146, 40)
+ndaq
+(146, 1, 40, 17)
+(146, 40)
+schw
+(146, 1, 40, 17)
+(146, 40)
+bio
+(146, 1, 40, 17)
+(146, 40)
+jnj
+(146, 1, 40, 17)
+(146, 40)
+cvs
+(146, 1, 40, 17)
+(146, 40)
+nvda
+(146, 1, 40, 17)
+(146, 40)
+amt
+(146, 1, 40, 17)
+(146, 40)
+2022-08-03
+atvi
+(147, 1, 40, 17)
+(147, 40)
+goog
+(147, 1, 40, 17)
+(147, 40)
+nflx
+(147, 1, 40, 17)
+(147, 40)
+amzn
+(147, 1, 40, 17)
+(147, 40)
+ebay
+(147, 1, 40, 17)
+(147, 40)
+sbux
+(147, 1, 40, 17)
+(147, 40)
+jpm
+(147, 1, 40, 17)
+(147, 40)
+ndaq
+(147, 1, 40, 17)
+(147, 40)
+schw
+(147, 1, 40, 17)
+(147, 40)
+bio
+(147, 1, 40, 17)
+(147, 40)
+jnj
+(147, 1, 40, 17)
+(147, 40)
+cvs
+(147, 1, 40, 17)
+(147, 40)
+nvda
+(147, 1, 40, 17)
+(147, 40)
+amt
+(147, 1, 40, 17)
+(147, 40)
+2022-08-04
+atvi
+(148, 1, 40, 17)
+(148, 40)
+goog
+(148, 1, 40, 17)
+(148, 40)
+nflx
+(148, 1, 40, 17)
+(148, 40)
+amzn
+(148, 1, 40, 17)
+(148, 40)
+ebay
+(148, 1, 40, 17)
+(148, 40)
+sbux
+(148, 1, 40, 17)
+(148, 40)
+jpm
+(148, 1, 40, 17)
+(148, 40)
+ndaq
+(148, 1, 40, 17)
+(148, 40)
+schw
+(148, 1, 40, 17)
+(148, 40)
+bio
+(148, 1, 40, 17)
+(148, 40)
+jnj
+(148, 1, 40, 17)
+(148, 40)
+cvs
+(148, 1, 40, 17)
+(148, 40)
+nvda
+(148, 1, 40, 17)
+(148, 40)
+amt
+(148, 1, 40, 17)
+(148, 40)
+2022-08-05
+atvi
+(149, 1, 40, 17)
+(149, 40)
+goog
+(149, 1, 40, 17)
+(149, 40)
+nflx
+(149, 1, 40, 17)
+(149, 40)
+amzn
+(149, 1, 40, 17)
+(149, 40)
+ebay
+(149, 1, 40, 17)
+(149, 40)
+sbux
+(149, 1, 40, 17)
+(149, 40)
+jpm
+(149, 1, 40, 17)
+(149, 40)
+ndaq
+(149, 1, 40, 17)
+(149, 40)
+schw
+(149, 1, 40, 17)
+(149, 40)
+bio
+(149, 1, 40, 17)
+(149, 40)
+jnj
+(149, 1, 40, 17)
+(149, 40)
+cvs
+(149, 1, 40, 17)
+(149, 40)
+nvda
+(149, 1, 40, 17)
+(149, 40)
+amt
+(149, 1, 40, 17)
+(149, 40)
+2022-08-08
+atvi
+(150, 1, 40, 17)
+(150, 40)
+goog
+(150, 1, 40, 17)
+(150, 40)
+nflx
+(150, 1, 40, 17)
+(150, 40)
+amzn
+(150, 1, 40, 17)
+(150, 40)
+ebay
+(150, 1, 40, 17)
+(150, 40)
+sbux
+(150, 1, 40, 17)
+(150, 40)
+jpm
+(150, 1, 40, 17)
+(150, 40)
+ndaq
+(150, 1, 40, 17)
+(150, 40)
+schw
+(150, 1, 40, 17)
+(150, 40)
+bio
+(150, 1, 40, 17)
+(150, 40)
+jnj
+(150, 1, 40, 17)
+(150, 40)
+cvs
+(150, 1, 40, 17)
+(150, 40)
+nvda
+(150, 1, 40, 17)
+(150, 40)
+amt
+(150, 1, 40, 17)
+(150, 40)
+2022-08-09
+atvi
+(151, 1, 40, 17)
+(151, 40)
+goog
+(151, 1, 40, 17)
+(151, 40)
+nflx
+(151, 1, 40, 17)
+(151, 40)
+amzn
+(151, 1, 40, 17)
+(151, 40)
+ebay
+(151, 1, 40, 17)
+(151, 40)
+sbux
+(151, 1, 40, 17)
+(151, 40)
+jpm
+(151, 1, 40, 17)
+(151, 40)
+ndaq
+(151, 1, 40, 17)
+(151, 40)
+schw
+(151, 1, 40, 17)
+(151, 40)
+bio
+(151, 1, 40, 17)
+(151, 40)
+jnj
+(151, 1, 40, 17)
+(151, 40)
+cvs
+(151, 1, 40, 17)
+(151, 40)
+nvda
+(151, 1, 40, 17)
+(151, 40)
+amt
+(151, 1, 40, 17)
+(151, 40)
+2022-08-10
+atvi
+(152, 1, 40, 17)
+(152, 40)
+goog
+(152, 1, 40, 17)
+(152, 40)
+nflx
+(152, 1, 40, 17)
+(152, 40)
+amzn
+(152, 1, 40, 17)
+(152, 40)
+ebay
+(152, 1, 40, 17)
+(152, 40)
+sbux
+(152, 1, 40, 17)
+(152, 40)
+jpm
+(152, 1, 40, 17)
+(152, 40)
+ndaq
+(152, 1, 40, 17)
+(152, 40)
+schw
+(152, 1, 40, 17)
+(152, 40)
+bio
+(152, 1, 40, 17)
+(152, 40)
+jnj
+(152, 1, 40, 17)
+(152, 40)
+cvs
+(152, 1, 40, 17)
+(152, 40)
+nvda
+(152, 1, 40, 17)
+(152, 40)
+amt
+(152, 1, 40, 17)
+(152, 40)
+2022-08-11
+atvi
+(153, 1, 40, 17)
+(153, 40)
+goog
+(153, 1, 40, 17)
+(153, 40)
+nflx
+(153, 1, 40, 17)
+(153, 40)
+amzn
+(153, 1, 40, 17)
+(153, 40)
+ebay
+(153, 1, 40, 17)
+(153, 40)
+sbux
+(153, 1, 40, 17)
+(153, 40)
+jpm
+(153, 1, 40, 17)
+(153, 40)
+ndaq
+(153, 1, 40, 17)
+(153, 40)
+schw
+(153, 1, 40, 17)
+(153, 40)
+bio
+(153, 1, 40, 17)
+(153, 40)
+jnj
+(153, 1, 40, 17)
+(153, 40)
+cvs
+(153, 1, 40, 17)
+(153, 40)
+nvda
+(153, 1, 40, 17)
+(153, 40)
+amt
+(153, 1, 40, 17)
+(153, 40)
+2022-08-12
+atvi
+(154, 1, 40, 17)
+(154, 40)
+goog
+(154, 1, 40, 17)
+(154, 40)
+nflx
+(154, 1, 40, 17)
+(154, 40)
+amzn
+(154, 1, 40, 17)
+(154, 40)
+ebay
+(154, 1, 40, 17)
+(154, 40)
+sbux
+(154, 1, 40, 17)
+(154, 40)
+jpm
+(154, 1, 40, 17)
+(154, 40)
+ndaq
+(154, 1, 40, 17)
+(154, 40)
+schw
+(154, 1, 40, 17)
+(154, 40)
+bio
+(154, 1, 40, 17)
+(154, 40)
+jnj
+(154, 1, 40, 17)
+(154, 40)
+cvs
+(154, 1, 40, 17)
+(154, 40)
+nvda
+(154, 1, 40, 17)
+(154, 40)
+amt
+(154, 1, 40, 17)
+(154, 40)
+2022-08-15
+atvi
+(155, 1, 40, 17)
+(155, 40)
+goog
+(155, 1, 40, 17)
+(155, 40)
+nflx
+(155, 1, 40, 17)
+(155, 40)
+amzn
+(155, 1, 40, 17)
+(155, 40)
+ebay
+(155, 1, 40, 17)
+(155, 40)
+sbux
+(155, 1, 40, 17)
+(155, 40)
+jpm
+(155, 1, 40, 17)
+(155, 40)
+ndaq
+(155, 1, 40, 17)
+(155, 40)
+schw
+(155, 1, 40, 17)
+(155, 40)
+bio
+(155, 1, 40, 17)
+(155, 40)
+jnj
+(155, 1, 40, 17)
+(155, 40)
+cvs
+(155, 1, 40, 17)
+(155, 40)
+nvda
+(155, 1, 40, 17)
+(155, 40)
+amt
+(155, 1, 40, 17)
+(155, 40)
+2022-08-16
+atvi
+(156, 1, 40, 17)
+(156, 40)
+goog
+(156, 1, 40, 17)
+(156, 40)
+nflx
+(156, 1, 40, 17)
+(156, 40)
+amzn
+(156, 1, 40, 17)
+(156, 40)
+ebay
+(156, 1, 40, 17)
+(156, 40)
+sbux
+(156, 1, 40, 17)
+(156, 40)
+jpm
+(156, 1, 40, 17)
+(156, 40)
+ndaq
+(156, 1, 40, 17)
+(156, 40)
+schw
+(156, 1, 40, 17)
+(156, 40)
+bio
+(156, 1, 40, 17)
+(156, 40)
+jnj
+(156, 1, 40, 17)
+(156, 40)
+cvs
+(156, 1, 40, 17)
+(156, 40)
+nvda
+(156, 1, 40, 17)
+(156, 40)
+amt
+(156, 1, 40, 17)
+(156, 40)
+2022-08-17
+atvi
+(157, 1, 40, 17)
+(157, 40)
+goog
+(157, 1, 40, 17)
+(157, 40)
+nflx
+(157, 1, 40, 17)
+(157, 40)
+amzn
+(157, 1, 40, 17)
+(157, 40)
+ebay
+(157, 1, 40, 17)
+(157, 40)
+sbux
+(157, 1, 40, 17)
+(157, 40)
+jpm
+(157, 1, 40, 17)
+(157, 40)
+ndaq
+(157, 1, 40, 17)
+(157, 40)
+schw
+(157, 1, 40, 17)
+(157, 40)
+bio
+(157, 1, 40, 17)
+(157, 40)
+jnj
+(157, 1, 40, 17)
+(157, 40)
+cvs
+(157, 1, 40, 17)
+(157, 40)
+nvda
+(157, 1, 40, 17)
+(157, 40)
+amt
+(157, 1, 40, 17)
+(157, 40)
+2022-08-18
+atvi
+(158, 1, 40, 17)
+(158, 40)
+goog
+(158, 1, 40, 17)
+(158, 40)
+nflx
+(158, 1, 40, 17)
+(158, 40)
+amzn
+(158, 1, 40, 17)
+(158, 40)
+ebay
+(158, 1, 40, 17)
+(158, 40)
+sbux
+(158, 1, 40, 17)
+(158, 40)
+jpm
+(158, 1, 40, 17)
+(158, 40)
+ndaq
+(158, 1, 40, 17)
+(158, 40)
+schw
+(158, 1, 40, 17)
+(158, 40)
+bio
+(158, 1, 40, 17)
+(158, 40)
+jnj
+(158, 1, 40, 17)
+(158, 40)
+cvs
+(158, 1, 40, 17)
+(158, 40)
+nvda
+(158, 1, 40, 17)
+(158, 40)
+amt
+(158, 1, 40, 17)
+(158, 40)
+2022-08-19
+atvi
+(159, 1, 40, 17)
+(159, 40)
+goog
+(159, 1, 40, 17)
+(159, 40)
+nflx
+(159, 1, 40, 17)
+(159, 40)
+amzn
+(159, 1, 40, 17)
+(159, 40)
+ebay
+(159, 1, 40, 17)
+(159, 40)
+sbux
+(159, 1, 40, 17)
+(159, 40)
+jpm
+(159, 1, 40, 17)
+(159, 40)
+ndaq
+(159, 1, 40, 17)
+(159, 40)
+schw
+(159, 1, 40, 17)
+(159, 40)
+bio
+(159, 1, 40, 17)
+(159, 40)
+jnj
+(159, 1, 40, 17)
+(159, 40)
+cvs
+(159, 1, 40, 17)
+(159, 40)
+nvda
+(159, 1, 40, 17)
+(159, 40)
+amt
+(159, 1, 40, 17)
+(159, 40)
+2022-08-22
+atvi
+(160, 1, 40, 17)
+(160, 40)
+goog
+(160, 1, 40, 17)
+(160, 40)
+nflx
+(160, 1, 40, 17)
+(160, 40)
+amzn
+(160, 1, 40, 17)
+(160, 40)
+ebay
+(160, 1, 40, 17)
+(160, 40)
+sbux
+(160, 1, 40, 17)
+(160, 40)
+jpm
+(160, 1, 40, 17)
+(160, 40)
+ndaq
+(160, 1, 40, 17)
+(160, 40)
+schw
+(160, 1, 40, 17)
+(160, 40)
+bio
+(160, 1, 40, 17)
+(160, 40)
+jnj
+(160, 1, 40, 17)
+(160, 40)
+cvs
+(160, 1, 40, 17)
+(160, 40)
+nvda
+(160, 1, 40, 17)
+(160, 40)
+amt
+(160, 1, 40, 17)
+(160, 40)
+2022-08-23
+atvi
+(161, 1, 40, 17)
+(161, 40)
+goog
+(161, 1, 40, 17)
+(161, 40)
+nflx
+(161, 1, 40, 17)
+(161, 40)
+amzn
+(161, 1, 40, 17)
+(161, 40)
+ebay
+(161, 1, 40, 17)
+(161, 40)
+sbux
+(161, 1, 40, 17)
+(161, 40)
+jpm
+(161, 1, 40, 17)
+(161, 40)
+ndaq
+(161, 1, 40, 17)
+(161, 40)
+schw
+(161, 1, 40, 17)
+(161, 40)
+bio
+(161, 1, 40, 17)
+(161, 40)
+jnj
+(161, 1, 40, 17)
+(161, 40)
+cvs
+(161, 1, 40, 17)
+(161, 40)
+nvda
+(161, 1, 40, 17)
+(161, 40)
+amt
+(161, 1, 40, 17)
+(161, 40)
+2022-08-24
+atvi
+(162, 1, 40, 17)
+(162, 40)
+goog
+(162, 1, 40, 17)
+(162, 40)
+nflx
+(162, 1, 40, 17)
+(162, 40)
+amzn
+(162, 1, 40, 17)
+(162, 40)
+ebay
+(162, 1, 40, 17)
+(162, 40)
+sbux
+(162, 1, 40, 17)
+(162, 40)
+jpm
+(162, 1, 40, 17)
+(162, 40)
+ndaq
+(162, 1, 40, 17)
+(162, 40)
+schw
+(162, 1, 40, 17)
+(162, 40)
+bio
+(162, 1, 40, 17)
+(162, 40)
+jnj
+(162, 1, 40, 17)
+(162, 40)
+cvs
+(162, 1, 40, 17)
+(162, 40)
+nvda
+(162, 1, 40, 17)
+(162, 40)
+amt
+(162, 1, 40, 17)
+(162, 40)
+2022-08-25
+atvi
+(163, 1, 40, 17)
+(163, 40)
+goog
+(163, 1, 40, 17)
+(163, 40)
+nflx
+(163, 1, 40, 17)
+(163, 40)
+amzn
+(163, 1, 40, 17)
+(163, 40)
+ebay
+(163, 1, 40, 17)
+(163, 40)
+sbux
+(163, 1, 40, 17)
+(163, 40)
+jpm
+(163, 1, 40, 17)
+(163, 40)
+ndaq
+(163, 1, 40, 17)
+(163, 40)
+schw
+(163, 1, 40, 17)
+(163, 40)
+bio
+(163, 1, 40, 17)
+(163, 40)
+jnj
+(163, 1, 40, 17)
+(163, 40)
+cvs
+(163, 1, 40, 17)
+(163, 40)
+nvda
+(163, 1, 40, 17)
+(163, 40)
+amt
+(163, 1, 40, 17)
+(163, 40)
+2022-08-26
+atvi
+(164, 1, 40, 17)
+(164, 40)
+goog
+(164, 1, 40, 17)
+(164, 40)
+nflx
+(164, 1, 40, 17)
+(164, 40)
+amzn
+(164, 1, 40, 17)
+(164, 40)
+ebay
+(164, 1, 40, 17)
+(164, 40)
+sbux
+(164, 1, 40, 17)
+(164, 40)
+jpm
+(164, 1, 40, 17)
+(164, 40)
+ndaq
+(164, 1, 40, 17)
+(164, 40)
+schw
+(164, 1, 40, 17)
+(164, 40)
+bio
+(164, 1, 40, 17)
+(164, 40)
+jnj
+(164, 1, 40, 17)
+(164, 40)
+cvs
+(164, 1, 40, 17)
+(164, 40)
+nvda
+(164, 1, 40, 17)
+(164, 40)
+amt
+(164, 1, 40, 17)
+(164, 40)
+2022-08-29
+atvi
+(165, 1, 40, 17)
+(165, 40)
+goog
+(165, 1, 40, 17)
+(165, 40)
+nflx
+(165, 1, 40, 17)
+(165, 40)
+amzn
+(165, 1, 40, 17)
+(165, 40)
+ebay
+(165, 1, 40, 17)
+(165, 40)
+sbux
+(165, 1, 40, 17)
+(165, 40)
+jpm
+(165, 1, 40, 17)
+(165, 40)
+ndaq
+(165, 1, 40, 17)
+(165, 40)
+schw
+(165, 1, 40, 17)
+(165, 40)
+bio
+(165, 1, 40, 17)
+(165, 40)
+jnj
+(165, 1, 40, 17)
+(165, 40)
+cvs
+(165, 1, 40, 17)
+(165, 40)
+nvda
+(165, 1, 40, 17)
+(165, 40)
+amt
+(165, 1, 40, 17)
+(165, 40)
+2022-08-30
+atvi
+(166, 1, 40, 17)
+(166, 40)
+goog
+(166, 1, 40, 17)
+(166, 40)
+nflx
+(166, 1, 40, 17)
+(166, 40)
+amzn
+(166, 1, 40, 17)
+(166, 40)
+ebay
+(166, 1, 40, 17)
+(166, 40)
+sbux
+(166, 1, 40, 17)
+(166, 40)
+jpm
+(166, 1, 40, 17)
+(166, 40)
+ndaq
+(166, 1, 40, 17)
+(166, 40)
+schw
+(166, 1, 40, 17)
+(166, 40)
+bio
+(166, 1, 40, 17)
+(166, 40)
+jnj
+(166, 1, 40, 17)
+(166, 40)
+cvs
+(166, 1, 40, 17)
+(166, 40)
+nvda
+(166, 1, 40, 17)
+(166, 40)
+amt
+(166, 1, 40, 17)
+(166, 40)
+2022-08-31
+atvi
+(167, 1, 40, 17)
+(167, 40)
+goog
+(167, 1, 40, 17)
+(167, 40)
+nflx
+(167, 1, 40, 17)
+(167, 40)
+amzn
+(167, 1, 40, 17)
+(167, 40)
+ebay
+(167, 1, 40, 17)
+(167, 40)
+sbux
+(167, 1, 40, 17)
+(167, 40)
+jpm
+(167, 1, 40, 17)
+(167, 40)
+ndaq
+(167, 1, 40, 17)
+(167, 40)
+schw
+(167, 1, 40, 17)
+(167, 40)
+bio
+(167, 1, 40, 17)
+(167, 40)
+jnj
+(167, 1, 40, 17)
+(167, 40)
+cvs
+(167, 1, 40, 17)
+(167, 40)
+nvda
+(167, 1, 40, 17)
+(167, 40)
+amt
+(167, 1, 40, 17)
+(167, 40)
+2022-09-01
+atvi
+(168, 1, 40, 17)
+(168, 40)
+goog
+(168, 1, 40, 17)
+(168, 40)
+nflx
+(168, 1, 40, 17)
+(168, 40)
+amzn
+(168, 1, 40, 17)
+(168, 40)
+ebay
+(168, 1, 40, 17)
+(168, 40)
+sbux
+(168, 1, 40, 17)
+(168, 40)
+jpm
+(168, 1, 40, 17)
+(168, 40)
+ndaq
+(168, 1, 40, 17)
+(168, 40)
+schw
+(168, 1, 40, 17)
+(168, 40)
+bio
+(168, 1, 40, 17)
+(168, 40)
+jnj
+(168, 1, 40, 17)
+(168, 40)
+cvs
+(168, 1, 40, 17)
+(168, 40)
+nvda
+(168, 1, 40, 17)
+(168, 40)
+amt
+(168, 1, 40, 17)
+(168, 40)
+2022-09-02
+atvi
+(169, 1, 40, 17)
+(169, 40)
+goog
+(169, 1, 40, 17)
+(169, 40)
+nflx
+(169, 1, 40, 17)
+(169, 40)
+amzn
+(169, 1, 40, 17)
+(169, 40)
+ebay
+(169, 1, 40, 17)
+(169, 40)
+sbux
+(169, 1, 40, 17)
+(169, 40)
+jpm
+(169, 1, 40, 17)
+(169, 40)
+ndaq
+(169, 1, 40, 17)
+(169, 40)
+schw
+(169, 1, 40, 17)
+(169, 40)
+bio
+(169, 1, 40, 17)
+(169, 40)
+jnj
+(169, 1, 40, 17)
+(169, 40)
+cvs
+(169, 1, 40, 17)
+(169, 40)
+nvda
+(169, 1, 40, 17)
+(169, 40)
+amt
+(169, 1, 40, 17)
+(169, 40)
+2022-09-06
+atvi
+(170, 1, 40, 17)
+(170, 40)
+goog
+(170, 1, 40, 17)
+(170, 40)
+nflx
+(170, 1, 40, 17)
+(170, 40)
+amzn
+(170, 1, 40, 17)
+(170, 40)
+ebay
+(170, 1, 40, 17)
+(170, 40)
+sbux
+(170, 1, 40, 17)
+(170, 40)
+jpm
+(170, 1, 40, 17)
+(170, 40)
+ndaq
+(170, 1, 40, 17)
+(170, 40)
+schw
+(170, 1, 40, 17)
+(170, 40)
+bio
+(170, 1, 40, 17)
+(170, 40)
+jnj
+(170, 1, 40, 17)
+(170, 40)
+cvs
+(170, 1, 40, 17)
+(170, 40)
+nvda
+(170, 1, 40, 17)
+(170, 40)
+amt
+(170, 1, 40, 17)
+(170, 40)
+2022-09-07
+atvi
+(171, 1, 40, 17)
+(171, 40)
+goog
+(171, 1, 40, 17)WARNING:tensorflow:From C:\Users\joy09\miniconda3\envs\2d-cnn\Lib\site-packages\keras\src\backend\common\global_state.py:82: The name tf.reset_default_graph is deprecated. Please use tf.compat.v1.reset_default_graph instead.
+
+
+(171, 40)
+nflx
+(171, 1, 40, 17)
+(171, 40)
+amzn
+(171, 1, 40, 17)
+(171, 40)
+ebay
+(171, 1, 40, 17)
+(171, 40)
+sbux
+(171, 1, 40, 17)
+(171, 40)
+jpm
+(171, 1, 40, 17)
+(171, 40)
+ndaq
+(171, 1, 40, 17)
+(171, 40)
+schw
+(171, 1, 40, 17)
+(171, 40)
+bio
+(171, 1, 40, 17)
+(171, 40)
+jnj
+(171, 1, 40, 17)
+(171, 40)
+cvs
+(171, 1, 40, 17)
+(171, 40)
+nvda
+(171, 1, 40, 17)
+(171, 40)
+amt
+(171, 1, 40, 17)
+(171, 40)
+2022-09-08
+atvi
+(172, 1, 40, 17)
+(172, 40)
+goog
+(172, 1, 40, 17)
+(172, 40)
+nflx
+(172, 1, 40, 17)
+(172, 40)
+amzn
+(172, 1, 40, 17)
+(172, 40)
+ebay
+(172, 1, 40, 17)
+(172, 40)
+sbux
+(172, 1, 40, 17)
+(172, 40)
+jpm
+(172, 1, 40, 17)
+(172, 40)
+ndaq
+(172, 1, 40, 17)
+(172, 40)
+schw
+(172, 1, 40, 17)
+(172, 40)
+bio
+(172, 1, 40, 17)
+(172, 40)
+jnj
+(172, 1, 40, 17)
+(172, 40)
+cvs
+(172, 1, 40, 17)
+(172, 40)
+nvda
+(172, 1, 40, 17)
+(172, 40)
+amt
+(172, 1, 40, 17)
+(172, 40)
+2022-09-09
+atvi
+(173, 1, 40, 17)
+(173, 40)
+goog
+(173, 1, 40, 17)
+(173, 40)
+nflx
+(173, 1, 40, 17)
+(173, 40)
+amzn
+(173, 1, 40, 17)
+(173, 40)
+ebay
+(173, 1, 40, 17)
+(173, 40)
+sbux
+(173, 1, 40, 17)
+(173, 40)
+jpm
+(173, 1, 40, 17)
+(173, 40)
+ndaq
+(173, 1, 40, 17)
+(173, 40)
+schw
+(173, 1, 40, 17)
+(173, 40)
+bio
+(173, 1, 40, 17)
+(173, 40)
+jnj
+(173, 1, 40, 17)
+(173, 40)
+cvs
+(173, 1, 40, 17)
+(173, 40)
+nvda
+(173, 1, 40, 17)
+(173, 40)
+amt
+(173, 1, 40, 17)
+(173, 40)
+2022-09-12
+atvi
+(174, 1, 40, 17)
+(174, 40)
+goog
+(174, 1, 40, 17)
+(174, 40)
+nflx
+(174, 1, 40, 17)
+(174, 40)
+amzn
+(174, 1, 40, 17)
+(174, 40)
+ebay
+(174, 1, 40, 17)
+(174, 40)
+sbux
+(174, 1, 40, 17)
+(174, 40)
+jpm
+(174, 1, 40, 17)
+(174, 40)
+ndaq
+(174, 1, 40, 17)
+(174, 40)
+schw
+(174, 1, 40, 17)
+(174, 40)
+bio
+(174, 1, 40, 17)
+(174, 40)
+jnj
+(174, 1, 40, 17)
+(174, 40)
+cvs
+(174, 1, 40, 17)
+(174, 40)
+nvda
+(174, 1, 40, 17)
+(174, 40)
+amt
+(174, 1, 40, 17)
+(174, 40)
+2022-09-13
+atvi
+(175, 1, 40, 17)
+(175, 40)
+goog
+(175, 1, 40, 17)
+(175, 40)
+nflx
+(175, 1, 40, 17)
+(175, 40)
+amzn
+(175, 1, 40, 17)
+(175, 40)
+ebay
+(175, 1, 40, 17)
+(175, 40)
+sbux
+(175, 1, 40, 17)
+(175, 40)
+jpm
+(175, 1, 40, 17)
+(175, 40)
+ndaq
+(175, 1, 40, 17)
+(175, 40)
+schw
+(175, 1, 40, 17)
+(175, 40)
+bio
+(175, 1, 40, 17)
+(175, 40)
+jnj
+(175, 1, 40, 17)
+(175, 40)
+cvs
+(175, 1, 40, 17)
+(175, 40)
+nvda
+(175, 1, 40, 17)
+(175, 40)
+amt
+(175, 1, 40, 17)
+(175, 40)
+2022-09-14
+atvi
+(176, 1, 40, 17)
+(176, 40)
+goog
+(176, 1, 40, 17)
+(176, 40)
+nflx
+(176, 1, 40, 17)
+(176, 40)
+amzn
+(176, 1, 40, 17)
+(176, 40)
+ebay
+(176, 1, 40, 17)
+(176, 40)
+sbux
+(176, 1, 40, 17)
+(176, 40)
+jpm
+(176, 1, 40, 17)
+(176, 40)
+ndaq
+(176, 1, 40, 17)
+(176, 40)
+schw
+(176, 1, 40, 17)
+(176, 40)
+bio
+(176, 1, 40, 17)
+(176, 40)
+jnj
+(176, 1, 40, 17)
+(176, 40)
+cvs
+(176, 1, 40, 17)
+(176, 40)
+nvda
+(176, 1, 40, 17)
+(176, 40)
+amt
+(176, 1, 40, 17)
+(176, 40)
+2022-09-15
+atvi
+(177, 1, 40, 17)
+(177, 40)
+goog
+(177, 1, 40, 17)
+(177, 40)
+nflx
+(177, 1, 40, 17)
+(177, 40)
+amzn
+(177, 1, 40, 17)
+(177, 40)
+ebay
+(177, 1, 40, 17)
+(177, 40)
+sbux
+(177, 1, 40, 17)
+(177, 40)
+jpm
+(177, 1, 40, 17)
+(177, 40)
+ndaq
+(177, 1, 40, 17)
+(177, 40)
+schw
+(177, 1, 40, 17)
+(177, 40)
+bio
+(177, 1, 40, 17)
+(177, 40)
+jnj
+(177, 1, 40, 17)
+(177, 40)
+cvs
+(177, 1, 40, 17)
+(177, 40)
+nvda
+(177, 1, 40, 17)
+(177, 40)
+amt
+(177, 1, 40, 17)
+(177, 40)
+2022-09-16
+atvi
+(178, 1, 40, 17)
+(178, 40)
+goog
+(178, 1, 40, 17)
+(178, 40)
+nflx
+(178, 1, 40, 17)
+(178, 40)
+amzn
+(178, 1, 40, 17)
+(178, 40)
+ebay
+(178, 1, 40, 17)
+(178, 40)
+sbux
+(178, 1, 40, 17)
+(178, 40)
+jpm
+(178, 1, 40, 17)
+(178, 40)
+ndaq
+(178, 1, 40, 17)
+(178, 40)
+schw
+(178, 1, 40, 17)
+(178, 40)
+bio
+(178, 1, 40, 17)
+(178, 40)
+jnj
+(178, 1, 40, 17)
+(178, 40)
+cvs
+(178, 1, 40, 17)
+(178, 40)
+nvda
+(178, 1, 40, 17)
+(178, 40)
+amt
+(178, 1, 40, 17)
+(178, 40)
+2022-09-19
+atvi
+(179, 1, 40, 17)
+(179, 40)
+goog
+(179, 1, 40, 17)
+(179, 40)
+nflx
+(179, 1, 40, 17)
+(179, 40)
+amzn
+(179, 1, 40, 17)
+(179, 40)
+ebay
+(179, 1, 40, 17)
+(179, 40)
+sbux
+(179, 1, 40, 17)
+(179, 40)
+jpm
+(179, 1, 40, 17)
+(179, 40)
+ndaq
+(179, 1, 40, 17)
+(179, 40)
+schw
+(179, 1, 40, 17)
+(179, 40)
+bio
+(179, 1, 40, 17)
+(179, 40)
+jnj
+(179, 1, 40, 17)
+(179, 40)
+cvs
+(179, 1, 40, 17)
+(179, 40)
+nvda
+(179, 1, 40, 17)
+(179, 40)
+amt
+(179, 1, 40, 17)
+(179, 40)
+2022-09-20
+atvi
+(180, 1, 40, 17)
+(180, 40)
+goog
+(180, 1, 40, 17)
+(180, 40)
+nflx
+(180, 1, 40, 17)
+(180, 40)
+amzn
+(180, 1, 40, 17)
+(180, 40)
+ebay
+(180, 1, 40, 17)
+(180, 40)
+sbux
+(180, 1, 40, 17)
+(180, 40)
+jpm
+(180, 1, 40, 17)
+(180, 40)
+ndaq
+(180, 1, 40, 17)
+(180, 40)
+schw
+(180, 1, 40, 17)
+(180, 40)
+bio
+(180, 1, 40, 17)
+(180, 40)
+jnj
+(180, 1, 40, 17)
+(180, 40)
+cvs
+(180, 1, 40, 17)
+(180, 40)
+nvda
+(180, 1, 40, 17)
+(180, 40)
+amt
+(180, 1, 40, 17)
+(180, 40)
+<class 'numpy.ndarray'> (180, 40, 17, 14) (180, 40, 14)
+completed data prep 
+Beginning Model Training & Predictions
+Beginning tpc
+
+================================================================================
+Processing date 1/180 (0.6%) | Remaining: 179 days
+Current Date: 2022-01-03
+================================================================================
+Traceback (most recent call last):
+  File "C:\Users\joy09\2D-CNN\2dcnn_multi_stock\multi_stock_d2-3-2_newtickers.py", line 2278, in <module>
+  File "C:\Users\joy09\2D-CNN\2dcnn_multi_stock\multi_stock_d2-3-2_newtickers.py", line 1637, in tpcNewXTest
+    X_train, y_train = _joint_training_data(newDates[i], rolling=True, anchorDay=newDates[0])
+       ^^^^^^
+NameError: name '_JOINT' is not defined

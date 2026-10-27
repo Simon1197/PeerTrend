@@ -1,0 +1,19 @@
+variant,which,seed,trend,DA,F1,BA,MCC,AUC,pred_up,gain,prediction_files
+Proposed,best,9,uptrend,0.5245,0.5049,0.5383,0.0857,0.5607,0.3106,5.228,outputs/ablation/proposed/seed9/<group>/
+Proposed,best,9,downtrend,0.5018,0.4586,0.5257,0.0616,0.5256,0.7673,-11.7905,outputs/ablation/proposed/seed9/<group>/
+Proposed,best,9,both,0.5132,0.4818,0.532,0.0736,0.5432,0.5389,-3.2813,outputs/ablation/proposed/seed9/<group>/
+Proposed,worst,5,uptrend,0.4847,0.4273,0.5032,0.0097,0.5258,0.1842,3.4245,outputs/ablation/proposed/seed5/<group>/
+Proposed,worst,5,downtrend,0.4812,0.4636,0.4948,-0.0111,0.5024,0.6744,-11.208,outputs/ablation/proposed/seed5/<group>/
+Proposed,worst,5,both,0.4829,0.4455,0.499,-0.0007,0.5141,0.4293,-3.8917,outputs/ablation/proposed/seed5/<group>/
+w/o clustering,best,6,uptrend,0.5026,0.452,0.5212,0.0549,0.5234,0.1776,2.0409,outputs/ablation/all18_joint/seed6/all18/
+w/o clustering,best,6,downtrend,0.508,0.5018,0.5152,0.0313,0.5217,0.6086,-10.1979,outputs/ablation/all18_joint/seed6/all18/
+w/o clustering,best,6,both,0.5053,0.4769,0.5182,0.0431,0.5226,0.3931,-4.0785,outputs/ablation/all18_joint/seed6/all18/
+w/o clustering,worst,10,uptrend,0.4825,0.4568,0.4967,-0.0052,0.5039,0.3053,1.8839,outputs/ablation/all18_joint/seed10/all18/
+w/o clustering,worst,10,downtrend,0.4818,0.459,0.4998,0.0017,0.5122,0.733,-11.09,outputs/ablation/all18_joint/seed10/all18/
+w/o clustering,worst,10,both,0.4822,0.4579,0.4982,-0.0017,0.508,0.5192,-4.603,outputs/ablation/all18_joint/seed10/all18/
+w/o LSTM,best,9,uptrend,0.5241,0.5026,0.5173,0.0353,0.5204,0.528,5.6047,outputs/ablation/no_lstm/seed9/<group>/
+w/o LSTM,best,9,downtrend,0.5108,0.5057,0.5183,0.0374,0.5121,0.588,-8.3101,outputs/ablation/no_lstm/seed9/<group>/
+w/o LSTM,best,9,both,0.5174,0.5042,0.5178,0.0364,0.5163,0.558,-1.3527,outputs/ablation/no_lstm/seed9/<group>/
+w/o LSTM,worst,4,uptrend,0.4943,0.4747,0.4896,-0.0235,0.4975,0.5359,3.7024,outputs/ablation/no_lstm/seed4/<group>/
+w/o LSTM,worst,4,downtrend,0.4772,0.473,0.4797,-0.0412,0.4802,0.5463,-10.2312,outputs/ablation/no_lstm/seed4/<group>/
+w/o LSTM,worst,4,both,0.4857,0.4738,0.4847,-0.0324,0.4888,0.5411,-3.2644,outputs/ablation/no_lstm/seed4/<group>/

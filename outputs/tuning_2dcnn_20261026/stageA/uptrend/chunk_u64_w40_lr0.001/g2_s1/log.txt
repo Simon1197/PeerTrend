@@ -1,0 +1,285 @@
+C:\Users\joy09\miniconda3\envs\2d-cnn\Lib\site-packages\keras\src\layers\convolutional\base_conv.py:113: UserWarning: Do not pass an `input_shape`/`input_dim` argument to a layer. When using Sequential models, prefer using an `Input(shape)` object as the first layer in the model instead.
+  super().__init__(activity_regularizer=activity_regularizer, **kwargs)
+Random seed: 1
+pld: 3149 rows (2010-06-29 00:00:00 to 2022-12-29 00:00:00)
+vici: 1258 rows (2018-01-02 00:00:00 to 2022-12-29 00:00:00)
+Base feature columns (20): ['high', 'open', 'low', 'close', 'volume', 'adjclose', 'rsi', '12-Day EMA', '26-Day EMA', 'MACD', 'SAR', 'Upper Band', 'Middle Band', 'Lower Band', 'Slow k', 'Slow d', 'NextDayClose', 'PrevDayClose', 'NextDayTrend', 'PrevDayTrend']
+WARNING: Feature mismatch for vici. Got 20 columns vs base 20
+vici cols: ['low', 'high', 'close', 'volume', 'open', 'adjclose', 'rsi', '12-Day EMA', '26-Day EMA', 'MACD', 'SAR', 'Upper Band', 'Middle Band', 'Lower Band', 'Slow k', 'Slow d', 'NextDayClose', 'PrevDayClose', 'NextDayTrend', 'PrevDayTrend']
+22
+Index(['date', 'symbol', 'high', 'open', 'low', 'close', 'volume', 'adjclose',
+       'rsi', '12-Day EMA', '26-Day EMA', 'MACD', 'SAR', 'Upper Band',
+       'Middle Band', 'Lower Band', 'Slow k', 'Slow d', 'NextDayClose',
+       'PrevDayClose', 'NextDayTrend', 'PrevDayTrend'],
+      dtype='object')
+22
+Index(['date', 'symbol', 'low', 'high', 'close', 'volume', 'open', 'adjclose',
+       'rsi', '12-Day EMA', '26-Day EMA', 'MACD', 'SAR', 'Upper Band',
+       'Middle Band', 'Lower Band', 'Slow k', 'Slow d', 'NextDayClose',
+       'PrevDayClose', 'NextDayTrend', 'PrevDayTrend'],
+      dtype='object')
+2021-07-05 00:00:00
+2021-12-24 00:00:00
+2021-11-25
+close 3149
+close 1258
+3116
+en date        symbol
+2010-06-29  pld       0
+2010-06-30  pld       0
+2010-07-01  pld       0
+2010-07-02  pld       0
+2010-07-06  pld       1
+                     ..
+2022-12-22  pld       1
+2022-12-23  pld       0
+2022-12-27  pld       0
+2022-12-28  pld       1
+2022-12-29  pld       0
+Name: label, Length: 3149, dtype: int32
+DEBUG: allLabels shape=(3116,), unique=[1 0]
+3116
+en date        symbol
+2010-06-29  pld       0
+2010-06-30  pld       0
+2010-07-01  pld       0
+2010-07-02  pld       0
+2010-07-06  pld       1
+                     ..
+2022-12-22  pld       1
+2022-12-23  pld       0
+2022-12-27  pld       0
+2022-12-28  pld       1
+2022-12-29  pld       0
+Name: label, Length: 3149, dtype: int32
+DEBUG: allLabels shape=(3116,), unique=[1 0]
+3116
+1225
+en date        symbol
+2018-01-02  vici      1
+2018-01-03  vici      1
+2018-01-04  vici      0
+2018-01-05  vici      0
+2018-01-08  vici      1
+                     ..
+2022-12-22  vici      1
+2022-12-23  vici      1
+2022-12-27  vici      0
+2022-12-28  vici      1
+2022-12-29  vici      0
+Name: label, Length: 1258, dtype: int32
+DEBUG: allLabels shape=(1225,), unique=[0 1]
+1225
+en date        symbol
+2018-01-02  vici      1
+2018-01-03  vici      1
+2018-01-04  vici      0
+2018-01-05  vici      0
+2018-01-08  vici      1
+                     ..
+2022-12-22  vici      1
+2022-12-23  vici      1
+2022-12-27  vici      0
+2022-12-28  vici      1
+2022-12-29  vici      0
+Name: label, Length: 1258, dtype: int32
+DEBUG: allLabels shape=(1225,), unique=[0 1]
+1225
+
+================================================================================
+PHASE 1: INITIAL PRE-TRAINING
+================================================================================
+Trend: UPTREND
+Phase 1 training: 2010-06-29 ~ 2021-03-30
+Phase 2 testing:  2021-07-01 ~ 2021-12-31
+Phase 1 BULK training, joint model for ['pld', 'vici']
+train 2021-03-30
+train 2021-03-30
+testData[current_ticker]:            date symbol      high  ...    Slow k    Slow d  PrevDayClose
+0    2010-08-16    pld -1.275094  ... -1.791001 -1.807806     -1.281607
+1    2010-08-17    pld -1.257421  ... -0.865962 -1.625284     -1.280331
+2    2010-08-18    pld -1.251951  ... -0.091300 -0.988148     -1.260340
+3    2010-08-19    pld -1.272569  ... -0.172983 -0.406697     -1.256937
+4    2010-08-20    pld -1.299499  ... -0.810046 -0.386603     -1.296494
+...         ...    ...       ...  ...       ...       ...           ...
+3111 2022-12-22    pld  2.461026  ... -0.817463 -1.437473      2.535878
+3112 2022-12-23    pld  2.494268  ... -0.193323 -0.875628      2.507379
+3113 2022-12-27    pld  2.480382  ...  0.089266 -0.331689      2.522267
+3114 2022-12-28    pld  2.486694  ... -0.571492 -0.243297      2.508230
+3115 2022-12-29    pld  2.491743  ... -0.212405 -0.250154      2.387432
+
+[3116 rows x 19 columns]
+upperBound:            date symbol      high  ...    Slow k    Slow d  PrevDayClose
+0    2010-08-16    pld -1.275094  ... -1.791001 -1.807806     -1.281607
+1    2010-08-17    pld -1.257421  ... -0.865962 -1.625284     -1.280331
+2    2010-08-18    pld -1.251951  ... -0.091300 -0.988148     -1.260340
+3    2010-08-19    pld -1.272569  ... -0.172983 -0.406697     -1.256937
+4    2010-08-20    pld -1.299499  ... -0.810046 -0.386603     -1.296494
+...         ...    ...       ...  ...       ...       ...           ...
+2669 2021-03-24    pld  2.121455  ...  0.965082  0.347868      2.164125
+2670 2021-03-25    pld  2.095367  ...  0.964550  0.777906      2.105427
+2671 2021-03-26    pld  2.192567  ...  1.014291  1.057397      2.131373
+2672 2021-03-29    pld  2.204349  ...  1.274505  1.168591      2.231330
+2673 2021-03-30    pld  2.195513  ...  1.414813  1.330397      2.230904
+
+[2674 rows x 19 columns]
+startingDay: False
+sliceFrom: 0
+train_cutoff_date: 2021-06-30
+upperBound (after cutoff): 2673
+<class 'str'>
+-1.0673641854342995
+1
+3116
+0
+0
+train id 1
+sssss
+2673
+Final X_train shape: (2594, 40, 17)
+Final y_train shape: (2594,)
+X_train_full shape: (2633, 17)
+train 2021-03-30
+train 2021-03-30
+testData[current_ticker]:            date symbol       low  ...    Slow k    Slow d  PrevDayClose
+0    2018-02-20   vici -0.689198  ...  1.170463  0.437183     -0.732289
+1    2018-02-21   vici -0.756683  ...  0.903325  0.913031     -0.729564
+2    2018-02-22   vici -0.735088  ...  0.401507  0.896421     -0.819480
+3    2018-02-23   vici -0.743186  ... -0.210024  0.396142     -0.773160
+4    2018-02-26   vici -0.775579  ... -0.422229 -0.084230     -0.778609
+...         ...    ...       ...  ...       ...       ...           ...
+1220 2022-12-22   vici  2.420519  ... -1.511410 -1.778436      2.752626
+1221 2022-12-23   vici  2.591931  ... -0.836503 -1.518621      2.597317
+1222 2022-12-27   vici  2.703956  ...  0.098345 -0.815838      2.722654
+1223 2022-12-28   vici  2.631073  ...  0.220734 -0.188121      2.736278
+1224 2022-12-29   vici  2.656717  ...  0.225639  0.196793      2.591868
+
+[1225 rows x 19 columns]
+upperBound:           date symbol       low  ...    Slow k    Slow d  PrevDayClose
+0   2018-02-20   vici -0.689198  ...  1.170463  0.437183     -0.732289
+1   2018-02-21   vici -0.756683  ...  0.903325  0.913031     -0.729564
+2   2018-02-22   vici -0.735088  ...  0.401507  0.896421     -0.819480
+3   2018-02-23   vici -0.743186  ... -0.210024  0.396142     -0.773160
+4   2018-02-26   vici -0.775579  ... -0.422229 -0.084230     -0.778609
+..         ...    ...       ...  ...       ...       ...           ...
+778 2021-03-24   vici  1.221982  ... -1.692670 -1.646887      1.409340
+779 2021-03-25   vici  1.081613  ... -1.598761 -1.691400      1.158666
+780 2021-03-26   vici  1.289467  ... -0.888699 -1.515461      1.256756
+781 2021-03-29   vici  1.362352  ...  0.098742 -0.866265      1.352121
+782 2021-03-30   vici  1.410940  ...  0.899438  0.039066      1.387542
+
+[783 rows x 19 columns]
+startingDay: False
+sliceFrom: 0
+train_cutoff_date: 2021-06-30
+upperBound (after cutoff): 782
+<class 'str'>
+0.9443142079351929
+1
+1225
+0
+0
+train id 1
+sssss
+782
+Final X_train shape: (703, 40, 17)
+Final y_train shape: (703,)
+X_train_full shape: (742, 17)
+  Data shape: X=(703, 40, 17, 2), y=(703, 2)
+X_train 40
+X_train 2 17
+y_train 558
+40
+0 (None, 40, 17, 64)
+1 (None, 10, 4, 256)
+2 (None, 10240)
+3 (after reshape for LSTM) (None, 16, 640)
+4 (after LSTM) (None, 64)
+Model: "sequential"
+┌─────────────────────────────────┬────────────────────────┬───────────────┐
+│ Layer (type)                    │ Output Shape           │       Param # │
+├─────────────────────────────────┼────────────────────────┼───────────────┤
+│ conv2d (Conv2D)                 │ (None, 40, 17, 64)     │         1,216 │
+├─────────────────────────────────┼────────────────────────┼───────────────┤
+│ batch_normalization             │ (None, 40, 17, 64)     │           256 │
+│ (BatchNormalization)            │                        │               │
+├─────────────────────────────────┼────────────────────────┼───────────────┤
+│ max_pooling2d (MaxPooling2D)    │ (None, 20, 8, 64)      │             0 │
+├─────────────────────────────────┼────────────────────────┼───────────────┤
+│ dropout (Dropout)               │ (None, 20, 8, 64)      │             0 │
+├─────────────────────────────────┼────────────────────────┼───────────────┤
+│ conv2d_1 (Conv2D)               │ (None, 20, 8, 128)     │        73,856 │
+├─────────────────────────────────┼────────────────────────┼───────────────┤
+│ batch_normalization_1           │ (None, 20, 8, 128)     │           512 │
+│ (BatchNormalization)            │                        │               │
+├─────────────────────────────────┼────────────────────────┼───────────────┤
+│ max_pooling2d_1 (MaxPooling2D)  │ (None, 10, 4, 128)     │             0 │
+├─────────────────────────────────┼────────────────────────┼───────────────┤
+│ dropout_1 (Dropout)             │ (None, 10, 4, 128)     │             0 │
+├─────────────────────────────────┼────────────────────────┼───────────────┤
+│ conv2d_2 (Conv2D)               │ (None, 10, 4, 256)     │       295,168 │
+├─────────────────────────────────┼────────────────────────┼───────────────┤
+│ flatten (Flatten)               │ (None, 10240)          │             0 │
+├─────────────────────────────────┼────────────────────────┼───────────────┤
+│ reshape (Reshape)               │ (None, 16, 640)        │             0 │
+├─────────────────────────────────┼────────────────────────┼───────────────┤
+│ layer_normalization             │ (None, 16, 640)        │         1,280 │
+│ (LayerNormalization)            │                        │               │
+├─────────────────────────────────┼────────────────────────┼───────────────┤
+│ lstm (LSTM)                     │ (None, 64)             │       180,480 │
+├─────────────────────────────────┼────────────────────────┼───────────────┤
+│ dense (Dense)                   │ (None, 256)            │        16,640 │
+├─────────────────────────────────┼────────────────────────┼───────────────┤
+│ dropout_2 (Dropout)             │ (None, 256)            │             0 │
+├─────────────────────────────────┼────────────────────────┼───────────────┤
+│ dense_1 (Dense)                 │ (None, 2)              │           514 │
+└─────────────────────────────────┴────────────────────────┴───────────────┘
+ Total params: 569,922 (2.17 MB)
+ Trainable params: 569,538 (2.17 MB)
+ Non-trainable params: 384 (1.50 KB)
+None
+shape 40
+x shape 2 17
+shape y (558, 2)
+X_train shape before fit: (558, 40, 17, 2)
+y_train shape before fit: (558, 2)
+DEBUG: y_train min=0, max=1, mean=0.553763440860215
+Epoch 1/25
+
+[1m1/1[0m [32m━━━━━━━━━━━━━━━━━━━━[0m[37m[0m [1m0s[0m 6s/step - loss: 0.7425 - mse: 0.2565
+[1m1/1[0m [32m━━━━━━━━━━━━━━━━━━━━[0m[37m[0m [1m7s[0m 7s/step - loss: 0.7425 - mse: 0.2565 - val_loss: 0.7461 - val_mse: 0.2582 - learning_rate: 0.0010
+Epoch 2/25
+
+[1m1/1[0m [32m━━━━━━━━━━━━━━━━━━━━[0m[37m[0m [1m0s[0m 478ms/step - loss: 0.7296 - mse: 0.2500
+[1m1/1[0m [32m━━━━━━━━━━━━━━━━━━━━[0m[37m[0m [1m1s[0m 643ms/step - loss: 0.7296 - mse: 0.2500 - val_loss: 0.7316 - val_mse: 0.2510 - learning_rate: 0.0010
+Epoch 3/25
+
+[1m1/1[0m [32m━━━━━━━━━━━━━━━━━━━━[0m[37m[0m [1m0s[0m 427ms/step - loss: 0.7229 - mse: 0.2467
+[1m1/1[0m [32m━━━━━━━━━━━━━━━━━━━━[0m[37m[0m [1m1s[0m 603ms/step - loss: 0.7229 - mse: 0.2467 - val_loss: 0.7275 - val_mse: 0.2490 - learning_rate: 0.0010
+Epoch 4/25
+
+[1m1/1[0m [32m━━━━━━━━━━━━━━━━━━━━[0m[37m[0m [1m0s[0m 417ms/step - loss: 0.7214 - mse: 0.2460
+[1m1/1[0m [32m━━━━━━━━━━━━━━━━━━━━[0m[37m[0m [1m1s[0m 595ms/step - loss: 0.7214 - mse: 0.2460 - val_loss: 0.7268 - val_mse: 0.2487 - learning_rate: 0.0010
+Epoch 5/25
+
+[1m1/1[0m [32m━━━━━━━━━━━━━━━━━━━━[0m[37m[0m [1m0s[0m 404ms/step - loss: 0.7160 - mse: 0.2434
+[1m1/1[0m [32m━━━━━━━━━━━━━━━━━━━━[0m[37m[0m [1m0s[0m 467ms/step - loss: 0.7160 - mse: 0.2434 - val_loss: 0.7287 - val_mse: 0.2496 - learning_rate: 0.0010
+Epoch 6/25
+
+[1m1/1[0m [32m━━━━━━━━━━━━━━━━━━━━[0m[37m[0m [1m0s[0m 295ms/step - loss: 0.7162 - mse: 0.2435
+[1m1/1[0m [32m━━━━━━━━━━━━━━━━━━━━[0m[37m[0m [1m0s[0m 364ms/step - loss: 0.7162 - mse: 0.2435 - val_loss: 0.7318 - val_mse: 0.2512 - learning_rate: 0.0010
+Epoch 7/25
+
+[1m1/1[0m [32m━━━━━━━━━━━━━━━━━━━━[0m[37m[0m [1m0s[0m 308ms/step - loss: 0.7116 - mse: 0.2412
+[1m1/1[0m [32m━━━━━━━━━━━━━━━━━━━━[0m[37m[0m [1m0s[0m 371ms/step - loss: 0.7116 - mse: 0.2412 - val_loss: 0.7356 - val_mse: 0.2530 - learning_rate: 0.0010
+Epoch 8/25
+
+[1m1/1[0m [32m━━━━━━━━━━━━━━━━━━━━[0m[37m[0m [1m0s[0m 305ms/step - loss: 0.7158 - mse: 0.2432
+[1m1/1[0m [32m━━━━━━━━━━━━━━━━━━━━[0m[37m[0m [1m0s[0m 373ms/step - loss: 0.7158 - mse: 0.2432 - val_loss: 0.7394 - val_mse: 0.2547 - learning_rate: 0.0010
+Epoch 9/25
+
+[1m1/1[0m [32m━━━━━━━━━━━━━━━━━━━━[0m[37m[0m [1m0s[0m 316ms/step - loss: 0.7090 - mse: 0.2399
+[1m1/1[0m [32m━━━━━━━━━━━━━━━━━━━━[0m[37m[0m [1m0s[0m 378ms/step - loss: 0.7090 - mse: 0.2399 - val_loss: 0.7450 - val_mse: 0.2573 - learning_rate: 0.0010
+Epoch 9: early stopping
+Restoring model weights from the end of the best epoch: 4.
+Tuning (phase1) result: {'pld': {'DA': 0.580952380952381, 'BA': 0.5, 'AUC': 0.609538002980626, 'BCE': 0.6766958175121706, 'pred_up': 1.0}, 'vici': {'DA': 0.4857142857142857, 'BA': 0.5, 'AUC': 0.5206971677559913, 'BCE': 0.7084152904666358, 'pred_up': 1.0}}

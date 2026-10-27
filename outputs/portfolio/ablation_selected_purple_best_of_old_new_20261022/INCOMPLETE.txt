@@ -1,0 +1,2 @@
+Incomplete attempt. The first chart-generation run stopped on the Windows console encoding.
+Use the sibling `ablation_selected_purple_best_of_old_new_20261022_complete` directory instead.

@@ -1,0 +1,8 @@
+model,conf_mode,force_buy,max_stocks,gains_usd,gains_perc,trade_count,sharpe,max_drawdown,DA,BA,MCC,ROC_AUC,Brier
+uptrend_stackModelTrain_nflx,none,True,1,348.0602,3.4806,29,2.295,0.9314,0.5276,0.5568,0.1362,0.5033,0.2964
+uptrend_stackModelTrain_nflx,none,False,1,350.5602,3.5056,28,2.3122,0.9312,0.5276,0.5568,0.1362,0.5033,0.2964
+uptrend_stackModelTrain_nflx,none,True,5,936.4805,9.3648,23,2.4949,2.2044,0.5276,0.5568,0.1362,0.5033,0.2964
+uptrend_stackModelTrain_nflx,none,False,5,948.9805,9.4898,22,2.5308,2.2018,0.5276,0.5568,0.1362,0.5033,0.2964
+uptrend_stackModelTrain_nflx,none,True,10,1278.7505,12.7875,18,2.6015,1.9116,0.5276,0.5568,0.1362,0.5033,0.2964
+uptrend_stackModelTrain_nflx,none,False,10,1295.6705,12.9567,18,2.6308,1.9817,0.5276,0.5568,0.1362,0.5033,0.2964
+buy_and_hold (uptrend_stackModelTrain_nflx dates),NA,NA,NA,1341.1802,13.4118,1,1.1879,14.8679,,,,,
