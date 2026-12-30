@@ -1,6 +1,0 @@
-Titles,Polarity,Positive,Neutral,Negative,Positive_BERT,Negative_BERT,Neutral_BERT
-"Dow Jones Jumps 100 Points, Nears All-Time High; Nike Nears Buy Point; Johnson &amp; Johnson Jumps On Vaccine News",0.586,0.128,0.872,0.0,0.7666890025138855,0.026684187352657318,0.20662681758403778
-"Dow Jones Jumps 100 Points, Nears All-Time High; Nike Nears Buy Point; Johnson &amp; Johnson Jumps On Vaccine News",0.586,0.128,0.872,0.0,0.7666890025138855,0.026684187352657318,0.20662681758403778
-"Dow Rallies As J&amp;J Gains, Senate OKs Budget Plan For Biden Stimulus Bill",0.71,0.237,0.763,0.0,0.7519991993904114,0.12476418912410736,0.12323664873838425
-"Dow Rallies As J&amp;J Gains, Senate OKs Budget Plan For Biden Stimulus Bill",0.71,0.237,0.763,0.0,0.7519991993904114,0.12476418912410736,0.12323664873838425
-"Stock Market Up As Activision, J&amp;J, Ubiquiti Lead Upside; Should Investors Take Profits In Peloton, Unity Software?",-0.273,0.0,0.913,0.087,0.8815205097198486,0.025231752544641495,0.09324774146080017

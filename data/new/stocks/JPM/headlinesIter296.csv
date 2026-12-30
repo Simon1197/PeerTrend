@@ -1,7 +1,0 @@
-Titles,Polarity,Positive,Neutral,Negative,Positive_BERT,Negative_BERT,Neutral_BERT
-Amazon Hires Providence Hospital Executive for Health Role,0.948,0.116,0.832,0.052,0.061113085597753525,0.02004229836165905,0.9188445806503296
-Big investors to shift billions from bonds into stock markets,0.026,0.068,0.932,0.0,0.12738388776779175,0.016700103878974915,0.8559160232543945
-"Market check: Dow heading for fifth straight weekly loss, S&amp;P 500 and Nasdaq also down",0.0,0.0,1.0,0.0,0.00853012502193451,0.9584012031555176,0.03306856006383896
-"Goldman (GS), JPMorgan (JPM) to Fold Up Russia Operations",0.888,0.064,0.886,0.05,0.09936276078224182,0.01394707802683115,0.886690080165863
-JPMorgan Is the Biggest Counterparty for Nickel Tycoon’s Short Bets,0.381,0.067,0.879,0.054,0.042533159255981445,0.021373597905039787,0.936093270778656
-10 Bank Dividend Stocks with Over 4% Yield,0.999,0.078,0.915,0.007,0.3179130256175995,0.023382052779197693,0.658704936504364

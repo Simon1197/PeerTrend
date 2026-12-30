@@ -1,2 +1,0 @@
-Titles,Polarity,Positive,Neutral,Negative,Positive_BERT,Negative_BERT,Neutral_BERT
-"Stock Market News for Aug 13, 2021",0.997,0.121,0.859,0.02,0.02208116091787815,0.05990464612841606,0.9180141687393188

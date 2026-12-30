@@ -1,9 +1,0 @@
-Titles,Polarity,Positive,Neutral,Negative,Positive_BERT,Negative_BERT,Neutral_BERT
-J&amp;J tried to get federal judge to block publication of Reuters story,-0.963,0.05,0.863,0.087,0.016534307971596718,0.8023273348808289,0.18113833665847778
-"Hendershot Investments Inc. Buys Visa Inc, Johnson &amp; Johnson, Brookfield Asset Management ...",0.996,0.07,0.926,0.004,0.05898495763540268,0.016977841034531593,0.9240371584892273
-"Tandem Capital Management Corp  Buys PerkinElmer Inc, Altra Industrial Motion Corp, Autodesk ...",0.996,0.063,0.933,0.004,0.08735620230436325,0.01327306404709816,0.8993707299232483
-Special Report-Inside J&amp;J’s secret plan to cap litigation payouts to cancer victims,0.852,0.082,0.844,0.074,0.07727339118719101,0.100160613656044,0.822566032409668
-Special Report-Inside J&amp;J’s secret plan to cap litigation payouts to cancer victims,0.852,0.082,0.844,0.074,0.0772733986377716,0.100160613656044,0.822566032409668
-"Omicron: 'Really great news' across country as hospitals less filled, doctor says",-0.202,0.047,0.885,0.068,0.9264593124389648,0.019494811072945595,0.05404594913125038
-"Ironsides Asset Advisors, LLC Buys Global X Variable Rate Preferred ETF, BTC iShares MSCI USA ...",0.998,0.106,0.879,0.015,0.19224148988723755,0.01098459493368864,0.7967739105224609
-New England Professional Planning Group Inc. ...,0.989,0.057,0.937,0.005,0.055598121136426926,0.012109210714697838,0.932292640209198

@@ -1,6 +1,0 @@
-Titles,Polarity,Positive,Neutral,Negative,Positive_BERT,Negative_BERT,Neutral_BERT
-Billionaire Steve Cohen’s Top 10 Stock Picks,1.0,0.117,0.847,0.037,0.09205372631549835,0.020561693236231804,0.8873845934867859
-Oracle Tumbles as Shift to Cloud Software Fails to Spur Substantial Growth,0.637,0.14,0.86,0.0,0.01138149481266737,0.9684728980064392,0.020145639777183533
-Host of Virus-Spreading Tech Conference Peddles Unproven Treatment to Attendees,0.999,0.114,0.852,0.034,0.04283643141388893,0.033634480088949203,0.9235291481018066
-Tech Giants' Dreams of Free Internet Wither in African Backlash,-0.995,0.081,0.793,0.126,0.028921857476234436,0.8095589876174927,0.1615191400051117
-"Uber Fails to Pay Some Electric Car Bonuses, Citing Glitch",0.999,0.103,0.872,0.025,0.008957562036812305,0.9698439240455627,0.02119852975010872

@@ -1,4 +1,0 @@
-Titles,Polarity,Positive,Neutral,Negative,Positive_BERT,Negative_BERT,Neutral_BERT
-Was The Smart Money Right About Union Pacific Corporation (UNP)?,0.997,0.084,0.903,0.013,0.0657544881105423,0.03822799772024155,0.8960174918174744
-"Was The Smart Money Right About NextEra Energy, Inc. (NEE)?",0.997,0.104,0.881,0.016,0.06282761693000793,0.034859348088502884,0.9023130536079407
-Were Hedge Funds Right About The Charles Schwab Corporation (SCHW)?,0.999,0.112,0.874,0.015,0.03942032903432846,0.09122157096862793,0.8693580627441406

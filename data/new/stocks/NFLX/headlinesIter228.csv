@@ -1,8 +1,0 @@
-Titles,Polarity,Positive,Neutral,Negative,Positive_BERT,Negative_BERT,Neutral_BERT
-Netflix makes good on pledge to put 2% of its cash in Black-led banks,0.434,0.115,0.885,0.0,0.8339239954948425,0.008107565343379974,0.15796847641468048
-Salesforce Joins the List of Companies With Two CEOs. Here's a Look at How They're Doing,0.727,0.283,0.717,0.0,0.02506891079246998,0.030385006219148636,0.9445460438728333
-"Facebook’s Meta Ticker Takes Over in Canada, Ignoring U.S. Delay",0.791,0.044,0.93,0.026,0.05947687849402428,0.019244108349084854,0.9212789535522461
-Why Disney Still Belongs in the Lead Pack on Wall Street,0.994,0.105,0.854,0.042,0.06632709503173828,0.01838029734790325,0.9152925610542297
-Comcast (CMCSA) Disney Renews Content Carriage Agreement,0.998,0.142,0.85,0.008,0.2661285400390625,0.013944330625236034,0.7199271321296692
-2 Stocks to Buy If You Are Worried About the New Coronavirus Variant,-0.19,0.0,0.963,0.037,0.04182970151305199,0.0384160652756691,0.9197542071342468
-I Just Bought Crypto.com Coin. Here Are 3 Reasons Why I Did.,0.998,0.123,0.849,0.029,0.05107245221734047,0.05148235708475113,0.8974452018737793

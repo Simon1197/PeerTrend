@@ -1,9 +1,0 @@
-Titles,Polarity,Positive,Neutral,Negative,Positive_BERT,Negative_BERT,Neutral_BERT
-Doctor: 'Vaccines are the best form of protection' as U.S. hits 40M COVID-19 cases,0.999,0.122,0.856,0.022,0.5972066521644592,0.02330680377781391,0.3794865012168884
-'It's game over. It's mRNA or nothing:' Expert on future of vaccines,0.988,0.071,0.919,0.01,0.09811051189899445,0.01620105281472206,0.8856883645057678
-‘Vaccination is still working incredibly well as bolstering our immune response to Covid’: Doctor,0.997,0.118,0.844,0.038,0.8811928629875183,0.009140168316662312,0.10966689884662628
-Unvaccinated people are the majority being admitted to the hospital: University Hospital CEO,0.0,0.0,1.0,0.0,0.04045448824763298,0.03194569796323776,0.9275998473167419
-"Morning Brief: Unemployment down and pay up, as Delta variant stalls growth",-0.599,0.077,0.79,0.133,0.11326994746923447,0.8335227370262146,0.05320728197693825
-Here's when Pfizer Covid-19 vaccine boosters could be available,0.273,0.06,0.94,0.0,0.049781542271375656,0.01409610640257597,0.9361222982406616
-Normalcy delayed as Delta variant surges through the fall,0.178,0.041,0.959,0.0,0.046801380813121796,0.8327636122703552,0.12043496966362
-"Boeing Falls Premarket; AMC Entertainment, Match Group Rise",0.889,0.064,0.909,0.026,0.04204624146223068,0.027211615815758705,0.9307422041893005

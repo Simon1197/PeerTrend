@@ -1,3 +1,0 @@
-Titles,Polarity,Positive,Neutral,Negative,Positive_BERT,Negative_BERT,Neutral_BERT
-Oracle Is Aiming For The Cloud,0.996,0.124,0.858,0.019,0.16332846879959106,0.007694872096180916,0.8289766907691956
-CaixaBank boosts digital capabilities with IBM Cloud for Financial Services; Onboards to New IBM Cloud Multizone Region in Spain,0.999,0.204,0.786,0.01,0.9347655177116394,0.008034722879529,0.057199761271476746

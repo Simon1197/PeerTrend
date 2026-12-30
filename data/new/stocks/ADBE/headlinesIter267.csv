@@ -1,4 +1,0 @@
-Titles,Polarity,Positive,Neutral,Negative,Positive_BERT,Negative_BERT,Neutral_BERT
-"Americana Partners, LLC Buys Adobe Inc, Apple Inc, Meta Platforms Inc, Sells Amazon. ...",0.997,0.062,0.933,0.005,0.08031035214662552,0.010840512812137604,0.9088490605354309
-"RPG Investment Advisory, LLC Buys VanEck Oil Services ETF, Activision Blizzard Inc, PulteGroup ...",0.99,0.046,0.944,0.01,0.0642140582203865,0.013113734312355518,0.9226722121238708
-"Adobe Hasn’t Traded This Low Since June 2021, and It’s an Opportunity",0.993,0.095,0.853,0.052,0.12637749314308167,0.39722058176994324,0.4764019250869751

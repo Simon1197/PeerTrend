@@ -1,4 +1,0 @@
-Titles,Polarity,Positive,Neutral,Negative,Positive_BERT,Negative_BERT,Neutral_BERT
-Big banks report earnings this week,0.96,0.086,0.897,0.017,0.12284465879201889,0.4099482595920563,0.4672071039676666
-"What You Need To Know In Options This Week. Alibaba, Netflix, Wells Fargo, Bed Bath And Beyond, Aphria And More",0.56,0.029,0.946,0.026,0.03139256313443184,0.020993832498788834,0.9476135969161987
-Stock market sets high bar for earnings season,0.0,0.0,1.0,0.0,0.6444432139396667,0.15914374589920044,0.19641301035881042

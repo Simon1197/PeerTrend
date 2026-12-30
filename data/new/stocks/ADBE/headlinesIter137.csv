@@ -1,3 +1,0 @@
-Titles,Polarity,Positive,Neutral,Negative,Positive_BERT,Negative_BERT,Neutral_BERT
-Investor Advisory: Adobe Announces Webcast of Investor Event,0.681,0.033,0.967,0.0,0.028146445751190186,0.0271442960947752,0.9447092413902283
-"The Zacks Analyst Blog Highlights: Berkshire Hathaway, PayPal, Procter &amp; Gamble, Adobe and Caterpillar",0.999,0.162,0.795,0.042,0.027986904606223106,0.030034467577934265,0.9419786334037781

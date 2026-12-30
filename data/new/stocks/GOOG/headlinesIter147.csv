@@ -1,6 +1,0 @@
-Titles,Polarity,Positive,Neutral,Negative,Positive_BERT,Negative_BERT,Neutral_BERT
-'Inflation is here to stay': financial adviser,0.953,0.08,0.884,0.036,0.08155767619609833,0.06301119923591614,0.855431079864502
-Are Investors Still Underestimating Alphabet?,0.0,0.0,1.0,0.0,0.04512014985084534,0.6029747724533081,0.35190504789352417
-Amazon’s Covid Dilemma: Mandate Vaccinations and Risk Losing Workers,0.99,0.084,0.86,0.056,0.07949046045541763,0.024618016555905342,0.895891547203064
-Election fraud claims are 'a fiasco for our democracy': Marty Baron,-0.851,0.062,0.854,0.084,0.015776637941598892,0.8278611898422241,0.15636217594146729
-Japanese Startup Raises $46 Million to Help Fund Moon Mission,0.984,0.108,0.882,0.009,0.4457464814186096,0.014903159812092781,0.5393503308296204

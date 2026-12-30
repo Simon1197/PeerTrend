@@ -1,6 +1,0 @@
-Titles,Polarity,Positive,Neutral,Negative,Positive_BERT,Negative_BERT,Neutral_BERT
-Apple TV+ gains momentum following Coda’s Oscars win,0.586,0.213,0.787,0.0,0.9382277727127075,0.022038357332348824,0.03973384201526642
-Why Warner Bros. Discovery merger is the 'most exciting story' in streaming: Analyst,0.998,0.124,0.852,0.024,0.0658709704875946,0.013276896439492702,0.9208520650863647
-‘The point of Channel 4 is to be risk-taking’: why a sale could backfire,0.987,0.078,0.885,0.038,0.03329966962337494,0.06978975236415863,0.896910548210144
-"Boeing Air Force One planes face production issues, GM and Honda plan EV expansion",0.0,0.0,1.0,0.0,0.05702748894691467,0.7543018460273743,0.18867070972919464
-"1 Green Flag For Netflix in 2022, and 1 Red Flag",-0.307,0.0,0.883,0.117,0.14298401772975922,0.010925729759037495,0.8460901975631714

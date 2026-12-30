@@ -1,6 +1,0 @@
-Titles,Polarity,Positive,Neutral,Negative,Positive_BERT,Negative_BERT,Neutral_BERT
-U.S. should be ‘very concerned’ as Delta variant spreads in Britain: Doctor,0.0,0.0,1.0,0.0,0.14892756938934326,0.07875218987464905,0.7723202109336853
-"Safety Concerns, Lower Demand Interrupts Use of Johnson &amp; Johnson COVID-19 Shot: Reuters",0.835,0.073,0.872,0.055,0.043578118085861206,0.4119207262992859,0.5445011258125305
-Doctor: Another Covid surge is a ‘potential that we have to acknowledge’,0.998,0.106,0.874,0.02,0.38850390911102295,0.01684170588850975,0.5946544408798218
-Argenx Regains Global Rights from Johnson &amp; Johnson to Blood Cancer Candidate Cusatuzumab,-0.66,0.0,0.919,0.081,0.6730616688728333,0.020365292206406593,0.3065730035305023
-FOCUS-J&amp;J vaccine drive stalls out in U.S after safety pause,0.99,0.086,0.864,0.05,0.01675540581345558,0.9430904984474182,0.04015409201383591

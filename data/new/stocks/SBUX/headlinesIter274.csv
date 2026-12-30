@@ -1,9 +1,0 @@
-Titles,Polarity,Positive,Neutral,Negative,Positive_BERT,Negative_BERT,Neutral_BERT
-"Top Stock Reports for Microsoft, Amazon &amp; Tesla",0.999,0.205,0.754,0.041,0.06076094135642052,0.015167045406997204,0.9240719676017761
-Starbucks fires 7 Memphis employees seeking union,-0.852,0.028,0.842,0.129,0.008216953836381435,0.9603703022003174,0.031412720680236816
-"Starbucks unbowed as union movement spreads, some see 'head in the sand'",0.989,0.07,0.897,0.033,0.07192378491163254,0.7876673340797424,0.1404089480638504
-7 Top Millennial Stocks Worth Buying on the Dip,1.0,0.155,0.812,0.033,0.1432415097951889,0.03601790592074394,0.8207405805587769
-"Grandfield &amp; Dodd, Llc Buys AutoZone Inc, Teledyne Technologies Inc, IAC/InterActiveCorp, ...",0.986,0.047,0.942,0.011,0.09955840557813644,0.01045781746506691,0.8899837732315063
-Starbucks and other retailers brace as unionization efforts gather steam,-0.153,0.0,0.94,0.06,0.09002286195755005,0.7624735832214355,0.14750351011753082
-"Crossvault Capital Management LLC Buys SentinelOne Inc, SentinelOne Inc, Enphase Energy Inc, ...",0.994,0.073,0.922,0.005,0.06707148253917694,0.01427689753472805,0.9186515808105469
-"Vista Capital Partners, Inc. Buys Starbucks Corp, BTC iShares MSCI USA Momentum Factor ETF, ...",0.995,0.061,0.935,0.004,0.21013589203357697,0.01015943568199873,0.7797046899795532

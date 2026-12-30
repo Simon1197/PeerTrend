@@ -1,8 +1,0 @@
-Titles,Polarity,Positive,Neutral,Negative,Positive_BERT,Negative_BERT,Neutral_BERT
-Who are the Financial Leaders of Tomorrow?,0.0,0.0,1.0,0.0,0.029819205403327942,0.05959264189004898,0.9105882048606873
-Tension between union and Starbucks escalates as baristas strike at Capitol Hill shop,0.202,0.083,0.917,0.0,0.010405532084405422,0.9585202932357788,0.031074240803718567
-"Twitter-Musk trial, Starbucks closures: Top legal stories to watch",-0.103,0.059,0.866,0.075,0.027877891436219215,0.11429879069328308,0.8578233122825623
-Changing Work Patterns Leave Starbucks Weighing Sale of UK Unit,0.986,0.075,0.917,0.008,0.024898966774344444,0.8471618890762329,0.1279391199350357
-"Musk moves to delay Twitter trial, Starbucks eyes sale of UK business, heatwave hits UK, Skittles sued",-0.226,0.0,0.934,0.066,0.020502151921391487,0.591036319732666,0.38846156001091003
-"Twitter-Musk, Starbucks closures, Google and antitrust: 3 legal stories to watch",0.296,0.069,0.873,0.058,0.024206925183534622,0.062207337468862534,0.9135857224464417
-What Tech Earnings Will Tell Us About a Second-Half Recession,-0.612,0.0,0.857,0.143,0.0445161834359169,0.055201638489961624,0.9002822041511536

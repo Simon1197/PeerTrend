@@ -1,7 +1,0 @@
-Titles,Polarity,Positive,Neutral,Negative,Positive_BERT,Negative_BERT,Neutral_BERT
-’People will start to get sick and die again if we don’t get vaccinated’: Doctor,0.0,0.0,1.0,0.0,0.039006657898426056,0.4522683322429657,0.5087250471115112
-"COVID-19 Vaccine-Induced Blood Clots Probably Linked To Amino Acids, Study Shows: WSJ",0.382,0.042,0.932,0.027,0.07095566391944885,0.27817150950431824,0.6508727669715881
-Certain European Countries Order 40M Additional J&amp;J COVID-19 Jabs: Reuters,-0.361,0.011,0.969,0.02,0.2661593556404114,0.0348210372030735,0.6990196108818054
-Emergent BioSolutions Faces Lawsuits Related to Vaccine Troubles,-0.153,0.0,0.946,0.054,0.015607439912855625,0.8350755572319031,0.14931701123714447
-New Zealand approves use of J&amp;J coronavirus vaccine,0.422,0.118,0.882,0.0,0.19383570551872253,0.014193212613463402,0.7919710278511047
-New Zealand health regulator approves use of Janssen COVID-19 vaccine,0.97,0.196,0.804,0.0,0.08671770989894867,0.02720514126121998,0.8860771059989929

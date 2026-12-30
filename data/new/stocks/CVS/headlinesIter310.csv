@@ -1,6 +1,0 @@
-Titles,Polarity,Positive,Neutral,Negative,Positive_BERT,Negative_BERT,Neutral_BERT
-Dow Jones Falls; Oil Prices Dive As U.S. Eyes Reserve Release,0.0,0.0,1.0,0.0,0.022330529987812042,0.9292465448379517,0.04842286556959152
-Dow Jones Futures Fall; Oil Prices Dive As U.S. Eyes Reserve Release,0.0,0.0,1.0,0.0,0.014271934516727924,0.9489743709564209,0.036753688007593155
-"Walgreens, AMD, and Baidu Fall Premarket; Novavax Rises",0.361,0.068,0.872,0.06,0.11930906772613525,0.013194478116929531,0.8674964308738708
-"Dow Futures Fall 20 Pts; Oil Prices, Jobless Claims in Focus",0.919,0.066,0.895,0.039,0.01723947934806347,0.9616528153419495,0.021107662469148636
-"Biden's Oil Release, OPEC+ Meeting, Personal Spending - What's Moving Markets",-0.117,0.053,0.893,0.054,0.04711005091667175,0.03333308920264244,0.9195568561553955

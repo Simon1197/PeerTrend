@@ -1,5 +1,0 @@
-Titles,Polarity,Positive,Neutral,Negative,Positive_BERT,Negative_BERT,Neutral_BERT
-Lyft partners with CVS to increase accessibility of the COVID-19 vaccine,0.999,0.133,0.853,0.014,0.9373124241828918,0.008479669690132141,0.054207876324653625
-CVS Health to Administer COVID-19 Vaccines at Over 80 Pharmacy Locations in Florida as Part of Multi-State Activation,0.994,0.089,0.902,0.009,0.3268391191959381,0.007590490393340588,0.6655703783035278
-CVS Health Invests $114 Million in Affordable Housing Across the Country in 2020,0.999,0.146,0.817,0.037,0.5537471771240234,0.007829716429114342,0.4384230971336365
-CVS says it will reach millions of new customers as it administers COVID vaccine,0.586,0.138,0.862,0.0,0.8567502498626709,0.006308649200946093,0.1369411051273346

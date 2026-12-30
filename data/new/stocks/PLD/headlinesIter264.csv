@@ -1,4 +1,0 @@
-Titles,Polarity,Positive,Neutral,Negative,Positive_BERT,Negative_BERT,Neutral_BERT
-"Exclusive: Amazon opens two North Portland facilities, totaling more than 420K square feet",0.0,0.0,1.0,0.0,0.5596826672554016,0.013154976069927216,0.4271623492240906
-"Montecito Bank &amp; Trust Buys Financial Select Sector SPDR, iShares MSCI Emerging Markets ex ...",0.999,0.119,0.869,0.012,0.14386574923992157,0.008864260278642178,0.8472699522972107
-"Lederer &amp; Associates Investment Counsel Buys Live Nation Entertainment Inc, Honeywell ...",0.992,0.067,0.925,0.009,0.15591929852962494,0.010975033976137638,0.8331056833267212

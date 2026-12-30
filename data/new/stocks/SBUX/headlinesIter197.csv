@@ -1,4 +1,0 @@
-Titles,Polarity,Positive,Neutral,Negative,Positive_BERT,Negative_BERT,Neutral_BERT
-The Great Resignation is ripping through the restaurant industry,0.982,0.086,0.876,0.038,0.03129485622048378,0.8165172934532166,0.15218782424926758
-"Caribou Coffee CEO on U.S. franchise program, competing with bigger chains",0.0,0.0,1.0,0.0,0.9211799502372742,0.009707965888082981,0.06911209970712662
-Domino's Pizza is getting eaten alive by the worker shortage,0.99,0.127,0.818,0.054,0.04570775851607323,0.7359316349029541,0.2183605283498764

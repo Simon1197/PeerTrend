@@ -1,8 +1,0 @@
-Titles,Polarity,Positive,Neutral,Negative,Positive_BERT,Negative_BERT,Neutral_BERT
-"Ayrshire Capital Management LLC Buys Adobe Inc, NVIDIA Corp, Qualcomm Inc, Sells Fidelity ...",0.984,0.065,0.928,0.007,0.0630800649523735,0.014235521666705608,0.9226844906806946
-"Private Capital Management Llc Buys Vanguard Russell 1000 Index Fund, BTC iShares Core MSCI ...",0.995,0.051,0.945,0.003,0.11172870546579361,0.010981351137161255,0.8772899508476257
-Online retail sales rose 9% during the holiday season: Adobe,0.402,0.137,0.863,0.0,0.950187087059021,0.016130242496728897,0.03368263691663742
-"Holiday Sales Growth Slowed, Adobe Says. Lots of Items Were Out of Stock.",0.0,0.0,1.0,0.0,0.010369634255766869,0.9591794013977051,0.030450956895947456
-Supply chain snarls clog U.S. online holiday sales growth - report,0.949,0.1,0.852,0.048,0.011272773146629333,0.9633920192718506,0.025335188955068588
-Media Alert: Adobe Digital Price Index: Online Inflation Hits Another High in December,0.993,0.076,0.909,0.015,0.8771092295646667,0.06722642481327057,0.055664271116256714
-2 “Strong Buy” Stocks Insiders Are Snapping Up Right Now,0.999,0.158,0.806,0.037,0.36029553413391113,0.06975714862346649,0.5699473023414612

@@ -1,4 +1,0 @@
-Titles,Polarity,Positive,Neutral,Negative,Positive_BERT,Negative_BERT,Neutral_BERT
-Billionaire Warren Buffett auctions off private lunch for charity,0.976,0.135,0.859,0.006,0.08229062706232071,0.06575809419155121,0.8519513010978699
-Ex-eBay exec pleads guilty to harassing couple whose newsletter raised ire,-0.991,0.036,0.807,0.157,0.020309535786509514,0.89503413438797,0.08465628325939178
-CELEBRATING A LEGACY OF COMMITMENT: GLIDE and eBay Present the Grand Finale,1.0,0.215,0.749,0.036,0.15423868596553802,0.009622766636312008,0.8361386060714722

@@ -1,9 +1,0 @@
-Titles,Polarity,Positive,Neutral,Negative,Positive_BERT,Negative_BERT,Neutral_BERT
-"Prologis buys 322,000-square-foot office campus in Orange County",0.511,0.099,0.901,0.0,0.1444370001554489,0.009950230829417706,0.8456127643585205
-"Hartline Investment Corp Buys PayPal Holdings Inc, Cloudflare Inc, Snowflake Inc, Sells ...",0.991,0.054,0.937,0.009,0.06960643082857132,0.013757411390542984,0.9166361689567566
-"Paradigm, Strategies in Wealth Management, LLC Buys iShares iBonds Dec 2023 Term Corporate ETF, ...",0.999,0.122,0.874,0.004,0.14607658982276917,0.009861349128186703,0.844062089920044
-"Financial Avengers, Inc. Buys Berkshire Hathaway Inc, Dropbox Inc, Adobe Inc, Sells AT&amp;T ...",0.993,0.053,0.943,0.004,0.06841584295034409,0.013559943996369839,0.9180242419242859
-"AMF Tjanstepension AB Buys Berkshire Hathaway Inc, IQVIA Holdings Inc, Lam Research Corp, Sells ...",0.991,0.044,0.946,0.01,0.07254794239997864,0.011201106011867523,0.9162509441375732
-These 7 Companies' Profit Beat Everyone's Wildest Dreams,0.44,0.121,0.879,0.0,0.6991318464279175,0.018558109179139137,0.2823101282119751
-REITs Grew Over 40% in 2021. Will That Trend Continue?,0.91,0.19,0.81,0.0,0.28840839862823486,0.013744773343205452,0.6978468298912048
-Seven Companies' Profits Beat Everyone's Wildest Dreams,0.44,0.121,0.879,0.0,0.4785515069961548,0.02480863407254219,0.49663981795310974

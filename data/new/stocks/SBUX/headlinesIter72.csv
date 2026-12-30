@@ -1,4 +1,0 @@
-Titles,Polarity,Positive,Neutral,Negative,Positive_BERT,Negative_BERT,Neutral_BERT
-Why people are obsessed with chicken sandwiches: Wendy's CEO,0.981,0.08,0.907,0.013,0.027285711839795113,0.05573743209242821,0.9169768691062927
-"Wendy's CEO: We are on our way to 8,000 restaurants by 2025",0.994,0.116,0.868,0.016,0.8089970946311951,0.008962555788457394,0.18204039335250854
-4 Stocks to Buy as Restaurant Sales Jump in March,0.998,0.13,0.858,0.011,0.8184803128242493,0.09368962794542313,0.08783013373613358

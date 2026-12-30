@@ -1,9 +1,0 @@
-Titles,Polarity,Positive,Neutral,Negative,Positive_BERT,Negative_BERT,Neutral_BERT
-"Baxter Bros Inc Buys Meta Platforms Inc, Activision Blizzard Inc, Chevron Corp, Sells Adobe ...",0.993,0.064,0.932,0.005,0.06848235428333282,0.01444367878139019,0.9170740246772766
-"First Fiduciary Investment Counsel, Inc. Buys Activision Blizzard Inc, iShares iBonds Dec 2026 ...",0.99,0.047,0.946,0.006,0.05261396989226341,0.013059361837804317,0.9343266487121582
-"Trust Co Buys iShares Russell 3000 ETF, iShares MSCI ACWI Ex US Index Fund, Tapestry Inc, Sells ...",0.999,0.127,0.869,0.003,0.32564929127693176,0.01115325465798378,0.6631974577903748
-"Freedman Financial Associates, Inc. Buys Oracle Corp, Intel Corp, Mastercard Inc, Sells , , ...",0.999,0.105,0.89,0.005,0.06169276311993599,0.015714189037680626,0.9225930571556091
-"Avity Investment Management Inc. Buys The Walt Disney Co, Bank of America Corp, Vanguard ...",0.991,0.059,0.934,0.007,0.06006091833114624,0.011420967057347298,0.9285181164741516
-"Next Capital Management LLC Buys Globus Medical Inc, Tesla Inc, PPG Industries Inc, Sells Apple ...",0.997,0.07,0.926,0.004,0.06555844098329544,0.015474170446395874,0.9189673662185669
-"Triangle Securities Wealth Management Buys The Walt Disney Co, Fidelity National Information ...",0.999,0.154,0.84,0.006,0.050689421594142914,0.012780405580997467,0.9365302324295044
-These Stocks Could Thrive With a Leadership Change in 2022,-0.66,0.031,0.864,0.105,0.8809353113174438,0.010100550018250942,0.10896414518356323

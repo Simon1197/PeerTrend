@@ -1,9 +1,0 @@
-Titles,Polarity,Positive,Neutral,Negative,Positive_BERT,Negative_BERT,Neutral_BERT
-JPMorgan's Jamie Dimon: 'Buyer beware' on cryptocurrencies,0.923,0.058,0.915,0.028,0.033894069492816925,0.07881355285644531,0.8872923851013184
-Dimon: 'My personal advice is to stay away from crypto',0.0,0.0,1.0,0.0,0.06229887902736664,0.05543694272637367,0.8822641372680664
-Big Bank CEOs grilled on overdraft fees during the pandemic,0.0,0.0,1.0,0.0,0.015798749402165413,0.9278628826141357,0.05633842200040817
-Elizabeth Warren doesn’t buy Jamie Dimon’s commitment to conscious capitalism,-0.625,0.0,0.785,0.215,0.053952597081661224,0.1057397872209549,0.8403076529502869
-Elizabeth Warren doesn’t buy Jamie Dimon’s commitment to conscious capitalism,0.97,0.079,0.878,0.043,0.053952597081661224,0.1057397872209549,0.8403076529502869
-Sen. Elizabeth Warren grills JPMorgan CEO Jamie Dimon over overdraft fees,0.991,0.066,0.905,0.029,0.014194740913808346,0.9337003827095032,0.05210493132472038
-Paytm Targets $3 Billion IPO in What Would Be India’s Largest Debut,0.988,0.102,0.889,0.01,0.10510618984699249,0.008768284693360329,0.8861255049705505
-"German Business Leaders Remain Optimistic on Growth and Economy Despite Pandemic, Inaugural J.P. Morgan Survey Finds",0.999,0.127,0.861,0.012,0.8922638893127441,0.059123508632183075,0.048612598329782486

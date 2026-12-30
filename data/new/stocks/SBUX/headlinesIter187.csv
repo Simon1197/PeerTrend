@@ -1,7 +1,0 @@
-Titles,Polarity,Positive,Neutral,Negative,Positive_BERT,Negative_BERT,Neutral_BERT
-McDonald's is bringing back the McRib — again,0.986,0.094,0.877,0.03,0.14983345568180084,0.009972959756851196,0.8401935696601868
-Billionaire Bill Ackman is smoking 'mentor' Warren Buffett with these income stocks,0.999,0.125,0.871,0.004,0.051826488226652145,0.15165294706821442,0.7965205311775208
-Starbucks (SBUX) Rewards Shareholders with Nearly 9% Dividend Hike,0.998,0.154,0.846,0.0,0.8815391063690186,0.007975221611559391,0.11048565804958344
-"Closing Out the Quarter: Tech Rebounds a Bit but Supply Chain Issues Slam Bed, Bath &amp; Beyond",0.998,0.101,0.838,0.061,0.3915098011493683,0.5100820064544678,0.09840824455022812
-Starbucks Stock Eases; Atlantic Equities Cuts Rating on Slowing Momentum,0.0,0.12,0.761,0.12,0.08474234491586685,0.8685886859893799,0.04666898027062416
-Bed Bath &amp; Beyond and CarMax Fall Premarket; Virgin Galactic Rises,0.823,0.055,0.926,0.019,0.02806471288204193,0.033295948058366776,0.9386392831802368

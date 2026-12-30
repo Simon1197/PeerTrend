@@ -1,4 +1,0 @@
-Titles,Polarity,Positive,Neutral,Negative,Positive_BERT,Negative_BERT,Neutral_BERT
-"Nasdaq Announces End-of-Month Open Short Interest Positions in Nasdaq Stocks as of Settlement Date March 31, 2021",0.996,0.192,0.808,0.0,0.024365602061152458,0.16165390610694885,0.8139805197715759
-"Nasdaq Announces End-of-Month Open Short Interest Positions in Nasdaq Stocks as of Settlement Date March 31, 2021",0.995,0.178,0.822,0.0,0.024365602061152458,0.16165390610694885,0.8139805197715759
-"Should you buy Coinbase? The valuation is ridiculous, based on this math",0.625,0.1,0.867,0.034,0.035364780575037,0.2284374088048935,0.7361977696418762

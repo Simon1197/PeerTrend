@@ -1,9 +1,0 @@
-Titles,Polarity,Positive,Neutral,Negative,Positive_BERT,Negative_BERT,Neutral_BERT
-Netflix CFO has no plans for advertising but 'never say never',0.915,0.076,0.879,0.045,0.034028537571430206,0.019818061962723732,0.9461533427238464
-Netflix CFO has no plans for advertising but 'never say never',0.915,0.076,0.879,0.045,0.034028537571430206,0.019818061962723732,0.9461533427238464
-Comcast (CMCSA) Brings Apple TV+ to Its Entertainment Platform,0.998,0.139,0.844,0.017,0.6600121855735779,0.007618058938533068,0.33236977458000183
-"U.S. equity markets ‘being treated as a safe haven,’ strategist says",-0.34,0.0,0.921,0.079,0.7639471292495728,0.024582182988524437,0.21147067844867706
-"How Netflix Makes Money: streaming TV, movie subscriptions",0.45,0.208,0.792,0.0,0.029043322429060936,0.026196980848908424,0.9447596669197083
-International Women's Day: Nasdaq CEO Adena Friedman on advancing women to the C-suite,0.991,0.104,0.876,0.02,0.20489034056663513,0.01070815697312355,0.784401535987854
-Cloudflare Rebuffs Ukraine Requests to Stop Working With Russia,-0.932,0.072,0.831,0.097,0.014018600806593895,0.8964830636978149,0.08949843049049377
-Better Buy: AMC Entertainment vs. Netflix,-0.052,0.136,0.678,0.186,0.13343815505504608,0.04472838714718819,0.8218334913253784

@@ -1,10 +1,0 @@
-Titles,Polarity,Positive,Neutral,Negative,Positive_BERT,Negative_BERT,Neutral_BERT
-UPDATE 1-J&amp;J reports promising Ebola vaccine data,0.861,0.109,0.82,0.071,0.45311692357063293,0.3105766177177429,0.23630648851394653
-Johnson &amp; Johnson Ebola Vaccine Regimen Demonstrated Robust and Durable Immune Response in Adults and Children in Data Published in The Lancet Infectious Diseases,0.996,0.071,0.903,0.026,0.9450975060462952,0.014392061159014702,0.04051036760210991
-'The key game changer in all of this is getting people vaccinated': Doctor,0.0,0.0,1.0,0.0,0.11777866631746292,0.015717508271336555,0.8665038347244263
-How the AHEAD100 Initiative is working to prevent future pandemics,-0.026,0.0,0.961,0.039,0.07143314927816391,0.02069820836186409,0.9078686237335205
-Dow Jones Gains; Moderna Stock Dips As Scientists Balk At Booster Shots; InMode Plunges,-0.361,0.0,0.848,0.152,0.018922990188002586,0.9535229802131653,0.027554037049412727
-Florida turns to Covid-detecting dogs amid surging cases   ,0.0,0.0,1.0,0.0,0.34658849239349365,0.273890882730484,0.3795206546783447
-NYC has a good plan so far for keeping kids safe as they return to the classroom: Doctor,0.0,0.0,1.0,0.0,0.4718136191368103,0.012303113006055355,0.5158832669258118
-We aren’t seeing sufficient evidence to recommend COVID booster shots: Doctor,0.0,0.0,1.0,0.0,0.057521525770425797,0.05417196825146675,0.8883064985275269
-Endo (ENDP) Gains on Settlement of Opioid Cases in New York for $50M,0.97,0.087,0.862,0.051,0.9335565567016602,0.03527463227510452,0.031168855726718903

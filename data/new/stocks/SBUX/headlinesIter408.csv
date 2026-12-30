@@ -1,7 +1,0 @@
-Titles,Polarity,Positive,Neutral,Negative,Positive_BERT,Negative_BERT,Neutral_BERT
-Pro-Putin rapper buys Starbucks in Russia and ‘Russifies’ it with a new name: Stars Coffee,0.998,0.136,0.828,0.036,0.0497104711830616,0.01881367340683937,0.9314758777618408
-Starbucks to eliminate COO role after John Culver steps down,0.978,0.088,0.904,0.008,0.020705660805106163,0.24274788796901703,0.7365464568138123
-Starbucks Replacement Opens in Russia With Similar Look,0.052,0.05,0.95,0.0,0.3508681356906891,0.011810727417469025,0.6373211741447449
-Rebranded Starbucks Chain ‘Stars Coffee’ Opens in Russia,-0.103,0.091,0.83,0.079,0.14557625353336334,0.013111351057887077,0.8413124084472656
-Starbucks leadership shake-ups continue with departure of COO John Culver,0.0,0.0,1.0,0.0,0.008524274453520775,0.928739070892334,0.06273674964904785
-PRESS DIGEST- New York Times business news - August 19,0.178,0.06,0.899,0.041,0.02525041252374649,0.05887862294912338,0.9158709645271301

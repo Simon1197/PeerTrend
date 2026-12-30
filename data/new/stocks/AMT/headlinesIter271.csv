@@ -1,4 +1,0 @@
-Titles,Polarity,Positive,Neutral,Negative,Positive_BERT,Negative_BERT,Neutral_BERT
-"Daiwa Securities Group Inc. Buys Realty Income Corp, American Tower Corp, Highwoods Properties ...",0.999,0.071,0.923,0.007,0.07154671102762222,0.01567179523408413,0.9127814769744873
-"Regency Capital Management Inc.DE Buys Vanguard Value ETF, Dominion Energy Inc, Honeywell ...",0.996,0.065,0.929,0.006,0.05079103633761406,0.010839318856596947,0.938369631767273
-"Greatmark Investment Partners, Inc. Buys Amgen Inc, Invesco BulletShares 2023 Corporate Bond ...",0.988,0.046,0.944,0.01,0.13339842855930328,0.011947115883231163,0.8546544909477234

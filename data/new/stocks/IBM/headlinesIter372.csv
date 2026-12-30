@@ -1,6 +1,0 @@
-Titles,Polarity,Positive,Neutral,Negative,Positive_BERT,Negative_BERT,Neutral_BERT
-Xerox CEO Visentin Dies After Ongoing Illness,-0.947,0.043,0.851,0.106,0.023288490250706673,0.5251837372779846,0.45152774453163147
-5 S&amp;P 500 Stocks Ready to Break Out,0.997,0.093,0.88,0.027,0.1684725284576416,0.06844387203454971,0.7630836367607117
-"Mastercard (MA), Softcell Tie Up to Boost Cybersecurity in India",0.994,0.144,0.781,0.075,0.8783198595046997,0.007060264702886343,0.1146199107170105
-This veteran money manager has seen it all. And these 19 dividend stocks pass his rigorous quality screen right now.,0.71,0.114,0.886,0.0,0.11106761544942856,0.013758132234215736,0.8751742243766785
-"IBM Client Innovation Centre to Open in Calgary: 250 jobs planned for skills in AI, hybrid cloud, 5G and security",0.999,0.182,0.814,0.004,0.4289599061012268,0.02738337777554989,0.5436567068099976

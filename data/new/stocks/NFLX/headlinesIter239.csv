@@ -1,5 +1,0 @@
-Titles,Polarity,Positive,Neutral,Negative,Positive_BERT,Negative_BERT,Neutral_BERT
-These companies' values soared since the start of Covid-19,0.0,0.0,1.0,0.0,0.9325183629989624,0.01649540849030018,0.05098618194460869
-Marketing tech firm Mavrck closes $120M from Summit Partners,0.599,0.089,0.911,0.0,0.2018543779850006,0.03589322045445442,0.7622524499893188
-"VIP Technology Portfolio Buys Teradyne Inc, Zoom Video Communications Inc, Netflix Inc, Sells ...",0.999,0.159,0.834,0.007,0.12058701366186142,0.010469351895153522,0.8689436316490173
-"Point72 Asset Management Buys International Business Machines Corp, Activision Blizzard Inc, ...",0.999,0.062,0.932,0.005,0.056429386138916016,0.015334343537688255,0.9282363057136536

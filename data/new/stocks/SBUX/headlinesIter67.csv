@@ -1,4 +1,0 @@
-Titles,Polarity,Positive,Neutral,Negative,Positive_BERT,Negative_BERT,Neutral_BERT
-UBS Commercial Mortgage Trust 2017-C5 -- Moody's affirms eight classes of UBSCM 2017-C5,1.0,0.111,0.832,0.057,0.11242788285017014,0.01840111054480076,0.8691710829734802
-Better Buy: McDonald's vs. Starbucks,0.897,0.204,0.796,0.0,0.6305407285690308,0.07725656777620316,0.2922026813030243
-Beyond Burgers: China Plant-Based Protein Market Growing Up,0.99,0.085,0.893,0.021,0.7202874422073364,0.010093146935105324,0.2696193754673004

@@ -1,6 +1,0 @@
-Titles,Polarity,Positive,Neutral,Negative,Positive_BERT,Negative_BERT,Neutral_BERT
-Blizzard fires 50 employees in live events as pandemic roils business,0.226,0.09,0.829,0.081,0.008159796707332134,0.9566089510917664,0.03523128479719162
-"Activision Blizzard, Inc (ATVI) Gains As Market Dips: What You Should Know",0.989,0.091,0.902,0.007,0.15510694682598114,0.04714005067944527,0.7977529764175415
-Activision Blizzard Lays Off 50 Esports Employees as In-Person Live Events Remain Stalled,0.981,0.093,0.88,0.027,0.006472294218838215,0.9680678248405457,0.025459948927164078
-Is Becton Dickinson (BDX) Stock A Buy or Sell?,0.997,0.086,0.896,0.019,0.03677452728152275,0.030381513759493828,0.9328439831733704
-"The Activision Blizzard (NASDAQ:ATVI) Share Price Has Gained 189%, So Why Not Pay It Some Attention?",0.998,0.176,0.81,0.014,0.43134576082229614,0.013913067057728767,0.5547412037849426

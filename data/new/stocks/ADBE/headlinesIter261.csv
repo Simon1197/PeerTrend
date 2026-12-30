@@ -1,9 +1,0 @@
-Titles,Polarity,Positive,Neutral,Negative,Positive_BERT,Negative_BERT,Neutral_BERT
-"Mcdaniel Terry &amp; Co Buys Amphenol Corp, Thermo Fisher Scientific Inc, Adobe Inc, Sells 3M ...",0.992,0.056,0.937,0.007,0.08728211373090744,0.009641531854867935,0.9030764102935791
-"Sheets Smith Wealth Management Buys iShares Short-Term National Muni Bond ETF, iShares National ...",0.999,0.104,0.888,0.008,0.06609619408845901,0.01146695576608181,0.9224367737770081
-"Alpha Omega Group, Inc. Buys First Trust US Equity Opportunities ETF, CION Invt Corp, Sells ...",0.995,0.113,0.879,0.008,0.1334032267332077,0.012889004312455654,0.8537077903747559
-"Bay Rivers Group Buys Adobe Inc, Advanced Micro Devices Inc, Shopify Inc, Sells Big Lots Inc",0.99,0.094,0.893,0.013,0.05628785118460655,0.01895637810230255,0.9247556924819946
-"Chronos Wealth Management, LLC Buys Adobe Inc, ARK Innovation ETF, Accenture PLC, Sells Intel Corp",0.998,0.167,0.825,0.008,0.0663369819521904,0.01651686616241932,0.9171462059020996
-"Market check: Nasdaq rebounds, Dow jumps in early trading",0.99,0.1,0.86,0.04,0.41794756054878235,0.4913308620452881,0.09072156250476837
-"1 Growth Stock, 1 Value Stock, and 1 Cryptocurrency to Buy for 2022",0.649,0.088,0.912,0.0,0.04003484919667244,0.013135872781276703,0.9468292593955994
-"Atlantic Union Bankshares Corp Buys VanEck Junior Gold Miners ETF, Adobe Inc, Phillips 66, ...",0.997,0.062,0.936,0.002,0.10520471632480621,0.01403135247528553,0.8807639479637146

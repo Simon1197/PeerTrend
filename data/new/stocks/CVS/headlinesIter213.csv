@@ -1,6 +1,0 @@
-Titles,Polarity,Positive,Neutral,Negative,Positive_BERT,Negative_BERT,Neutral_BERT
-Were Hedge Funds Right About Deere &amp; Company (DE)?,0.999,0.134,0.842,0.024,0.042656876146793365,0.041199080646038055,0.916144073009491
-Were Hedge Funds Right About The Estee Lauder Companies Inc (EL)?,0.999,0.116,0.86,0.024,0.04088115319609642,0.09239676594734192,0.8667221069335938
-"COVID testing costs, hospitalization to drop as treatments enter market: Analyst",0.494,0.084,0.916,0.0,0.02280665934085846,0.9303426146507263,0.04685075953602791
-CVS Health Needs a Managed Care Strategy That Can Catch United Healthcare,0.998,0.164,0.788,0.049,0.7717265486717224,0.0073516773991286755,0.22092178463935852
-"Got $1,000? Check Out These 3 Top Healthcare Stocks",0.727,0.163,0.793,0.044,0.061688877642154694,0.017394401133060455,0.9209166765213013

@@ -1,7 +1,0 @@
-Titles,Polarity,Positive,Neutral,Negative,Positive_BERT,Negative_BERT,Neutral_BERT
-"Eagle Global Advisors Llc Buys Energy Transfer LP, Charles Schwab Corp, Qualcomm Inc, Sells ...",0.996,0.064,0.931,0.006,0.08884850144386292,0.011718196794390678,0.8994333148002625
-DraftKings is Not Such a Sure Thing,0.978,0.079,0.874,0.047,0.07000903785228729,0.026025984436273575,0.9039649963378906
-TD Ameritrade Salesforce to Begin Advising on Schwab Products,0.382,0.118,0.882,0.0,0.14523719251155853,0.009787785820662975,0.8449750542640686
-Is Charles Schwab Corp. (SCHW) A Smart Long-Term Investment?,0.995,0.14,0.848,0.012,0.17815172672271729,0.009653021581470966,0.8121953010559082
-"Has Robinhood’s stock bottomed? This analyst says ‘yes, indeed’",0.459,0.125,0.875,0.0,0.14521680772304535,0.396342009305954,0.4584411680698395
-"RIA Compensation Costs Continued to Rise, Schwab Report Shows",0.66,0.233,0.719,0.048,0.5291029214859009,0.4445435404777527,0.026353590190410614

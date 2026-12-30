@@ -1,7 +1,0 @@
-Titles,Polarity,Positive,Neutral,Negative,Positive_BERT,Negative_BERT,Neutral_BERT
-Early Money: A developer of synthetic animal fats raised a $3.9 million seed round,0.44,0.108,0.892,0.0,0.8112413287162781,0.008932738564908504,0.17982590198516846
-"Disney, Sony, Warner Media pause movie releases in Russia",-0.718,0.0,0.854,0.146,0.019104845821857452,0.10711615532636642,0.8737789988517761
-Russia-Ukraine war: How social media companies are responding,-0.66,0.044,0.805,0.151,0.0331396721303463,0.3106536269187927,0.6562067270278931
-Sony Merges Anime Franchises Under Crunchyroll Brand,0.511,0.057,0.905,0.038,0.02556002140045166,0.02704760432243347,0.9473923444747925
-Is Netflix Stock a Buy Now?,0.202,0.091,0.909,0.0,0.06685886532068253,0.023456914350390434,0.9096842408180237
-FuboTv Stock Is a Buy on This Growth Stocks Sell-Off,0.995,0.098,0.86,0.042,0.05859636142849922,0.03172178566455841,0.9096819162368774

@@ -1,7 +1,0 @@
-Titles,Polarity,Positive,Neutral,Negative,Positive_BERT,Negative_BERT,Neutral_BERT
-Oracle (ORCL) Misses Q1 Earnings and Revenue Estimates,0.995,0.095,0.891,0.014,0.009272996336221695,0.9719107151031494,0.018816208466887474
-'More Difficult Environment' Forces Bullish Analyst To Jump Ship On $180 Billion Tech Giant,0.865,0.124,0.792,0.084,0.8793389797210693,0.02596106566488743,0.09469999372959137
-"Executives seem pretty convinced a recession is coming, and earnings are expected to take a hit",-0.422,0.0,0.891,0.109,0.8492286801338196,0.1209312230348587,0.029840053990483284
-Adobe Stock Gets Downgraded Ahead of Earnings. Here’s Why.,0.0,0.0,1.0,0.0,0.01977633498609066,0.6760104298591614,0.3042132556438446
-Adobe stock downgraded at Mizuho ahead of earnings,-0.395,0.047,0.874,0.08,0.02447800524532795,0.5386779308319092,0.4368440806865692
-"Bristol Myers, Carvana, MicroStrategy, Adobe, and More Stock Market Movers Monday",0.748,0.086,0.901,0.013,0.03367247432470322,0.021077996119856834,0.9452495574951172

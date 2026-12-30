@@ -1,6 +1,0 @@
-Titles,Polarity,Positive,Neutral,Negative,Positive_BERT,Negative_BERT,Neutral_BERT
-"The best and worst retail trading platforms, according to a finance professor",0.997,0.096,0.86,0.044,0.01585495099425316,0.9183750152587891,0.06577009707689285
-"Payment for Order Flow Worries the SEC. Perhaps It Shouldn’t, Study Indicates.",-0.361,0.14,0.698,0.162,0.05921770632266998,0.4662858545780182,0.47449642419815063
-Young Retail Traders See ‘Even Worse’ Times Ahead for Markets,0.987,0.1,0.837,0.063,0.025874624028801918,0.9272103905677795,0.04691488668322563
-"Top Analyst Reports for UnitedHealth, Adobe &amp; The Charles Schwab",0.999,0.183,0.774,0.043,0.06104817986488342,0.018408257514238358,0.9205435514450073
-Is Schwab Core Equity (SWANX) a Strong Mutual Fund Pick Right Now?,0.938,0.067,0.89,0.043,0.26886993646621704,0.010495979338884354,0.7206341624259949

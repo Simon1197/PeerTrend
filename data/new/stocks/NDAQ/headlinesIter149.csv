@@ -1,8 +1,0 @@
-Titles,Polarity,Positive,Neutral,Negative,Positive_BERT,Negative_BERT,Neutral_BERT
-UPDATE 1-U.S. markets regulator approves Nasdaq proposal to require corporate board diversity,0.477,0.032,0.949,0.019,0.06842551380395889,0.06779328733682632,0.863781213760376
-Nasdaq Wins SEC Support for Plan to Diversify Company Boards,0.998,0.124,0.837,0.04,0.9345047473907471,0.022736288607120514,0.04275898262858391
-Nasdaq Rule May Open Up Hundreds of New Diverse Board Slots,0.922,0.064,0.904,0.032,0.045919761061668396,0.19329027831554413,0.7607899308204651
-U.S. markets regulator approves Nasdaq proposal to require corporate board diversity,0.7,0.053,0.947,0.0,0.05737120658159256,0.11189810931682587,0.830730676651001
-Statement from Nasdaq on SEC’s Approval of Board Diversity Disclosure Listing Rule,0.983,0.182,0.818,0.0,0.054086972028017044,0.017154183238744736,0.9287588000297546
-Statement from Nasdaq on SEC’s Approval of Board Diversity Disclosure Listing Rule,0.992,0.193,0.807,0.0,0.054086972028017044,0.017154183238744736,0.9287588000297546
-Nasdaq Reports Strong Earnings Growth as Indexing Increases,0.794,0.126,0.874,0.0,0.9511229991912842,0.015998538583517075,0.03287845849990845

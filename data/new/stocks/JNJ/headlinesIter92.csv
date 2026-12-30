@@ -1,9 +1,0 @@
-Titles,Polarity,Positive,Neutral,Negative,Positive_BERT,Negative_BERT,Neutral_BERT
-Doctor: 'I will be wearing masks indoors for the foreseeable future’,0.0,0.0,1.0,0.0,0.07960847020149231,0.029267562553286552,0.8911239504814148
-COVID-19 vaccinations and mitigation turned the corner on school reopening: AFT President,0.0,0.0,1.0,0.0,0.3525457978248596,0.019377227872610092,0.6280770301818848
-People choosing to ditch their masks will be a ‘gradual process’: Doctor,0.0,0.0,1.0,0.0,0.03313218802213669,0.04619625210762024,0.9206715822219849
-It Won’t Take Much for Vaxart Stock to Pop Once Again,0.999,0.148,0.801,0.05,0.7223113179206848,0.010108103975653648,0.2675805985927582
-It Won’t Take Much for Vaxart Stock to Pop Once Again,0.999,0.148,0.801,0.05,0.72231125831604,0.0101080983877182,0.26758065819740295
-Emergent (EBS) Issues Plan to Resume Bayview Facility Operation,0.99,0.114,0.848,0.038,0.06960855424404144,0.018014958128333092,0.9123764634132385
-U.S. Will Send No New J&amp;J Vaccines Doses to States Next Week,-0.296,0.0,0.905,0.095,0.02477143704891205,0.07439661026000977,0.900831937789917
-J&amp;J pushes Latin America to take unfrozen vaccines in Covax talks,0.382,0.04,0.96,0.0,0.8423776626586914,0.008817036636173725,0.14880535006523132

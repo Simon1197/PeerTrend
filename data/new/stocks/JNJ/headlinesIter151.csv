@@ -1,5 +1,0 @@
-Titles,Polarity,Positive,Neutral,Negative,Positive_BERT,Negative_BERT,Neutral_BERT
-Director of Vaccine Education Center: 'The governor of Florida has served as a friend of SARS-CoV-2 virus',0.0,0.0,1.0,0.0,0.12857358157634735,0.01574738137423992,0.8556789755821228
-‘Now we have to be in the business of saving and protecting lives’: CA State Superintendent of Public Instruction,0.0,0.0,1.0,0.0,0.0568014532327652,0.02252962440252304,0.9206689596176147
-Immunovant (IMVT) Reports Wider-Than-Expected Loss in Q1,0.979,0.069,0.913,0.018,0.016170181334018707,0.9642893075942993,0.019540447741746902
-"Halozyme (HALO) Beats on Q2 Earnings, Raises 2021 Guidance",0.998,0.12,0.875,0.005,0.9353182911872864,0.03320010378956795,0.031481657177209854

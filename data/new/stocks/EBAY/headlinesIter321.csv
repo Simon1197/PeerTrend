@@ -1,5 +1,0 @@
-Titles,Polarity,Positive,Neutral,Negative,Positive_BERT,Negative_BERT,Neutral_BERT
-Top Retail Stocks for Q2 2022,0.459,0.053,0.947,0.0,0.02936786785721779,0.03672937676310539,0.9339028000831604
-UPDATE 1-Amazon CEO says not adding cryptocurrency as payment option anytime soon,0.94,0.096,0.891,0.014,0.058377623558044434,0.0425308533012867,0.8990916013717651
-"Down 65%, Is PayPal a Buy Now, Get Paid Later Stock?",0.778,0.106,0.894,0.0,0.051093846559524536,0.3901657164096832,0.5587404370307922
-"eBay Motors Kicks Off Its Inaugural ""New York Auto Parts Show"" To Meet The Demands Of A Strained Market",0.998,0.105,0.881,0.015,0.2537703216075897,0.08232410252094269,0.6639055609703064

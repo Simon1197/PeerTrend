@@ -1,6 +1,0 @@
-Titles,Polarity,Positive,Neutral,Negative,Positive_BERT,Negative_BERT,Neutral_BERT
-Howard Schultz Returns to Lead Starbucks. Is This Good News?,0.103,0.061,0.886,0.054,0.21684786677360535,0.027661817148327827,0.7554903030395508
-Disney to fight 'Don’t Say Gay’ bill: 'It should never have been signed into law',0.975,0.078,0.871,0.051,0.1392446756362915,0.12761108577251434,0.7331441640853882
-3 sin companies leaving Russia for its war on Ukraine,-0.933,0.079,0.825,0.096,0.034248337149620056,0.5891965627670288,0.3765551447868347
-"The next Starbucks CEO will have 3 'key points of focus,' UBS says",0.985,0.08,0.912,0.009,0.07210708409547806,0.012252654880285263,0.9156402349472046
-"Why you should fear oil prices at $90, $100, $150, or $200: Morning Brief",0.976,0.057,0.901,0.042,0.03767054155468941,0.04234185442328453,0.9199876189231873

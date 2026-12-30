@@ -1,5 +1,0 @@
-Titles,Polarity,Positive,Neutral,Negative,Positive_BERT,Negative_BERT,Neutral_BERT
-EBay to allow NFT sales on its platform,0.625,0.221,0.779,0.0,0.18766583502292633,0.008561723865568638,0.8037724494934082
-"Airbnb Looks Expensive, but Game-Changing Business Model Renders Most Metrics Useless",0.213,0.032,0.946,0.021,0.23114173114299774,0.027141118422150612,0.7417171597480774
-"EBay taps into NFT frenzy, allows sale on platform",0.941,0.064,0.929,0.007,0.08291146159172058,0.010107623413205147,0.9069808721542358
-Ebay takes on banks and Paypal with loans to businesses,0.727,0.103,0.877,0.02,0.048700544983148575,0.12171227484941483,0.8295871615409851

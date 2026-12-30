@@ -1,5 +1,0 @@
-Titles,Polarity,Positive,Neutral,Negative,Positive_BERT,Negative_BERT,Neutral_BERT
-Alibaba Undergoes Aggressive Restructuring At Its Cloud Unit,0.991,0.154,0.807,0.04,0.06840679794549942,0.7342401742935181,0.1973530352115631
-IBM Global Consumer Study: Sustainability Actions Can Speak Louder Than Intent,0.999,0.113,0.863,0.025,0.08236659318208694,0.02249138057231903,0.8951420783996582
-Aventis collaborates with IBM to automate Training Management System,0.999,0.174,0.817,0.009,0.7218549847602844,0.007542160805314779,0.27060285210609436
-Unprecedented Helium Shortage Could Send Prices Sky-High,1.0,0.138,0.825,0.037,0.018125783652067184,0.9332013726234436,0.04867280647158623

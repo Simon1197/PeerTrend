@@ -1,9 +1,0 @@
-Titles,Polarity,Positive,Neutral,Negative,Positive_BERT,Negative_BERT,Neutral_BERT
-"""Elf on the Shelf"" founder sees excited but 'careful' crowd turnout for live events",0.296,0.055,0.945,0.0,0.6977983117103577,0.01861041598021984,0.28359127044677734
-Netflix cancels ‘Cowboy Bebop’ less than three weeks after it premieres,-0.81,0.0,0.904,0.096,0.010852322913706303,0.8652796745300293,0.1238679587841034
-Should Disney Investors Be Wary of Streaming Churn?,-0.25,0.0,0.9,0.1,0.037042733281850815,0.33720263838768005,0.6257546544075012
-5 Tech Stocks That Should Be on Every Investor’s 2022 Buy List,0.999,0.115,0.867,0.018,0.05784923583269119,0.01651577465236187,0.9256349802017212
-"ClearBridge All Cap Growth ESG ETF Buys Netflix Inc, HubSpot Inc, Eaton Corp PLC, Sells Zoetis ...",0.998,0.104,0.891,0.005,0.13555938005447388,0.010385394096374512,0.8540552258491516
-"Simplify Exchange Traded Funds Buys Twitter Inc, Amazon. ...",0.986,0.064,0.914,0.023,0.12204980850219727,0.011776921339333057,0.8661732077598572
-Those who invested in Netflix (NASDAQ:NFLX) five years ago are up 389%,0.999,0.197,0.783,0.021,0.8296284675598145,0.013095425441861153,0.15727612376213074
-"NVIT J.P. Morgan U.S. Equity Fund Buys Microsoft Corp, Deere, Centene Corp, Sells Coca-Cola Co, ...",0.991,0.046,0.948,0.006,0.12291096150875092,0.010997315868735313,0.866091787815094

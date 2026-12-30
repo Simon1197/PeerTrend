@@ -1,8 +1,0 @@
-Titles,Polarity,Positive,Neutral,Negative,Positive_BERT,Negative_BERT,Neutral_BERT
-American Express CEO expects 'strong holiday season both online and offline',0.996,0.153,0.847,0.0,0.9440836310386658,0.020053571090102196,0.03586282581090927
-Big Bank Earnings Breakdown: Here's What You Need to Know,0.735,0.075,0.925,0.0,0.0295569971203804,0.058582719415426254,0.9118603467941284
-"Chase opening 10 more Pittsburgh branches by end of 2022, here's where and when",0.557,0.08,0.92,0.0,0.046408385038375854,0.02174759842455387,0.9318439960479736
-JPMorgan Is Trying to Salvage Junk-Bond Sale for Alarm Firm Brinks,-0.599,0.073,0.855,0.073,0.10315853357315063,0.03066089004278183,0.8661805391311646
-Obama Stock Portfolio: 10 Stocks to Consider,1.0,0.131,0.838,0.031,0.030177565291523933,0.021446608006954193,0.9483758211135864
-"HSBC Gains on Doubling Profits, Proposing $2-Billion Buyback",0.897,0.111,0.815,0.074,0.8862531781196594,0.047183603048324585,0.06656321883201599
-"Big Banks Haven't Quit Fossil Fuel, With $4 Trillion Since Paris",0.964,0.077,0.868,0.055,0.05001994967460632,0.03594512864947319,0.9140348434448242

@@ -1,6 +1,0 @@
-Titles,Polarity,Positive,Neutral,Negative,Positive_BERT,Negative_BERT,Neutral_BERT
-Twilio Shares Stumble as Investors Fear a Demand Slowdown,0.943,0.1,0.821,0.079,0.009439329616725445,0.966537594795227,0.02402309514582157
-Wall Street is facing layoffs and pay cuts amid market slowdown,0.0,0.0,1.0,0.0,0.009452168829739094,0.9713869094848633,0.019160959869623184
-Investors Heavily Search JPMorgan Chase &amp; Co. (JPM): Here is What You Need to Know,0.999,0.125,0.866,0.009,0.031925491988658905,0.03067573718726635,0.9373987317085266
-Meta Makes Bond-Market Debut With Four-Part Offering,-0.939,0.057,0.86,0.084,0.28094998002052307,0.008279171772301197,0.7107707858085632
-"5 Minutes With ... Jamie Dimon, chairman and CEO of JPMorgan Chase &amp; Co.",0.0,0.0,1.0,0.0,0.05728914588689804,0.011862818151712418,0.9308480620384216

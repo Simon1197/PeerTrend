@@ -1,6 +1,0 @@
-Titles,Polarity,Positive,Neutral,Negative,Positive_BERT,Negative_BERT,Neutral_BERT
-CVS Health to Present at Goldman Sachs 42nd Annual Global Healthcare Conference,0.971,0.134,0.859,0.007,0.0612887479364872,0.015220067463815212,0.9234911799430847
-Amazon weighing entry into physical pharmacy stores - Insider,0.902,0.082,0.918,0.0,0.06761764734983444,0.013451969251036644,0.9189304113388062
-Amazon considers launch of physical pharmacies: RPT,0.618,0.071,0.885,0.044,0.15572890639305115,0.008006853982806206,0.8362643122673035
-Amazon considers launch of physical pharmacies: RPT,0.618,0.071,0.885,0.044,0.15572890639305115,0.008006850257515907,0.8362643122673035
-UPDATE 1-Amazon weighing entry into physical pharmacy stores - Insider,0.923,0.09,0.91,0.0,0.1534470021724701,0.009166610427200794,0.837386429309845

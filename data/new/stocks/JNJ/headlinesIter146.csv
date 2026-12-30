@@ -1,5 +1,0 @@
-Titles,Polarity,Positive,Neutral,Negative,Positive_BERT,Negative_BERT,Neutral_BERT
-"New York becomes first U.S. city to order COVID vaccines for restaurants, gyms",0.0,0.0,1.0,0.0,0.49473172426223755,0.01006564125418663,0.4952026307582855
-Chef Eric Ripert on requiring proof of vaccinations: ‘It’s not an easy decision to take’,-0.25,0.0,0.949,0.051,0.09222736954689026,0.0477396622300148,0.8600329160690308
-Covid vaccine needs to be distributed exactly how the flu vaccine’s distributed: Henry Schein CEO,0.44,0.127,0.873,0.0,0.04040961712598801,0.023129941895604134,0.9364603757858276
-How the Delta Variant Could Change the World of Coronavirus Vaccine Stocks,0.62,0.062,0.938,0.0,0.06873610615730286,0.018319182097911835,0.9129447340965271

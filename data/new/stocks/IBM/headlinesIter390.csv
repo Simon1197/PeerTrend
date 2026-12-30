@@ -1,5 +1,0 @@
-Titles,Polarity,Positive,Neutral,Negative,Positive_BERT,Negative_BERT,Neutral_BERT
-Chips bill advances in Senate — Here's what's in the $79B legislation,0.995,0.082,0.878,0.041,0.0516061931848526,0.018267380073666573,0.9301263689994812
-Market check: Walmart warnings drags retail stocks down,0.0,0.0,1.0,0.0,0.009806253015995026,0.969474732875824,0.020719017833471298
-Analysts Are Downgrading These 10 Stocks After Weak Earnings Reports,0.968,0.068,0.876,0.056,0.006810205522924662,0.9705014824867249,0.022688239812850952
-Why Congress is embracing 'corporate welfare',0.998,0.122,0.822,0.056,0.0971507728099823,0.020078033208847046,0.8827711343765259

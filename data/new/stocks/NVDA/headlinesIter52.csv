@@ -1,6 +1,0 @@
-Titles,Polarity,Positive,Neutral,Negative,Positive_BERT,Negative_BERT,Neutral_BERT
-"Stock Picks: UPST Stock, Google, Netflix Reveal 7 Telltale Traits Of Top Stocks To Buy",0.893,0.3,0.7,0.0,0.10202967375516891,0.014493766240775585,0.8834765553474426
-Amazon gets behind free rival to Arm’s microchips,0.966,0.099,0.855,0.045,0.7339391708374023,0.01611952856183052,0.24994131922721863
-Analyzing NVIDIA's Unusual Options Activity,0.994,0.124,0.853,0.023,0.04973455145955086,0.027994563803076744,0.9222708940505981
-"Dow Jones Futures Rise As Treasury Yields Retreat After Nasdaq Breaks Support, Tesla, Apple Hit Resistance",0.178,0.154,0.751,0.096,0.08700409531593323,0.8248206973075867,0.08817513287067413
-4 Stocks to Watch as Live Streaming Boosts E-Sports Market,0.999,0.131,0.865,0.004,0.766860842704773,0.02077214978635311,0.21236702799797058

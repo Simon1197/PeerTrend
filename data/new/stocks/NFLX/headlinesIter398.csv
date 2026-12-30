@@ -1,5 +1,0 @@
-Titles,Polarity,Positive,Neutral,Negative,Positive_BERT,Negative_BERT,Neutral_BERT
-Advertising Is Still Going Strong. Apple Wants In.,0.557,0.204,0.796,0.0,0.6834568977355957,0.01860051415860653,0.297942578792572
-Buy PayPal Stock. The Battered Payments Company Is Starting to Perk Up.,0.698,0.171,0.829,0.0,0.867905855178833,0.010091935284435749,0.12200216948986053
-Thiel’s Palantir Boosts Hiring While Others Are Cutting Jobs,0.469,0.073,0.867,0.059,0.8601430654525757,0.1136307418346405,0.026226188987493515
-The Sandman review — Neil Gaiman’s comics become a gloomy Netflix show,0.226,0.119,0.881,0.0,0.010245481505990028,0.9367915987968445,0.052962999790906906

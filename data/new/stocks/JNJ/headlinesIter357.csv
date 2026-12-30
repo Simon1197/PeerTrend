@@ -1,9 +1,0 @@
-Titles,Polarity,Positive,Neutral,Negative,Positive_BERT,Negative_BERT,Neutral_BERT
-Johnson &amp; Johnson (JNJ) Outpaces Stock Market Gains: What You Should Know,0.989,0.096,0.885,0.019,0.18252217769622803,0.017752621322870255,0.7997252345085144
-FDA advisory committee recommends Novavax vaccine for use in adults,0.961,0.057,0.912,0.031,0.15370504558086395,0.017343319952487946,0.8289515972137451
-"Yumanity Therapeutics to sell its pipeline, merge with Seattle biotech",0.0,0.0,1.0,0.0,0.07793743908405304,0.013561396859586239,0.908501148223877
-"FDA panel to review Novavax candidate as potential fourth vaccine for adult Americans, and Pete Buttigieg tests positive for COVID",0.128,0.059,0.892,0.048,0.6987206935882568,0.014491572976112366,0.2867877185344696
-10 Best Dividend Stocks on Robinhood,0.999,0.097,0.883,0.02,0.2293151319026947,0.022515693679451942,0.7481691837310791
-10 Stocks to Buy Before the Next Pandemic,1.0,0.098,0.875,0.027,0.08826852589845657,0.021277358755469322,0.8904540538787842
-Emergent (EBS) Stock Down as J&amp;J Ends COVID-19 CDMO Contract,0.976,0.083,0.871,0.045,0.009975969791412354,0.9501822590827942,0.03984176367521286
-Elon Musk’s Fight About Twitter Bots Is Really a Fight Over Deal Price,-0.226,0.048,0.878,0.074,0.0392548032104969,0.1761322170495987,0.7846129536628723

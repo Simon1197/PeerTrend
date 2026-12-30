@@ -1,5 +1,0 @@
-Titles,Polarity,Positive,Neutral,Negative,Positive_BERT,Negative_BERT,Neutral_BERT
-"Were Expert Investors Right About The Goldman Sachs Group, Inc. (GS)?",0.997,0.1,0.885,0.015,0.05906319245696068,0.05206059291958809,0.88887619972229
-"Did The Smart Money Play Advanced Micro Devices, Inc. (AMD) Correctly?",0.999,0.144,0.844,0.012,0.061353959143161774,0.0699269250035286,0.8687191009521484
-Did The Smart Money Play American Tower Corporation (AMT) Correctly?,0.999,0.126,0.858,0.016,0.05220061540603638,0.06280391663312912,0.8849954605102539
-How Did Hedge Funds’ ServiceNow Inc (NOW) Bets Fare?,0.997,0.097,0.882,0.021,0.036798037588596344,0.06095201149582863,0.9022498726844788

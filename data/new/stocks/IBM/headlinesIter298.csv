@@ -1,7 +1,0 @@
-Titles,Polarity,Positive,Neutral,Negative,Positive_BERT,Negative_BERT,Neutral_BERT
-IBM will consolidate 9 New York City offices at One Madison Avenue,0.0,0.0,1.0,0.0,0.03668760880827904,0.02165990136563778,0.9416525363922119
-"IBM Worth Considering for the Dividend, Growth Potential",0.998,0.133,0.831,0.036,0.19736438989639282,0.009178838692605495,0.7934567928314209
-American companies 'can't do much' if Russia seizes their assets,0.11,0.05,0.909,0.041,0.021571911871433258,0.7333855628967285,0.24504253268241882
-"When will tech giants return to their Austin offices? Some already have, others in coming weeks",0.527,0.104,0.855,0.041,0.03420184180140495,0.03190622851252556,0.9338919520378113
-IBM Announces New AIOps Solutions Designed to Automate Software License Compliance,0.999,0.148,0.839,0.014,0.5804600715637207,0.012917722575366497,0.4066222608089447
-"If Amazon and Alphabet Join the Dow, These Stocks May Be Kicked Out",0.0,0.0,1.0,0.0,0.017679907381534576,0.6285635232925415,0.35375654697418213

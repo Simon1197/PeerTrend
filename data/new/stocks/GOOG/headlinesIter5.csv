@@ -1,3 +1,0 @@
-Titles,Polarity,Positive,Neutral,Negative,Positive_BERT,Negative_BERT,Neutral_BERT
-'The market is paying Tesla to take capital': Credit Suisse analyst,0.99,0.124,0.853,0.023,0.11458180099725723,0.024077158421278,0.8613409996032715
-"NIO stock hits record highs after unveiling new Sedan, powerful battery pack",0.992,0.102,0.895,0.004,0.914912760257721,0.013315805234014988,0.0717715322971344

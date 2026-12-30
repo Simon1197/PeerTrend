@@ -1,4 +1,0 @@
-Titles,Polarity,Positive,Neutral,Negative,Positive_BERT,Negative_BERT,Neutral_BERT
-Starbucks Effort to Follow the Fried Chicken Trend Fails Miserably,-0.407,0.092,0.809,0.099,0.032452378422021866,0.9255132675170898,0.04203428328037262
-"Cruises cut prices, Prince George appears at Wimbledon, Starbucks pulls chicken sandwich",0.0,0.0,1.0,0.0,0.057801246643066406,0.40521904826164246,0.5369797348976135
-Starbucks CEO Schultz teases a company 'reinvention' heading into earnings,0.768,0.082,0.918,0.0,0.04167354851961136,0.6918282508850098,0.2664982080459595

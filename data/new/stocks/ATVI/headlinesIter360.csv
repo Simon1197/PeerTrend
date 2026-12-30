@@ -1,9 +1,0 @@
-Titles,Polarity,Positive,Neutral,Negative,Positive_BERT,Negative_BERT,Neutral_BERT
-These 3 Tech Giants Have Made Big Acquisitions in 2022,1.0,0.193,0.798,0.008,0.7470434904098511,0.0076530189253389835,0.24530349671840668
-HoloLens Creator’s Departure Won’t Derail Microsoft’s Metaverse Ambitions,0.983,0.073,0.897,0.031,0.01843860186636448,0.8116560578346252,0.1699053943157196
-Activision Blizzard recognizes new 'Call of Duty' workers union,0.968,0.088,0.899,0.013,0.3784136474132538,0.053355298936367035,0.5682310461997986
-"Activision Blizzard Chief Takes Positive Step Towards Union Taking Cues From Microsoft, Amazon",0.984,0.199,0.769,0.032,0.8614134788513184,0.013305624946951866,0.1252809315919876
-Activision Blizzard Agrees to Union Negotiations With CWA,0.979,0.113,0.833,0.054,0.6446788907051086,0.07576101273298264,0.27956005930900574
-Activision Blizzard to Negotiate Agreement With Union,0.402,0.144,0.856,0.0,0.9158898591995239,0.0169278122484684,0.06718232482671738
-Activision Blizzard to start 'good faith' talks with QA employees who chose to unionize,0.914,0.172,0.828,0.0,0.23718248307704926,0.39396607875823975,0.3688514232635498
-Activision Blizzard to Recognize and Begin Negotiations with CWA,0.999,0.179,0.783,0.038,0.4420989751815796,0.012982379645109177,0.5449187159538269

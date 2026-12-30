@@ -1,4 +1,0 @@
-Titles,Polarity,Positive,Neutral,Negative,Positive_BERT,Negative_BERT,Neutral_BERT
-IBM accuses start-up of stealing secret computer tech,0.956,0.091,0.867,0.042,0.014074467122554779,0.8533055782318115,0.13262003660202026
-Is It Time to Buy the Dow Jones' 3 Worst-Performing July Stocks?,-0.7,0.041,0.847,0.111,0.0503280870616436,0.2188529521226883,0.7308189272880554
-7 Beaten-Down Dow Stocks to Buy Before They Rebound,0.997,0.08,0.904,0.016,0.04297171160578728,0.21711808443069458,0.7399102449417114

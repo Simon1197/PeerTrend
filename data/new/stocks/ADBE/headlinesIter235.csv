@@ -1,8 +1,0 @@
-Titles,Polarity,Positive,Neutral,Negative,Positive_BERT,Negative_BERT,Neutral_BERT
-The Funded: The chairman of the SEC is seeking tighter rules for blank check mergers,0.422,0.169,0.75,0.081,0.09271847456693649,0.11675160378217697,0.7905299067497253
-"Jackson Wealth Management, LLC Buys BlackRock Inc, Adobe Inc, Equifax Inc, Sells Lam Research ...",0.999,0.116,0.879,0.006,0.06566811352968216,0.01313072070479393,0.9212011694908142
-"Sprinklr CEO on becoming a major customer experience player like Salesforce, Adobe, and Microsoft",0.0,0.0,1.0,0.0,0.2757735550403595,0.008814947679638863,0.7154115438461304
-10 Best Stocks Under $20 According to Jim Simons’ Fund,1.0,0.112,0.872,0.016,0.289387047290802,0.04694027826189995,0.663672685623169
-"Adobe (ADBE), Real Madrid Unite for Experience Cloud Services",0.998,0.185,0.806,0.009,0.16570663452148438,0.009952161461114883,0.8243411779403687
-ETFs to Benefit From a Record Surge in Online Prices,0.998,0.136,0.847,0.017,0.9498946666717529,0.01186753623187542,0.0382378064095974
-Oracle (ORCL) Beats Q2 Earnings and Revenue Estimates,0.995,0.096,0.898,0.005,0.9377149939537048,0.03313601016998291,0.02914896421134472

@@ -1,5 +1,0 @@
-Titles,Polarity,Positive,Neutral,Negative,Positive_BERT,Negative_BERT,Neutral_BERT
-Broadcom Falls After Chip Sales Miss IPhone-Fueled Expectations,0.959,0.096,0.881,0.023,0.012266574427485466,0.9679785966873169,0.019754916429519653
-"Dow Jones Dives 700 Points As Powell Speech Slams Stock Market, Bond Yields Spike",0.361,0.102,0.898,0.0,0.0324614942073822,0.794026255607605,0.1735122799873352
-"Dow Jones Dives 700 Points As Powell Speech Slams Stock Market, Bond Yields Spike",0.361,0.102,0.898,0.0,0.0324614942073822,0.794026255607605,0.1735122799873352
-Re-opening rotation trades are rocking the market: Morning Brief,0.998,0.101,0.853,0.046,0.14932860434055328,0.0366780050098896,0.8139933943748474

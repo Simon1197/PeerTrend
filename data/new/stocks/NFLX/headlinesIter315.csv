@@ -1,5 +1,0 @@
-Titles,Polarity,Positive,Neutral,Negative,Positive_BERT,Negative_BERT,Neutral_BERT
-"Apple, Facing Outcry, Says App Developers Are Thriving on iPhone",0.895,0.074,0.877,0.049,0.8924316167831421,0.03696503862738609,0.07060341536998749
-Disney Is a Buy as It Puts Weight Behind Its Streaming Service,0.996,0.126,0.843,0.031,0.6510803699493408,0.01864941045641899,0.3302702307701111
-"For All the Hype, Disney+ Subscribers Don't Completely Love the Streaming Service",0.0,0.0,1.0,0.0,0.04288027063012123,0.11629753559827805,0.840822160243988
-Sienna Miller and Rupert Friend on how Anatomy of a Scandal lays bare the arrogance of high office,-0.402,0.167,0.611,0.222,0.10332956910133362,0.061667297035455704,0.8350030779838562

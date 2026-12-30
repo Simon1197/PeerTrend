@@ -1,5 +1,0 @@
-Titles,Polarity,Positive,Neutral,Negative,Positive_BERT,Negative_BERT,Neutral_BERT
-"JPMorgan CEO Jamie Dimon: Bitcoin Could 10X In 5 Years, But I Don't Care",0.572,0.144,0.856,0.0,0.09935389459133148,0.030051466077566147,0.8705946803092957
-J.P. Morgan Private Capital Appoints Luke Sikora to Growth Equity Partners Platform,0.997,0.149,0.84,0.012,0.049261901527643204,0.02581065334379673,0.9249274134635925
-"The Zacks Analyst Blog Highlights: Wells Fargo, U.S. Bancorp, JPMorgan and Citigroup",0.999,0.127,0.851,0.022,0.02782556600868702,0.0432489775121212,0.9289255142211914
-"Chase reveals Harvard Square, Newton as future locations",0.361,0.041,0.959,0.0,0.02923206239938736,0.025023996829986572,0.945743978023529

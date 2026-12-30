@@ -1,5 +1,0 @@
-Titles,Polarity,Positive,Neutral,Negative,Positive_BERT,Negative_BERT,Neutral_BERT
-"Moseley Investment Management Inc Buys Berkshire Hathaway Inc, Liberty Broadband Corp, ...",0.996,0.065,0.932,0.004,0.07362530380487442,0.01614471711218357,0.9102300405502319
-"Burleson &amp; Company, LLC Buys Block Inc, ARK Innovation ETF, Twitter Inc, Sells Airbnb Inc, ...",0.992,0.056,0.932,0.012,0.11627122014760971,0.009669529274106026,0.87405925989151
-"Montecito Bank &amp; Trust Buys Financial Select Sector SPDR, iShares MSCI Emerging Markets ex ...",0.999,0.119,0.869,0.012,0.14386579394340515,0.008864260278642178,0.8472699522972107
-"PDS Planning, Inc Buys Apple Inc, iShares Core U.S. ...",0.995,0.057,0.937,0.005,0.2129923701286316,0.01802085153758526,0.7689868211746216

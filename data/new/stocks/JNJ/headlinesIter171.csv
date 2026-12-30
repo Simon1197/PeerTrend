@@ -1,8 +1,0 @@
-Titles,Polarity,Positive,Neutral,Negative,Positive_BERT,Negative_BERT,Neutral_BERT
-Delta variant 'extraordinarily dangerous' for unvaccinated and 'a problem' for vaccinated: Doctor,-0.382,0.0,0.89,0.11,0.06258697062730789,0.7285973429679871,0.20881564915180206
-"‘If you don’t get vaccinated, you will get Covid at this point’: Doctor",0.0,0.0,1.0,0.0,0.052511610090732574,0.044726982712745667,0.9027613997459412
-Johnson &amp; Johnson's Prostate Cancer Drug Erleada Wins NICE Approval,0.127,0.087,0.828,0.085,0.89420485496521,0.013446692377328873,0.09234845638275146
-UPDATE 1-EU lists rare nerve disorder as possible side-effect of AstraZeneca COVID-19 vaccine,-0.64,0.041,0.888,0.07,0.019252721220254898,0.8658995628356934,0.11484780162572861
-UPDATE 1-COVAX vaccine 2021 delivery target cut to 1.425 bln doses,-0.886,0.029,0.906,0.065,0.5876479744911194,0.3768535554409027,0.03549846261739731
-Johnson &amp; Johnson Plans COVID-19 Booster Shot Trial In South Africa: Bloomberg,0.718,0.04,0.946,0.014,0.08997300267219543,0.021802769973874092,0.8882242441177368
-"Singapore Infections Jump; U.S. Deaths Top 650,000: Virus Update",0.99,0.06,0.914,0.026,0.10424762219190598,0.7323065996170044,0.16344572603702545

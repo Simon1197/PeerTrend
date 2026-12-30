@@ -1,7 +1,0 @@
-Titles,Polarity,Positive,Neutral,Negative,Positive_BERT,Negative_BERT,Neutral_BERT
-Stocks drop as the U.S. reports its first case of the Omicron variant,0.0,0.0,1.0,0.0,0.011958193965256214,0.9402445554733276,0.047797247767448425
-"As bank branches continue to decline in St. Louis area, their role evolves to financial planning",-0.748,0.031,0.786,0.183,0.04134994000196457,0.12351123988628387,0.8351388573646545
-Billionaire investor Bill Ackman is auctioning off a charity lunch — here are the details,0.997,0.149,0.812,0.039,0.031145235523581505,0.034623246639966965,0.9342315196990967
-"Facebook’s Meta Ticker Takes Over in Canada, Ignoring U.S. Delay",0.791,0.044,0.93,0.026,0.05947687849402428,0.019244108349084854,0.9212789535522461
-JP Morgan Is Older Than the Chinese Communist Party,0.262,0.122,0.878,0.0,0.05261225625872612,0.02590605802834034,0.9214816689491272
-Banks reap big profits as economy rebounds from Covid-19,0.978,0.241,0.739,0.02,0.8695071935653687,0.09693307429552078,0.03355972096323967

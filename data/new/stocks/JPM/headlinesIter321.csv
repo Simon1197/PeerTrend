@@ -1,4 +1,0 @@
-Titles,Polarity,Positive,Neutral,Negative,Positive_BERT,Negative_BERT,Neutral_BERT
-TBJ Plus: Easter brunch threatened; Six Forks project delayed; New Wright Brothers museum,0.676,0.277,0.63,0.093,0.01322313491255045,0.9250845909118652,0.06169222667813301
-JPMorgan Chase Declares Preferred Stock Dividends,0.971,0.138,0.862,0.0,0.021132154390215874,0.04933013767004013,0.9295377731323242
-This Division at JPMorgan Chase Will Likely Perform Better Than Expected in 2022,-0.542,0.03,0.879,0.091,0.951744556427002,0.020325610414147377,0.02792983502149582

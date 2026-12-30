@@ -1,4 +1,0 @@
-Titles,Polarity,Positive,Neutral,Negative,Positive_BERT,Negative_BERT,Neutral_BERT
-California Lawyer Quits Over Allegation Newsom Meddled in Activision Case,-0.73,0.087,0.804,0.109,0.011816181242465973,0.918329119682312,0.06985467672348022
-Activision Blizzard (ATVI) Expands Partnership With SCUF Gaming,0.995,0.083,0.905,0.012,0.9297892451286316,0.014035114087164402,0.056175604462623596
-Activision Blizzard (ATVI) Launches Hearthstone Expansion,0.997,0.119,0.87,0.011,0.108705073595047,0.023914052173495293,0.8673809170722961

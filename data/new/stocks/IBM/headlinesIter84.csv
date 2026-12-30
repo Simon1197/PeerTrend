@@ -1,5 +1,0 @@
-Titles,Polarity,Positive,Neutral,Negative,Positive_BERT,Negative_BERT,Neutral_BERT
-Were Hedge Funds Right About Boeing (BA)?,0.996,0.077,0.9,0.024,0.055570196360349655,0.04968835040926933,0.894741415977478
-Was The Smart Money Right About International Business Machines Corp. (IBM)?,0.996,0.072,0.921,0.007,0.05247759446501732,0.0484989657998085,0.8990234732627869
-Is International Business Machines (IBM) Stock Outpacing Its Computer and Technology Peers This Year?,0.992,0.125,0.861,0.014,0.5750232934951782,0.07655451446771622,0.3484221398830414
-"Proactive news headlines including Arrow Minerals, Archer Materials, MGC Pharmaceuticals and Meteoric Resources",0.997,0.157,0.838,0.005,0.1419491022825241,0.0131887411698699,0.8448622226715088

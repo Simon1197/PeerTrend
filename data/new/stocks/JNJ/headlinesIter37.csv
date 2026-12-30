@@ -1,9 +1,0 @@
-Titles,Polarity,Positive,Neutral,Negative,Positive_BERT,Negative_BERT,Neutral_BERT
-J&amp;J single-dose COVID-19 vaccine gets green light from FDA,0.995,0.081,0.894,0.026,0.9302342534065247,0.013739824295043945,0.05602594465017319
-J&amp;J single-dose COVID-19 vaccine gets green light from FDA,0.995,0.079,0.895,0.025,0.9302342534065247,0.013739824295043945,0.05602594465017319
-Doctor: JNJ’s single-dose vaccine ‘has the potential to be a game changer’,0.998,0.113,0.831,0.056,0.2388773262500763,0.015313741751015186,0.7458088994026184
-Doctor: JNJ’s single-dose vaccine ‘has the potential to be a game changer’,0.998,0.113,0.831,0.056,0.2388773262500763,0.015313735231757164,0.7458088994026184
-Global COVID cases top 113 million as FDA committee meets to vote on J&amp;J vaccine,-0.103,0.108,0.774,0.117,0.23343287408351898,0.023383330553770065,0.7431838512420654
-Bitcoin Has Tumbled More Than 20%. What to Make of Its Bear Market.,-0.557,0.0,0.874,0.126,0.03525098040699959,0.19204890727996826,0.7727000713348389
-"The Daily Biotech Pulse: Adcom Test Awaits J&amp;J's COVID-19 Vaccine, Lilly To Supply Additional Antibody Therapy Doses To US, Regulatory Setback For Tricida",0.996,0.08,0.879,0.041,0.3626425564289093,0.5718254446983337,0.06553204357624054
-Johnson &amp; Johnson's COVID-19 Vaccine Likely To Get EU Approval Early March: Bloomberg,0.9,0.06,0.935,0.005,0.8005920052528381,0.0137529531493783,0.18565496802330017

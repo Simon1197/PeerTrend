@@ -1,4 +1,0 @@
-Titles,Polarity,Positive,Neutral,Negative,Positive_BERT,Negative_BERT,Neutral_BERT
-10 Stocks Losing Value Following Analyst Ratings Downgrades,0.995,0.117,0.833,0.05,0.010177849791944027,0.9618671536445618,0.027954965829849243
-Pinterest Is Shooting Itself in the Foot With Its CEO Change,0.637,0.131,0.775,0.094,0.05369102954864502,0.6687984466552734,0.27751046419143677
-"JPMorgan downgrades Amazon, Meta, and 24 other tech company stocks",-0.069,0.177,0.628,0.195,0.008525398559868336,0.948502242565155,0.042972344905138016

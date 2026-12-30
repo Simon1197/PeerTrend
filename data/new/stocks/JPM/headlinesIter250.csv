@@ -1,6 +1,0 @@
-Titles,Polarity,Positive,Neutral,Negative,Positive_BERT,Negative_BERT,Neutral_BERT
-"Dow Jones Futures: Market Rally Divided As Bond Yields Spike; GM, Ford Soar As Tesla Retreats",0.649,0.297,0.608,0.095,0.1775636523962021,0.7626615762710571,0.059774793684482574
-"Market check: Stocks mixed in intraday trading, Pinterest shares plummet",0.052,0.081,0.845,0.074,0.013911227695643902,0.9677754640579224,0.018313266336917877
-Bond king Jeffrey Gundlach: The yield curve may be sending a recessionary signal,0.954,0.081,0.864,0.055,0.01684623770415783,0.941432535648346,0.041721269488334656
-"Market check: S&amp;P 500, Dow notch record highs at open",0.0,0.0,1.0,0.0,0.4348229765892029,0.07455221563577652,0.4906247556209564
-"Stocks: Guggenheim upgrades Coca-Cola, JPM downgrades Foot Locker, Wedbush upgrades The RealReal",0.0,0.0,1.0,0.0,0.16923055052757263,0.14067897200584412,0.6900904774665833

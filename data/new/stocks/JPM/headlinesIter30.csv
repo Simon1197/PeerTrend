@@ -1,4 +1,0 @@
-Titles,Polarity,Positive,Neutral,Negative,Positive_BERT,Negative_BERT,Neutral_BERT
-Europe’s first U.S.-style blank-check company just landed,0.226,0.106,0.894,0.0,0.17390243709087372,0.01193308737128973,0.8141645193099976
-JPMorgan (JPM) Breaks Out to All-Time High,0.715,0.072,0.905,0.023,0.8794868588447571,0.021547356620430946,0.09896586835384369
-"Dow Jones Futures: Apple, Tesla Test Support As JPMorgan, Caterpillar Break Out; 7 Key Earnings",-0.026,0.115,0.766,0.119,0.48090991377830505,0.10057169944047928,0.41851842403411865

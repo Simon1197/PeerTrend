@@ -1,5 +1,0 @@
-Titles,Polarity,Positive,Neutral,Negative,Positive_BERT,Negative_BERT,Neutral_BERT
-"JPMorgan, CVS, GM, Walgreens join corporate fight against laws targeting transgender kids",0.999,0.12,0.847,0.033,0.10477691143751144,0.031823303550481796,0.8633997440338135
-CVS Pharmacy Upgrades Prescription Delivery Benefit for CarePass Members,0.998,0.169,0.818,0.012,0.6579300165176392,0.0168411023914814,0.32522886991500854
-"The Zacks Analyst Blog Highlights: Nike, CVS Health, American Tower Corp, The Southern Co, American International Group and Parker-Hannifin Corp",0.998,0.13,0.847,0.022,0.02519381232559681,0.03030438721179962,0.9445018172264099
-"The Zacks Analyst Blog Highlights: Nike, CVS Health, American Tower Corp, The Southern Co, American International Group and Parker-Hannifin Corp",0.999,0.136,0.842,0.022,0.02519381232559681,0.03030438721179962,0.9445018172264099

@@ -1,6 +1,0 @@
-Titles,Polarity,Positive,Neutral,Negative,Positive_BERT,Negative_BERT,Neutral_BERT
-Walgreens Announces $683M Opioid Settlement With Florida,0.973,0.127,0.853,0.02,0.23453755676746368,0.6941636204719543,0.07129880040884018
-Walgreens announces $683 million opioid settlement with state of Florida,-0.625,0.0,0.948,0.052,0.48989033699035645,0.4349990785121918,0.07511059194803238
-CVS Health to present at the 2022 Bank of America Healthcare Conference,0.987,0.162,0.822,0.017,0.05196639150381088,0.01288540568202734,0.9351482391357422
-CVS Health Offering No-Cost Heart Health Screenings at MinuteClinic During National Women's Health Week,0.999,0.219,0.756,0.025,0.12430790811777115,0.010215159505605698,0.8654769062995911
-CVS Health (CVS) Q1 2022 Earnings Call Transcript,0.7,0.192,0.751,0.057,0.028207140043377876,0.05092722177505493,0.9208656549453735

@@ -1,4 +1,0 @@
-Titles,Polarity,Positive,Neutral,Negative,Positive_BERT,Negative_BERT,Neutral_BERT
-Employ Prince George's Launches the Transportation and Logistics Consortium Training Program to Prepare Thousands for Distribution and Logistics Jobs in the DMV Region,0.994,0.094,0.885,0.021,0.6920186877250671,0.012909507378935814,0.29507187008857727
-Was The Smart Money Right About Zoetis Inc (ZTS)?,0.998,0.101,0.872,0.027,0.05980421230196953,0.030870744958519936,0.9093250036239624
-"Was The Smart Money Right About Airbnb, Inc. (ABNB)?",0.997,0.09,0.893,0.018,0.06533866375684738,0.03302425891160965,0.901637077331543

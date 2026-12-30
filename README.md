@@ -14,7 +14,7 @@ The diagram source is [`docs/architecture.drawio`](docs/architecture.drawio) and
 ------
 # Data
 
-`data/new/stocks/<TICKER>/` holds one folder per ticker. The model only reads `stocks_ts_<TICKER>_*.csv` (daily OHLCV, adjusted close, RSI, EMA, MACD, SAR, Bollinger Bands, stochastic oscillator, next/previous-day close and trend). The news headline files in the same folders are not used by this script.
+`data/new/stocks/<TICKER>/` holds one folder per ticker. The folder contains `stocks_ts_<TICKER>_*.csv` (daily OHLCV, adjusted close, RSI, EMA, MACD, SAR, Bollinger Bands, stochastic oscillator, next/previous-day close and trend).
 
 Tickers: ADBE, AMT, AMZN, ATVI, BIO, CVS, EBAY, GOOG, IBM, JNJ, JPM, NDAQ, NFLX, NVDA, PLD, SBUX, SCHW, VICI.
 

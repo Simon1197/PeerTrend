@@ -1,6 +1,0 @@
-Titles,Polarity,Positive,Neutral,Negative,Positive_BERT,Negative_BERT,Neutral_BERT
-Rite Aid Corporation -- Moody's announces completion of a periodic review of ratings of Rite Aid Corporation,0.998,0.098,0.853,0.049,0.07832007110118866,0.025536255910992622,0.8961436748504639
-"Legacy Financial Advisors, Inc. Buys iShares Core U.S. ...",0.996,0.059,0.936,0.005,0.08055143803358078,0.010450826957821846,0.9089977145195007
-CVS Health Corporation -- Moody's announces completion of a periodic review of ratings of CVS Health Corporation,0.997,0.095,0.853,0.052,0.08557295799255371,0.036334019154310226,0.8780930042266846
-New England Professional Planning Group Inc. ...,0.989,0.057,0.937,0.005,0.055598121136426926,0.012109216302633286,0.932292640209198
-"Boston Partners Buys Keurig Dr Pepper Inc, Fidelity National Information Services Inc, Global ...",0.997,0.051,0.945,0.004,0.08197873085737228,0.012760693207383156,0.9052605628967285

@@ -1,8 +1,0 @@
-Titles,Polarity,Positive,Neutral,Negative,Positive_BERT,Negative_BERT,Neutral_BERT
-"Hit 'Bridgerton' series returns with more balls, courtships and gossip",0.997,0.18,0.782,0.038,0.11736074090003967,0.019748827442526817,0.8628904223442078
-"Streaming wars: Hyper-personalization ‘is a big differentiator,’ analyst says",-0.758,0.0,0.822,0.178,0.15107055008411407,0.024177974089980125,0.8247514367103577
-Disney employee on walkout: ‘We expect more from the CEO’,-0.382,0.0,0.893,0.107,0.1350463479757309,0.03933010622859001,0.8256235718727112
-"The yield curve is ‘scaring the bajeezus out of most investors,’ strategist says",0.296,0.053,0.947,0.0,0.01880226470530033,0.9406474232673645,0.040550269186496735
-Is Monday’s Plunge in Shopify Stock a Warning to Investors?,0.997,0.128,0.829,0.043,0.02868371270596981,0.8248203992843628,0.14649593830108643
-Cold War 2.0? The Global Economic Impact of Sanctions Against Russia,-0.477,0.043,0.849,0.108,0.029219986870884895,0.08028344064950943,0.8904966115951538
-New Witcher Game in Development With Epic Games’ Unreal Engine,0.925,0.075,0.876,0.049,0.07935170084238052,0.018596533685922623,0.9020518064498901

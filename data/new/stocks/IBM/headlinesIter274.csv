@@ -1,6 +1,0 @@
-Titles,Polarity,Positive,Neutral,Negative,Positive_BERT,Negative_BERT,Neutral_BERT
-"Financial Avengers, Inc. Buys Berkshire Hathaway Inc, Dropbox Inc, Adobe Inc, Sells AT&amp;T ...",0.993,0.053,0.943,0.004,0.06841584295034409,0.013559943996369839,0.9180242419242859
-"Strategic Family Wealth Counselors, L.L.C. ...",0.999,0.116,0.879,0.005,0.04723355546593666,0.014298743568360806,0.9384676814079285
-"Wade Financial Advisory, Inc Buys PepsiCo Inc, Sells International Business Machines Corp, The ...",0.974,0.081,0.908,0.011,0.06949775665998459,0.012371650896966457,0.9181305170059204
-"IBM Targets Ransomware, Other Cyberattacks with Next-Generation Flash Storage Offerings",0.999,0.141,0.83,0.029,0.03963430970907211,0.02365218475461006,0.936713457107544
-"Claraphi Advisory Network, LLC Buys Pacer US Cash Cows 100 ETF, Alpine 4 Holdings Inc, Marvell ...",0.998,0.07,0.923,0.007,0.302247554063797,0.00968022458255291,0.6880722641944885

@@ -1,9 +1,0 @@
-Titles,Polarity,Positive,Neutral,Negative,Positive_BERT,Negative_BERT,Neutral_BERT
-Chase Opens California Flagship Branch in Downtown Los Angeles,0.997,0.11,0.89,0.0,0.08856705576181412,0.015659088268876076,0.8957738876342773
-7 Christmas Stocks to Buy for a Jolly Ending to 2021,0.999,0.11,0.876,0.014,0.10870953649282455,0.03759743273258209,0.8536930084228516
-"JPMorgan Ordered to Give $600,000 Job to U.K. Trader It Fired",-0.903,0.093,0.789,0.119,0.11847846210002899,0.2035677433013916,0.6779537796974182
-"Leuthold Funds Inc Buys Costco Wholesale Corp, Walmart Inc, PowerShares QQQ Trust Ser 1, Sells ...",0.994,0.05,0.947,0.004,0.13110210001468658,0.011426911689341068,0.8574709892272949
-Court Orders JP Morgan to Reinstate Trader at Six-Figure Job,0.455,0.128,0.819,0.054,0.026441968977451324,0.6969315409660339,0.2766265273094177
-Chase CEO Jamie Dimon launches new Oakland bank branch designed to help minority communities,0.572,0.176,0.824,0.0,0.2033838927745819,0.014146151021122932,0.7824699282646179
-JPMorgan (JPM) Introduces Tools to Avoid Overdraft Fees,0.987,0.086,0.878,0.036,0.34534311294555664,0.01016995869576931,0.6444869041442871
-State Street to lose more revenue from BlackRock move than first projected,0.178,0.059,0.941,0.0,0.00854531954973936,0.9666867852210999,0.024767855182290077

@@ -1,4 +1,0 @@
-Titles,Polarity,Positive,Neutral,Negative,Positive_BERT,Negative_BERT,Neutral_BERT
-"Terreno Realty (TRNO) Leases Seattle Property, Acquires Asset",0.995,0.108,0.882,0.011,0.04266568645834923,0.013294419273734093,0.9440398812294006
-"Rexford (REXR) Boosts Portfolio, '22 Investments Reach $993M",0.995,0.118,0.871,0.011,0.9492555260658264,0.014418626204133034,0.036325834691524506
-"Lifshitz Law PLLC Announces Investigations of Covetrus Inc (NASDAQ: CVET), ManTech International Corporation (NASDAQGS: MANT), Prologis, Inc. (NYSE: PLD), and Duke Realty Corporation (NYSE: DRE)",0.991,0.124,0.861,0.015,0.025455649942159653,0.23694665729999542,0.737597644329071

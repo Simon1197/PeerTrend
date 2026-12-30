@@ -1,5 +1,0 @@
-Titles,Polarity,Positive,Neutral,Negative,Positive_BERT,Negative_BERT,Neutral_BERT
-Here’s what’s coming to Netflix in July 2021 — and what’s leaving,0.557,0.187,0.706,0.107,0.031465526670217514,0.0278543159365654,0.9406800866127014
-Hollywood Giant Spielberg Joins Forces With Former Foe Netflix,0.898,0.192,0.808,0.0,0.26271241903305054,0.0904543325304985,0.6468332409858704
-"Netflix Should Sell Ads, One Analyst Says. Why That’s Not Likely to Happen.",0.0,0.0,1.0,0.0,0.057882387191057205,0.04778274521231651,0.8943348526954651
-TV producers warn Channel 4 sale will scupper pandemic recovery,0.931,0.075,0.871,0.054,0.011277781799435616,0.9597764015197754,0.02894574962556362

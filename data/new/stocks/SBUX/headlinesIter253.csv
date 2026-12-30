@@ -1,7 +1,0 @@
-Titles,Polarity,Positive,Neutral,Negative,Positive_BERT,Negative_BERT,Neutral_BERT
-Chipotle is hot and Starbucks hits pause: Analysts say cost inflation will weigh on restaurants in 2022,0.0,0.0,1.0,0.0,0.32744744420051575,0.6008733510971069,0.07167918235063553
-Coffee chains are doing away with oat milk surcharges at the exact wrong time,0.743,0.077,0.923,0.0,0.01753099262714386,0.8414723873138428,0.14099662005901337
-Portillo's CEO on hiring challenges: 'It’s pretty tough to get great people',1.0,0.175,0.792,0.033,0.03799069672822952,0.8836960792541504,0.07831323146820068
-4 Ways to Tell if a Home Will Be a Solid Investment,0.026,0.07,0.864,0.066,0.14259235560894012,0.01235544215887785,0.845052182674408
-"The Zacks Analyst Blog Highlights: Alphabet Inc., salesforce.com, inc. and Starbucks Corp",0.998,0.138,0.838,0.024,0.023549657315015793,0.04067861661314964,0.9357717633247375
-"GameStop, Sonos, Quidel Rise Premarket; Kohls Falls",0.823,0.076,0.875,0.049,0.06802879273891449,0.02161146141588688,0.9103597402572632

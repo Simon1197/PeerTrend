@@ -1,8 +1,0 @@
-Titles,Polarity,Positive,Neutral,Negative,Positive_BERT,Negative_BERT,Neutral_BERT
-Starbucks sheds light on search for Howard Schultz's successor,0.0,0.0,1.0,0.0,0.03794729709625244,0.08129849284887314,0.8807542324066162
-"Amazon rises after 20-for-1 stock split, Howard Schultz to stay with Starbucks until March 2023",0.0,0.0,1.0,0.0,0.16697821021080017,0.0288727805018425,0.8041489720344543
-Why is Starbucks shutting down a location that voted to unionize?,0.0,0.0,1.0,0.0,0.009687949903309345,0.9169253706932068,0.0733867734670639
-"Denver Starbucks workers allege firings, retaliation for their unionizing",-0.71,0.0,0.731,0.269,0.009309210814535618,0.9527514576911926,0.037939295172691345
-Saudi PIF shortlisted as bidder for stake in Starbucks Mideast - sources,0.864,0.043,0.941,0.016,0.10691775381565094,0.010659018531441689,0.8824232220649719
-Starbucks Board of Directors Affirms CEO Transition Details,0.944,0.076,0.878,0.047,0.024681853130459785,0.18366290628910065,0.7916551828384399
-"Didi Global, Tesla, Apple, Spirit Airlines Rise Premarket; Under Armour Falls",0.952,0.072,0.904,0.024,0.19983015954494476,0.068568155169487,0.7316017150878906

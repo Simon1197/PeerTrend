@@ -1,8 +1,0 @@
-Titles,Polarity,Positive,Neutral,Negative,Positive_BERT,Negative_BERT,Neutral_BERT
-Japan declares state of emergency amid covid-19 uptick,-0.382,0.0,0.874,0.126,0.026775211095809937,0.893122673034668,0.08010216057300568
-Is JNJ Stock A Buy As The Pharma Giant Takes On Covid's Delta Variant?,0.0,0.0,1.0,0.0,0.13388372957706451,0.012509264051914215,0.8536070585250854
-Doctor: ‘If you are unvaccinated you are at risk’,0.0,0.0,1.0,0.0,0.05534347519278526,0.3178446292877197,0.6268119215965271
-Aflac CEO: ‘Let politics fall where they may’ on racial justice,0.612,0.167,0.833,0.0,0.06006990745663643,0.12220226973295212,0.8177278637886047
-Aflac’s duck commercials ‘doubled its business in three years’: Dan Amos,0.402,0.091,0.909,0.0,0.19255684316158295,0.015213357284665108,0.7922298312187195
-"Helius Medical Technologies, Inc. Appoints Antonella Favit-Van Pelt, M.D., Ph.D. as Chief Medical Officer",0.995,0.08,0.884,0.035,0.03967154398560524,0.034857410937547684,0.9254710078239441
-Vaccine Stocks Fall as Delta Becomes Dominant Variant in US,0.997,0.116,0.859,0.025,0.008990432135760784,0.9673745632171631,0.023634949699044228

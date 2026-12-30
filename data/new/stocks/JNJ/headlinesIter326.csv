@@ -1,6 +1,0 @@
-Titles,Polarity,Positive,Neutral,Negative,Positive_BERT,Negative_BERT,Neutral_BERT
-Making Sense of Financial Advice on TikTok,-0.44,0.122,0.695,0.183,0.07683275640010834,0.013510020449757576,0.9096572399139404
-"Pharma Stock Roundup: J&amp;J's Mixed Q1 Results, FDA Updates for GSK and AZN",0.986,0.129,0.796,0.075,0.0831793025135994,0.8537106513977051,0.0631100982427597
-Can Johnson &amp; Johnson Stock Keep Climbing?,0.077,0.043,0.93,0.027,0.18667256832122803,0.024001145735383034,0.7893263101577759
-"The Zacks Analyst Blog Highlights Johnson &amp; Johnson, Roche Holding, Raytheon Technologies, Intuit and Target",0.998,0.134,0.836,0.031,0.03299059718847275,0.01904348097741604,0.9479659199714661
-"The Zacks Analyst Blog Highlights Johnson &amp; Johnson, Eli Lilly, Vertex Pharmaceuticals and Deciphera Pharmaceuticals",0.999,0.145,0.806,0.048,0.034880220890045166,0.018908238038420677,0.9462115168571472

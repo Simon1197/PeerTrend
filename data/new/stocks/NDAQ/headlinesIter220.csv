@@ -1,5 +1,0 @@
-Titles,Polarity,Positive,Neutral,Negative,Positive_BERT,Negative_BERT,Neutral_BERT
-Cboe Global (CBOE) Raises Medium-Term Financial Target,0.998,0.16,0.835,0.004,0.9129478931427002,0.017156649380922318,0.06989546120166779
-Nasdaq Insider Sold Over $180K In Company Stock,0.974,0.089,0.903,0.008,0.0440949872136116,0.022947872057557106,0.9329571723937988
-"Nasdaq Releases Data Fabric, New Managed Data API Service Available from Nasdaq Data Link",0.996,0.144,0.856,0.0,0.03225741907954216,0.02108926512300968,0.9466532468795776
-"Nasdaq Releases Data Fabric, New Managed Data API Service Available from Nasdaq Data Link",0.996,0.141,0.859,0.0,0.03225741907954216,0.02108926512300968,0.9466532468795776

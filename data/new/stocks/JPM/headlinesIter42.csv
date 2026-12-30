@@ -1,4 +1,0 @@
-Titles,Polarity,Positive,Neutral,Negative,Positive_BERT,Negative_BERT,Neutral_BERT
-"If you're getting a tax refund, something is radically wrong: Suze Orman",0.916,0.056,0.93,0.013,0.021804485470056534,0.7784985303878784,0.19969706237316132
-"If you're getting a tax refund, something is radically wrong: Suze Orman",0.916,0.056,0.93,0.013,0.021804485470056534,0.7784985303878784,0.19969706237316132
-Top 10 S&amp;P 500 Stocks by Index Weight,0.382,0.135,0.865,0.0,0.02976774424314499,0.036890722811222076,0.9333415627479553

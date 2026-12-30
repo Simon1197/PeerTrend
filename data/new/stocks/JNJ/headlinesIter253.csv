@@ -1,8 +1,0 @@
-Titles,Polarity,Positive,Neutral,Negative,Positive_BERT,Negative_BERT,Neutral_BERT
-How Nomi Health Fills in Gaps in the Health Care Industry,0.999,0.102,0.88,0.017,0.06213695928454399,0.029440756887197495,0.9084223508834839
-Africa's struggle to get COVID vaccine doses: 'We feel forgotten',-0.955,0.059,0.868,0.073,0.7545388340950012,0.03255939856171608,0.2129017859697342
-Labor Secretary on the December jobs report: ‘It’s a solid report’,0.0,0.0,1.0,0.0,0.8886378407478333,0.06882795691490173,0.042534150183200836
-"Pharma Stock Roundup: FDA Nod to PFE Booster for Age 12-15, Breakthrough Tag to ABBV Drug",0.995,0.101,0.858,0.04,0.5740963220596313,0.010046524927020073,0.4158572256565094
-"Could the U.S. See a Fourth Covid-19 Vaccine Dose? Moderna, Pfizer Say Yes.",0.026,0.042,0.958,0.0,0.21614116430282593,0.010518644005060196,0.7733401656150818
-"UPDATE 2-In reversal, Georgia joins $26 billion U.S. opioid settlement",0.944,0.12,0.813,0.068,0.8050892353057861,0.024334970861673355,0.1705757975578308
-"In reversal, Georgia joins $26 billion U.S. opioid settlement",0.944,0.123,0.807,0.07,0.6537029147148132,0.02712240442633629,0.3191746771335602

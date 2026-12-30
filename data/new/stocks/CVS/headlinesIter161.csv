@@ -1,4 +1,0 @@
-Titles,Polarity,Positive,Neutral,Negative,Positive_BERT,Negative_BERT,Neutral_BERT
-"Cramer's Mad Money Recap: Amazon, CVS, Walmart",0.912,0.51,0.49,0.0,0.04060959443449974,0.02816680260002613,0.9312236309051514
-Covid-19 Vaccine Mandates Spread After FDA Approval of Pfizer’s Vaccine,0.477,0.119,0.881,0.0,0.9035188555717468,0.04442368820309639,0.052057474851608276
-CVS Health mandates full COVID-19 vaccination for some employees,0.767,0.053,0.927,0.02,0.07297393679618835,0.019642705097794533,0.907383382320404

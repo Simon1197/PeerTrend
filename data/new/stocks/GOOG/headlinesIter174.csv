@@ -1,8 +1,0 @@
-Titles,Polarity,Positive,Neutral,Negative,Positive_BERT,Negative_BERT,Neutral_BERT
-Oracle Falls After Sales Miss Estimates on Cloud App Growth,0.991,0.129,0.848,0.022,0.009012655355036259,0.9640519022941589,0.026935400441288948
-Top Stocks to Buy Today According to Rob Koehn’s Ivy Lane Capital,1.0,0.133,0.839,0.028,0.12225614488124847,0.02572227269411087,0.8520216345787048
-Bannon-Linked Media Firm Is Part of $539 Million SEC Case,0.986,0.121,0.835,0.044,0.05044107884168625,0.012352950870990753,0.937205970287323
-10 Best Stocks to Buy According to Ric Dillon’s Diamond Hill Capital,1.0,0.121,0.867,0.012,0.17694810032844543,0.014537425711750984,0.8085144758224487
-Morgan Stanley sees a potential 10% market correction happening soon -- here's why,0.0,0.0,1.0,0.0,0.0664309561252594,0.33092591166496277,0.6026431322097778
-Suddenly everyone thinks the stock market is going to plunge: Morning Brief,0.967,0.069,0.881,0.05,0.026301154866814613,0.7012367844581604,0.2724620997905731
-Sorrell's S4 Capital ups profit outlook as losses widen,0.99,0.124,0.829,0.047,0.6138889193534851,0.34375444054603577,0.042356595396995544

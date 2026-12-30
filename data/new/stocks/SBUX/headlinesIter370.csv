@@ -1,8 +1,0 @@
-Titles,Polarity,Positive,Neutral,Negative,Positive_BERT,Negative_BERT,Neutral_BERT
-Starbucks' Next Customer Magnet: EV Charging With Your Coffee,0.993,0.092,0.886,0.022,0.040295932441949844,0.021704649552702904,0.9379994869232178
-Starbucks (SBUX) Dips More Than Broader Markets: What You Should Know,0.981,0.079,0.899,0.022,0.09371719509363174,0.3599039316177368,0.5463789105415344
-TBJ Plus: Missing Carolina man's boat found across the Atlantic; Training day in Raleigh; McDonald's still dominates,-0.34,0.097,0.719,0.183,0.034295931458473206,0.4912010729312897,0.4745029807090759
-"Midterm elections, employer abortion benefits: What to watch in D.C. this week",0.0,0.0,1.0,0.0,0.024610627442598343,0.08810961246490479,0.887279748916626
-Companies announce abortion benefits as trigger bans take effect in some states,0.494,0.132,0.868,0.0,0.031045708805322647,0.17499502003192902,0.7939592003822327
-"Amazon, Target suggest Wall Street remains 'overly optimistic' on consumers",0.772,0.095,0.832,0.073,0.020179536193609238,0.8997055292129517,0.08011502027511597
-3 Growth Stocks That Are Screaming Summer Buys,0.93,0.262,0.717,0.021,0.05293119698762894,0.07626107335090637,0.8708077669143677

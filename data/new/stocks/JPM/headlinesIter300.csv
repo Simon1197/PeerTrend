@@ -1,8 +1,0 @@
-Titles,Polarity,Positive,Neutral,Negative,Positive_BERT,Negative_BERT,Neutral_BERT
-JPMorgan Chase &amp; Co. (JPM) Outpaces Stock Market Gains: What You Should Know,0.988,0.08,0.905,0.014,0.26810222864151,0.01760157011449337,0.7142961621284485
-"JPMorgan Processed Russia Bond Payments, Sent Money to Citi",-0.926,0.057,0.864,0.078,0.040442608296871185,0.025546172633767128,0.9340112209320068
-Russian sovereign bond payment received by JPMorgan and processed -source,-0.834,0.015,0.932,0.053,0.04174691066145897,0.02056024968624115,0.9376928806304932
-"Crucial Russian sovereign bond payment received by JPMorgan, processed -source",-0.459,0.035,0.92,0.045,0.06456087529659271,0.021949350833892822,0.913489818572998
-One surprise from the Fed's interest rate hike: Interactive Brokers founder,0.846,0.044,0.936,0.02,0.10022617876529694,0.03544742614030838,0.8643263578414917
-New ezCater CFO says IPO is 'in the cards',0.0,0.0,1.0,0.0,0.31948891282081604,0.042439207434654236,0.6380718350410461
-JPMorgan Chase Commits £1.2 Million to Fair4All Finance to Expand No Interest Loan Scheme for People on Low Incomes,1.0,0.23,0.744,0.026,0.8074396252632141,0.008610200136899948,0.18395012617111206

@@ -1,9 +1,0 @@
-Titles,Polarity,Positive,Neutral,Negative,Positive_BERT,Negative_BERT,Neutral_BERT
-"Dow Jones Futures: Nasdaq Races Toward Highs As Big Techs Lead Stock Market Rally; Apple, Shopify, Square, TSM Among 14 Stocks To Watch",0.382,0.091,0.909,0.0,0.6439830660820007,0.04347223788499832,0.31254470348358154
-"Top Research Reports for NVIDIA, Bank of America &amp; McDonald's",0.999,0.155,0.807,0.038,0.0701335072517395,0.016455214470624924,0.9134112596511841
-"Dow Falls, Tech Stocks Rally As Yields Drop Ahead Of Powell Speech; Apple Jumps Despite Production Delays",0.202,0.076,0.924,0.0,0.07750227302312851,0.8753416538238525,0.047156043350696564
-"Stock Market News for Apr 8, 2021",0.998,0.126,0.857,0.017,0.022211452946066856,0.07086960971355438,0.9069188833236694
-"The Zacks Analyst Blog Highlights: Amazon, Apple, Google, Microsoft and NVIDIA",0.999,0.113,0.875,0.013,0.028102869167923927,0.026947317644953728,0.9449498653411865
-"The Zacks Analyst Blog Highlights: Advanced Micro Devices, Vishay Intertechnology, NVIDIA, Ubiquiti and Knowles Corp",1.0,0.175,0.793,0.032,0.028941452503204346,0.024714868515729904,0.9463436603546143
-"The Zacks Analyst Blog Highlights: Advanced Micro Devices, Vishay Intertechnology, NVIDIA, Ubiquiti and Knowles Corp",1.0,0.172,0.796,0.032,0.028941452503204346,0.024714868515729904,0.9463436603546143
-"Dow Jones Futures: Apple, Tech Titans Lead Stock Market Rally; Tesla At Key Levels",0.402,0.093,0.907,0.0,0.6495841145515442,0.060434482991695404,0.2899813652038574

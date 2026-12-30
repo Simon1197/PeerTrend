@@ -1,4 +1,0 @@
-Titles,Polarity,Positive,Neutral,Negative,Positive_BERT,Negative_BERT,Neutral_BERT
-The market reaction to Omicron ‘was much broader’ than it needed to be: Strategist,0.296,0.061,0.939,0.0,0.07857328653335571,0.025506075471639633,0.8959206342697144
-CVS Health and Microsoft Announce New Strategic Alliance to Reimagine Personalized Care and Accelerate Digital Transformation,0.999,0.188,0.803,0.009,0.9129820466041565,0.011823431588709354,0.07519448548555374
-CVS Health commits funding for affordable housing complex in Congress Heights,0.511,0.034,0.966,0.0,0.7265214323997498,0.009023219347000122,0.2644554674625397

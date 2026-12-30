@@ -1,5 +1,0 @@
-Titles,Polarity,Positive,Neutral,Negative,Positive_BERT,Negative_BERT,Neutral_BERT
-"AMS Capital Ltda Buys XP Inc, Microsoft Corp, Block Inc, Sells Mastercard Inc, StoneCo, Ulta ...",0.996,0.07,0.918,0.011,0.09014338254928589,0.01092251855880022,0.8989341259002686
-"Los Angeles Capital Management Llc Buys Booking Holdings Inc, McDonald's Corp, Adobe Inc, Sells ...",0.997,0.04,0.954,0.006,0.06318283826112747,0.018320001661777496,0.9184971451759338
-Adobe’s Excellent Fiscal Q4 Results Will Send ADBE Stock Higher,0.981,0.066,0.91,0.024,0.9385780692100525,0.0349661149084568,0.026455840095877647
-"Mosaic Advisors LLC Buys Apple Inc, Tesla Inc, Alphabet Inc, Sells iShares Core U.S. ...",0.997,0.073,0.923,0.004,0.08281496912240982,0.009104318916797638,0.9080806970596313

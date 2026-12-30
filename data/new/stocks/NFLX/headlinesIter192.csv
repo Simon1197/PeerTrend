@@ -1,9 +1,0 @@
-Titles,Polarity,Positive,Neutral,Negative,Positive_BERT,Negative_BERT,Neutral_BERT
-Netflix Takes Heat From Activists Over Dave Chappelle's LGBTQ Jokes,0.972,0.118,0.8,0.082,0.030572691932320595,0.8515284657478333,0.11789876967668533
-Groundbreaking Tech Makes Bionano Genomics Look Better Than Ever,0.997,0.131,0.831,0.039,0.7675980925559998,0.007994014769792557,0.22440794110298157
-‘Squid Game’ Could Be the Just the Start for Netflix Stock,0.382,0.11,0.89,0.0,0.10554894804954529,0.018702806904911995,0.8757482767105103
-Netflix Stock Is Near a Record. ‘Squid Game’ Could Be the Just the Start.,0.382,0.11,0.89,0.0,0.10908161103725433,0.023076528683304787,0.8678418397903442
-"Dow Jones Surges As Republicans Offer Debt-Limit Extension; Apple, Tesla Rally",0.0,0.0,1.0,0.0,0.443682998418808,0.1607959270477295,0.3955210745334625
-'Squid Game' global demand has grown over 500+ since Netflix launch: RPT,0.572,0.117,0.883,0.0,0.7202641367912292,0.009104262106120586,0.2706316113471985
-Outlining GM's Subscription Business Roadmap,0.935,0.083,0.908,0.009,0.030040958896279335,0.02526269294321537,0.9446963667869568
-"If You Invested $1000 in Netflix a Decade Ago, This is How Much It'd Be Worth Now",0.998,0.134,0.849,0.017,0.06863974034786224,0.013062205165624619,0.918298065662384

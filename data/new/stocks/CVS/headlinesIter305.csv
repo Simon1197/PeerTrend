@@ -1,4 +1,0 @@
-Titles,Polarity,Positive,Neutral,Negative,Positive_BERT,Negative_BERT,Neutral_BERT
-Cross-Sector: Market Data Highlights,1.0,0.078,0.874,0.047,0.031214075163006783,0.029235435649752617,0.9395504593849182
-Better Buy: Walgreens vs. CVS Health,0.867,0.128,0.872,0.0,0.6344006657600403,0.11608308553695679,0.24951624870300293
-Dow Jones Futures Rise After Stock Market Rally Retreat; 'Monster' Apple In Buy Area,0.55,0.182,0.818,0.0,0.24960115551948547,0.6833570599555969,0.067041777074337

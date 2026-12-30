@@ -1,7 +1,0 @@
-Titles,Polarity,Positive,Neutral,Negative,Positive_BERT,Negative_BERT,Neutral_BERT
-CDC urges some vaccinated to wear masks again,0.0,0.0,1.0,0.0,0.0488683246076107,0.16094696521759033,0.790184736251831
-"Dow Jones Falls Below 35,000 on Boeing and Tech Stock Sell-Offs, Delta Variant Worries",0.202,0.096,0.904,0.0,0.016468381509184837,0.9559743404388428,0.027557216584682465
-‘There’s a great opportunity that we’ll have another variant’: Doctor,0.0,0.0,1.0,0.0,0.24017778038978577,0.011921168304979801,0.7479010820388794
-"Why Health Care, Not FAANG Stocks, Ones To Watch In CAN SLIM Portfolio",0.0,0.0,1.0,0.0,0.031734224408864975,0.04987722262740135,0.9183885455131531
-"Drug/Biotech Stock Earnings on Jul 28: PFE, GSK, BMY, BMRN &amp; TLRY",0.999,0.117,0.858,0.025,0.06965985894203186,0.02412707544863224,0.906213104724884
-Worries About the Delta Variant Could Be Overdone Based on Clues From These Healthcare Giants,0.402,0.13,0.87,0.0,0.24696576595306396,0.5673868060112,0.18564744293689728

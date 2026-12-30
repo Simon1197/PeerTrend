@@ -1,6 +1,0 @@
-Titles,Polarity,Positive,Neutral,Negative,Positive_BERT,Negative_BERT,Neutral_BERT
-Starbucks Has a New Iced Coffee (It's Chocolaty And Creamy),-0.026,0.029,0.94,0.031,0.2545671761035919,0.011699419468641281,0.7337334156036377
-How Citizens Financial used an iPhone plan to create a nationwide digital bank,0.0,0.156,0.75,0.094,0.06408080458641052,0.014824298210442066,0.9210948348045349
-Investor's Perspective: What's the Difference Between Uber and Lyft?,-0.103,0.063,0.884,0.052,0.04086443409323692,0.04441731423139572,0.9147182106971741
-Starbucks adds Chocolate Cream Cold Brew to the summer menu,0.077,0.028,0.948,0.024,0.15045331418514252,0.016140460968017578,0.8334062099456787
-'Hands are tied': Starbucks benefits and wages take center stage in union fight,0.997,0.102,0.866,0.033,0.1043338030576706,0.2303483933210373,0.6653178334236145

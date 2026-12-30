@@ -1,5 +1,0 @@
-Titles,Polarity,Positive,Neutral,Negative,Positive_BERT,Negative_BERT,Neutral_BERT
-IBM Digital Health Pass Integrating with Healthcare IT Leaders Healthy Returns Practice to Provide COVID-19 Digital Credentials,0.998,0.154,0.837,0.009,0.4293656647205353,0.007783993147313595,0.5628503561019897
-More People Quit to Take a New Job From an Old Boss,0.511,0.191,0.809,0.0,0.014578476548194885,0.882479190826416,0.10294238477945328
-"Trade Alert: Michelle Howard At International Business Machines Corporation (NYSE:IBM), Has Just Spent US$9.9k Buying 125% More Shares",0.998,0.144,0.832,0.025,0.17872515320777893,0.0104457326233387,0.8108291625976562
-AIB Signs Three-Year €65m Agreement with IBM to Accelerate Hybrid Cloud Digital Transformation,0.996,0.132,0.855,0.013,0.9386580586433411,0.011779176071286201,0.04956277459859848

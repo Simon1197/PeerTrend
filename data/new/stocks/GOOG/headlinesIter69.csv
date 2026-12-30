@@ -1,5 +1,0 @@
-Titles,Polarity,Positive,Neutral,Negative,Positive_BERT,Negative_BERT,Neutral_BERT
-Amazon stock may be 70% undervalued and the company worth $3 trillion: analyst,0.998,0.166,0.812,0.022,0.06918907910585403,0.28899773955345154,0.6418131589889526
-Intel Offers Support For Automakers During President Biden's Chip Crisis Meeting: Report,-0.25,0.068,0.861,0.071,0.20950129628181458,0.01398422010242939,0.77651447057724
-Alphabet Earnings: Revenue Growth May Accelerate,0.0,0.0,1.0,0.0,0.9447048902511597,0.023825470358133316,0.0314696729183197
-Google Stock: Will Consumer Privacy Push Impact Digital Advertising Dominance?,0.0,0.0,1.0,0.0,0.027808578684926033,0.267742782831192,0.7044486403465271

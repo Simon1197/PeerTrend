@@ -1,5 +1,0 @@
-Titles,Polarity,Positive,Neutral,Negative,Positive_BERT,Negative_BERT,Neutral_BERT
-"Starbucks closes unionized Seattle store, transferring operations to QFC",0.612,0.161,0.839,0.0,0.02498795837163925,0.4785251319408417,0.49648696184158325
-UPDATE 1-Starbucks union claims company closed two cafes in retaliation,0.856,0.058,0.908,0.035,0.007577663753181696,0.9623886942863464,0.03003370203077793
-Starbucks union claims company closed two cafes in retaliation,0.856,0.059,0.906,0.035,0.010654868558049202,0.9373830556869507,0.051962073892354965
-"For ""Big Retail,"" It's All About Inventory",0.422,0.177,0.823,0.0,0.02920861355960369,0.037085920572280884,0.9337055087089539

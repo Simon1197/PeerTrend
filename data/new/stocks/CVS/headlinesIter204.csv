@@ -1,4 +1,0 @@
-Titles,Polarity,Positive,Neutral,Negative,Positive_BERT,Negative_BERT,Neutral_BERT
-CVS Health (CVS) Outpaces Stock Market Gains: What You Should Know,0.993,0.102,0.887,0.011,0.14095140993595123,0.01694374531507492,0.8421048521995544
-Should I Avoid Diageo plc (DEO)?,0.999,0.109,0.881,0.01,0.03263430669903755,0.08016275614500046,0.8872028589248657
-More than 3 out of 4 Aetna Medicare Advantage members in 4.5 Star-rated plans or higher for 2022 -- the highest percentage among national health insurers [1],0.999,0.152,0.841,0.006,0.6872721910476685,0.03495878353714943,0.2777690291404724

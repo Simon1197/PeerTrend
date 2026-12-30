@@ -1,6 +1,0 @@
-Titles,Polarity,Positive,Neutral,Negative,Positive_BERT,Negative_BERT,Neutral_BERT
-Facebook Has Enterprise Dreams,0.0,0.0,1.0,0.0,0.09784059971570969,0.017030300572514534,0.8851291537284851
-What an A.I.-based stock picker says about market risks as delta variant spreads,0.671,0.204,0.686,0.11,0.04215147718787193,0.04092428833246231,0.916924238204956
-3 of the Cheapest Stocks I Own,0.827,0.246,0.692,0.062,0.14637619256973267,0.01945970393717289,0.8341641426086426
-"IBM Announces New Innovations and Insights using AI and Cloud technology for 2021 US Open, Enabling Fans to Be More Informed, Engaged During Tennis Grand Slam®",0.999,0.109,0.886,0.005,0.6099269986152649,0.012157321907579899,0.37791571021080017
-Better Dividend Stock: AT&amp;T or IBM,0.402,0.108,0.829,0.063,0.3083851933479309,0.009847505949437618,0.6817672848701477

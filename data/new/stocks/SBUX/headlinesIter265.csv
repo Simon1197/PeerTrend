@@ -1,6 +1,0 @@
-Titles,Polarity,Positive,Neutral,Negative,Positive_BERT,Negative_BERT,Neutral_BERT
-Starbucks (SBUX) Dips More Than Broader Markets: What You Should Know,0.986,0.094,0.874,0.032,0.09371719509363174,0.3599039316177368,0.5463789105415344
-Starbucks Tries a New Drink Line: Can It Take Down a Monster?,0.361,0.171,0.829,0.0,0.05832643061876297,0.024253688752651215,0.9174198508262634
-"Why Starbucks, big food chains are favored by Wall Street after sell-off",0.997,0.167,0.807,0.026,0.10583201050758362,0.03337857499718666,0.86078941822052
-"Starbucks introduces line of ready-to-drink energy beverages, will launch drinks with oatmilk",0.844,0.151,0.849,0.0,0.3166470527648926,0.009382413700222969,0.6739704608917236
-Two more Seattle Starbucks stores file for union elections,0.0,0.0,1.0,0.0,0.010210164822638035,0.9484348297119141,0.04135500639677048

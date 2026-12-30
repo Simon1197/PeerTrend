@@ -1,5 +1,0 @@
-Titles,Polarity,Positive,Neutral,Negative,Positive_BERT,Negative_BERT,Neutral_BERT
-Analysts Think These 10 Stocks Are Overvalued,1.0,0.131,0.842,0.026,0.805095911026001,0.0717153400182724,0.12318874150514603
-"Manoj George, who helped build Red Hat from ground up, dies",-0.296,0.0,0.922,0.078,0.06295521557331085,0.015507438220083714,0.9215373396873474
-IBM and SAP Strengthen Partnership to Help Clients Move Workloads from SAP® Solutions to the Cloud,0.998,0.126,0.871,0.003,0.941324770450592,0.014301490969955921,0.04437370225787163
-IBM and SAP Strengthen Partnership to Help Clients Move Workloads from SAP® Solutions to the Cloud,0.998,0.112,0.878,0.01,0.941324770450592,0.014301490969955921,0.04437370225787163

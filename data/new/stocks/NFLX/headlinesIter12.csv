@@ -1,5 +1,0 @@
-Titles,Polarity,Positive,Neutral,Negative,Positive_BERT,Negative_BERT,Neutral_BERT
-A Superstitious Reed Hastings Celebrates 200M Netflix Subscribers With Denny's Meal,0.988,0.124,0.854,0.023,0.03636875003576279,0.09778272360563278,0.8658485412597656
-"Stock Market News for Jan 21, 2021",0.998,0.126,0.845,0.029,0.022344205528497696,0.066057488322258,0.9115983247756958
-New Highs on Hopes that New President Brings New Stimulus,1.0,0.168,0.811,0.021,0.7699294090270996,0.10506491363048553,0.12500570714473724
-"The Zacks Analyst Blog Highlights: Netflix, Knowles Corp, Silicon Motion Technology, Himax Technologies and Sensata Technologies",1.0,0.159,0.83,0.012,0.02870018780231476,0.023226942867040634,0.9480727910995483

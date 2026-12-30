@@ -1,5 +1,0 @@
-Titles,Polarity,Positive,Neutral,Negative,Positive_BERT,Negative_BERT,Neutral_BERT
-Florida man charged with selling fake Cisco equipment in $1 billion scheme,-0.993,0.025,0.806,0.17,0.026597492396831512,0.6910907030105591,0.2823117971420288
-Florida man charged with selling fake Cisco equipment in $1 bln scheme,-0.993,0.025,0.806,0.169,0.01977541297674179,0.7933309674263,0.18689362704753876
-7 Moonshot Investments Upending a $10 Trillion Industry,0.999,0.128,0.84,0.032,0.5756993889808655,0.02389591559767723,0.4004047214984894
-"Summarizing 2Q22 Internet App Data, Google Search Trends Analysis By Raymond James",0.958,0.072,0.923,0.005,0.032730914652347565,0.035114727914333344,0.9321543574333191
