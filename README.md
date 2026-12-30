@@ -21,10 +21,10 @@ Tickers: ADBE, AMT, AMZN, ATVI, BIO, CVS, EBAY, GOOG, IBM, JNJ, JPM, NDAQ, NFLX,
 ------
 # Usage
 
-Dependencies are listed in `requirements.txt` (TensorFlow 2.16 / Keras 3). The script also needs `psutil`.
+Dependencies for all scripts are listed in `requirements.txt` (TensorFlow 2.16 / Keras 3, tested with Python 3.11).
 
 ```
-pip install -r requirements.txt psutil
+pip install -r requirements.txt
 python multi_stock_d2-3-2_newtickers.py TICKER[,TICKER...] [TREND]
 ```
 
@@ -37,16 +37,25 @@ Example:
 python multi_stock_d2-3-2_newtickers.py adbe,ibm downtrend
 ```
 
+The paper trains one model per cluster, i.e. one run for each of these groups:
+
+| Cluster | `TICKER` argument |
+|---|---|
+| 1 | `adbe,ibm` |
+| 2 | `pld,vici` |
+| 3 | `atvi,goog,nflx,amzn,ebay,sbux,jpm,ndaq,schw,bio,jnj,cvs,nvda,amt` (without `atvi` for `2025`) |
+
 Optional environment variables:
 
 | Variable | Effect |
 |---|---|
 | `CNN2D_TUNE=1` | Tuning mode, which never touches the test window. The whole schedule moves 3 months earlier, so Phase 2 runs over the 3 months between the Phase 1 end and the training cutoff. |
-| `CNN2D_SEED=N` | Seeds Python, NumPy and TensorFlow. |
 | `CNN2D_OUT_DIR=path` | Writes the results to `path` instead of the default output folder. |
+| `CNN2D_LSTM_ARCH=none` | Trains the model without the LSTM (see [Ablation](#ablation)). |
+| `CNN2D_SAVE_VIZ=1` | Also saves the models and layer outputs needed for the [explainability](#explainability) plots. |
 
 ```
-CNN2D_TUNE=1 CNN2D_SEED=1 python multi_stock_d2-3-2_newtickers.py pld,vici downtrend
+CNN2D_TUNE=1 python multi_stock_d2-3-2_newtickers.py pld,vici downtrend
 ```
 
 ------
@@ -85,8 +94,6 @@ A confusion matrix per ticker is printed at the end of the run.
 | `baseline.py` | Bi-LSTM (`bilstm`), CNN-Seq2Seq (`cnn_seq2seq`), Attention-CNN-LSTM (`attention`), Dilated CNN Seq2Seq (`dilated_cnn_seq2seq`), CNN-LSTM (`cnn_lstm`), GRU-CNN (`gru_cnn`), LSTM (`lstm`), ARIMA (`arima`), GBTs (`gbt`), Ensemble (`ensemble`, majority vote of the first six) |
 | `gcn_lstm_withoutbert.py` | GCN-LSTM (`gcn`, started by `baseline.py`) |
 
-They also need `statsmodels`.
-
 ```
 python baseline/baseline.py --ticker ADBE --trend uptrend                      # all 11 models
 python baseline/baseline.py --ticker ADBE --trend uptrend --models arima gbt   # a subset
@@ -94,6 +101,49 @@ bash baseline/run_all_baselines.sh                                             #
 ```
 
 Predictions are written to `outputs/stock_info/baseline_nn/`, `baseline_text/` and `gcn/` (not tracked in git).
+
+------
+# Trading strategies
+
+`evaluation/trading_strategies.py` simulates trading on the prediction files, with 10,000 per stock and no transaction costs by default:
+
+| Strategy | Rule |
+|---|---|
+| Single-stock | Buy up to k shares when the prediction is up, sell up to k when it is down. Mean over k = 1, 5, 10, with and without a forced buy on the first day. |
+| Swing | Same rule, but a trade is made only when the predictions of three consecutive days agree. Mean over k = 1, 5, 10. |
+| Equal-weight portfolio | One account for all stocks, divided every day equally among the stocks predicted to rise. |
+| Buy and hold | Every stock is bought on the first day and held to the last day. |
+
+```
+python evaluation/trading_strategies.py                              # all three windows
+python evaluation/trading_strategies.py --trend 2025 --cost-bps 10   # one window, with costs
+```
+
+It reports the gain for every strategy, plus the Sharpe ratio and the maximum drawdown for the equal-weight portfolio and buy and hold. Baselines are included once `baseline/run_all_baselines.sh` has written their predictions. Swing trading and the portfolios use only the days that all included models have in common. Results are written to `outputs/trading/` (not tracked in git).
+
+------
+# Ablation
+
+Three variants are compared on `uptrend` and `downtrend`: the proposed model, one without clustering (one model for all 18 stocks) and one without the LSTM.
+
+```
+bash ablation/run_ablation.sh            # trains the three variants
+python ablation/summarize_ablation.py    # averages over the 18 stocks
+```
+
+The table contains the single-stock trading gain, macro-F1, balanced accuracy, MCC and directional accuracy. Results are written to `outputs/ablation_runs/` (not tracked in git).
+
+------
+# Explainability
+
+`visualize_layers.py` plots what the convolutional layers and the LSTM respond to. It needs a run made with `CNN2D_SAVE_VIZ=1`, and the same tickers in the same order:
+
+```
+CNN2D_SAVE_VIZ=1 CNN2D_OUT_DIR=outputs/viz_run python multi_stock_d2-3-2_newtickers.py adbe,ibm uptrend
+python visualize_layers.py outputs/viz_run adbe,ibm uptrend
+```
+
+Figures and a text summary are written to `outputs/viz_run/viz/`.
 
 ------
 # Node2vec clustering
@@ -119,8 +169,6 @@ Run it from inside the folder, because the input paths are relative and the plot
 cd node2vec-clustering
 python node2vec_clustering.py
 ```
-
-Extra dependencies: `node2vec` (in `requirements.txt`; it also installs `networkx`) and `seaborn`.
 
 Output (PDF; a copy is kept in `node2vec_clustering_output/`):
 
