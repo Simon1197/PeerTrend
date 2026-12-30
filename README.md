@@ -16,7 +16,7 @@ The diagram source is [`docs/architecture.drawio`](docs/architecture.drawio) and
 
 `data/new/stocks/<TICKER>/` holds one folder per ticker. The folder contains `stocks_ts_<TICKER>_*.csv` (daily OHLCV, adjusted close, RSI, EMA, MACD, SAR, Bollinger Bands, stochastic oscillator, next/previous-day close and trend). `data/2025/stocks/` holds the same data up to 2026 for the 2025 test window.
 
-Tickers: ADBE, AMT, AMZN, ATVI, BIO, CVS, EBAY, GOOG, IBM, JNJ, JPM, NDAQ, NFLX, NVDA, PLD, SBUX, SCHW, VICI. ATVI was delisted in 2023 and has no 2025 data.
+Tickers: ADBE, AMT, AMZN, ATVI, BIO, CVS, EBAY, GOOG, IBM, JNJ, JPM, NDAQ, NFLX, NVDA, PLD, SBUX, SCHW, VICI. The 2025 data covers only 17 of these 18 tickers: ATVI is missing because it was delisted in 2023.
 
 ------
 # Usage
