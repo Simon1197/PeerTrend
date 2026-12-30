@@ -51,7 +51,7 @@ import tensorflow as tf
 
 # Usage: python gcn_lstm_withoutbert_of_multi_modal_stock_predict.py TICKER [TREND]
 #   TICKER  e.g. amt, goog, nflx ... (case-insensitive)
-#   TREND   optional: 'downtrend' or 'uptrend'. Omit to run both trends for TICKER.
+#   TREND   optional: 'downtrend', 'uptrend' or '2025'. Omit to run downtrend and uptrend.
 _cliTicker = sys.argv[1].upper() if len(sys.argv) > 1 else 'AMT'
 _cliTrends = [sys.argv[2].lower()] if len(sys.argv) > 2 else ['downtrend', 'uptrend']
 triker1 = _cliTicker
@@ -72,7 +72,7 @@ for i in tt:
     # that keeps getting new tickers added.
     import pathlib as _pl
     _BASE = str(_pl.Path(__file__).resolve().parent.parent)  # repo root
-    PATH = _BASE + '/data/new/stocks/'
+    PATH = _BASE + ('/data/2025/stocks/' if trend == '2025' else '/data/new/stocks/')
     path = _BASE + '/outputs/stock_info/gcn/'
     # GCN-only (no BERT) predictions: saved under the name/path the portfolio
     # notebook actually reads (gcn_file_path + ticker + trend + '_GCN_LSTMulti.csv'),
@@ -80,15 +80,20 @@ for i in tt:
     gcnLstmOutputPath = _BASE + '/outputs/stock_info/gcn/GCN_LSTMulti/'
     os.makedirs(gcnLstmOutputPath, exist_ok=True)
 
-    # Evaluation windows (same as baseline.py). The price files only span
-    # 2021-01-04..2022-09-20.
+    # Evaluation windows (same as baseline.py).
     SPLIT_DATE      = '2021-12-31'
     UPTREND_START   = '2021-07-01'
     DOWNTREND_SPLIT = '2022-01-01'
     DOWNTREND_END   = '2022-09-20'
+    Y2025_START     = '2025-01-01'
+    Y2025_END       = '2025-12-31'
+    # Price window: starts one year before the 2022 / 2025 evaluation.
+    DATA_START = '2024-01-01' if trend == '2025' else '2021-01-01'
+    DATA_END   = Y2025_END if trend == '2025' else DOWNTREND_END
     # First target day of the evaluation window: anything fitted on data
     # (scalers, the fixed GCN graph) must only see dates before it.
-    EVAL_START = DOWNTREND_SPLIT if trend == 'downtrend' else UPTREND_START
+    EVAL_START = {'downtrend': DOWNTREND_SPLIT, 'uptrend': UPTREND_START,
+                  '2025': Y2025_START}[trend]
 
     def resolve_stock_path(ticker_lower, ticker_upper):
         # Price filenames aren't consistent across tickers added at
@@ -107,11 +112,11 @@ for i in tt:
     def se(triker):
         if triker in ns:
             stock = pd.read_csv(resolve_stock_path(triker, triker1))
-            stock = stock[stock['date']>= '2021-01-01']
+            stock = stock[stock['date']>= DATA_START]
             stock = stock.iloc[:,0:25].drop(columns=['symbol', 'NextDayClose', 'NextDayTrend',	'PrevDayTrend'])
         else:
             stock = pd.read_csv(resolve_stock_path(triker, triker1))
-            stock = stock[stock['date']>= '2021-01-01']
+            stock = stock[stock['date']>= DATA_START]
             stock = stock.iloc[:,0:25].drop(columns=['symbol', 'NextDayClose', 'NextDayTrend',	'PrevDayTrend', 'splits'])
             return stock
 
@@ -449,8 +454,8 @@ for i in tt:
         triker2 = ele.lower()
         # print(triker2)
         stock = pd.read_csv(resolve_stock_path(triker2, triker_t))
-        stock = stock[stock['date']>= '2021-01-04']
-        stock = stock[stock['date']<= '2022-09-20']
+        stock = stock[stock['date']>= DATA_START]
+        stock = stock[stock['date']<= DATA_END]
         stock = stock[['date',	'symbol',	'close']]
         # store DataFrame in list
         appended_data.append(stock)
@@ -527,12 +532,12 @@ for i in tt:
 
     scaler = StandardScaler()
 
-    unstaked_df.iloc[:,0:432] = scaler.fit_transform(unstaked_df.iloc[:,0:432])
+    unstaked_df.iloc[:, :] = scaler.fit_transform(unstaked_df)
     unstaked_df
 
     ### PLOT A SEQUENCE OF SALES FOR ITEM 10 IN ALL STORES ###
 
-    sequence = get_timespan(unstaked_df, '2022-09-19', 30)
+    sequence = get_timespan(unstaked_df, unstaked_df.columns[-2], 30)
     sequence.head(18).T.plot(figsize=(14,5))
     plt.ylabel('sales')
     plt.legend(loc='center left', bbox_to_anchor=(1.0, 0.5))
@@ -551,15 +556,15 @@ for i in tt:
         triker2 = ele.lower()
         # print(triker1)
         stock = pd.read_csv(resolve_stock_path(triker2, triker_t))
-        stock = stock[stock['date']>= '2021-01-01']
-        stock = stock[stock['date']<= '2022-09-20']
+        stock = stock[stock['date']>= DATA_START]
+        stock = stock[stock['date']<= DATA_END]
         # store DataFrame in list
         appended_data.append(stock)
     # see pd.concat documentation for more info
     appended_data = pd.concat(appended_data)
     # NextDayClose is tomorrow's close (= the label's source) and must never
     # reach the features.
-    appended_data = appended_data.drop(['NextDayClose', 'NextDayTrend',	'PrevDayTrend',	'dividends',	'splits'], axis = 1)
+    appended_data = appended_data.drop(['NextDayClose', 'NextDayTrend',	'PrevDayTrend',	'dividends',	'splits'], axis = 1, errors='ignore')
     # write DataFrame to an excel sheet
     appended_data
 
@@ -1388,6 +1393,9 @@ for i in tt:
         if trend == 'downtrend':
             data = Multi_data[(Multi_data['date'] >= DOWNTREND_SPLIT)
                               & (Multi_data['date'] <= DOWNTREND_END)]
+        elif trend == '2025':
+            data = Multi_data[(Multi_data['date'] >= Y2025_START)
+                              & (Multi_data['date'] <= Y2025_END)]
         elif trend == 'uptrend':
             data = Multi_data[(Multi_data['date'] >= UPTREND_START)
                               & (Multi_data['date'] < SPLIT_DATE)]
@@ -1399,6 +1407,8 @@ for i in tt:
     def mulday(trend):
         if trend == 'downtrend':
             Full_data = Multi_data[Multi_data['date'] <= DOWNTREND_END]
+        elif trend == '2025':
+            Full_data = Multi_data[Multi_data['date'] <= Y2025_END]
         elif trend == 'uptrend':
             Full_data = Multi_data[Multi_data['date'] < SPLIT_DATE]
         return Full_data

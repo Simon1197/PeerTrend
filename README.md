@@ -14,9 +14,9 @@ The diagram source is [`docs/architecture.drawio`](docs/architecture.drawio) and
 ------
 # Data
 
-`data/new/stocks/<TICKER>/` holds one folder per ticker. The folder contains `stocks_ts_<TICKER>_*.csv` (daily OHLCV, adjusted close, RSI, EMA, MACD, SAR, Bollinger Bands, stochastic oscillator, next/previous-day close and trend).
+`data/new/stocks/<TICKER>/` holds one folder per ticker. The folder contains `stocks_ts_<TICKER>_*.csv` (daily OHLCV, adjusted close, RSI, EMA, MACD, SAR, Bollinger Bands, stochastic oscillator, next/previous-day close and trend). `data/2025/stocks/` holds the same data up to 2026 for the 2025 test window.
 
-Tickers: ADBE, AMT, AMZN, ATVI, BIO, CVS, EBAY, GOOG, IBM, JNJ, JPM, NDAQ, NFLX, NVDA, PLD, SBUX, SCHW, VICI.
+Tickers: ADBE, AMT, AMZN, ATVI, BIO, CVS, EBAY, GOOG, IBM, JNJ, JPM, NDAQ, NFLX, NVDA, PLD, SBUX, SCHW, VICI. ATVI was delisted in 2023 and has no 2025 data.
 
 ------
 # Usage
@@ -29,7 +29,7 @@ python multi_stock_d2-3-2_newtickers.py TICKER[,TICKER...] [TREND]
 ```
 
 - `TICKER`: one or more tickers, comma-separated, e.g. `adbe` or `adbe,ibm,nvda` (default: `amd`)
-- `TREND`: `downtrend` or `uptrend` (default: `downtrend`)
+- `TREND`: `downtrend`, `uptrend` or `2025` (default: `downtrend`)
 
 Example:
 
@@ -43,7 +43,7 @@ Optional environment variables:
 |---|---|
 | `CNN2D_TUNE=1` | Tuning mode, which never touches the test window. The whole schedule moves 3 months earlier, so Phase 2 runs over the 3 months between the Phase 1 end and the training cutoff. |
 | `CNN2D_SEED=N` | Seeds Python, NumPy and TensorFlow. |
-| `CNN2D_OUT_DIR=path` | Writes the results to `path` instead of `outputs/stock_info/2dcnn/`. |
+| `CNN2D_OUT_DIR=path` | Writes the results to `path` instead of the default output folder. |
 
 ```
 CNN2D_TUNE=1 CNN2D_SEED=1 python multi_stock_d2-3-2_newtickers.py pld,vici downtrend
@@ -58,11 +58,12 @@ The evaluation windows are constants at the top of `multi_stock_d2-3-2_newticker
 |---|---|---|
 | `downtrend` | 2022-01-01 to 2022-09-20 | 2021-12-31 |
 | `uptrend` | 2021-07-01 to 2021-12-30 | 2021-06-30 |
+| `2025` | 2025-01-02 to 2025-12-31 | 2024-12-31 |
 
 ------
 # Output
 
-Results are written to `outputs/stock_info/2dcnn/<trend>_stackModelTrain_<ticker>.csv`, one row per test day:
+Results are written to `outputs/stock_info/2dcnn/<trend>_stackModelTrain_<ticker>.csv` (`outputs/stock_info/2dcnn_2025/` for `2025`), one row per test day:
 
 | Column | Meaning |
 |---|---|
@@ -89,7 +90,7 @@ They also need `statsmodels`.
 ```
 python baseline/baseline.py --ticker ADBE --trend uptrend                      # all 11 models
 python baseline/baseline.py --ticker ADBE --trend uptrend --models arima gbt   # a subset
-bash baseline/run_all_baselines.sh                                             # all tickers, both trends
+bash baseline/run_all_baselines.sh                                             # all tickers, all windows
 ```
 
 Predictions are written to `outputs/stock_info/baseline_nn/`, `baseline_text/` and `gcn/` (not tracked in git).

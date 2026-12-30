@@ -108,7 +108,7 @@ learningRateFollowingIterations = 0.001  # ⬆️ Decreased from 0.001 for stabi
 
 # Usage: python multi_stock_d2-3-2_newtickers.py TICKER[,TICKER...] [TREND]
 #   TICKER  one or more tickers, comma-separated, e.g. amd or amd,avgo,ccl
-#   TREND   'downtrend' or 'uptrend' (default: downtrend)
+#   TREND   'downtrend', 'uptrend' or '2025' (default: downtrend)
 tickers = sys.argv[1].lower().split(',') if len(sys.argv) > 1 else ['amd']
 trend = sys.argv[2].lower() if len(sys.argv) > 2 else 'downtrend'
 
@@ -121,6 +121,9 @@ DOWNTREND_WARMUP_END = '2021-12-31'
 UPTREND_START        = '2021-07-01'
 UPTREND_WARMUP_END   = '2021-06-30'
 SPLIT_DATE           = '2021-12-31'   # uptrend end, exclusive
+Y2025_START          = '2025-01-01'
+Y2025_END            = '2025-12-31'
+Y2025_WARMUP_END     = '2024-12-31'
 
 def _bulk_train_end(train_cutoff):
   # Phase-1 bulk pre-training cutoff: 3 months before the strict train_cutoff.
@@ -141,6 +144,13 @@ phase1_config = {
     'test_start': DOWNTREND_SPLIT,
     'test_end': DOWNTREND_END,
     'train_cutoff': DOWNTREND_WARMUP_END,
+  },
+  '2025': {
+    'start': '2010-06-29',
+    'end': _bulk_train_end(Y2025_WARMUP_END),
+    'test_start': Y2025_START,
+    'test_end': Y2025_END,
+    'train_cutoff': Y2025_WARMUP_END,
   },
 }
 phase1_cfg = phase1_config[trend]
@@ -176,9 +186,9 @@ noOfColumns = 18
 # PATH = '/content/drive/My Drive/STOCKS FULL DATASET/'
 import pathlib as _pl
 _BASE = str(_pl.Path(__file__).resolve().parent)
-PATH = _BASE + '/data/new/stocks/'
+PATH = _BASE + ('/data/2025/stocks/' if trend == '2025' else '/data/new/stocks/')
 _NEWS = _BASE + '/data/new/news/'
-_OUT = _BASE + '/outputs/stock_info/2dcnn/'
+_OUT = _BASE + ('/outputs/stock_info/2dcnn_2025/' if trend == '2025' else '/outputs/stock_info/2dcnn/')
 # Optional override so a re-run can write to a fresh folder instead of
 # overwriting earlier results (default path above is unchanged when unset).
 if os.environ.get('CNN2D_OUT_DIR'):

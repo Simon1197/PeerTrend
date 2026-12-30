@@ -42,6 +42,7 @@ from statsmodels.tsa.arima.model import ARIMA
 SCRIPT_DIR  = Path(__file__).resolve().parent
 BASE_DIR    = SCRIPT_DIR.parent   # repo root
 STOCKS_ROOT = BASE_DIR / 'data' / 'new' / 'stocks'
+STOCKS_ROOT_2025 = BASE_DIR / 'data' / '2025' / 'stocks'
 OUT_DIR     = BASE_DIR / 'outputs' / 'stock_info' / 'baseline_nn'
 OUT_DIR_CLASSICAL = BASE_DIR / 'outputs' / 'stock_info' / 'baseline_text'
 OUT_DIR.mkdir(parents=True, exist_ok=True)
@@ -58,6 +59,8 @@ DOWNTREND_SPLIT = '2022-01-01'   # downtrend: [DOWNTREND_SPLIT, DOWNTREND_END]
 DOWNTREND_END   = '2022-09-20'
 UPTREND_START   = '2021-07-01'   # uptrend: [UPTREND_START, SPLIT_DATE)
 SPLIT_DATE      = '2021-12-31'
+Y2025_START     = '2025-01-01'   # 2025: [Y2025_START, Y2025_END]
+Y2025_END       = '2025-12-31'
 N_WARMUP        = 22
 FOLD_EPOCHS     = 1
 
@@ -128,8 +131,8 @@ def build_models(n_features):
     return list(zip(NN_MODELS, [m1, m2, m3, m4, m5, m6]))
 
 
-def load_stock(ticker):
-    d = STOCKS_ROOT / ticker
+def load_stock(ticker, trend):
+    d = (STOCKS_ROOT_2025 if trend == '2025' else STOCKS_ROOT) / ticker
     csvs = sorted(d.glob(f'stocks_ts_{ticker}_*.csv'))
     if not csvs:
         raise FileNotFoundError(ticker)
@@ -151,7 +154,7 @@ def get_trend_data(stock, trend,
     ds = down_split or SPLIT_DATE
     us = up_start   or UPTREND_START
     up = up_split   or SPLIT_DATE
-    if trend == 'downtrend':
+    if trend in ('downtrend', '2025'):   # inclusive end date
         data_period = stock[stock['date'] >= ds].copy()
         if down_end:
             data_period = data_period[data_period['date'] <= down_end].copy()
@@ -376,9 +379,11 @@ def main():
     pa = argparse.ArgumentParser(
         description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
     pa.add_argument('--ticker',     required=True)
-    pa.add_argument('--trend',      required=True, choices=['downtrend','uptrend'])
-    pa.add_argument('--down-split', default=DOWNTREND_SPLIT, dest='down_split')
-    pa.add_argument('--down-end',   default=DOWNTREND_END,   dest='down_end')
+    pa.add_argument('--trend',      required=True, choices=['downtrend', 'uptrend', '2025'])
+    pa.add_argument('--down-split', default=None, dest='down_split',
+                    help='first test day of downtrend / 2025')
+    pa.add_argument('--down-end',   default=None, dest='down_end',
+                    help='last test day of downtrend / 2025')
     pa.add_argument('--up-start',   default=UPTREND_START, dest='up_start')
     pa.add_argument('--up-split',   default=SPLIT_DATE,    dest='up_split')
     pa.add_argument('--models',     nargs='+', dest='models', choices=list(ALL_MODELS),
@@ -389,15 +394,17 @@ def main():
     triker = ticker.lower()
     trend  = args.trend
     selected = args.models
+    down_split = args.down_split or (Y2025_START if trend == '2025' else DOWNTREND_SPLIT)
+    down_end   = args.down_end   or (Y2025_END   if trend == '2025' else DOWNTREND_END)
 
     # ── stages that need the shared price pipeline ────────────────────────────
     pipeline_models = [m for m in selected
                        if m in NN_MODELS + CLASSICAL_MODELS]
     if pipeline_models:
-        stock = load_stock(ticker)
+        stock = load_stock(ticker, trend)
         data_period, full_data = get_trend_data(
             stock, trend,
-            down_split=args.down_split, down_end=args.down_end,
+            down_split=down_split, down_end=down_end,
             up_start=args.up_start,    up_split=args.up_split,
         )
         data_tail = full_data.tail(len(data_period) + N_WARMUP).reset_index(drop=True)

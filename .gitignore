@@ -5,6 +5,7 @@ outputs/*
 !outputs/stock_info/
 outputs/stock_info/*
 !outputs/stock_info/2dcnn/
+!outputs/stock_info/2dcnn_2025/
 # only the price files of data/new/ are tracked
 data/new/stocks/*/*
 !data/new/stocks/*/stocks_ts_*.csv
