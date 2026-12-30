@@ -71,7 +71,7 @@ for i in tt:
     # was copied). Point at the 2D-CNN repo's copy instead -- it's the one
     # that keeps getting new tickers added.
     import pathlib as _pl
-    _BASE = str(_pl.Path(__file__).resolve().parent)
+    _BASE = str(_pl.Path(__file__).resolve().parent.parent)  # repo root
     PATH = _BASE + '/data/new/stocks/'
     path = _BASE + '/outputs/stock_info/gcn/'
     # GCN-only (no BERT) predictions: saved under the name/path the portfolio
@@ -79,6 +79,16 @@ for i in tt:
     # distinct from the with-BERT multimodal script's "_GCN_Multi.csv" output.
     gcnLstmOutputPath = _BASE + '/outputs/stock_info/gcn/GCN_LSTMulti/'
     os.makedirs(gcnLstmOutputPath, exist_ok=True)
+
+    # Evaluation windows (same as baseline.py). The price files only span
+    # 2021-01-04..2022-09-20.
+    SPLIT_DATE      = '2021-12-31'
+    UPTREND_START   = '2021-07-01'
+    DOWNTREND_SPLIT = '2022-01-01'
+    DOWNTREND_END   = '2022-09-20'
+    # First target day of the evaluation window: anything fitted on data
+    # (scalers, the fixed GCN graph) must only see dates before it.
+    EVAL_START = DOWNTREND_SPLIT if trend == 'downtrend' else UPTREND_START
 
     def resolve_stock_path(ticker_lower, ticker_upper):
         # Price filenames aren't consistent across tickers added at
@@ -428,7 +438,9 @@ for i in tt:
     # current target ticker.
     if triker1 not in tt:
         tt.append(triker1)
-    tt
+    # Keep only tickers that have price data in the repo (no AAPL/MSFT/TSLA).
+    tt = [t for t in tt if glob.glob(PATH + t + '/stocks_ts_' + t + '_*.csv')]
+    print('GCN graph tickers:', len(tt), tt)
 
     appended_data = []
     for ele in tt:
@@ -545,7 +557,9 @@ for i in tt:
         appended_data.append(stock)
     # see pd.concat documentation for more info
     appended_data = pd.concat(appended_data)
-    appended_data = appended_data.drop(['NextDayTrend',	'PrevDayTrend',	'dividends',	'splits'], axis = 1)
+    # NextDayClose is tomorrow's close (= the label's source) and must never
+    # reach the features.
+    appended_data = appended_data.drop(['NextDayClose', 'NextDayTrend',	'PrevDayTrend',	'dividends',	'splits'], axis = 1)
     # write DataFrame to an excel sheet
     appended_data
 
@@ -583,12 +597,20 @@ for i in tt:
     Multi_data = Multi_data.drop(columns=['PrevDayClose'])
     Multi_data
 
-    Multi_data.iloc[:,2:19]
+    # Explicit feature list instead of positional iloc, so a column-layout
+    # change can't silently pull the label or a future column into the inputs.
+    LSTM_FEATURE_COLS = [c for c in Multi_data.columns
+                         if c not in ('date', 'Titles', 'symbol', 'Diff')]
+    assert not any(c.startswith('Next') for c in LSTM_FEATURE_COLS), LSTM_FEATURE_COLS
+    print('LSTM features:', LSTM_FEATURE_COLS)
 
     from sklearn.preprocessing import MinMaxScaler
 
+    # Fit on pre-evaluation rows only, so the eval period's min/max never
+    # reaches the inputs.
     scaler = MinMaxScaler()
-    Multi_data.iloc[:,3:20] = scaler.fit_transform(Multi_data.iloc[:,3:20])
+    scaler.fit(Multi_data.loc[Multi_data['date'] < EVAL_START, LSTM_FEATURE_COLS])
+    Multi_data[LSTM_FEATURE_COLS] = scaler.transform(Multi_data[LSTM_FEATURE_COLS])
     Multi_data = Multi_data.sort_values(by=["symbol", "date"])
     Multi_data
 
@@ -637,11 +659,15 @@ for i in tt:
 
         return store_corr, store_features
 
-    corr_, feat_ = create_features(unstaked_df, '2022-09-13')
+    # The first call freezes the GCN graph/stats (use_fixed_gcn), so anchor it
+    # on the last trading day before the evaluation window, not on a date
+    # inside it.
+    gcn_anchor = unstaked_df.columns[unstaked_df.columns < pd.Timestamp(EVAL_START)][-1]
+    corr_, feat_ = create_features(unstaked_df, gcn_anchor)
 
-    unstaked_df.iloc[:, 0:unstaked_df.columns.get_loc('2022-09-13')+1].values.shape
+    unstaked_df.iloc[:, 0:unstaked_df.columns.get_loc(gcn_anchor)+1].values.shape
 
-    A = unstaked_df.iloc[:, 0:unstaked_df.columns.get_loc('2022-09-13')+1].values.reshape((1, ns, -1))
+    A = unstaked_df.iloc[:, 0:unstaked_df.columns.get_loc(gcn_anchor)+1].values.reshape((1, ns, -1))
     A
 
     A.shape
@@ -746,7 +772,7 @@ for i in tt:
     # lstm_model.add(Dense(72))
 
     lstm_model = Sequential();
-    lstm_model.add(LSTM(500, return_sequences=True, input_shape=(None,Multi_data.shape[1]-4)));
+    lstm_model.add(LSTM(500, return_sequences=True, input_shape=(None,len(LSTM_FEATURE_COLS))));
     lstm_model.add(Bidirectional(LSTM(128, dropout=0.8)));
     lstm_model.add(Dense(72))
 
@@ -786,7 +812,7 @@ for i in tt:
     # Stacking early-fusion multimodal model
     #nClasses = 2 # for multi-class
 
-    lstm_input = tf.keras.layers.Input(shape=(None, Multi_data.shape[1]-4), dtype=tf.float32, name="Price")
+    lstm_input = tf.keras.layers.Input(shape=(None, len(LSTM_FEATURE_COLS)), dtype=tf.float32, name="Price")
 
     gcn_cor_input = tf.keras.layers.Input(shape=(inp_lap.shape[1],inp_lap.shape[2]), dtype=tf.float32, name="cor")
     gcn_sf_input = tf.keras.layers.Input(shape=(inp_feat.shape[1],inp_feat.shape[2]), dtype=tf.float32, name="stat_feat")
@@ -978,11 +1004,11 @@ for i in tt:
     # Accumulative price from the beggining of the day and evaluate to traning set
     li = []
     train = training
-    feature_traindata = train.iloc[:,3:20].to_numpy()
+    feature_traindata = train[LSTM_FEATURE_COLS].to_numpy()
     label_train = train.Diff.values
 
     test = testing
-    feature_testdata = test.iloc[:,3:20].to_numpy()
+    feature_testdata = test[LSTM_FEATURE_COLS].to_numpy()
     label_test = test.Diff.values
 
     time_steps = 10
@@ -1356,13 +1382,15 @@ for i in tt:
     Multi_data = Multi_data[Multi_data['symbol'] == triker1]
     # rslt_df = dataframe[dataframe['Stream'].isin(options)]
 
+    # Windows match baseline.py: downtrend [DOWNTREND_SPLIT, DOWNTREND_END],
+    # uptrend [UPTREND_START, SPLIT_DATE).
     def startday(trend):
         if trend == 'downtrend':
-            data = Multi_data[Multi_data['date']>= '2022-01-01']
+            data = Multi_data[(Multi_data['date'] >= DOWNTREND_SPLIT)
+                              & (Multi_data['date'] <= DOWNTREND_END)]
         elif trend == 'uptrend':
-            data = Multi_data[Multi_data['date']>= '2021-07-01']
-            data = data[data['date']< '2022-01-01']
-            # data = data[data['date']< '2021-07-09']
+            data = Multi_data[(Multi_data['date'] >= UPTREND_START)
+                              & (Multi_data['date'] < SPLIT_DATE)]
         return data
 
     data_2022 = startday(trend)
@@ -1370,9 +1398,9 @@ for i in tt:
 
     def mulday(trend):
         if trend == 'downtrend':
-            Full_data = Multi_data
+            Full_data = Multi_data[Multi_data['date'] <= DOWNTREND_END]
         elif trend == 'uptrend':
-            Full_data = Multi_data[Multi_data['date']< '2022-01-01']
+            Full_data = Multi_data[Multi_data['date'] < SPLIT_DATE]
         return Full_data
 
     Full_data = mulday(trend)
@@ -1381,7 +1409,7 @@ for i in tt:
     data_tail205 = Full_data.tail(len(data_2022)+22)
     data_tail205
 
-    lstm_col_names = data_tail205.columns[3:20]
+    lstm_col_names = pd.Index(LSTM_FEATURE_COLS)
     # Accumulative price from the beggining of the day and evaluate to traning set
     li = []
     window_sizes = []
@@ -1398,24 +1426,29 @@ for i in tt:
             continue
             
         # 檢查測試數據是否足夠創建時間序列
-        test_start_idx = max(0, 21+i-time_steps)
+        # Fold i: signal row 21+i, target row 22+i (= true_y[i]). Starting the
+        # test slice at 22+i-time_steps yields exactly one sample, whose inputs
+        # end at the signal row. (Starting at 21+i-time_steps produced two
+        # samples and the code scored the first one, i.e. the prediction for
+        # row 21+i, against row 22+i's label.)
+        test_start_idx = max(0, 22+i-time_steps)
         test_data_length = (23+i) - test_start_idx
         if test_data_length < time_steps + 1:  # 需要 time_steps + 1 才能創建序列
             print(f"迭代 {i}: 測試數據不足，需要至少 {time_steps + 1} 行，但只有 {test_data_length} 行")
             continue
         
         train = data_tail205.iloc[0:21+i]
-        feature_traindata = train.iloc[:,3:20].to_numpy()
+        feature_traindata = train[LSTM_FEATURE_COLS].to_numpy()
         label_train = train.Diff.values
 
         val = data_tail205.iloc[0:21+i]
-        feature_valdata = val.iloc[:,3:20].to_numpy()
+        feature_valdata = val[LSTM_FEATURE_COLS].to_numpy()
         label_val = val.Diff.values
 
         # 修正：測試數據需要包含足夠的歷史數據來創建時間序列
         # 取從訓練結束前 time_steps 天開始到預測目標天的數據
-        test = data_tail205.iloc[test_start_idx:23+i]  
-        feature_testdata = test.iloc[:,3:20].to_numpy()
+        test = data_tail205.iloc[test_start_idx:23+i]
+        feature_testdata = test[LSTM_FEATURE_COLS].to_numpy()
         label_test = test.Diff.values
 
         train_generator = tf.keras.preprocessing.sequence.TimeseriesGenerator(
@@ -1618,22 +1651,6 @@ for i in tt:
     from sklearn.metrics import confusion_matrix
     confusion_matrix(true_y, y_PRED)
 
-    from sklearn.metrics import roc_curve
-    from sklearn.metrics import auc
-
-    fpr, tpr, thresholds = roc_curve(true_y, y_PRED)
-    roc_auc = auc(fpr, tpr)
-
-    # Plot ROC curve
-    plt.plot(fpr, tpr, label='ROC curve (area = %0.3f)' % roc_auc)
-    plt.plot([0, 1], [0, 1], 'k--')  # random predictions curve
-    # plt.xlim([0.0, 1.0])
-    # plt.ylim([0.0, 1.0])
-    plt.xlabel('False Positive Rate or (1 - Specifity)')
-    plt.ylabel('True Positive Rate or (Sensitivity)')
-    plt.title('Receiver Operating Characteristic')
-    plt.legend(loc="lower right")
-
     from sklearn.metrics import classification_report
     print('Results on the test set:')
     cr = classification_report(true_y, y_PRED, output_dict=True)
@@ -1648,18 +1665,6 @@ for i in tt:
     # crdf.to_csv(path + 'classreport_'+triker + '_' + trend +'_' + acc + '.csv', index=False)
 
     conf_matrix = confusion_matrix(true_y, y_PRED)
-
-    fig, ax = plt.subplots(figsize=(7.5, 7.5))
-    ax.matshow(conf_matrix, cmap=plt.cm.Blues, alpha=0.3)
-    for i in range(conf_matrix.shape[0]):
-        for j in range(conf_matrix.shape[1]):
-            ax.text(x=j, y=i,s=conf_matrix[i, j], va='center', ha='center', size='xx-large')
-
-    plt.xlabel('Predictions', fontsize=18)
-    plt.ylabel('Actuals', fontsize=18)
-    plt.title('Confusion Matrix', fontsize=18)
-    # plt.savefig(path + triker + '_' + trend +'_' + acc + 'confusionmatrix.png')
-    plt.show()
 
     obs = np.arange(0,len(y_PRED))
     len(obs)
@@ -1680,615 +1685,3 @@ for i in tt:
     df.to_csv(gcnLstmFilename, index=False)
     # Keep an accuracy-stamped copy alongside for record-keeping.
     df.to_csv(path + triker + '_' + trend + '_' + acc + '_GCN_LSTMulti.csv', index=False)
-
-    """# Load model"""
-
-    # model_structure = merge_model.to_json()
-    # with open(path + triker + '_' + trend +'_' + acc + '.json', 'w') as json_file:
-    #     json_file.write(model_structure)
-    # merge_model.save_weights(path + triker + '_' + trend +'_' + acc + '.h5')
-    # print('Model saved.')
-
-    # from keras.models import model_from_json
-    # with open(path + triker + '_' + trend +'_' + acc + '.json', 'r') as json_file:
-    #     json_string = json_file.read()
-    # model = model_from_json(json_string)
-
-    # model.load_weights(path + triker + '_' + trend +'_' + acc + '.h5')
-
-    """# feature importance"""
-
-def lstm_feature_importance_saliency_v2(merge_model, lstm_input_data, feature_names, output_dir):
-    """
-    對 merge_model 的 LSTM 輸入計算梯度 × 輸入
-    """
-    import os
-    os.makedirs(output_dir, exist_ok=True)
-    print("Calculating LSTM feature importance (last 5 days)...")
-
-    # 找到 merge_model 中的 LSTM 輸入層名稱
-    lstm_input_layer_name = 'Price'  # 你的 LSTM 輸入層名稱
-    lstm_input_tensor = merge_model.get_layer(lstm_input_layer_name).input
-
-    last_5_data = lstm_input_data[-10:]
-
-    for i, sample in enumerate(last_5_data):
-        # 加 batch 維度
-        x = tf.convert_to_tensor(sample[np.newaxis, ...], dtype=tf.float32)
-        x = tf.Variable(x)
-
-        with tf.GradientTape() as tape:
-            tape.watch(x)
-            # 將整個 merge_model 的輸出對 LSTM 輸入求梯度
-            pred = merge_model([x] + [tf.zeros((1,) + l.shape[1:]) for l in merge_model.inputs[1:]])
-        grads = tape.gradient(pred, x)
-        importance = np.abs(grads.numpy()[0]).mean(axis=0)  # 對時間軸求平均
-
-        # 畫圖
-        plt.figure(figsize=(10, 4))
-        plt.bar(feature_names, importance)
-        plt.xticks(rotation=90)
-        plt.ylabel("Importance (mean abs gradient)")
-        plt.title(f"LSTM Feature Importance - Day {i+1}")
-        plt.tight_layout()
-        plot_path = os.path.join(output_dir, f"lstm_feature_importance_day_{i+1}.png")
-        plt.savefig(plot_path)
-        plt.close()
-        print(f"Saved plot: {plot_path}")
-
-import seaborn as sns
-
-def gcn_correlation_heatmap(correlation_matrices, tickers, output_dir):
-    os.makedirs(output_dir, exist_ok=True)
-    print("Generating GCN correlation heatmaps (last 5 days)...")
-
-    for i, corr in enumerate(correlation_matrices[-5:]):
-        plt.figure(figsize=(10, 8))
-        sns.heatmap(corr, xticklabels=tickers, yticklabels=tickers, cmap='viridis')
-        plt.title(f'GCN Correlation Matrix - Day {i+1}')
-        plot_path = os.path.join(output_dir, f'gcn_correlation_day_{i+1}.png')
-        plt.savefig(plot_path)
-        plt.close()
-        print(f"Saved plot: {plot_path}")
-
-
-# 簡化的 LSTM 特徵重要性函數
-def simple_lstm_feature_analysis(lstm_input, feature_names, output_dir, max_days=10):
-    """
-    簡化版的 LSTM 特徵分析 - 分析每一天的特徵重要性
-    lstm_input: shape (samples, timesteps, features) 或 (samples, features)
-    max_days: 分析的最大天數
-    """
-    os.makedirs(output_dir, exist_ok=True)
-    print(f"Performing simplified LSTM feature analysis for first {max_days} days...")
-    
-    if len(lstm_input.shape) == 3:  # (samples, timesteps, features)
-        num_samples = min(lstm_input.shape[0], max_days)
-        print(f"Analyzing {num_samples} days out of {lstm_input.shape[0]} available samples")
-        
-        # 分析每一天的特徵重要性
-        for day in range(num_samples):
-            # 取第 day 個樣本的數據
-            day_data = lstm_input[day]  # shape: (timesteps, features)
-            
-            # 計算這一天的特徵重要性（對時間軸求平均）
-            if len(day_data.shape) == 2:  # (timesteps, features)
-                feature_importance = np.mean(np.abs(day_data), axis=0)  # 對時間軸求平均
-            else:  # (features,)
-                feature_importance = np.abs(day_data)
-            
-            # 為每一天創建圖表
-            plt.figure(figsize=(14, 6))
-            bars = plt.bar(range(len(feature_names)), feature_importance, alpha=0.7, color='steelblue')
-            plt.xticks(range(len(feature_names)), feature_names, rotation=45, ha='right')
-            plt.ylabel("Feature Magnitude (mean abs value)")
-            plt.title(f"LSTM Feature Importance - Day {day + 1}")
-            plt.grid(True, alpha=0.3)
-            
-            # 添加數值標籤到較高的柱子上
-            max_height = max(feature_importance) if len(feature_importance) > 0 else 1
-            for i, (bar, val) in enumerate(zip(bars, feature_importance)):
-                if val > max_height * 0.1:  # 只顯示較大值的標籤
-                    plt.text(bar.get_x() + bar.get_width()/2, bar.get_height() + max_height*0.01, 
-                            f'{val:.3f}', ha='center', va='bottom', fontsize=8)
-            
-            plt.tight_layout()
-            plot_path = os.path.join(output_dir, f"lstm_feature_analysis_day_{day + 1}.png")
-            plt.savefig(plot_path, dpi=300, bbox_inches='tight')
-            plt.close()
-            print(f"Saved Day {day + 1} analysis plot: {plot_path}")
-            
-        # 創建一個總結圖：所有天的平均特徵重要性
-        overall_importance = np.mean(np.abs(lstm_input[:num_samples]), axis=(0, 1))
-        
-        plt.figure(figsize=(14, 6))
-        bars = plt.bar(range(len(feature_names)), overall_importance, alpha=0.7, color='darkgreen')
-        plt.xticks(range(len(feature_names)), feature_names, rotation=45, ha='right')
-        plt.ylabel("Feature Magnitude (mean abs value)")
-        plt.title(f"LSTM Feature Importance - Overall Average (First {num_samples} Days)")
-        plt.grid(True, alpha=0.3)
-        
-        # 添加數值標籤
-        max_height = max(overall_importance) if len(overall_importance) > 0 else 1
-        for i, (bar, val) in enumerate(zip(bars, overall_importance)):
-            if val > max_height * 0.1:
-                plt.text(bar.get_x() + bar.get_width()/2, bar.get_height() + max_height*0.01, 
-                        f'{val:.3f}', ha='center', va='bottom', fontsize=8)
-        
-        plt.tight_layout()
-        plot_path = os.path.join(output_dir, f"lstm_feature_analysis_overall_avg_{num_samples}days.png")
-        plt.savefig(plot_path, dpi=300, bbox_inches='tight')
-        plt.close()
-        print(f"Saved overall average analysis plot: {plot_path}")
-        
-    elif len(lstm_input.shape) == 2:  # (samples, features) - 沒有時間維度
-        num_samples = min(lstm_input.shape[0], max_days)
-        print(f"Analyzing {num_samples} days out of {lstm_input.shape[0]} available samples (no time dimension)")
-        
-        # 分析每一天的特徵重要性
-        for day in range(num_samples):
-            feature_importance = np.abs(lstm_input[day])  # 第 day 個樣本的特徵
-            
-            plt.figure(figsize=(14, 6))
-            bars = plt.bar(range(len(feature_names)), feature_importance, alpha=0.7, color='steelblue')
-            plt.xticks(range(len(feature_names)), feature_names, rotation=45, ha='right')
-            plt.ylabel("Feature Magnitude (abs value)")
-            plt.title(f"LSTM Feature Importance - Day {day + 1}")
-            plt.grid(True, alpha=0.3)
-            
-            plt.tight_layout()
-            plot_path = os.path.join(output_dir, f"lstm_feature_analysis_day_{day + 1}.png")
-            plt.savefig(plot_path, dpi=300, bbox_inches='tight')
-            plt.close()
-            print(f"Saved Day {day + 1} analysis plot: {plot_path}")
-            
-    else:
-        print(f"Unexpected LSTM input shape: {lstm_input.shape}")
-
-
-# 輸出資料夾
-output_dir = "feature_importance_output"
-os.makedirs(output_dir, exist_ok=True)
-
-# LSTM 輸入資料 (最後 reshape 成 [samples, timesteps, features])
-lstm_input = feature_testdata.reshape(-1, 1, feature_testdata.shape[1])  # 根據你的 pipeline 調整
-feature_names = lstm_col_names.tolist()  # 你原本的 LSTM feature names
-
-# 計算 LSTM 特徵重要性 - 使用簡化版本
-try:
-    simple_lstm_feature_analysis(lstm_input, feature_names, output_dir)
-except Exception as e:
-    print(f"Error in LSTM feature analysis: {e}")
-
-# GCN correlation matrices
-tickers = lstm_col_names.tolist()
-gcn_correlation_heatmap(X_test_cor, tickers, output_dir)
-
-def lstm_feature_importance_saliency(merge_model, stock_lstm_train_data, feature_names, output_dir, last_n_days=3):
-    """
-    使用梯度計算 LSTM feature importance - 修復版本
-    stock_lstm_train_data: tf.data.Dataset, 每個 batch shape=(batch_size, timesteps, features)
-    feature_names: list of feature names
-    last_n_days: int, 分析最後幾個 batch (天)
-    """
-    os.makedirs(output_dir, exist_ok=True)
-    print(f"Calculating LSTM feature importance (last {last_n_days} days)...")
-
-    # 收集訓練數據樣本
-    lstm_samples = []
-    gcn_cor_samples = []
-    gcn_sf_samples = []
-    word_samples = []
-    mask_samples = []
-    segment_samples = []
-    
-    batch_count = 0
-    for batch_data in stock_lstm_train_data.take(last_n_days):
-        try:
-            # 打印實際的數據結構以便調試
-            print(f"Batch data type: {type(batch_data)}")
-            
-            if isinstance(batch_data, tuple) and len(batch_data) == 2:
-                inputs, targets = batch_data
-                print(f"Inputs type: {type(inputs)}, Targets type: {type(targets)}")
-                
-                # 檢查 inputs 是否是 tuple/list 且包含多個元素
-                if isinstance(inputs, (list, tuple)) and len(inputs) >= 6:
-                    lstm_samples.append(inputs[0].numpy())
-                    gcn_cor_samples.append(inputs[1].numpy())
-                    gcn_sf_samples.append(inputs[2].numpy())
-                    word_samples.append(inputs[3].numpy())
-                    mask_samples.append(inputs[4].numpy())
-                    segment_samples.append(inputs[5].numpy())
-                    batch_count += 1
-                    print(f"Batch {batch_count}: LSTM shape {inputs[0].shape}, targets shape {targets.shape}")
-                elif hasattr(inputs, 'numpy'):
-                    # 如果 inputs 是單個 tensor，可能是簡化的數據格式
-                    print(f"Single tensor input with shape: {inputs.shape}")
-                    lstm_samples.append(inputs.numpy())
-                    batch_count += 1
-                else:
-                    print(f"Warning: Unexpected input format: {type(inputs)}")
-                    if hasattr(inputs, '__len__'):
-                        print(f"Input length: {len(inputs)}")
-                    if hasattr(inputs, 'shape'):
-                        print(f"Input shape: {inputs.shape}")
-                    break
-            else:
-                print(f"Warning: Unexpected batch format: {type(batch_data)}")
-                if isinstance(batch_data, tuple):
-                    print(f"Batch data length: {len(batch_data)}")
-                break
-                
-        except Exception as e:
-            print(f"Error processing batch {batch_count + 1}: {e}")
-            break
-    
-    if batch_count == 0:
-        print("Error: No valid data samples collected")
-        return
-    
-    print(f"Collected {batch_count} batches of data")
-    
-    # 只處理 LSTM 數據（如果只有 LSTM 數據可用）
-    if len(lstm_samples) > 0:
-        lstm_input_last_n = np.concatenate(lstm_samples, axis=0)
-        print("Shape of LSTM input for saliency:", lstm_input_last_n.shape)
-        print("Data range - LSTM input: min={:.6f}, max={:.6f}, mean={:.6f}".format(
-            lstm_input_last_n.min(), lstm_input_last_n.max(), lstm_input_last_n.mean()))
-        
-        # 簡化版本：只分析 LSTM 特徵重要性
-        for day in range(min(last_n_days, batch_count)):
-            sample_idx = day
-            if sample_idx >= lstm_input_last_n.shape[0]:
-                continue
-                
-            print(f"\n=== Day {day+1} Analysis (Sample {sample_idx+1}) ===")
-            
-            # 準備 LSTM 輸入
-            lstm_x = tf.Variable(lstm_input_last_n[sample_idx:sample_idx+1], dtype=tf.float32)
-            print(f"LSTM input shape: {lstm_x.shape}")
-            
-            # 簡化版本：假設我們有一個只接受 LSTM 輸入的子模型
-            # 由於完整的模型需要多個輸入，我們創建一個簡化的分析
-            
-            try:
-                with tf.GradientTape() as tape:
-                    tape.watch(lstm_x)
-                    # 這裡需要根據實際模型結構調整
-                    # 暫時跳過梯度計算，只顯示特徵統計
-                    pass
-                
-                # 計算特徵的統計重要性
-                feature_importance = np.abs(lstm_x.numpy()[0]).mean(axis=0)
-                
-                # 畫圖
-                plt.figure(figsize=(12, 6))
-                plt.bar(range(len(feature_names)), feature_importance)
-                plt.xticks(range(len(feature_names)), feature_names, rotation=45)
-                plt.ylabel("Feature Magnitude (mean abs value)")
-                plt.title(f"LSTM Feature Analysis - Day {day+1}")
-                plt.tight_layout()
-                plot_path = os.path.join(output_dir, f"lstm_feature_analysis_day_{day+1}.png")
-                plt.savefig(plot_path)
-                plt.close()
-                print(f"Saved plot: {plot_path}")
-                
-            except Exception as e:
-                print(f"Error in gradient calculation for day {day+1}: {e}")
-                continue
-    else:
-        print("No LSTM samples collected for analysis")
-        return  # 如果沒有數據，直接返回
-    
-    print(f"Collected {batch_count} batches of data")
-    
-    # 檢查是否有足夠的數據進行分析
-    if len(lstm_samples) == 0:
-        print("No LSTM samples to analyze")
-        return
-    
-    # 轉換為 numpy arrays
-    try:
-        lstm_input_last_n = np.concatenate(lstm_samples, axis=0)
-        print("Shape of LSTM input for saliency:", lstm_input_last_n.shape)
-        
-        # 檢查是否有其他模態的數據
-        if len(gcn_cor_samples) > 0:
-            gcn_cor_last_n = np.concatenate(gcn_cor_samples, axis=0)
-            print("Shape of GCN cor input:", gcn_cor_last_n.shape)
-        
-        if len(gcn_sf_samples) > 0:
-            gcn_sf_last_n = np.concatenate(gcn_sf_samples, axis=0)
-            print("Shape of GCN sf input:", gcn_sf_last_n.shape)
-            
-        if len(word_samples) > 0:
-            word_ids_last_n = np.concatenate(word_samples, axis=0)
-            mask_last_n = np.concatenate(mask_samples, axis=0)
-            segment_last_n = np.concatenate(segment_samples, axis=0)
-            
-    except Exception as e:
-        print(f"Error concatenating samples: {e}")
-        return
-    print("Shape of GCN sf input:", gcn_sf_last_n.shape)
-    print("Data range - LSTM input: min={:.6f}, max={:.6f}, mean={:.6f}".format(
-        lstm_input_last_n.min(), lstm_input_last_n.max(), lstm_input_last_n.mean()))
-
-    # 分析每個天的數據（基於batch）
-    current_idx = 0
-    for day in range(min(last_n_days, batch_count)):
-        # 獲取這一天的batch大小
-        day_batch_size = lstm_samples[day].shape[0]
-        
-        # 使用這一天第一個樣本進行分析
-        sample_idx = current_idx
-        if sample_idx >= lstm_input_last_n.shape[0]:
-            print(f"Day {day+1}: Sample index {sample_idx} out of range")
-            break
-            
-        print(f"\n=== Day {day+1} Analysis (Sample {sample_idx+1}) ===")
-        
-        # 準備單個樣本的所有輸入
-        lstm_x = tf.Variable(lstm_input_last_n[sample_idx:sample_idx+1], dtype=tf.float32)
-        gcn_cor_x = tf.constant(gcn_cor_last_n[sample_idx:sample_idx+1], dtype=tf.float32)
-        gcn_sf_x = tf.constant(gcn_sf_last_n[sample_idx:sample_idx+1], dtype=tf.float32)
-        word_x = tf.constant(word_ids_last_n[sample_idx:sample_idx+1], dtype=tf.int32)
-        mask_x = tf.constant(mask_last_n[sample_idx:sample_idx+1], dtype=tf.int32)
-        segment_x = tf.constant(segment_last_n[sample_idx:sample_idx+1], dtype=tf.int32)
-
-        print(f"Input shapes: LSTM {lstm_x.shape}, GCN_cor {gcn_cor_x.shape}, GCN_sf {gcn_sf_x.shape}")
-        
-        with tf.GradientTape() as tape:
-            tape.watch(lstm_x)
-            # 使用所有正確的輸入進行預測
-            pred = merge_model([lstm_x, gcn_cor_x, gcn_sf_x, word_x, mask_x, segment_x])
-            print(f"Prediction shape: {pred.shape}, values: {pred.numpy()}")
-            
-            # 修復：使用平均預測值而不是最大值，更穩定的梯度
-            if len(pred.shape) > 1 and pred.shape[1] > 1:
-                # 多類分類：使用所有類別的平均值
-                target_score = tf.reduce_mean(pred)
-            else:
-                # 單值輸出
-                target_score = tf.reduce_mean(pred)
-                
-        grads = tape.gradient(target_score, lstm_x)
-        
-        # 檢查梯度是否計算成功
-        if grads is None:
-            print(f"Warning: Gradient is None for day {day+1}")
-            current_idx += day_batch_size
-            continue
-            
-        print(f"Gradient shape: {grads.shape}")
-        print(f"Gradient range: min={grads.numpy().min():.8f}, max={grads.numpy().max():.8f}, mean={grads.numpy().mean():.8f}")
-        
-        # 修復特徵重要性計算方法
-        # 方法1: 使用梯度的絕對值平均（更穩定）
-        importance_grad = np.abs(grads.numpy()[0]).mean(axis=0)
-        
-        # 方法2: 使用梯度×輸入的絕對值（經典saliency）
-        saliency = grads * lstm_x
-        importance_saliency = np.abs(saliency.numpy()[0]).mean(axis=0)
-        
-        # 方法3: 使用梯度平方（避免正負抵消）
-        importance_grad_sq = np.square(grads.numpy()[0]).mean(axis=0)
-        
-        print(f"Day {day+1} - Gradient importance: min={importance_grad.min():.6f}, max={importance_grad.max():.6f}, mean={importance_grad.mean():.6f}")
-        print(f"Day {day+1} - Saliency importance: min={importance_saliency.min():.6f}, max={importance_saliency.max():.6f}, mean={importance_saliency.mean():.6f}")
-        print(f"Day {day+1} - Gradient squared: min={importance_grad_sq.min():.6f}, max={importance_grad_sq.max():.6f}, mean={importance_grad_sq.mean():.6f}")
-        
-        # 選擇最有效的方法
-        if importance_saliency.max() > 0:
-            importance = importance_saliency
-            method_name = "Saliency (grad × input)"
-        elif importance_grad.max() > 0:
-            importance = importance_grad
-            method_name = "Gradient magnitude"
-        else:
-            importance = importance_grad_sq
-            method_name = "Gradient squared"
-            
-        if np.all(importance == 0):
-            print(f"Warning: All importance values are zero for day {day+1}")
-            current_idx += day_batch_size
-            continue
-
-        # 檢查特徵名稱和重要性長度匹配
-        print(f"Feature names length: {len(feature_names)}, Importance length: {len(importance)}")
-        
-        if len(feature_names) != len(importance):
-            print(f"Warning: Feature names ({len(feature_names)}) and importance ({len(importance)}) length mismatch")
-            min_len = min(len(feature_names), len(importance))
-            feature_names_plot = feature_names[:min_len]
-            importance_plot = importance[:min_len]
-        else:
-            feature_names_plot = feature_names
-            importance_plot = importance
-
-        # 畫圖
-        plt.figure(figsize=(12, 6))
-        bars = plt.bar(feature_names_plot, importance_plot, alpha=0.8, edgecolor='black', linewidth=0.5)
-        
-        # 添加數值標籤
-        for bar, value in zip(bars, importance_plot):
-            height = bar.get_height()
-            if height > 0:
-                plt.text(bar.get_x() + bar.get_width()/2., height + height*0.01,
-                        f'{value:.4f}', ha='center', va='bottom', fontsize=8)
-        
-        plt.xticks(rotation=45, ha='right', fontsize=8)
-        plt.ylabel(f"Importance ({method_name})", fontsize=10)
-        plt.title(f"LSTM Feature Importance - Day {day+1}", fontsize=12, fontweight='bold')
-        
-        # 設置y軸範圍
-        if importance_plot.max() > 0:
-            plt.ylim(0, importance_plot.max() * 1.1)
-        
-        # 添加網格線
-        plt.grid(axis='y', alpha=0.3, linestyle='--')
-        
-        plt.tight_layout()
-        plot_path = os.path.join(output_dir, f"lstm_feature_importance_day_{day+1}.png")
-        
-        try:
-            plt.savefig(plot_path, dpi=300, bbox_inches='tight')
-            print(f"Saved plot: {plot_path} (importance range: {importance_plot.min():.6f} to {importance_plot.max():.6f})")
-        except Exception as e:
-            print(f"Error saving plot: {e}")
-        finally:
-            plt.close()
-            
-        current_idx += day_batch_size
-
-    print("LSTM feature importance analysis completed.")
-
-
-def gcn_correlation_heatmap(correlation_matrices, tickers, output_dir, last_n_days=5):
-    os.makedirs(output_dir, exist_ok=True)
-    print(f"Generating GCN correlation heatmaps (last {last_n_days} days)...")
-
-    for i, corr in enumerate(correlation_matrices[-last_n_days:]):
-        plt.figure(figsize=(10, 8))
-        sns.heatmap(corr, xticklabels=tickers, yticklabels=tickers, cmap='viridis')
-        plt.title(f'GCN Correlation Matrix - Day {i+1}')
-        plot_path = os.path.join(output_dir, f'gcn_correlation_day_{i+1}.png')
-        plt.savefig(plot_path)
-        plt.close()
-        print(f"Saved plot: {plot_path}")
-
-
-def gcn_correlationfeat_heatmap(correlation_matrices, tickers, tickers1, output_dir, last_n_days=5):
-    os.makedirs(output_dir, exist_ok=True)
-    print(f"Generating GCN correlation feat heatmaps (last {last_n_days} days)...")
-
-    for i, corr in enumerate(correlation_matrices[-last_n_days:]):
-        plt.figure(figsize=(12, 10))  # 增大圖片尺寸
-        sns.heatmap(corr, xticklabels=tickers, yticklabels=tickers1, cmap='viridis')
-        plt.title(f'GCN Correlation feat Matrix - Day {i+1}')
-        
-        # 調整 x 軸標籤的顯示
-        plt.xticks(rotation=45, ha='right', fontsize=8)  # 旋轉角度並調整字體大小
-        plt.yticks(rotation=0, fontsize=8)
-        
-        # 調整佈局以避免標籤被截斷
-        plt.tight_layout()
-        
-        plot_path = os.path.join(output_dir, f'gcn_correlation_feat_day_{i+1}.png')
-        plt.savefig(plot_path, dpi=300, bbox_inches='tight')  # 使用 bbox_inches='tight' 確保所有內容都包含在內
-        plt.close()
-        print(f"Saved plot: {plot_path}")
-
-def gcn_correlation_heatmap_top5(correlation_matrices, tickers, output_dir, ticker, last_n_days=5):
-    """
-    畫出每一天的股票相關性熱圖，並同時畫出與指定 ticker 最相關的前5名長條圖
-
-    Args:
-        correlation_matrices: list[np.ndarray], 每個元素為 correlation matrix
-        tickers: list[str], 股票代號清單
-        output_dir: str, 輸出資料夾
-        ticker: str, 想分析的目標股票
-        last_n_days: int, 要畫出最近幾天的結果
-    """
-    os.makedirs(output_dir, exist_ok=True)
-    print(f"Generating GCN correlation heatmaps and top-5 bar charts for {ticker} (last {last_n_days} days)...")
-
-    if ticker not in tickers:
-        raise ValueError(f"Ticker '{ticker}' not found in tickers list.")
-
-    ticker_idx = tickers.index(ticker)
-
-    for i, corr in enumerate(correlation_matrices[-last_n_days:]):
-        # ---- 熱圖 ----
-        plt.figure(figsize=(10, 8))
-        sns.heatmap(corr, xticklabels=tickers, yticklabels=tickers, cmap='viridis', vmin=-1, vmax=1)
-        plt.title(f'GCN Correlation Matrix - Day {i+1}')
-        heatmap_path = os.path.join(output_dir, f'gcn_correlation_day_{i+1}.png')
-        plt.savefig(heatmap_path)
-        plt.close()
-        print(f"Saved heatmap: {heatmap_path}")
-
-        # ---- 提取與 ticker 最相關的前 5 名 ----
-        corr_with_ticker = corr[ticker_idx]
-        sorted_indices = np.argsort(-np.abs(corr_with_ticker))  # 依照絕對值由大到小
-        top_indices = [idx for idx in sorted_indices if idx != ticker_idx][:5]  # 排除自己
-        
-        top_tickers = [tickers[idx] for idx in top_indices]
-        top_values = corr_with_ticker[top_indices]
-
-        # ---- 畫長條圖 ----
-        plt.figure(figsize=(8, 5))
-        sns.barplot(x=top_tickers, y=top_values, hue=top_tickers, palette='viridis', legend=False)
-        plt.title(f'Top 5 correlations with {ticker} - Day {i+1}')
-        plt.ylabel('Correlation')
-        plt.xlabel('Stock')
-        plt.ylim(-1, 1)
-        bar_path = os.path.join(output_dir, f'top5_corr_{ticker}_day_{i+1}.png')
-        plt.savefig(bar_path)
-        plt.close()
-        print(f"Saved bar chart: {bar_path}")
-# ==================== 使用範例 ====================
-output_dir = "feature_importance_output"
-os.makedirs(output_dir, exist_ok=True)
-
-# 計算 LSTM 特徵重要性，使用簡化版本避免複雜的數據格式問題
-print('Performing simplified LSTM feature analysis...')
-try:
-    # 使用實際的特徵數據進行簡化分析 - 分析前10天
-    if 'feature_testdata' in locals():
-        simple_lstm_feature_analysis(feature_testdata.reshape(-1, 1, feature_testdata.shape[1]), 
-                                    lstm_col_names.tolist(), output_dir, max_days=10)
-    else:
-        print("feature_testdata not available, skipping LSTM analysis")
-except Exception as e:
-    print(f"Error in LSTM feature analysis: {e}")
-
-# 基於 LSTM 模型生成與特定特徵最相關的前5個特徵長條圖
-# 查看可用的 LSTM 特徵名稱
-print("Available LSTM features:", lstm_col_names.tolist())
-
-# GCN correlation matrices
-print(X_train_cor.shape)
-# print(lstm_col_names.tolist())
-# This list must match the order tickers were assembled in when building
-# the correlation matrices (the `tt` basket from the "Load data" section,
-# which always includes the current target ticker -- see the safety check
-# added there). It used to be a separate hardcoded 21-name copy that didn't
-# include the target ticker and went stale (wrong length) the moment `tt`
-# grew to 22+; gcn_correlation_heatmap_top5() indexes into this list using
-# positions derived from the (now correctly-sized) matrices, so a mismatch
-# raises IndexError.
-stock_list = tt
-gcn_correlation_heatmap(X_train_cor, stock_list, output_dir, last_n_days=5)
-
-print(X_train_feat.shape)
-feat_col_names = ['Full Sequence Mean', 'Mean Excluding First Period', 'Full Sequence Std', 'Std Excluding First Period', 'skewness', 'kurtosis', 'Linear Trend Slope']
-# print(feat_col_names.tolist())
-gcn_correlationfeat_heatmap(X_train_feat, feat_col_names, stock_list, output_dir, last_n_days=5)
-
-gcn_correlation_heatmap_top5(X_train_cor, stock_list, "./output", ticker=triker1, last_n_days=5)
-
-# 轉換為 NumPy 數組
-window_sizes_np = np.array(window_sizes)
-importance_scores_np = np.array(importance_scores)
-
-# 創建布爾遮罩
-mask = (window_sizes_np >= 120) & (window_sizes_np <= 140)
-
-# 篩選數據
-filtered_window_sizes = window_sizes_np[mask]
-filtered_importance_scores = importance_scores_np[mask]
-
-if len(filtered_window_sizes) > 0:
-    plt.figure(figsize=(8, 5))
-    plt.plot(filtered_window_sizes, filtered_importance_scores, 'o-r', linewidth=2, markersize=8)
-    plt.title("Time Window Importance (120-140 days)")
-    plt.xlabel("Window Size (days)")
-    plt.ylabel("Importance Score")
-    plt.grid(True)
-    plt.xlim(120, 140)
-    bar_path = os.path.join(output_dir, f'time_window_importance_120_140.png')
-    plt.savefig(bar_path)
-    plt.close()
-else:
-    print("No data in the 120-140 window size range")

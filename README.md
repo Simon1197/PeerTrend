@@ -1,6 +1,6 @@
-# 2D-CNN
+# PeerTrend
 
-A 2D-CNN + LSTM model that predicts next-day stock price direction (up / down) from a 40-day window of prices and technical indicators. The tickers passed in one run are trained as a group: one model, with each ticker as an input channel and one output per ticker.
+PeerTrend is a 2D-CNN + LSTM model that predicts next-day stock price direction (up / down) from a 40-day window of prices and technical indicators. The tickers passed in one run are trained as a group: one model, with each ticker as an input channel and one output per ticker.
 
 Training runs in two phases:
 
@@ -44,7 +44,6 @@ Optional environment variables:
 | `CNN2D_TUNE=1` | Tuning mode, which never touches the test window. The whole schedule moves 3 months earlier, so Phase 2 runs over the 3 months between the Phase 1 end and the training cutoff. |
 | `CNN2D_SEED=N` | Seeds Python, NumPy and TensorFlow. |
 | `CNN2D_OUT_DIR=path` | Writes the results to `path` instead of `outputs/stock_info/2dcnn/`. |
-| `CNN2D_SAVE_VIZ=1` | Saves models and LSTM states to `<output dir>/viz_artifacts/` for `visualize_layers.py`. |
 
 ```
 CNN2D_TUNE=1 CNN2D_SEED=1 python multi_stock_d2-3-2_newtickers.py pld,vici downtrend
@@ -53,7 +52,7 @@ CNN2D_TUNE=1 CNN2D_SEED=1 python multi_stock_d2-3-2_newtickers.py pld,vici downt
 ------
 # Test windows
 
-The evaluation windows are read from `experiment.env`:
+The evaluation windows are constants at the top of `multi_stock_d2-3-2_newtickers.py` and of the baseline scripts:
 
 | Trend | Test window | Training cutoff |
 |---|---|---|
@@ -74,6 +73,26 @@ Results are written to `outputs/stock_info/2dcnn/<trend>_stackModelTrain_<ticker
 | `NextDayInfoNorm` | standardized previous-day close |
 
 A confusion matrix per ticker is printed at the end of the run.
+
+------
+# Baselines
+
+`baseline/` contains the 11 comparison models, evaluated on the same test windows:
+
+| Script | Models (`--models` name) |
+|---|---|
+| `baseline.py` | Bi-LSTM (`bilstm`), CNN-Seq2Seq (`cnn_seq2seq`), Attention-CNN-LSTM (`attention`), Dilated CNN Seq2Seq (`dilated_cnn_seq2seq`), CNN-LSTM (`cnn_lstm`), GRU-CNN (`gru_cnn`), LSTM (`lstm`), ARIMA (`arima`), GBTs (`gbt`), Ensemble (`ensemble`, majority vote of the first six) |
+| `gcn_lstm_withoutbert.py` | GCN-LSTM (`gcn`, started by `baseline.py`) |
+
+They also need `statsmodels`.
+
+```
+python baseline/baseline.py --ticker ADBE --trend uptrend                      # all 11 models
+python baseline/baseline.py --ticker ADBE --trend uptrend --models arima gbt   # a subset
+bash baseline/run_all_baselines.sh                                             # all tickers, both trends
+```
+
+Predictions are written to `outputs/stock_info/baseline_nn/`, `baseline_text/` and `gcn/` (not tracked in git).
 
 ------
 # Node2vec clustering

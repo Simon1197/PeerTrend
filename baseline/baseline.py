@@ -14,19 +14,14 @@ Model registry (news column = whether the model consumes news-derived data):
   gbt                  no    baseline_text/
   ensemble             no    baseline_nn/  majority vote (>=3/6) over the six
                              NN prediction CSVs; pure post-processing
-  polarity             YES   baseline_text/ needs textPolarity.csv (regenerate
-                             with generate_textpolarity.py after news updates)
   gcn                  YES*  runs gcn_lstm_withoutbert.py as a subprocess.
                              *no BERT, but its word-frequency graph is built
                              from news titles; without the news file it runs
                              with an empty-title fallback (degenerate graph)
-  2dcnn                no*   runs multi_stock_d2-3-2_newtickers.py as a
-                             subprocess. *reads textPolarity.csv when present;
-                             falls back to a neutral date-only stub without it
 
 The legacy baseline_text_* / baseline_new_* output tags are kept so
-gen_table.py / gen_four_figures.py and existing result CSVs keep working.
-Defaults come from experiment.env; CLI flags override.
+file names match the existing result CSVs. The evaluation windows are the
+constants below; CLI flags override them.
 """
 import os
 os.environ['CUDA_VISIBLE_DEVICES'] = '0'  # single GPU
@@ -44,9 +39,9 @@ from sklearn.preprocessing import MinMaxScaler
 from sklearn.metrics import classification_report
 from statsmodels.tsa.arima.model import ARIMA
 
-BASE_DIR    = Path(__file__).resolve().parent
+SCRIPT_DIR  = Path(__file__).resolve().parent
+BASE_DIR    = SCRIPT_DIR.parent   # repo root
 STOCKS_ROOT = BASE_DIR / 'data' / 'new' / 'stocks'
-NEWS_ROOT   = BASE_DIR / 'data' / 'new' / 'news'
 OUT_DIR     = BASE_DIR / 'outputs' / 'stock_info' / 'baseline_nn'
 OUT_DIR_CLASSICAL = BASE_DIR / 'outputs' / 'stock_info' / 'baseline_text'
 OUT_DIR.mkdir(parents=True, exist_ok=True)
@@ -55,25 +50,16 @@ OUT_DIR_CLASSICAL.mkdir(parents=True, exist_ok=True)
 NN_MODELS        = ('bilstm', 'cnn_seq2seq', 'attention', 'dilated_cnn_seq2seq',
                     'cnn_lstm', 'gru_cnn')
 CLASSICAL_MODELS = ('lstm', 'arima', 'gbt')
-ALL_MODELS       = NN_MODELS + CLASSICAL_MODELS + ('ensemble', 'polarity',
-                                                   'gcn', '2dcnn')
+ALL_MODELS       = NN_MODELS + CLASSICAL_MODELS + ('ensemble', 'gcn')
 
 
-def _env(key: str, default: str) -> str:
-    """Read KEY=VALUE from experiment.env (single source of truth)."""
-    path = BASE_DIR / 'experiment.env'
-    if path.exists():
-        for line in path.read_text().splitlines():
-            line = line.strip()
-            if line.startswith(f'{key}='):
-                return line.split('=', 1)[1].strip().strip('"')
-    return default
-
-
-SPLIT_DATE    = _env('SPLIT_DATE', '2024-07-01')
-UPTREND_START = _env('UPTREND_START', '2022-09-21')
-N_WARMUP      = int(_env('BASELINE_N_WARMUP', '22'))
-FOLD_EPOCHS   = int(_env('BASELINE_FOLD_EPOCHS', '1'))
+# Evaluation windows (same as multi_stock_d2-3-2_newtickers.py)
+DOWNTREND_SPLIT = '2022-01-01'   # downtrend: [DOWNTREND_SPLIT, DOWNTREND_END]
+DOWNTREND_END   = '2022-09-20'
+UPTREND_START   = '2021-07-01'   # uptrend: [UPTREND_START, SPLIT_DATE)
+SPLIT_DATE      = '2021-12-31'
+N_WARMUP        = 22
+FOLD_EPOCHS     = 1
 
 from keras.models import Sequential, Model
 from keras.layers import (Dense, LSTM, Dropout, Input, Bidirectional,
@@ -252,7 +238,7 @@ def run_arima(data_tail: pd.DataFrame) -> np.ndarray:
     return np.array(preds)
 
 
-GBT_TRAIN_WINDOW = int(_env('BASELINE_GBT_WINDOW', '750'))
+GBT_TRAIN_WINDOW = 750
 
 
 def gbt_features(stock: pd.DataFrame) -> pd.DataFrame:
@@ -326,44 +312,6 @@ def save_classical(triker, trend, name, y_pred, true_y, signal_dates, target_dat
     print(f'Accuracy: {acc}%\nSaved → {out_path}', flush=True)
 
 
-# ── Polarity (news-dependent; from baseline_news.py) ─────────────────────────
-
-def load_textpolarity(ticker: str) -> pd.DataFrame:
-    """textPolarity.csv is regenerated from finbert_scored_headlines by
-    generate_textpolarity.py — one canonical file, no _scored variant."""
-    path = NEWS_ROOT / ticker / 'textPolarity.csv'
-    if not path.exists():
-        return pd.DataFrame()
-    df = pd.read_csv(path, index_col=0)
-    df.index = pd.to_datetime(df.index, format='%m/%d/%Y')
-    return df
-
-
-def run_polarity(data_tail: pd.DataFrame, textpol: pd.DataFrame,
-                 threshold: float = 0.4) -> tuple:
-    """Returns (preds, true_labels, signal_dates, target_dates)."""
-    result_preds, result_true, result_signal, result_target = [], [], [], []
-    labels = data_tail['Diff'].values
-    dates  = pd.to_datetime(data_tail['date'].values)
-
-    for i in range(len(data_tail) - N_WARMUP):
-        signal_idx = N_WARMUP - 1 + i
-        target_idx = N_WARMUP + i
-        if target_idx >= len(data_tail):
-            break
-        signal_date = dates[signal_idx]
-        if signal_date not in textpol.index:
-            continue
-        pol = textpol.loc[signal_date, 'Polarity']
-        result_preds.append(1 if pol > threshold else 0)
-        result_true.append(int(labels[target_idx]))
-        result_signal.append(signal_date)
-        result_target.append(dates[target_idx])
-
-    return (np.array(result_preds), np.array(result_true),
-            np.array(result_signal), np.array(result_target))
-
-
 # ── Ensemble (majority vote over the six NN prediction CSVs; from the old
 #    baseline_all.py vote stage, adapted to per-model CSV outputs) ────────────
 
@@ -411,7 +359,7 @@ def run_ensemble(triker: str, trend: str):
 # ── External heavy baselines (kept as their own files; called as subprocess) ─
 
 def run_subprocess_stage(script: str, ticker: str, trend: str, extra_note: str):
-    path = BASE_DIR / script
+    path = SCRIPT_DIR / script
     if not path.exists():
         print(f'[{script}] SKIP: {path} not found')
         return
@@ -420,6 +368,8 @@ def run_subprocess_stage(script: str, ticker: str, trend: str, extra_note: str):
     print(f'[{script}] running: {" ".join(cmd)}', flush=True)
     rc = subprocess.call(cmd, cwd=BASE_DIR)
     print(f'[{script}] exit code {rc}', flush=True)
+    if rc:
+        sys.exit(rc)
 
 
 def main():
@@ -427,13 +377,13 @@ def main():
         description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
     pa.add_argument('--ticker',     required=True)
     pa.add_argument('--trend',      required=True, choices=['downtrend','uptrend'])
-    pa.add_argument('--down-split', default=_env('DOWNTREND_SPLIT', SPLIT_DATE), dest='down_split')
-    pa.add_argument('--down-end',   default=_env('DOWNTREND_END', '') or None,   dest='down_end')
+    pa.add_argument('--down-split', default=DOWNTREND_SPLIT, dest='down_split')
+    pa.add_argument('--down-end',   default=DOWNTREND_END,   dest='down_end')
     pa.add_argument('--up-start',   default=UPTREND_START, dest='up_start')
     pa.add_argument('--up-split',   default=SPLIT_DATE,    dest='up_split')
     pa.add_argument('--models',     nargs='+', dest='models', choices=list(ALL_MODELS),
-                    default=(_env('BASELINE_MODELS', '').split() or list(ALL_MODELS[:11])),
-                    help='models to run (default: BASELINE_MODELS from experiment.env)')
+                    default=list(ALL_MODELS),
+                    help='models to run (default: all 11)')
     args = pa.parse_args()
     ticker = args.ticker.upper()
     triker = ticker.lower()
@@ -442,7 +392,7 @@ def main():
 
     # ── stages that need the shared price pipeline ────────────────────────────
     pipeline_models = [m for m in selected
-                       if m in NN_MODELS + CLASSICAL_MODELS + ('polarity',)]
+                       if m in NN_MODELS + CLASSICAL_MODELS]
     if pipeline_models:
         stock = load_stock(ticker)
         data_period, full_data = get_trend_data(
@@ -488,21 +438,6 @@ def main():
             save_classical(triker, trend, 'gbt', gbt_preds,
                            true_y, signal_dates, target_dates, y_prob=gbt_probs)
 
-        # polarity (news)
-        if 'polarity' in selected:
-            print('\n=== Model: polarity (news) ===', flush=True)
-            textpol = load_textpolarity(ticker)
-            if textpol.empty:
-                print(f'  SKIP: no textPolarity.csv for {ticker} '
-                      f'(generate with generate_textpolarity.py)', flush=True)
-            else:
-                preds, true, sigs, tgts = run_polarity(data_tail, textpol)
-                if len(preds):
-                    save_classical(triker, trend, 'polarity', preds,
-                                   true, sigs, tgts)
-                else:
-                    print('  SKIP: no matching dates.', flush=True)
-
         # NN models
         nn_selected = [(n, m) for n, m in build_models(n_features) if n in selected]
         es = EarlyStopping(monitor='loss', patience=3, verbose=0)
@@ -537,12 +472,6 @@ def main():
             'gcn_lstm_withoutbert.py', ticker, trend,
             'note: word graph is built from news titles; without '
             'Single_newsheadline_day CSVs it falls back to empty titles')
-
-    if '2dcnn' in selected:
-        print('\n=== Model: 2dcnn (multi-stock 2D-CNN) ===', flush=True)
-        run_subprocess_stage(
-            'multi_stock_d2-3-2_newtickers.py', triker, trend,
-            'note: uses textPolarity.csv when present, neutral stub otherwise')
 
 
 if __name__ == '__main__':

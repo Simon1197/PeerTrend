@@ -113,32 +113,17 @@ tickers = sys.argv[1].lower().split(',') if len(sys.argv) > 1 else ['amd']
 trend = sys.argv[2].lower() if len(sys.argv) > 2 else 'downtrend'
 
 # ---------------------------------------------------------------------------
-# Window configuration -- experiment.env is the single source of truth (see
-# baseline.py's _env() for the established read pattern; duplicated here
-# rather than imported so this script stays runnable standalone via
-# subprocess without pulling in baseline.py's TF/keras module state).
+# Window configuration (same evaluation windows as baseline/baseline.py)
 # ---------------------------------------------------------------------------
-def _env(key, default):
-  _env_path = os.path.join(os.path.dirname(os.path.abspath(__file__)), 'experiment.env')
-  if os.path.exists(_env_path):
-    with open(_env_path, encoding='utf-8') as _f:
-      for _line in _f:
-        _line = _line.strip()
-        if _line.startswith(f'{key}='):
-          return _line.split('=', 1)[1].strip().strip('"')
-  return default
-
-DOWNTREND_SPLIT      = _env('DOWNTREND_SPLIT', '2022-01-01')
-DOWNTREND_END        = _env('DOWNTREND_END', '2022-09-20')
-DOWNTREND_WARMUP_END = _env('DOWNTREND_WARMUP_END', '2021-12-31')
-UPTREND_START        = _env('UPTREND_START', '2022-09-21')
-UPTREND_WARMUP_END   = _env('UPTREND_WARMUP_END', '2022-09-20')
-SPLIT_DATE           = _env('SPLIT_DATE', '2024-07-01')
+DOWNTREND_SPLIT      = '2022-01-01'
+DOWNTREND_END        = '2022-09-20'
+DOWNTREND_WARMUP_END = '2021-12-31'
+UPTREND_START        = '2021-07-01'
+UPTREND_WARMUP_END   = '2021-06-30'
+SPLIT_DATE           = '2021-12-31'   # uptrend end, exclusive
 
 def _bulk_train_end(train_cutoff):
   # Phase-1 bulk pre-training cutoff: 3 months before the strict train_cutoff.
-  # experiment.env has no dedicated key for this -- it's a script-local
-  # offset, matching the historical -3-month gap (nothing else needs it).
   return (pd.Timestamp(train_cutoff) - pd.DateOffset(months=3)).strftime('%Y-%m-%d')
 
 # Per-trend window config, consumed by every date-window site in this script.
@@ -199,12 +184,6 @@ _OUT = _BASE + '/outputs/stock_info/2dcnn/'
 if os.environ.get('CNN2D_OUT_DIR'):
   _OUT = os.environ['CNN2D_OUT_DIR'].rstrip('/\\') + '/'
 os.makedirs(_OUT, exist_ok=True)
-# Optional: CNN2D_SAVE_VIZ=1 dumps models / LSTM states for visualize_layers.py
-# into <_OUT>/viz_artifacts/ (nothing extra is written when unset).
-_SAVE_VIZ = os.environ.get('CNN2D_SAVE_VIZ') == '1'
-_VIZ = _OUT + 'viz_artifacts/'
-if _SAVE_VIZ:
-  os.makedirs(_VIZ, exist_ok=True)
 # PATH = 'D:/2DCNN/stock_data/'
 
 # drive.mount('/content/drive')
@@ -1322,8 +1301,6 @@ if X_train is None:
     sys.exit(f"No Phase 1 training data up to {phase1_cfg['end']}")
 print(f"  Data shape: X={X_train.shape}, y={y_train.shape}")
 phase1_models['__group__'] = trainModel_CNN(X_train, y_train, epochsFirstIteration, batch_size=512)
-if _SAVE_VIZ:
-    phase1_models['__group__'].save(_VIZ + f'{trend}_group_phase1.keras')
 del X_train, y_train
 gc.collect()
 
@@ -1554,30 +1531,6 @@ len(newDates)
 
 import psutil
 
-# --- CNN2D_SAVE_VIZ helpers -------------------------------------------------
-_viz_probe, _viz_h, _viz_p = {}, {}, {}
-
-def _viz_record(ticker, day_idx, model, x, pred_value):
-    # Per test day: the LSTM output for that day's window, from the model as it
-    # was when it made the prediction; plus a model snapshot every 30 days.
-    if ticker not in _viz_probe or _viz_probe[ticker][0] is not model:
-        lstm_layer = [l for l in model.layers if l.__class__.__name__ == 'LSTM'][0]
-        _viz_probe[ticker] = (model, tf.keras.Model(model.inputs, lstm_layer.output))
-    h = np.asarray(_viz_probe[ticker][1](x, training=False))[0]
-    _viz_h.setdefault(ticker, []).append(h)
-    _viz_p.setdefault(ticker, []).append(pred_value)
-    if day_idx % 30 == 0 or day_idx == len(newDates) - 1:
-        model.save(_VIZ + f'{trend}_{ticker}_day{day_idx:03d}.keras')
-
-def _viz_dump():
-    for idx, ticker in enumerate(tickers):
-        np.savez(_VIZ + f'{trend}_{ticker}_data.npz',
-                 X_test=X_test[:, :, :, idx],
-                 dates=np.array([str(d) for d in newDates]),
-                 features=np.array([c for c in testData[ticker].columns if c not in ('date', 'symbol')]),
-                 lstm_h=np.array(_viz_h.get(ticker, _viz_h.get('group', []))),
-                 preds=np.array(_viz_p.get(ticker, _viz_p.get('group', []))))
-
 def tpcNewXTest(NextDayInfo, enc1, nextDayNorm, X_test, Y_test, newDates, forecastingFlag):
     """
     修正版本：避免資料洩漏的模型訓練與預測流程
@@ -1649,8 +1602,6 @@ def tpcNewXTest(NextDayInfo, enc1, nextDayNorm, X_test, Y_test, newDates, foreca
         for t, pv in zip(tickers, pred):
             print(f"Prediction for {t}: {float(pv):.4f}")
             date_predictions.append(float(pv))
-        if _SAVE_VIZ:
-            _viz_record('group', i, model, x_day, [float(v) for v in pred])
         gc.collect()
         
         # 記憶體監控
@@ -2176,8 +2127,6 @@ dfPrevDayClose={}
 dfPrevDayClose[ticker] = dfObserve[ticker]["PrevDayClose"]
 
 outputDf = tpcNewXTest(dfPrevDayClose, enc1, prevDayNorm, X_test, Y_test, newDates, forecastingFlag)
-if _SAVE_VIZ:
-    _viz_dump()
 
 # actualDf = outputDf[0]
 # print('completed model')
