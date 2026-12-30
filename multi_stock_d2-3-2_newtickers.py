@@ -83,6 +83,9 @@ learningRateInitial = 0.001
 _CLIPNORM = 1.0
 # LSTM hidden units; one LSTM step per pooled time position of the conv map.
 _LSTM_UNITS = 64
+# CNN2D_LSTM_ARCH=none: ablation without the LSTM -- the flattened conv features
+# are fed straight to the dense head. Unset = the full model.
+_NO_LSTM = os.environ.get('CNN2D_LSTM_ARCH') == 'none'
 # One model per ticker group: each ticker is an input channel
 # (40, features, n_tickers) and the output layer has one sigmoid per ticker.
 # CNN2D_SEED=N: seed python / numpy / tensorflow (unset = unseeded).
@@ -194,6 +197,12 @@ _OUT = _BASE + ('/outputs/stock_info/2dcnn_2025/' if trend == '2025' else '/outp
 if os.environ.get('CNN2D_OUT_DIR'):
   _OUT = os.environ['CNN2D_OUT_DIR'].rstrip('/\\') + '/'
 os.makedirs(_OUT, exist_ok=True)
+# CNN2D_SAVE_VIZ=1: dump models / LSTM states for visualize_layers.py into
+# <_OUT>/viz_artifacts/ (nothing extra is written when unset).
+_SAVE_VIZ = os.environ.get('CNN2D_SAVE_VIZ') == '1'
+_VIZ = _OUT + 'viz_artifacts/'
+if _SAVE_VIZ:
+  os.makedirs(_VIZ, exist_ok=True)
 # PATH = 'D:/2DCNN/stock_data/'
 
 # drive.mount('/content/drive')
@@ -905,23 +914,26 @@ def trainModel_CNN(X_train,y_train,epochs,model=False, batch_size=2, **kwargs):
     model.add(Flatten())
     print('2',model.output_shape)
     
-    # --- LSTM Layer ---
-    # Reshape flattened features into sequences for LSTM processing
-    from keras.layers import Reshape
-    flattened_size = model.output_shape[1]
-    # Flatten is row-major over (time, feature, channel), so splitting on the
-    # conv map's time dimension keeps each LSTM step to one time position.
-    timesteps = model.layers[-2].output.shape[1]
-    features_per_timestep = flattened_size // timesteps
-    model.add(Reshape((timesteps, features_per_timestep)))
-    # conv3's raw ReLU output is unbounded and saturated every LSTM gate
-    model.add(tf.keras.layers.LayerNormalization())
-    model.add(Dense(64))  # per-step projection: 1024 -> 64
-    print('3 (after reshape for LSTM)',model.output_shape)
+    if _NO_LSTM:
+      print('3 (no LSTM, ablation)',model.output_shape)
+    else:
+      # --- LSTM Layer ---
+      # Reshape flattened features into sequences for LSTM processing
+      from keras.layers import Reshape
+      flattened_size = model.output_shape[1]
+      # Flatten is row-major over (time, feature, channel), so splitting on the
+      # conv map's time dimension keeps each LSTM step to one time position.
+      timesteps = model.layers[-2].output.shape[1]
+      features_per_timestep = flattened_size // timesteps
+      model.add(Reshape((timesteps, features_per_timestep)))
+      # conv3's raw ReLU output is unbounded and saturated every LSTM gate
+      model.add(tf.keras.layers.LayerNormalization())
+      model.add(Dense(64))  # per-step projection: 1024 -> 64
+      print('3 (after reshape for LSTM)',model.output_shape)
 
-    # LSTM layer with dropout for regularization
-    model.add(LSTM(_LSTM_UNITS, dropout=0.2))  # (batch, lstm_units)
-    print('4 (after LSTM)',model.output_shape)
+      # LSTM layer with dropout for regularization
+      model.add(LSTM(_LSTM_UNITS, dropout=0.2))  # (batch, lstm_units)
+      print('4 (after LSTM)',model.output_shape)
 
     # --- Head ---
     model.add(Dense(256, activation='relu', kernel_regularizer=regularizers.l2(0.0001)))
@@ -1028,23 +1040,26 @@ def trainModel_CNN2(X_train,y_train,epochs,model=False,batch_size=2):
     model.add(Flatten())
     print('2',model.output_shape)
     
-    # --- LSTM Layer ---
-    # Reshape flattened features into sequences for LSTM processing
-    from keras.layers import Reshape
-    flattened_size = model.output_shape[1]
-    # Flatten is row-major over (time, feature, channel), so splitting on the
-    # conv map's time dimension keeps each LSTM step to one time position.
-    timesteps = model.layers[-2].output.shape[1]
-    features_per_timestep = flattened_size // timesteps
-    model.add(Reshape((timesteps, features_per_timestep)))
-    # conv3's raw ReLU output is unbounded and saturated every LSTM gate
-    model.add(tf.keras.layers.LayerNormalization())
-    model.add(Dense(64))  # per-step projection: 1024 -> 64
-    print('3 (after reshape for LSTM)',model.output_shape)
+    if _NO_LSTM:
+      print('3 (no LSTM, ablation)',model.output_shape)
+    else:
+      # --- LSTM Layer ---
+      # Reshape flattened features into sequences for LSTM processing
+      from keras.layers import Reshape
+      flattened_size = model.output_shape[1]
+      # Flatten is row-major over (time, feature, channel), so splitting on the
+      # conv map's time dimension keeps each LSTM step to one time position.
+      timesteps = model.layers[-2].output.shape[1]
+      features_per_timestep = flattened_size // timesteps
+      model.add(Reshape((timesteps, features_per_timestep)))
+      # conv3's raw ReLU output is unbounded and saturated every LSTM gate
+      model.add(tf.keras.layers.LayerNormalization())
+      model.add(Dense(64))  # per-step projection: 1024 -> 64
+      print('3 (after reshape for LSTM)',model.output_shape)
 
-    # LSTM layer with dropout for regularization
-    model.add(LSTM(_LSTM_UNITS, dropout=0.2))  # (batch, lstm_units)
-    print('4 (after LSTM)',model.output_shape)
+      # LSTM layer with dropout for regularization
+      model.add(LSTM(_LSTM_UNITS, dropout=0.2))  # (batch, lstm_units)
+      print('4 (after LSTM)',model.output_shape)
 
     # --- Head ---
     model.add(Dense(256, activation='relu', kernel_regularizer=regularizers.l2(0.0001)))
@@ -1311,6 +1326,9 @@ if X_train is None:
     sys.exit(f"No Phase 1 training data up to {phase1_cfg['end']}")
 print(f"  Data shape: X={X_train.shape}, y={y_train.shape}")
 phase1_models['__group__'] = trainModel_CNN(X_train, y_train, epochsFirstIteration, batch_size=512)
+if _SAVE_VIZ:
+    # Saved now: Phase 2 keeps fitting this same model object.
+    phase1_models['__group__'].save(_VIZ + f'{trend}_group_phase1.keras')
 del X_train, y_train
 gc.collect()
 
@@ -1541,6 +1559,39 @@ len(newDates)
 
 import psutil
 
+# --- CNN2D_SAVE_VIZ helpers (read by visualize_layers.py) ---
+_viz_probe, _viz_h, _viz_p = None, [], []
+
+def _viz_record(day_idx, model, x, pred_values):
+    # Per test day: the LSTM output for that day's window, from the model as it
+    # was when it made the prediction; plus a model snapshot every 30 days.
+    global _viz_probe
+    if _viz_probe is None or _viz_probe[0] is not model:
+        _lstm = [l for l in model.layers if l.__class__.__name__ == 'LSTM']
+        # without the LSTM (ablation) record the first dense layer of the head instead
+        layer = _lstm[0] if _lstm else [l for l in model.layers if l.__class__.__name__ == 'Dense'][0]
+        _viz_probe = (model, tf.keras.Model(model.inputs, layer.output))
+    # Keras LSTMs draw a dropout mask even at inference, so this extra call would
+    # change the later fine-tuning: put the dropout state back afterwards.
+    states = [l.seed_generator.state for l in model._flatten_layers()
+             if getattr(l, 'seed_generator', None) is not None]
+    saved = [np.array(v) for v in states]
+    _viz_h.append(np.asarray(_viz_probe[1](x, training=False))[0])
+    for v, old in zip(states, saved):
+        v.assign(old)
+    _viz_p.append(pred_values)
+    if day_idx % 30 == 0 or day_idx == len(newDates) - 1:
+        model.save(_VIZ + f'{trend}_group_day{day_idx:03d}.keras')
+
+def _viz_dump():
+    for idx, ticker in enumerate(tickers):
+        np.savez(_VIZ + f'{trend}_{ticker}_data.npz',
+                 X_test=np.asarray(X_test)[:, :, :, idx],
+                 dates=np.array([str(d) for d in newDates]),
+                 features=np.array([c for c in testData[ticker].columns if c not in ('date', 'symbol')]),
+                 lstm_h=np.array(_viz_h),
+                 preds=np.array(_viz_p))
+
 def tpcNewXTest(NextDayInfo, enc1, nextDayNorm, X_test, Y_test, newDates, forecastingFlag):
     """
     修正版本：避免資料洩漏的模型訓練與預測流程
@@ -1612,6 +1663,8 @@ def tpcNewXTest(NextDayInfo, enc1, nextDayNorm, X_test, Y_test, newDates, foreca
         for t, pv in zip(tickers, pred):
             print(f"Prediction for {t}: {float(pv):.4f}")
             date_predictions.append(float(pv))
+        if _SAVE_VIZ:
+            _viz_record(i, model, x_day, [float(v) for v in pred])
         gc.collect()
         
         # 記憶體監控
@@ -2137,6 +2190,8 @@ dfPrevDayClose={}
 dfPrevDayClose[ticker] = dfObserve[ticker]["PrevDayClose"]
 
 outputDf = tpcNewXTest(dfPrevDayClose, enc1, prevDayNorm, X_test, Y_test, newDates, forecastingFlag)
+if _SAVE_VIZ:
+    _viz_dump()
 
 # actualDf = outputDf[0]
 # print('completed model')
