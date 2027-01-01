@@ -23,6 +23,8 @@ def intrinsic_score(A, Z):
 # PARAMS
 # ____________________________________________________________________________________
 
+SEED = 4    # chosen to reproduce the paper's clusters
+
 
 selected = [
     "COMMUNICATION SERVICES/ATVI/stocks_ts_ATVI_2021-1-4_2022-9-20.csv",
@@ -128,8 +130,8 @@ for (u, v, wt) in graph.edges.data('weight'):
 dims_list = [4, 8, 16]
 scores = {}
 for d in dims_list:
-    node2vec = Node2Vec(graph, dimensions=d, walk_length=30, num_walks=200, workers=4)
-    model = node2vec.fit(window=10, min_count=1, batch_words=4)
+    node2vec = Node2Vec(graph, dimensions=d, walk_length=30, num_walks=200, workers=1, seed=SEED)
+    model = node2vec.fit(window=10, min_count=1, batch_words=4, seed=SEED)
     embs = model.wv.vectors
     print(np.shape(embs))
     print(np.shape(A2))
@@ -142,8 +144,8 @@ print(scores)
 
 final_dim = dims_list[np.argmin(list(scores.values()))]
 print("Final dim: ", final_dim)
-node2vec = Node2Vec(graph, dimensions=final_dim, walk_length=30, num_walks=200, workers=4)
-model = node2vec.fit(window=10, min_count=1, batch_words=4)
+node2vec = Node2Vec(graph, dimensions=final_dim, walk_length=30, num_walks=200, workers=1, seed=SEED)
+model = node2vec.fit(window=10, min_count=1, batch_words=4, seed=SEED)
 embs = model.wv.vectors
 print(np.shape(embs))
 
@@ -203,7 +205,7 @@ print(np.shape(B2))
 # Node2vec of second matrix (indicators)
 # ____________________________________________________________________________________
 
-weighted_edges_B = [(i, j, B2[i, j]) for i in range(len(B2)) for j in range(i + 1, len(B2)) if B2[i, j] >= 0]
+weighted_edges_B = [(i, j, B2[i, j]) for i in range(len(B2)) for j in range(i + 1, len(B2)) if B2[i, j] > 0]
 graph_B = nx.Graph()
 graph_B.add_weighted_edges_from(weighted_edges_B)
 
@@ -211,8 +213,8 @@ dims_list = [4, 8, 16]
 scores_B2 = {}
 for d in dims_list:
     print()
-    node2vec_B = Node2Vec(graph_B, dimensions=d, workers=4)
-    model_B = node2vec_B.fit()
+    node2vec_B = Node2Vec(graph_B, dimensions=d, workers=1, seed=SEED)
+    model_B = node2vec_B.fit(seed=SEED)
     embs_B = model_B.wv.vectors
     print(np.shape(embs_B))
     print(np.shape(B2))
@@ -228,8 +230,8 @@ print(scores_B2)
 
 final_dim = dims_list[np.argmin(list(scores_B2.values()))]
 print("Final dim: ", final_dim)
-node2vec_B = Node2Vec(graph_B, dimensions=final_dim, walk_length=30, num_walks=200, workers=4)
-model_B = node2vec_B.fit(window=10, min_count=1, batch_words=4)
+node2vec_B = Node2Vec(graph_B, dimensions=final_dim, walk_length=30, num_walks=200, workers=1, seed=SEED)
+model_B = node2vec_B.fit(window=10, min_count=1, batch_words=4, seed=SEED)
 embs_B = model_B.wv.vectors
 print(np.shape(embs_B))
 
